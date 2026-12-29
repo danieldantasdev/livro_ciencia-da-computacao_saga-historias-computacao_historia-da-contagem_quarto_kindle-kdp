@@ -8,7 +8,8 @@ language:
   environment-proof-title: "Demonstração"
 
 book:
-  title: "livro_ciencia-da-computacao_saga-historias-computacao_historia-da-contagem_quarto_kindle-kdp"
+  title: "A História da Contagem"
+  subtitle: "Do osso de Ishango aos algarismos da Índia"
   author: "danieldantasdev"
   chapters:
     - index.qmd
