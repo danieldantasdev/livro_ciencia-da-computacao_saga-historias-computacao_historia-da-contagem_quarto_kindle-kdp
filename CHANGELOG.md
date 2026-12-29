@@ -17,4 +17,4 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
-- Título do livro: "A História da Contagem", com o subtítulo "Do osso de Ishango aos algarismos da Índia".
+- Título do livro: "A História da Contagem", com o subtítulo "Do osso de Ishango aos algarismos da Índia", e o nome do autor por extenso na folha de rosto.

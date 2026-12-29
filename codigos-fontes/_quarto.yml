@@ -10,7 +10,7 @@ language:
 book:
   title: "A História da Contagem"
   subtitle: "Do osso de Ishango aos algarismos da Índia"
-  author: "danieldantasdev"
+  author: "Daniel Dantas"
   chapters:
     - index.qmd
     - colecao.qmd

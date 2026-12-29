@@ -3,7 +3,7 @@
 - **Issue-mãe:** [#2](https://github.com/danieldantasdev/livro_ciencia-da-computacao_saga-historias-computacao_historia-da-contagem_quarto_kindle-kdp/issues/2)
 - **Situação:** em andamento
 - **Aprovada pelo autor em:** 29/12/2026
-- **Descreve:** `codigos-fontes/index.qmd`, `codigos-fontes/colecao.qmd`, `codigos-fontes/capitulos/`, `codigos-fontes/apendices/`, `codigos-fontes/figuras/`, `codigos-fontes/_quarto.yml`
+- **Descreve:** `codigos-fontes/index.qmd`, `codigos-fontes/colecao.qmd`, `codigos-fontes/agradecimentos.qmd`, `codigos-fontes/sobre-o-autor.qmd`, `codigos-fontes/capitulos/`, `codigos-fontes/apendices/`, `codigos-fontes/figuras/`, `codigos-fontes/_quarto.yml`
 
 É a spec do livro: o que ele é, antes de existir capítulo. O autor a aprova antes da primeira linha de texto, e o livro que mudar muda este arquivo no mesmo PR. Cada campo marcado entre parênteses pede texto; o que não se aplica sai, com o motivo em "Decisões".
 
@@ -89,7 +89,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [A. Leo Oppenheim, "On an Operational Device in Mesopotamian Bureaucracy", 1959](https://urkesh.org/attach/Oppenheim1958.pdf): lida. A lembrança do empregado que, em Nuzi, por volta de 1928–29, guardou uma pedrinha para cada galinha comprada.
   - [Charlton T. Lewis e Charles Short, *A Latin Dictionary*, verbete "calculus"](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionary-entries.atlas_v1:lat.ls.perseus-eng2-n6210): lida em parte (o verbete). "Cálculo" vem da pedrinha usada para fazer contas.
   - [Georg Cantor, *Contributions to the Founding of the Theory of Transfinite Numbers*, tradução de 1915](https://archive.org/details/contributionstof00cant): lida em parte (pp. 75 e 86–88). A definição de mesma quantidade pela correspondência um a um.
-- **Exemplo ou figura:** um pastor guarda uma pedra para cada ovelha que sai e, na volta, sabe se falta alguma sem dizer nenhum número; o texto avisa que a cena é inventada e traz ao lado o caso real das galinhas de Nuzi, contado por Oppenheim. Figura: ovelhas e pedras ligadas uma a uma, com uma pedra sobrando.
+- **Exemplo ou figura:** o exemplo principal é o dos mundurucus, que têm poucas palavras para números, quase todas aproximadas, e usam a correspondência um a um por conta própria. Para mostrar a ideia, um pastor guarda uma pedra para cada ovelha que sai e, na volta, sabe se falta alguma sem dizer nenhum número; o texto avisa que a cena é inventada e traz ao lado o caso real das galinhas de Nuzi, contado por Oppenheim. Figura: ovelhas e pedras ligadas uma a uma, com uma pedra sobrando.
 - **Matemática:** demonstra que dois rebanhos que combinam, um a um, com o mesmo monte de pedras têm a mesma quantidade.
 
 | Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
@@ -119,7 +119,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [Bernard Comrie, "Numeral Bases", World Atlas of Language Structures, 2013](https://wals.info/chapter/131): lida. Numa amostra de 196 línguas, 125 contam por dez, 22 misturam vinte e cem e 20 contam só por vinte.
   - [Stephen Chrisomalis, *Numerical Notation: A Comparative History*](https://assets.cambridge.org/97805218/78180/excerpt/9780521878180_excerpt.pdf): lida em parte (pp. 1–10). A definição de base pelas potências e a base dez como comum, mas não universal.
   - [Roland B. Dixon e A. L. Kroeber, "Numeral Systems of the Languages of California", 1907](https://archive.org/stream/jstor-659483/659483_djvu.txt): lida em parte (pp. 663, 665–669 e 684–685). Um dialeto do yuki contava nos dedos de quatro em quatro: ter dez dedos não obriga à base dez.
-  - [Mathieu Avanzi e André Thibault, sobre o sistema vigesimal em francês, 2019](https://hal.sorbonne-universite.fr/hal-02531919v1/document): lida em parte (resumo, pp. 1–4 e 14–16). O "quatre-vingts" como resto da contagem por vinte, de origem sem conclusão firme.
+  - [Mathieu Avanzi e André Thibault, sobre o sistema vigesimal em francês, 2019](https://hal.sorbonne-universite.fr/hal-02531919v1/document): lida em parte (resumo, pp. 1–4 e 14–16). O "quatre-vingts" como vestígio da contagem por vinte, de origem sem conclusão firme.
   - [Michael A. Lombardi, sobre a divisão da hora em 60 minutos, 2007](https://tf.nist.gov/general/pdf/2209.pdf): lida. O 60 no ângulo e na hora, os seis primeiros divisores e o fato de não se saber por que 60 foi escolhido. A data que dá para a base sessenta não se usa.
   - [Jöran Friberg, "Three thousand years of sexagesimal numbers in Mesopotamian mathematical texts", 2019](https://link.springer.com/article/10.1007/s00407-019-00221-3): lida em parte (resumo e começo da conclusão). A contagem por sessenta já no fim do quarto milênio a.C., alternando grupos de 10 e de 6.
   - [Jens Høyrup, "As the Outsider Walked In", 2010](https://rucforsk.ruc.dk/ws/files/31560363/Hoyrup_2010_c_As_the_Outside_Walked_In_preprint.pdf): lida em parte (resumo, pp. 2, 12 e 19–22). O 60 não veio dos pesos e medidas.
@@ -219,12 +219,13 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [David Stuart, "The Misunderstanding of Maya Math", 2012](https://mayadecipherment.com/2012/05/02/the-misunderstanding-of-maya-math/): lida. A base vinte pura por posição, que ele não conhece em nenhum documento.
   - [Sylvanus Griswold Morley, *An Introduction to the Study of the Maya Hieroglyphs*, 1915](https://gutenberg.org/files/43491/43491-h/43491-h.htm): lida em parte (pp. 37–134, por trechos). Duas casas de 21 a 359, a leitura de baixo para cima e a terceira casa.
   - [Ernst Förstemann, comentário do Códice de Dresden, 1906](https://gutenberg.org/files/43519/old/43519-h/43519-h.htm): lida em parte (pp. 24, 46–58 e 71–73 do códice). Os 236 dias de Vênus e a série de 65 em 65.
-  - [Códice de Dresden, reprodução de Förstemann](https://upload.wikimedia.org/wikipedia/commons/a/a3/F%C3%B6rstemann_Dresden_Codex.pdf): lida em parte (pp. 49, 72 e 73 do códice). Os números 236, 390 e 455, vistos na imagem.
+  - [Códice de Dresden, reprodução de Förstemann](https://upload.wikimedia.org/wikipedia/commons/a/a3/F%C3%B6rstemann_Dresden_Codex.pdf): lida em parte (pp. 49, 72 e 73 do códice). Os números 236, 390 e 455, vistos na imagem; o 390, escrito 19 e 10, foge à regra de que duas casas vão até 359.
+  - [Gerardo Aldana, "Maya Calendar and Mesoamerican Astronomy"](https://ethos.lps.library.cmu.edu/article/id/520): lida em parte (introdução e a seção sobre o códice). Os 236 dias de Vênus, escritos por posição na p. 49. A licença proíbe uso comercial: só para conferir.
   - [Diego de Landa, *Relación de las cosas de Yucatán*, cerca de 1566, edição de 1864](https://archive.org/stream/relationdeschoseland/relationdeschoseland_djvu.txt): lida em parte (§ XXIV e pp. 206 e 207). A contagem do cacau por vintes, até 8 000.
   - [David e Alejandra Bolles, gramática do iucateque, seção dos números](https://www.famsi.org/research/bolles/grammar/section11.htm): lida (a seção). Os nomes de 20, 400 e 8 000.
   - [Constantine S. Rafinesque, segunda carta a Champollion, 1832](https://archive.org/stream/atlanticjournal1rafi/atlanticjournal1rafi_djvu.txt): lida em parte (pp. 43 e 44). A primeira leitura dos pontos e das barras.
 - **Exemplo ou figura:** 47 dias são 2 vintes e 7, a mesma conta do capítulo "Contar em grupos", e 276 dias são 13 vintes e 16; o texto diz que os dois são exemplos do livro. O número real é o 236 do Códice de Dresden, 11 vintes e 16, os dias de Vênus como estrela da manhã. Figura: 47 e 276 em pontos e barras, com as casas empilhadas.
-- **Matemática:** só com exemplo: cada casa vai até 19, com barras de cinco e pontos de um. O texto avisa que a terceira casa vale 360, e não 400.
+- **Matemática:** só com exemplo: os sinais de uma casa vão até 19, com barras de cinco e pontos de um. O texto avisa que a terceira casa vale 360, e não 400; por isso a segunda vai, em regra, até 17, e duas casas chegam a 359.
 
 | Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
 | --- | --- | --- |
@@ -236,7 +237,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 
 - **Objetivo:** passar um número de base e demonstrar que, em cada base, ele se escreve de um só jeito.
 - **Fontes:**
-  - [Wissam Raji, *Elementary Number Theory*, seção 1.4](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Elementary_Number_Theory_(Raji)/01%3A_Introduction/1.04%3A_Representations_of_Integers_in_Different_Bases): lida (a seção). A prova para comparar, com licença que permite uso comercial e três descuidos anotados no relatório.
+  - [Wissam Raji, *Elementary Number Theory*, seção 1.4](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Elementary_Number_Theory_(Raji)/01%3A_Introduction/1.04%3A_Representations_of_Integers_in_Different_Bases): lida (a seção). A prova para comparar, com licença que permite uso comercial. Três descuidos dela não entram no livro: excluir os números de uma casa só; não dizer, na unicidade, que a casa comparada é a primeira diferente a contar da direita; e chamar de positivos quocientes que terminam em 0.
   - [Charles Staats III, "Positional Notation for Natural Numbers in an Arbitrary Base", 2023](https://www.isa-afp.org/entries/DigitsInBase.html): lida em parte (os enunciados). As hipóteses completas do enunciado.
   - [Donald E. Knuth, *The Art of Computer Programming*, v. 2, seção 4.1](https://www.informit.com/articles/article.aspx?p=2221791): lida (o trecho aberto). A história das bases em geral, com Pascal e Caramuel.
   - [Blaise Pascal, "De numeris multiplicibus", na edição de 1923](https://archive.org/details/uvresdeblaisepas03pasc): lida em parte (pp. 314–322 e 329–338). A base dez como escolha, e não necessidade.
@@ -274,6 +275,16 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 | --- | --- | --- |
 | Escrita por posição com nove algarismos | figura geométrica: 276 em sinais próprios e em casas | valor da posição e escrita única em cada base |
 
+## Apêndices
+
+O que vem depois do último capítulo, na entrega dos apêndices. Os arquivos ficam em `codigos-fontes/apendices/`, com os nomes que as conferências de texto procuram.
+
+| Apêndice | Arquivo | O que traz |
+| --- | --- | --- |
+| Linha do tempo | `a-linha-do-tempo.qmd` | as datas do livro, cada uma com o capítulo que a conta |
+| Glossário | `c-glossario.qmd` | os termos do livro, com a definição para o leitor |
+| Fontes | `d-fontes.qmd` | as fontes citadas nos capítulos |
+
 ## Decisões
 
 O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartado.
@@ -294,7 +305,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
 - **"Contar em grupos", o que as fontes mudaram (29/12/2026):**
   - a ligação da base dez com os dez dedos é hipótese; o que se afirma é que em muitas línguas as palavras para dez e vinte vêm de mãos e pés, com os yukis da Califórnia, que contavam de quatro em quatro, como contraexemplo;
   - ninguém sabe ao certo por que 60: o capítulo traz os divisores e, como palpite antigo, a junção de dois sistemas; a contagem nas falanges sai, porque nenhuma fonte aberta a mostra entre os sumérios;
-  - o "quatre-vingts" entra como resto da contagem por vinte, com a origem discutida, sem a herança gaulesa;
+  - o "quatre-vingts" entra como vestígio da contagem por vinte, com a origem discutida, sem a herança gaulesa;
   - o 60 da hora veio da Mesopotâmia pela divisão do grau e só séculos depois entrou no uso diário; o capítulo não diz que os babilônios dividiram a hora.
 - **"Os sinais que se somam", o que as fontes mudaram (29/12/2026):**
   - a demonstração vale só para a hieroglífica comum e até 999 999; a hierática entra em um parágrafo, como a saída egípcia para escrever menos;

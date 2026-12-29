@@ -2,7 +2,7 @@
 
 - **Coleção:** A origem
 - **Saga:** Histórias da Computação
-- **Volume:** Contagem e sistemas de numeração
+- **Volume:** Contagem e sistemas de numeração (este livro)
 
 Cada livro conta a história de um assunto. Os livros de um mesmo tema formam uma saga, e as sagas próximas formam uma coleção. Cada livro pode ser lido sozinho.
 

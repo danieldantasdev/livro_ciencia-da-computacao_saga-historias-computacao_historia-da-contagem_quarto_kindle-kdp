@@ -1,6 +1,6 @@
 # livro_ciencia-da-computacao_saga-historias-computacao_historia-da-contagem_quarto_kindle-kdp
 
-Ciência da Computação › Coleção A origem › Saga Histórias da Computação: A História da Contagem e dos Sistemas de Numeração (Quarto, Kindle KDP, pt-BR)
+Ciência da Computação › Coleção A origem › Saga Histórias da Computação: A História da Contagem: do osso de Ishango aos algarismos da Índia (Quarto, Kindle KDP, pt-BR)
 
 GitHub Project: 29 (Project próprio deste repositório; os comandos do plugin o encontram sozinhos pelo vínculo com o repositório)
 
