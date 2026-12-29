@@ -10,7 +10,7 @@ O livro é um volume da saga Histórias da Computação, e vários assuntos vizi
 
 ## Opções consideradas
 
-1. **Terminar na Índia, quando nove algarismos e a posição já bastam para escrever qualquer número:** a história fecha a pergunta do livro, e cada volume vizinho fica com o seu assunto. O leitor não vê aqui como os algarismos chegaram até nós.
+1. **Terminar na Índia, quando nove algarismos e um sinal para a casa vazia já bastam para escrever qualquer número:** a história fecha a pergunta do livro, e cada volume vizinho fica com o seu assunto. O leitor não vê aqui como os algarismos chegaram até nós.
 2. **Terminar com um capítulo sobre as bases em uso:** liga a história ao presente, mas encosta nos volumes do zero, da chegada à Europa e do binário.
 
 ## Decisão

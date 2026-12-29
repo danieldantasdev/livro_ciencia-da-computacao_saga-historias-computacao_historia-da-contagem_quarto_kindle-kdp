@@ -15,7 +15,7 @@ As regras que este repositório segue. O agente lê este arquivo antes de mudar 
 O livro ainda não tem testes próprios. O conteúdo é conferido assim, nesta ordem, em todo PR que muda o texto, uma figura ou o `referencias.bib`, salvo mudança mínima (skill `github-criar-pr`, "Verificação do texto do livro"):
 
 1. o agente `verificador-de-fatos` abre as fontes citadas e confere cada data, nome, número e causa;
-2. o agente `verificador-de-matematica` refaz as contas e as demonstrações, quando o PR muda fórmula, conta, demonstração ou figura de matemática;
+2. o agente `verificador-de-matematica` refaz as contas e as demonstrações, quando o PR muda matemática: fórmula, conta, enunciado, demonstração, figura de matemática, exercício ou o "Em outras palavras";
 3. o agente `revisor-de-texto` confere o texto contra este arquivo e o glossário;
 4. o autor lê e aprova o texto.
 
@@ -77,7 +77,6 @@ Mudanças que não se desfazem com um revert pedem revisão atenta e são marcad
 
 - enviar o livro à KDP, ou trocar nele a capa ou o número do volume (tipo "Fora do repositório"): o arquivo volta com um revert, mas o que já chegou ao leitor não;
 - fechar uma versão no `CHANGELOG.md` e mesclar o PR (tipo "Histórico"): o merge cria a tag e o release, com o EPUB e o PDF, que qualquer pessoa pode baixar, porque o repositório é público;
-- renomear ou apagar no `referencias.bib` a chave de uma fonte já citada num livro enviado à KDP (tipo "Fora do repositório"): o texto enviado não muda, e o repositório passa a divergir dele;
 - pôr no git um relatório completo de fontes, ou outro texto com direitos de terceiros (tipo "Histórico"): apagado depois, ele continua no histórico público.
 
 A publicação da versão que o fechamento dispara é marcada nele, pela skill `github-mesclar-pr`, e o pedido de merge dado sabendo que publica vale como a leitura.

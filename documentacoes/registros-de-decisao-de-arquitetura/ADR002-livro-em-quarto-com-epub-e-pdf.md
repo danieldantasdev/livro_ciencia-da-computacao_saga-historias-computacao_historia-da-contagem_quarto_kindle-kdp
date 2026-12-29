@@ -16,7 +16,7 @@ O livro sai como e-book na Amazon KDP e também é lido fora dela, nas versões 
 
 ## Decisão
 
-Opção 1. O EPUB sem a capa dentro é o único arquivo que vai à KDP; o PDF serve só para leitura. Os dois saem em cada PR, para conferência, e vão anexados a cada release. A fórmula segue o [ADR016 do repositório central](https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/blob/main/documentacoes/registros-de-decisao-de-arquitetura/ADR016-formula-como-texto-nos-livros.md): texto no EPUB, e nunca imagem.
+Opção 1. O texto vai à KDP no EPUB sem a capa dentro, e a capa é enviada à parte; o PDF serve só para leitura. Os dois saem em cada PR, para conferência, e vão anexados a cada release. A fórmula segue o [ADR016 do repositório central](https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/blob/main/documentacoes/registros-de-decisao-de-arquitetura/ADR016-formula-como-texto-nos-livros.md): texto no EPUB, e nunca imagem.
 
 ## Consequências
 
