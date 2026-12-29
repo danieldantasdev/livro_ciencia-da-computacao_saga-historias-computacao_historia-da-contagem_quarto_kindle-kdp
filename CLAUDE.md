@@ -1,0 +1,50 @@
+# livro_ciencia-da-computacao_saga-historias-computacao_historia-da-contagem_quarto_kindle-kdp
+
+Ciência da Computação › Coleção A origem › Saga Histórias da Computação: A História da Contagem e dos Sistemas de Numeração (Quarto, Kindle KDP, pt-BR)
+
+GitHub Project: 29 (Project próprio deste repositório; os comandos do plugin o encontram sozinhos pelo vínculo com o repositório)
+
+As convenções de tarefa, branch, commit e PR vêm do plugin `base@danieldantasdev` (skills `github-criar-tarefa`, `git-criar-branch`, `git-criar-commit` e `github-criar-pr`). Este arquivo guarda só o que é específico deste repositório.
+
+As regras de texto ficam no [PADROES.md](PADROES.md) e os termos do projeto no [glossário](documentacoes/glossario.md). Ler os dois antes de mudar algo.
+
+## Especificação do livro
+
+[documentacoes/especificacoes/especificacao-do-livro.md](documentacoes/especificacoes/especificacao-do-livro.md) diz o que o livro é: público, o que o leitor aprende, capítulos, fontes e nível de matemática. O autor a aprova antes do primeiro capítulo, e toda conversa nova a lê antes de escrever. O livro que já existia quando adotou o padrão não a recebe.
+
+## Planejamento
+
+| Arquivo | O que decide |
+| --- | --- |
+| [documentacoes/sumario.md](documentacoes/sumario.md) | As milestones, o que cada uma entrega e até quando; os capítulos ficam na especificação, quando há |
+| [documentacoes/plano-das-figuras.md](documentacoes/plano-das-figuras.md) | As figuras de cada capítulo, antes do desenho |
+| [documentacoes/plano-de-lancamento.md](documentacoes/plano-de-lancamento.md) | O que fazer antes, no dia e depois da publicação |
+
+## Comandos
+
+Dentro de `codigos-fontes/`, com o Quarto instalado (e, para o PDF, uma instalação de LaTeX, como `quarto install tinytex`):
+
+```sh
+quarto render --to epub    # EPUB em _book/
+quarto render --to pdf     # PDF em _book/
+quarto preview             # pré-visualiza com recarga automática
+```
+
+## Onde cada coisa roda
+
+- **Build em cada PR:** `.github/workflows/livro.yml`, job `construir` (chama o `modelo-livro-quarto.yml` do central; as opções estão no cabeçalho dele).
+- **Testes em cada PR:** `.github/workflows/livro.yml`, job `testes` (chama o `modelo-testes-livro.yml`; as regras 01 a 09 estão em `codigos-fontes/testes-de-livro/` do repositório central, junto do `gerar-capa.sh` e do `modelo-da-capa.svg`, que o modelo de repositório não traz).
+- **Página da coleção:** `codigos-fontes/colecao.qmd`, depois do prefácio, mostra a coleção, a saga, o volume e as sagas da coleção. Os dados vêm da seção "Coleção, saga e volume" da especificação; livro fora das sagas não tem a página.
+- **Capa:** em volume de saga, segue a seção "Capa" do `documentacoes/livros/README.md` do repositório central: a coleção numa faixa no alto, a saga embaixo e cores próprias de cada livro, escolhidas pelo autor.
+- **Capa no PDF:** o PDF abre com a capa quando ela existe: trocar o caminho e as cores no `include-in-header` do `codigos-fontes/_quarto.yml`; em capa sem faixa, `faixacolecao` leva a cor de `fundocapa`. Caminho errado não dá aviso: abrir o PDF e conferir a capa.
+- **Fórmulas:** saem como texto (MathML) no EPUB e pelo LaTeX no PDF; as regras estão na seção "Matemática" do [PADROES.md](PADROES.md). O CI reprova a fórmula quebrada; na máquina: `sh <clone-do-central>/codigos-fontes/testes-de-livro/conferir-formulas-do-epub.sh codigos-fontes/_book/<livro>.epub`.
+- **Conferências de texto em cada PR:** `.github/workflows/livro.yml`, entrada `conferencias` do job `testes` (os `conferir-*.sh` do central). Nascem ligadas `termos`, `aspas`, `siglas`, `versoes`, `fontes` e `referencias`; quando ligar cada uma das outras quatro está na seção "Conferências de texto" do [PADROES.md](PADROES.md).
+- **Conferências de texto na máquina:** `sh <clone-do-central>/codigos-fontes/testes-de-livro/executar-conferencias.sh . termos aspas siglas versoes fontes referencias`, na raiz do livro.
+- **PNG das figuras:** `sh <clone-do-central>/codigos-fontes/testes-de-livro/gerar-figura.sh codigos-fontes/figuras <nome>` (só no macOS; pede a fonte Inter em `codigos-fontes/capa/fontes/Inter.ttf`, como diz a seção "Estilo das figuras" do [PADROES.md](PADROES.md)).
+- **Listas das conferências:** em `codigos-fontes/scripts/`: `capitulos-com-aviso.txt`, `termos-ignorados.txt` e `siglas-dispensadas.txt` nascem vazias, e `glossario-so-do-projeto.txt` já traz os termos de diagrama, de figura e o "Duas leituras", que ficam fora do glossário para o leitor.
+- **Publicação depois do merge:** `.github/workflows/publicar.yml` (tag, release e os dois arquivos, EPUB e PDF).
+- **Links do `referencias.bib`:** `.github/workflows/verificar-links.yml`, toda segunda-feira (`verificar-links.sh` do central).
+- **EPUB com a capa dentro, só para ler:** entrada `capa-do-epub` do `modelo-livro-quarto.yml` (`gerar-epub-com-capa.sh` do central), comentada no `livro.yml` e no `publicar.yml` até haver capa. O EPUB que vai à KDP é o que não tem a capa.
+- **Ajuste do EPUB depois do render:** `codigos-fontes/templates/ajustar-epub.sh`, ligado por `post-render` no `_quarto.yml` (cópia do `ajustar-epub.sh` do central; a regra 28 confere que são iguais). Ele agrupa no índice do EPUB os capítulos por parte (`part:`), que o Quarto só monta no PDF.
+- **Publicação na KDP:** `documentacoes/publicacao-kdp.md` guarda as decisões e a regra do que nunca se escreve num repositório público (nota do painel, ASIN, royalties).
+- **Diagramas:** `documentacoes/diagramas/` (índice no README da pasta; a regra 8 do central confere o índice e a data). O modelo já traz quatro: da fonte ao livro, da tarefa ao release, publicar depois do merge e do EPUB ao painel.
