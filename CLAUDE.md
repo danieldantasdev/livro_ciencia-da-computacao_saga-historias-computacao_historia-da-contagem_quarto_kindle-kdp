@@ -1,6 +1,6 @@
 # livro_ciencia-da-computacao_saga-historias-computacao_historia-da-contagem_quarto_kindle-kdp
 
-Ciência da Computação › Coleção A origem › Saga Histórias da Computação: A História da Contagem e dos Sistemas de Numeração (Quarto, Kindle KDP, pt-BR)
+Ciência da Computação › Coleção A origem › Saga Histórias da Computação: A História da Contagem: do osso de Ishango aos algarismos da Índia (Quarto, Kindle KDP, pt-BR)
 
 GitHub Project: 29 (Project próprio deste repositório; os comandos do plugin o encontram sozinhos pelo vínculo com o repositório)
 
@@ -38,8 +38,8 @@ quarto preview             # pré-visualiza com recarga automática
 - **Capa:** em volume de saga, segue a seção "Capa" do `documentacoes/livros/README.md` do repositório central: a coleção numa faixa no alto, a saga embaixo e cores próprias de cada livro, escolhidas pelo autor.
 - **Capa no PDF:** o PDF abre com a capa quando ela existe: trocar o caminho e as cores no `include-in-header` do `codigos-fontes/_quarto.yml`; em capa sem faixa, `faixacolecao` leva a cor de `fundocapa`. Caminho errado não dá aviso: abrir o PDF e conferir a capa.
 - **Fórmulas:** saem como texto (MathML) no EPUB e pelo LaTeX no PDF; as regras estão na seção "Matemática" do [PADROES.md](PADROES.md). O CI reprova a fórmula quebrada; na máquina: `sh <clone-do-central>/codigos-fontes/testes-de-livro/conferir-formulas-do-epub.sh codigos-fontes/_book/<livro>.epub`.
-- **Conferências de texto em cada PR:** `.github/workflows/livro.yml`, entrada `conferencias` do job `testes` (os `conferir-*.sh` do central). Nascem ligadas `termos`, `aspas`, `siglas`, `versoes`, `fontes` e `referencias`; quando ligar cada uma das outras quatro está na seção "Conferências de texto" do [PADROES.md](PADROES.md).
-- **Conferências de texto na máquina:** `sh <clone-do-central>/codigos-fontes/testes-de-livro/executar-conferencias.sh . termos aspas siglas versoes fontes referencias`, na raiz do livro.
+- **Conferências de texto em cada PR:** `.github/workflows/livro.yml`, entrada `conferencias` do job `testes` (os `conferir-*.sh` do central). Estão ligadas `termos`, `aspas`, `siglas`, `versoes`, `fontes`, `referencias` e `status`; quando ligar cada uma das outras três está na seção "Conferências de texto" do [PADROES.md](PADROES.md).
+- **Conferências de texto na máquina:** `sh <clone-do-central>/codigos-fontes/testes-de-livro/executar-conferencias.sh . termos aspas siglas versoes fontes referencias status`, na raiz do livro.
 - **PNG das figuras:** `sh <clone-do-central>/codigos-fontes/testes-de-livro/gerar-figura.sh codigos-fontes/figuras <nome>` (só no macOS; pede a fonte Inter em `codigos-fontes/capa/fontes/Inter.ttf`, como diz a seção "Estilo das figuras" do [PADROES.md](PADROES.md)).
 - **Listas das conferências:** em `codigos-fontes/scripts/`: `capitulos-com-aviso.txt`, `termos-ignorados.txt` e `siglas-dispensadas.txt` nascem vazias, e `glossario-so-do-projeto.txt` já traz os termos de diagrama, de figura e o "Duas leituras", que ficam fora do glossário para o leitor.
 - **Publicação depois do merge:** `.github/workflows/publicar.yml` (tag, release e os dois arquivos, EPUB e PDF).

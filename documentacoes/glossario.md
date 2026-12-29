@@ -18,3 +18,15 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Sumário | O `documentacoes/sumario.md`: as milestones do livro, o que cada uma entrega e até quando | calendário do livro |
 | Plano das figuras | O `documentacoes/plano-das-figuras.md`: cada figura, decidida antes do desenho | roteiro de imagens |
 | Plano de lançamento | O `documentacoes/plano-de-lancamento.md`: o que fazer antes, no dia e depois da publicação | plano de marketing |
+| Algarismo | Cada sinal de 0 a 9 e as formas indianas de que eles vieram | dígito, cifra |
+| Base | O tamanho do grupo com que um sistema de numeração conta | |
+| Casa | O lugar de um sinal num sistema posicional | |
+| Correspondência um a um | Ligar cada coisa de um conjunto a uma, e só uma, do outro | bijeção, correspondência biunívoca |
+| Número | A quantidade, seja qual for a escrita | |
+| Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |
+| Sinal | Cada marca usada para escrever um número, em qualquer sistema de numeração | símbolo (para a marca que escreve um número) |
+| Sistema aditivo | Sistema de numeração em que os valores dos sinais se somam | |
+| Sistema de numeração | As regras para escrever os números | sistema numérico |
+| Sistema multiplicativo | Sistema de numeração que diz quantos há de cada grupo, como o chinês | sistema híbrido |
+| Sistema posicional | Sistema de numeração em que a casa muda o valor do sinal | notação posicional |
+| Valor da posição | Quanto vale um sinal na casa em que está | valor posicional, valor relativo |

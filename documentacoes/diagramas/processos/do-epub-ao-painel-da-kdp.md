@@ -4,7 +4,7 @@
 - **Tipo:** processo
 - **Assunto:** publicação
 - **Descreve:** `documentacoes/publicacao-kdp.md`, `codigos-fontes/_quarto.yml`, `codigos-fontes/capa/`
-- **Última conferência:** 2026-12-28
+- **Última conferência:** 2026-12-29
 
 ```mermaid
 flowchart TD

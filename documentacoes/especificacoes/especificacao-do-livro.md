@@ -1,76 +1,355 @@
 # Especificação do livro
 
-- **Issue-mãe:** (preencher: `[#N](endereço da issue)`)
+- **Issue-mãe:** [#2](https://github.com/danieldantasdev/livro_ciencia-da-computacao_saga-historias-computacao_historia-da-contagem_quarto_kindle-kdp/issues/2)
 - **Situação:** em andamento
-- **Aprovada pelo autor em:** (preencher a data)
-- **Descreve:** `codigos-fontes/index.qmd`, `codigos-fontes/colecao.qmd`, `codigos-fontes/capitulos/`, `codigos-fontes/apendices/`, `codigos-fontes/figuras/`, `codigos-fontes/_quarto.yml`
+- **Aprovada pelo autor em:** 29/12/2026
+- **Descreve:** `codigos-fontes/index.qmd`, `codigos-fontes/colecao.qmd`, `codigos-fontes/agradecimentos.qmd`, `codigos-fontes/sobre-o-autor.qmd`, `codigos-fontes/capitulos/`, `codigos-fontes/apendices/`, `codigos-fontes/figuras/`, `codigos-fontes/_quarto.yml`
 
 É a spec do livro: o que ele é, antes de existir capítulo. O autor a aprova antes da primeira linha de texto, e o livro que mudar muda este arquivo no mesmo PR. Cada campo marcado entre parênteses pede texto; o que não se aplica sai, com o motivo em "Decisões".
 
 ## Coleção, saga e volume
 
-Os nomes são os da lista das sagas do repositório central. Livro fora das sagas: deixar aqui só "Livro fora das sagas, porque" com o motivo, e apagar o `codigos-fontes/colecao.qmd`, a linha dele no `codigos-fontes/_quarto.yml` e as outras menções a ele: em "Descreve" acima, no `CLAUDE.md`, na linha "Coleção" do `documentacoes/publicacao-kdp.md` e no diagrama `documentacoes/diagramas/conteineres/da-fonte-ao-livro.md`.
-
-- **Coleção:** (preencher)
-- **Saga:** (preencher)
-- **Volume:** (preencher: o tema, número N na lista)
+- **Coleção:** A origem
+- **Saga:** Histórias da Computação
+- **Volume:** Contagem e sistemas de numeração, número 1 na lista
 - **Número confirmado pelo autor em:** ainda não (sem a data, o número não aparece na capa, na página da coleção nem na KDP)
 
 ## Público
 
-- **Quem lê:** (preencher)
-- **O que o leitor quer resolver:** (preencher)
-- **O que ele já sabe:** (preencher)
+- **Quem lê:** o leitor curioso, que gosta de história e de ciência e não tem formação em matemática nem em computação. O estudante também acompanha; quando os dois pedirem coisas diferentes, vale o leitor curioso.
+- **O que o leitor quer resolver:** entender por que escrevemos os números como escrevemos e o que havia antes.
+- **O que ele já sabe:** as quatro operações com números inteiros. Nada de programação.
 
 ## O que o leitor aprende
 
-1. (preencher: um verbo que dê para conferir, como "explicar" ou "calcular")
+1. Explicar como se conta sem ter palavra própria nem sinal para os números, e como a contagem virou escrita.
+2. Distinguir o que um achado antigo prova do que é hipótese, a começar pelo osso de Ishango.
+3. Ler e escrever números em sistemas antigos, como o egípcio, o babilônico e o maia.
+4. Comparar um sistema em que os sinais se somam, como o egípcio, com um em que a posição muda o valor, como o nosso.
+5. Explicar o que é a base de um sistema e passar um número de uma base para outra, como de 10 para 60.
+6. Contar como os algarismos que usamos nasceram na Índia.
 
 ## Fora do escopo
 
 O que fica de fora, e o que só é citado porque outro volume da saga o conta.
 
-- (preencher)
+- O ábaco como instrumento e o cálculo com ele: volume "O ábaco". Aqui, como se conta e se escreve o número.
+- A história do zero, do sinal de casa vazia ao número: volume "O zero". Aqui ele só é citado, como parte do sistema posicional.
+- A chegada dos algarismos indo-arábicos à Europa: volume "Os algarismos indo-arábicos na Europa: o 'Liber Abaci', de Fibonacci". Aqui, como nasceram na Índia.
+- A passagem dos algarismos pelo mundo islâmico: volume "Al-Khwarizmi e a álgebra". Aqui, só a frase final de que eles seguiram para o oeste.
+- O sistema binário: volume "O sistema binário de Leibniz". Aqui, a ideia de base, com o binário só citado.
+- Os métodos de cálculo, os calendários e as medidas, salvo quando explicam a escrita de um número.
 
 ## Nível de matemática
 
-Livro sem matemática: escrever "Sem matemática" e apagar o resto da seção e, em cada capítulo, a linha "Matemática" e a tabela que vem abaixo dela. As regras de como escrevê-la estão na seção "Matemática" do [PADROES.md](../../PADROES.md).
+As regras de como escrevê-la estão na seção "Matemática" do [PADROES.md](../../PADROES.md).
 
-- **O que o livro mostra:** (preencher: só resultados com exemplo, com a fonte da demonstração, ou também demonstrações)
-- **O que o leitor já precisa saber:** (preencher)
-- **Notação da época:** (preencher: qual aparece ao lado da moderna)
+- **O que o livro mostra:** resultados com exemplo e também a demonstração dos principais, explicada passo a passo. Quem pular a demonstração não perde o fio.
+- **O que o leitor já precisa saber:** as quatro operações com números inteiros. A potência é explicada no livro.
+- **Notação da época:** os sinais egípcios, romanos, babilônicos, chineses, maias e indianos, ao lado do número como o escrevemos. Os sinais que nem todo leitor digital sabe mostrar entram como figura.
 
 | Capítulo com matemática | O que é demonstrado | O que é só mostrado com exemplo |
 | --- | --- | --- |
-| (preencher) | (preencher) | (preencher) |
+| Contar sem números | dois rebanhos que combinam um a um com o mesmo monte de pedras têm a mesma quantidade | nada |
+| Contar em grupos | o resto do agrupamento é menor que o grupo, e o resultado é um só | a potência, como grupo de grupos |
+| Os sinais que se somam | na escrita hieroglífica comum e até 999 999, um número gasta tantos sinais quanto a soma dos nossos algarismos | a escrita romana |
+| A posição muda o valor | andar uma casa para a esquerda multiplica o número por 60 | a dúvida criada pela casa vazia |
+| Quantos de cada | nada | o número como soma de quantidades multiplicadas por cem, dez e um |
+| O vinte dos maias | nada | a escrita na base vinte, com pontos e barras |
+| De uma base para outra | em cada base, todo número de 1 em diante tem uma escrita, e só uma | a conta de ida e a de volta entre as bases 10 e 60 |
+| Os algarismos da Índia | nada | nove algarismos e um sinal para a casa vazia bastam para qualquer número |
+
+## Páginas iniciais
+
+O que vem antes do primeiro capítulo, nesta ordem. A folha de rosto e o índice saem sozinhos na geração do livro; as outras são arquivos de `codigos-fontes/`.
+
+| Página | Arquivo | O que traz |
+| --- | --- | --- |
+| Prefácio | `index.qmd` | a pergunta que o livro responde, por que o autor o escreveu (só com o que ele disser), a saga e o que o livro conta, a regra das fontes, como os capítulos se organizam e o que o leitor precisa saber antes |
+| A coleção deste livro | `colecao.qmd` | a coleção, a saga, o volume e as sagas da coleção |
+| Agradecimentos | `agradecimentos.qmd` | a parte igual em todos os livros e a deste livro, com os nomes conferidos pelo autor |
+| Sobre o autor | `sobre-o-autor.qmd` | o texto dos outros livros do autor, com a saga deste e sem o número do volume |
 
 ## Partes e capítulos
 
 Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referencias.bib` ou o endereço e dizer o que cada uma sustenta e se foi lida; a lida em parte diz qual parte, e a não lida fica marcada como "não li". O agente `pesquisador-de-fontes` faz esse levantamento.
 
-### Parte: (preencher)
+### Parte: Contar sem escrever
 
-#### Capítulo: (preencher o título)
+#### Capítulo: Contar sem números
 
-- **Objetivo:** (preencher)
-- **Fontes:** (preencher)
-- **Exemplo ou figura:** (preencher o que o capítulo pede; cada figura é detalhada no [plano das figuras](../plano-das-figuras.md) antes do desenho)
-- **Matemática:** (preencher "não tem" ou a tabela abaixo)
+- **Objetivo:** explicar como se compara e se registra uma quantidade com pedras, riscos e dedos, sem palavra própria nem sinal para o número.
+- **Fontes:**
+  - [A. C. Haddon (org.), relatório da expedição de Cambridge ao Estreito de Torres, v. IV, 1912](https://archive.org/details/reportsofcambrid04hadd): lida em parte (pp. 199 e 232–235). Dois numerais, a contagem pelo corpo e o feixe de varetas, um deles com 92.
+  - [Barry Craig, "Tally Systems of the Upper Sepik and Central New Guinea", 2010](https://uscngp-web.pages.dev/s/17-02-TallySystems.pdf): lida. A contagem pelo corpo na Nova Guiné, com voltas de 18 a 68 posições, e a de 27 dos oksapmins.
+  - [Pierre Pica e outros, "Exact and Approximate Arithmetic in an Amazonian Indigene Group", 2004](https://hal.science/hal-00206219v1/document): lida, na cópia que os autores depositaram. Os mundurucus têm palavras de 1 a 5, quase todas aproximadas.
+  - [Véronique Izard e outros, "Exact Equality and Successor Function", 2008](https://dash.harvard.edu/server/api/core/bitstreams/7312037c-bc72-6bd4-e053-0100007fdf3b/content): lida em parte (resumo e seção 5). Os mundurucus usam a correspondência um a um por conta própria.
+  - [Michael C. Frank e outros, "Number as a cognitive technology", 2008](https://languagelog.ldc.upenn.edu/nll/?p=341): lida em parte (só o resumo, transcrito em outra página). Os pirahãs não têm palavra para quantidade exata e acertam a correspondência, salvo quando a tarefa pede memória.
+  - [Universidade de Miami, nota sobre o estudo de Caleb Everett e Keren Madora, 2012](https://www.sciencedaily.com/releases/2012/02/120221104037.htm): lida. O resultado contrário: a correspondência falhou acima de dois ou três. O artigo ficou "não li".
+  - [A. Leo Oppenheim, "On an Operational Device in Mesopotamian Bureaucracy", 1959](https://urkesh.org/attach/Oppenheim1958.pdf): lida. A lembrança do empregado que, em Nuzi, por volta de 1928–29, guardou uma pedrinha para cada galinha comprada.
+  - [Charlton T. Lewis e Charles Short, *A Latin Dictionary*, verbete "calculus"](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionary-entries.atlas_v1:lat.ls.perseus-eng2-n6210): lida em parte (o verbete). "Cálculo" vem da pedrinha usada para fazer contas.
+  - [Georg Cantor, *Contributions to the Founding of the Theory of Transfinite Numbers*, tradução de 1915](https://archive.org/details/contributionstof00cant): lida em parte (pp. 75 e 86–88). A definição de mesma quantidade pela correspondência um a um.
+- **Exemplo ou figura:** o exemplo principal é o dos mundurucus, que têm poucas palavras para números, quase todas aproximadas, e usam a correspondência um a um por conta própria. Para mostrar a ideia, um pastor guarda uma pedra para cada ovelha que sai e, na volta, sabe se falta alguma sem dizer nenhum número; o texto avisa que a cena é inventada e traz ao lado o caso real das galinhas de Nuzi, contado por Oppenheim. Figura: ovelhas e pedras ligadas uma a uma, com uma pedra sobrando.
+- **Matemática:** demonstra que dois rebanhos que combinam, um a um, com o mesmo monte de pedras têm a mesma quantidade.
 
 | Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
 | --- | --- | --- |
-| (preencher) | (preencher: figura geométrica, reta numérica, gráfico de função, árvore, grafo, algoritmo passo a passo ou "sem imagem", com o motivo) | (preencher) |
+| Correspondência um a um | grafo: cada ovelha ligada a uma pedra | nada |
+
+#### Capítulo: O osso de Ishango
+
+- **Objetivo:** separar o que o osso prova do que é hipótese sobre os riscos dele.
+- **Fontes:**
+  - [Jean de Heinzelin, *Les fouilles d'Ishango*, 1957](https://biblio.naturalsciences.be/rbins-publications/institut-des-parcs-nationaux-du-congo/exploration-du-parc-national-albert-exploratie-van-het-nationaal-albert-park-mission-zending-j-de-heinzelin-de-braucourt-1950/2-1957-mission-zending-j-heinzelin-de-braucort-1950-les-fouilles-dishango): lida em parte (entre elas, as pp. 16–19 e 64–75). O achado, a quantidade de riscos em cada grupo, a data que ele adotou e a admissão de que nada prova a leitura numérica.
+  - [Museu de Ciências Naturais da Bélgica, folheto "Have you heard of Ishango?", sem data impressa](https://www.naturalsciences.be/file/cc73d96153bbd5448a56f19d925d05b1379c7f21/369895724a871d793f603e27d8e31fae74fdbf13/inst_202403_brochure_ishango_en_fv.pdf): lida. O objeto, as camadas de 20 a 25 mil anos e o resumo das hipóteses.
+  - [Isabelle Crevecoeur e outros, artigo sobre Ishango na PLoS ONE, 2014](https://journals.plos.org/plosone/article?id=10.1371/journal.pone.0084652): lida em parte (a descrição do sítio e o suplemento S2.2). As datas medidas em conchas e em cascas de ovo de avestruz.
+  - [Daniel Rosenberg, "Marking Time", 2007–2008](https://cabinetmagazine.org/issues/28/rosenberg.php): lida. O "jogo aritmético" de de Heinzelin, o calendário lunar de Marshack e a crítica ao método. Não se usa para datas nem para contagens.
+  - [Vladimir Pletser, "Does the Ishango Bone Indicate Knowledge of the Base 12?", 2012](https://arxiv.org/pdf/1204.1019): lida. A hipótese da base 12 e a dúvida nos grupos do meio.
+  - [Lloyd A. Courtenay, projeto QUANTA, 2024](https://quanta.eva.mpg.de/?p=974): lida. As interpretações ainda não têm apoio em dados; o osso foi examinado ao microscópio em abril de 2024.
+  - [Colin Barras, reportagem na Nature, 2021](https://www.nature.com/articles/d41586-021-01429-6): lida. O osso de Border Cave, com 29 riscos feitos com quatro instrumentos, e como se tenta separar registro de enfeite.
+  - [Francesco d'Errico e outros, "From number sense to number symbols", 2018](https://eld.bl.uk/catalog/100056305845_0x000001): lida em parte (só o resumo). O osso de Border Cave tem de 42 a 44 mil anos.
+  - Olivier Keller, "The fables of Ishango", 2010: não li (acesso barrado). Seria a crítica à leitura numérica na voz do crítico.
+- **Exemplo ou figura:** os mesmos riscos lidos como jogo com números, como base 12 e como calendário lunar, e o que cada leitura consegue provar. Figura: as três colunas de riscos do osso, com a quantidade de cada grupo no relatório de 1957 (11, 13, 17 e 19; 3, 6, 4, 8, 10, 5, 5 e 7; 11, 21, 19 e 9) e a marca de dúvida em dois grupos do meio, o 10 e o primeiro 5.
+- **Matemática:** não tem; só há contagem simples.
+
+#### Capítulo: Contar em grupos
+
+- **Objetivo:** explicar a ideia de base pelos grupos de dez, de vinte e de sessenta, com o binário só citado.
+- **Fontes:**
+  - [Bernard Comrie, "Numeral Bases", World Atlas of Language Structures, 2013](https://wals.info/chapter/131): lida. Numa amostra de 196 línguas, 125 contam por dez, 22 misturam vinte e cem e 20 contam só por vinte.
+  - [Stephen Chrisomalis, *Numerical Notation: A Comparative History*](https://assets.cambridge.org/97805218/78180/excerpt/9780521878180_excerpt.pdf): lida em parte (pp. 1–10). A definição de base pelas potências e a base dez como comum, mas não universal.
+  - [Roland B. Dixon e A. L. Kroeber, "Numeral Systems of the Languages of California", 1907](https://archive.org/stream/jstor-659483/659483_djvu.txt): lida em parte (pp. 663, 665–669 e 684–685). Um dialeto do yuki contava nos dedos de quatro em quatro: ter dez dedos não obriga à base dez.
+  - [Mathieu Avanzi e André Thibault, sobre o sistema vigesimal em francês, 2019](https://hal.sorbonne-universite.fr/hal-02531919v1/document): lida em parte (resumo, pp. 1–4 e 14–16). O "quatre-vingts" como vestígio da contagem por vinte, de origem sem conclusão firme.
+  - [Michael A. Lombardi, sobre a divisão da hora em 60 minutos, 2007](https://tf.nist.gov/general/pdf/2209.pdf): lida. O 60 no ângulo e na hora, os seis primeiros divisores e o fato de não se saber por que 60 foi escolhido. A data que dá para a base sessenta não se usa.
+  - [Jöran Friberg, "Three thousand years of sexagesimal numbers in Mesopotamian mathematical texts", 2019](https://link.springer.com/article/10.1007/s00407-019-00221-3): lida em parte (resumo e começo da conclusão). A contagem por sessenta já no fim do quarto milênio a.C., alternando grupos de 10 e de 6.
+  - [Jens Høyrup, "As the Outsider Walked In", 2010](https://rucforsk.ruc.dk/ws/files/31560363/Hoyrup_2010_c_As_the_Outside_Walked_In_preprint.pdf): lida em parte (resumo, pp. 2, 12 e 19–22). O 60 não veio dos pesos e medidas.
+  - [Mike Barrus e W. Edwin Clark, *Elementary Number Theory*, seção 1.5](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Elementary_Number_Theory_(Barrus_and_Clark)/01%3A_Chapters/1.05%3A_The_Division_Algorithm): lida em parte (enunciado e prova). A divisão com resto, só para comparar: a licença proíbe o uso comercial.
+- **Exemplo ou figura:** 47 ovelhas são 4 grupos de dez e sobram 7, ou 2 grupos de vinte e sobram 7; 75 minutos são 1 grupo de sessenta e sobram 15. Figura: os mesmos 47 pontos em grupos de dez e em grupos de vinte.
+- **Matemática:** demonstra que, ao juntar em grupos do mesmo tamanho até não dar mais, o resto é sempre menor que o grupo e o resultado é um só. O capítulo "De uma base para outra" se apoia nela.
+
+| Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
+| --- | --- | --- |
+| Base | figura geométrica: os mesmos pontos em grupos de tamanhos diferentes | multiplicação |
+| Resto do agrupamento | figura geométrica: a mesma do conceito anterior, com o resto em destaque | divisão com resto |
+| Potência | árvore: grupo de grupos, dez grupos de dez são cem | multiplicação |
+
+### Parte: Escrever o número
+
+#### Capítulo: Da argila à escrita
+
+- **Objetivo:** contar como o registro de quantidades virou número escrito na Mesopotâmia, e o que ainda se discute.
+- **Fontes:**
+  - [Christopher Woods (org.), *Visible Language*, 2010, capítulo 2](https://oi-idb-static.uchicago.edu/multimedia/81/OIMP%2032%20-%20Woods,%20Chris%20-%20Visible%20Language.pdf): lida em parte (pp. 33–50, 60–65 e 69). As tabuletas de Uruk, o sistema que muda com a coisa contada, os envelopes e a tese das fichas com a crítica.
+  - [Robert K. Englund, "The state of decipherment of proto-Elamite", 2004](https://cdli.earth/files-up/publications/englund2004c.pdf): lida em parte (pp. 100, 118–123 e 127). As datas da figura, que ele chama de provisórias.
+  - [Jacob L. Dahl, sobre o começo da escrita cuneiforme, 2025](https://ora.ox.ac.uk/objects/uuid:4e617379-45da-444b-a9aa-1ca2d01f10bf/files/s9s161833v): lida em parte (pp. 286–297). Os três passos, que podem ter se sobreposto, e quem os contesta.
+  - [Denise Schmandt-Besserat, "Tokens: Facts and Interpretation", 1986](https://sites.utexas.edu/dsb/wp-content/uploads/sites/3043/2021/10/New-Tokens-FactsandInterpretationVisibleLanguage.pdf): lida (menos algumas notas). A tese das fichas, na voz da autora.
+  - [Paul Zimansky, resenha de *Before Writing*, 1993](https://urkesh.org/attach/Zimansky1993.pdf): lida. A crítica à ideia de que as fichas complexas viraram palavras.
+  - [Peter Damerow, "The Origins of Writing and Arithmetic", 2012](https://www.mprl-series.mpg.de/media/studies/1/10/Studies1ch6.pdf): lida em parte (pp. 158–163, 166 e 167). A passagem lenta ao número abstrato.
+  - [Jens Høyrup, "What Is a Number?", 2019](https://www.mprl-series.mpg.de/media/proceedings/11/3/Proceedings11Chap03.pdf): lida. A posição contrária: o número abstrato já estava em Uruk.
+  - [A. Leo Oppenheim, "On an Operational Device in Mesopotamian Bureaucracy", 1959](https://urkesh.org/attach/Oppenheim1958.pdf): lida. O envelope de Nuzi, com 48 pedrinhas pela nota do achado, e a tabuleta irmã, que traz 49.
+  - Tzvi Abusch, "Notes on a Pair of Matching Texts", 1981: não li (livro impresso). Decidiria entre 48 e 49 pedrinhas em Nuzi.
+- **Exemplo ou figura:** as fichas guardadas num envelope de argila, com as marcas delas por fora. O envelope de Nuzi entra como história curiosa. Figura: a sequência ficha, envelope marcado e tabuleta, com a legenda de que as datas são aproximadas e as três podem ter convivido.
+- **Matemática:** não tem.
+
+#### Capítulo: Os sinais que se somam
+
+- **Objetivo:** ler e escrever números egípcios e romanos, e ver por que muitos números ficam longos.
+- **Fontes:**
+  - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (entre elas, as pp. 81–105 e 154–182). A escrita hieroglífica, a hierática e a romana; 999 em 27 sinais hieroglíficos e em 3 hieráticos. As médias de comprimento não se usam.
+  - [James Henry Breasted, *Ancient Records of Egypt*, v. II, 1906](https://archive.org/download/ancient-records-of-egypt-vol-2_202011/Ancient%20Records%20Of%20Egypt%20Vol-2.pdf): lida em parte (pp. 163–164, 193–195 e 198–200). O 276 e o 4 622 nos Anais de Tutmés III, em Karnak.
+  - [Kurt Sethe, *Von Zahlen und Zahlworten bei den alten Ägyptern*, 1916](https://archive.org/stream/vonzahlenundzahl00seth/vonzahlenundzahl00seth_djvu.txt): lida em parte (índice, pp. 1–4 e trechos até a 14). O que cada sinal egípcio desenha, com a dúvida nos de 1 e de 10.
+  - [Annette Imhausen, "Calculation", UCLA Encyclopedia of Egyptology, 2026](https://journalpub.escholarship.org/nelc_uee/article/3928/galley/48753/download): lida em parte (pp. 1–7). Os sistemas de números do Egito antigo.
+  - [J. J. O'Connor e E. F. Robertson, "Egyptian numerals", 2000](https://mathshistory.st-andrews.ac.uk/HistTopics/Egyptian_numerals/): lida. O redesenho dos sinais de 276, base da figura.
+  - [James C. Egbert, *Introduction to the Study of Latin Inscriptions*, 1896](https://distantreader.org/stacks/trust/uc2/uc2_ark+=13960=t3513wr9m.txt): lida em parte (pp. 72–75). As formas romanas nas inscrições e a raridade do IX.
+  - [Epitáfio de Gaius Valerius, RIB 257, em Lincoln](https://romaninscriptionsofbritain.org/inscriptions/257): lida. IX e XIIII na mesma pedra.
+  - [Florian Cajori, *A History of Mathematical Notations*, v. I, 1928](https://en.wikisource.org/wiki/A_History_Of_Mathematical_Notations/Volume_1/Romans): lida em parte (§§ 46–58). As hipóteses sobre a origem dos sinais romanos.
+  - [Paul Keyser, "The Origin of the Latin Numerals 1 to 1000", 1988](https://www.journals.uchicago.edu/doi/10.2307/505248): não li (acesso recusado). É em quem se apoiam os que defendem a origem em entalhes.
+- **Exemplo ou figura:** 276, a contagem de gado nos Anais de Tutmés III, em Karnak (104 bois e 172 bezerros e vacas), pede 15 sinais em hieróglifos (2 centenas, 7 dezenas e 6 unidades) e 7 em romano (CCLXXVI); 999 e 1 000 lado a lado; a lápide RIB 257, com IX e XIIII. Figura: 276 nos sinais hieroglíficos, dita como redesenho, e não como cópia da pedra.
+- **Matemática:** demonstra que, na escrita hieroglífica comum e até 999 999, um número gasta tantos sinais quanto a soma dos nossos algarismos; por isso 999 pede 27. Na hierática, a do papiro, 999 cabe em 3.
+
+| Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
+| --- | --- | --- |
+| Sistema aditivo | figura geométrica: os sinais de 276 separados por valor | adição e a base dez |
+| Quantidade de sinais de um número | figura geométrica: a mesma do conceito anterior, com a contagem de cada grupo | sistema aditivo |
+
+#### Capítulo: A posição muda o valor
+
+- **Objetivo:** ler e escrever números babilônicos, na base 60, e ver a dúvida que a casa vazia cria.
+- **Fontes:**
+  - [Xiaoli Ouyang e Christine Proust, "Place-Value Notations in the Ur III Period", 2023](https://link.springer.com/10.1007/978-3-030-98361-1_5): lida em parte (entre elas, a seção 5.1). As provas mais antigas, de Ur III (cerca de 2112 a 2004 a.C.), a data em debate e o sistema aditivo para animais e dias de trabalho.
+  - [Christine Proust, "Floating calculation in Mesopotamia", 2016](https://cdli.mpiwg-berlin.mpg.de/articles/cdlp/5.0.pdf): lida em parte (pp. 1–8, 10, 23 e 24). Os dois sinais, a soma dentro da casa e a casa que vale 60 vezes a da direita.
+  - [Ficha e foto da tabuleta NBC 7344, na CDLI](https://cdli.earth/artifacts/254767): lida. A tabuada do 5, da Coleção Babilônica de Yale, de cerca de 1900 a 1600 a.C., com foto de licença livre.
+  - [Duncan J. Melville, "Cuneiform numbers", 2003](https://myslu.stlawu.edu/~dmel/mesomath/Numbers.html): lida (o texto). A cunha vertical para 1 e a de canto para 10.
+  - [Dirk Schlimm e Katherine Skosnik, "Symbols for nothing", 2010](https://www.cs.mcgill.ca/~dirk/schlimm_skosnik_2010-CSHPM-symbolsfornothing.pdf): lida em parte (pp. 1 e 4–9). O espaço na casa vazia, a dúvida que ele cria e o sinal separador da era selêucida. Não se usa para a forma dos sinais.
+  - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (pp. 364–365, 375 e 377–378). O babilônico como o primeiro sistema posicional.
+  - [Jens Høyrup, *Algebra in Cuneiform*, introdução, 2017](https://mprl-series.mpg.de/textbooks/2/2/index.html): lida em parte (o contexto histórico e o quadro da p. 14). A escrita por posição servia às contas intermediárias.
+  - [Michelle Manes, *Mathematics for Elementary Teachers*, seção 2.5](https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematics_for_Elementary_Teachers_(Manes)/02%3A_Place_Value/2.05%3A_Number_Systems): lida em parte (as definições). O valor da posição, só para comparar.
+- **Exemplo ou figura:** a tabuada do 5 da tabuleta NBC 7344, de Yale, em que 12 × 5 = 60 é uma cunha só, igual ao 1, e 15 × 5 = 75 é 1:15, ou seja, 1 × 60 + 15; o mesmo sinal pode valer 1 ou 60, e só o contexto diz qual. Figura: 75 nos sinais babilônicos, com o valor de cada casa.
+- **Matemática:** demonstra que andar uma casa para a esquerda multiplica o número por 60.
+
+| Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
+| --- | --- | --- |
+| Valor da posição | figura geométrica: as casas lado a lado, com o valor de cada uma | base e potência |
+| Andar uma casa | algoritmo passo a passo: o mesmo número antes e depois de andar | valor da posição |
+
+#### Capítulo: Quantos de cada
+
+- **Objetivo:** ler os números chineses, que dizem quantas centenas, dezenas e unidades há.
+- **Fontes:**
+  - [Ficha do casco R041288, no museu da Academia Sinica](https://museum.sinica.edu.tw/en/collection/7/item/776/): lida. A caçada com 164 raposas e 159 filhotes de cervo, do reinado de Wu Ding, com a transcrição do museu.
+  - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (pp. 21–24, 52–54, 384–418, 527 e 555–564, com saltos). Os sinais dos ossos, a escrita clássica, as varetas e a definição de sistema multiplicativo.
+  - [Rémi Anicotte, "Chinese Names for Integers", 2018](https://arxiv.org/pdf/1810.11233v1.pdf): lida. O 7 129 de um manuscrito do século II a.C. e a regra do sinal de 1.
+  - [William G. Boltz, sobre a origem da escrita chinesa, 2019](https://mprl-series.mpg.de/proceedings/11/5/index.html): lida em parte (o trecho sobre os ossos). Os ossos oraculares e a data deles.
+  - [Alexei Volkov, "Chinese Counting Rods", 2019](https://rd.springer.com/chapter/10.1007/978-3-319-73396-8_7): lida em parte (resumo, introdução, história e representação dos números). As varetas, com a data discutida.
+  - [Karine Chemla, "Histories of Numbers", 2021](https://www.gresham.ac.uk/sites/default/files/transcript/2021-10-20-1600_CHEMLA_BSHM-T.pdf): lida. Os caracteres no texto e as varetas na conta.
+  - [Juliana Vignado, sobre os numerais do português, 2020](https://cadernos.abralin.org/index.php/cadernos/article/download/159/171): lida em parte (resumo e pp. 3, 5, 6 e 10). A mesma ideia na fala, como em "duas mil pessoas".
+  - Redouane Djamouri, "L'emploi des signes numériques dans les inscriptions Shang", 1994: não li (o site recusou o acesso automático). Traria os sinais de 70 e 90 dos ossos.
+- **Exemplo ou figura:** o caso real é o casco de tartaruga R041288, de cerca de 1200 a.C., com 164 raposas de uma caçada escritas em três sinais: cem, sessenta e quatro. Na escrita clássica, 276 tem 5 sinais, 二百七十六: dois, cem, sete, dez, seis. Figura: os cinco sinais, cada quantidade ligada ao seu "de quê".
+- **Matemática:** só com exemplo: 276 = 2 × 100 + 7 × 10 + 6.
+
+| Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
+| --- | --- | --- |
+| Sistema multiplicativo | árvore: 276 aberto em 2 centenas, 7 dezenas e 6 unidades | multiplicação e a base dez |
+
+#### Capítulo: O vinte dos maias
+
+- **Objetivo:** ler e escrever números maias, com pontos, barras e posição.
+- **Fontes:**
+  - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (pp. 52, 298 e 419–453). Os sinais, quem os usava antes dos maias, as colunas que só contam tempo e a invenção independente na Mesoamérica.
+  - [David Stuart, "The Misunderstanding of Maya Math", 2012](https://mayadecipherment.com/2012/05/02/the-misunderstanding-of-maya-math/): lida. A base vinte pura por posição, que ele não conhece em nenhum documento.
+  - [Sylvanus Griswold Morley, *An Introduction to the Study of the Maya Hieroglyphs*, 1915](https://gutenberg.org/files/43491/43491-h/43491-h.htm): lida em parte (pp. 37–134, por trechos). Duas casas de 21 a 359, a leitura de baixo para cima e a terceira casa.
+  - [Ernst Förstemann, comentário do Códice de Dresden, 1906](https://gutenberg.org/files/43519/old/43519-h/43519-h.htm): lida em parte (pp. 24, 46–58 e 71–73 do códice). Os 236 dias de Vênus e a série de 65 em 65.
+  - [Códice de Dresden, reprodução de Förstemann](https://upload.wikimedia.org/wikipedia/commons/a/a3/F%C3%B6rstemann_Dresden_Codex.pdf): lida em parte (pp. 49, 72 e 73 do códice). Os números 236, 390 e 455, vistos na imagem; o 390, escrito 19 e 10, foge à regra de que duas casas vão até 359.
+  - [Gerardo Aldana, "Maya Calendar and Mesoamerican Astronomy"](https://ethos.lps.library.cmu.edu/article/id/520): lida em parte (introdução e a seção sobre o códice). Os 236 dias de Vênus, escritos por posição na p. 49. A licença proíbe uso comercial: só para conferir.
+  - [Diego de Landa, *Relación de las cosas de Yucatán*, cerca de 1566, edição de 1864](https://archive.org/stream/relationdeschoseland/relationdeschoseland_djvu.txt): lida em parte (§ XXIV e pp. 206 e 207). A contagem do cacau por vintes, até 8 000.
+  - [David e Alejandra Bolles, gramática do iucateque, seção dos números](https://www.famsi.org/research/bolles/grammar/section11.htm): lida (a seção). Os nomes de 20, 400 e 8 000.
+  - [Constantine S. Rafinesque, segunda carta a Champollion, 1832](https://archive.org/stream/atlanticjournal1rafi/atlanticjournal1rafi_djvu.txt): lida em parte (pp. 43 e 44). A primeira leitura dos pontos e das barras.
+- **Exemplo ou figura:** 47 dias são 2 vintes e 7, a mesma conta do capítulo "Contar em grupos", e 276 dias são 13 vintes e 16; o texto diz que os dois são exemplos do livro. O número real é o 236 do Códice de Dresden, 11 vintes e 16, os dias de Vênus como estrela da manhã. Figura: 47 e 276 em pontos e barras, com as casas empilhadas.
+- **Matemática:** só com exemplo: os sinais de uma casa vão até 19, com barras de cinco e pontos de um. O texto avisa que a terceira casa vale 360, e não 400; por isso a segunda vai, em regra, até 17, e duas casas chegam a 359.
+
+| Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
+| --- | --- | --- |
+| Posição na base vinte | figura geométrica: as casas empilhadas, com o valor de cada uma | valor da posição |
+
+### Parte: Nove algarismos bastam
+
+#### Capítulo: De uma base para outra
+
+- **Objetivo:** passar um número de base e demonstrar que, em cada base, ele se escreve de um só jeito.
+- **Fontes:**
+  - [Wissam Raji, *Elementary Number Theory*, seção 1.4](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Elementary_Number_Theory_(Raji)/01%3A_Introduction/1.04%3A_Representations_of_Integers_in_Different_Bases): lida (a seção). A prova para comparar, com licença que permite uso comercial. Três descuidos dela não entram no livro: excluir os números de uma casa só; não dizer, na unicidade, que a casa comparada é a primeira diferente a contar da direita; e chamar de positivos quocientes que terminam em 0.
+  - [Charles Staats III, "Positional Notation for Natural Numbers in an Arbitrary Base", 2023](https://www.isa-afp.org/entries/DigitsInBase.html): lida em parte (os enunciados). As hipóteses completas do enunciado.
+  - [Donald E. Knuth, *The Art of Computer Programming*, v. 2, seção 4.1](https://www.informit.com/articles/article.aspx?p=2221791): lida (o trecho aberto). A história das bases em geral, com Pascal e Caramuel.
+  - [Blaise Pascal, "De numeris multiplicibus", na edição de 1923](https://archive.org/details/uvresdeblaisepas03pasc): lida em parte (pp. 314–322 e 329–338). A base dez como escolha, e não necessidade.
+  - [Juan Caramuel, *Mathesis biceps*, 1670](https://archive.org/details/bub_gb_kXI6KqucqyoC): lida em parte (o índice da "Arithmetica", as pp. XLIV–XLV, 93 e 94 e trechos). As contas em outras bases.
+  - [Georg Cantor, "Ueber die einfachen Zahlensysteme", 1869](https://archive.org/details/zeitschriftfurma1418unse): lida em parte (§§ 1 a 3 e a última página). Um resultado mais geral, que inclui o do capítulo.
+  - [Grégory Chambon, "Notations de nombres et pratiques de calcul en Mésopotamie", 2012](https://www.numdam.org/item/10.24033/rhm.166.pdf): lida em parte (pp. 5–32). O engano de base na tabuleta M. 8613, de Mari.
+  - [Christine Proust, "Numération centésimale de position à Mari", 2002](https://sepoa.fr/wp/wp-content/uploads/2021/06/fm-6-entier.pdf): lida (o artigo). A tabuleta M. 7857, que põe a base sessenta ao lado da escrita decimal.
+  - Anton Glaser, *History of Binary and Other Nondecimal Numeration*, 1981: não li (livro impresso). Poderia dizer quem primeiro provou o resultado.
+- **Exemplo ou figura:** 4 000 na base 60 vira 1:6:40, porque 1 × 3 600 + 6 × 60 + 40 = 4 000; o texto faz também o caminho de volta. O caso real é o da tabuleta M. 8613, de Mari: o escriba leu 13:48, que são 828, como 1348. Figura: a conta passo a passo, dividindo por 60 até o quociente ser 0 (66 e resto 40; 1 e resto 6; 0 e resto 1), com os restos lidos do último para o primeiro.
+- **Matemática:** demonstra que, em cada base a partir de 2, todo número de 1 em diante tem uma escrita com o primeiro algarismo diferente de 0, e só uma; o zero se escreve 0 por convenção. Apoia-se na demonstração do capítulo "Contar em grupos".
+
+| Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
+| --- | --- | --- |
+| Divisões sucessivas | algoritmo passo a passo: 4 000 dividido por 60, com o resto de cada passo | base, potência e valor da posição |
+| Escrita única em cada base | sem imagem: a figura mostraria um número só, e a afirmação vale para todos | divisões sucessivas e a demonstração do capítulo "Contar em grupos" |
+
+#### Capítulo: Os algarismos da Índia
+
+- **Objetivo:** contar como nasceram os algarismos e a escrita por posição, com o zero só citado.
+- **Fontes:**
+  - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (pp. 257, 286–308, 319–320, 326–327 e 392–394). Os sinais brami, a origem não resolvida, a data da posição e a crítica às influências de fora.
+  - [E. Hultzsch, *Inscriptions of Asoka*, 1925](https://archive.org/stream/InscriptionsOfAsoka.NewEditionByE.Hultzsch/HultzschCorpusAsokaSearchable_djvu.txt): lida em parte (pp. 168–171 e o quadro final). O 256 dos editos, em três sinais: 200, 50 e 6.
+  - [Georg Bühler, edição da inscrição de Pehowa](https://jainqq.org/pagetext/Epigraphia_Indica_Vol_01/032555/211): lida em parte (pp. 184–188), em cópia de terceiros. O ano 276, por extenso e em algarismos, em 882 ou 883 d.C.
+  - [Kunthea Chhom, edição da inscrição K. 127](https://dharmalekha.info/texts/INSCIK00127): lida. A pedra do Camboja, com o ano 604 da era Saka, e não 605.
+  - [Dominique Soutif, tese de 2009](https://theses.hal.science/tel-01355425/document): lida em parte (pp. 17–24). O 604 como 682 ou 683 d.C., no Camboja e em Sumatra, e como os riscos viraram o 2 e o 3.
+  - [Bibhutibhusan Datta e Avadhesh Narayan Singh, *History of Hindu Mathematics*, 1935](https://archive.org/stream/in.ernet.dli.2015.56945/2015.56945.History-Of-Hindu-Mathematics-A-Source-Book-Part-1-numeral-Notation-And-Arithmetic_djvu.txt): lida em parte (pp. 25–60, 95–96, 118 e 120, com saltos). O 276 de Pehowa, a defesa da placa de 346 e a tabela das formas.
+  - [David Eugene Smith e Louis Charles Karpinski, *The Hindu-Arabic Numerals*, 1911](https://www.gutenberg.org/cache/epub/22599/pg22599.txt): lida em parte (caps. II a IV). Os três sinais do 276 em brami e a origem do 2 e do 3.
+  - [Edição das placas de Mankani, no *Corpus Inscriptionum Indicarum* IV](https://whatisindia.com/inscriptions/kalachuri-chedi/kalachuri-chedi-part1/miscellaneous2.html): lida, em cópia de terceiros. O editor julga falsa a placa de 346.
+  - [Severo Sebokht, carta a Basílio de Chipre, 662, tradução de 2022](https://www.roger-pearse.com/weblog/wp-content/uploads/2022/08/Severus-Sebokht-Letter-to-Basil-662-2022.pdf): lida. O elogio aos nove sinais, sem falar de casas nem de zero.
+  - Richard Salomon, *Indian Epigraphy*, 1998: não li (livro impresso). Decidiria sobre a placa de 346 e a primeira data com posição na Índia.
+- **Exemplo ou figura:** 276 em brami, a escrita indiana antiga, em três sinais (200, 70 e 6), dito como montagem do livro; e o 276 real, com algarismos e posição, no ano da inscrição de Pehowa (882 ou 883 d.C.). A placa de Mankani, do ano 346, entra como data contestada. Figura: os riscos deitados que viraram o 2 e o 3. O livro termina com a frase de que os algarismos seguiram para o oeste.
+- **Matemática:** só com exemplo: nove algarismos e um sinal para a casa vazia bastam para qualquer número, como o capítulo "De uma base para outra" já provou.
+
+| Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
+| --- | --- | --- |
+| Escrita por posição com nove algarismos | figura geométrica: 276 em sinais próprios e em casas | valor da posição e escrita única em cada base |
+
+## Apêndices
+
+O que vem depois do último capítulo, na entrega dos apêndices. Os arquivos ficam em `codigos-fontes/apendices/`, com os nomes que as conferências de texto procuram.
+
+| Apêndice | Arquivo | O que traz |
+| --- | --- | --- |
+| Linha do tempo | `a-linha-do-tempo.qmd` | as datas do livro, cada uma com o capítulo que a conta |
+| Glossário | `c-glossario.qmd` | os termos do livro, com a definição para o leitor |
+| Fontes | `d-fontes.qmd` | as fontes citadas nos capítulos |
 
 ## Decisões
 
 O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartado.
 
-- **Título e subtítulo:** (preencher)
-- **Recorte:** (preencher: onde a história começa, onde termina e o fio que liga os capítulos)
-- **Termos:** (preencher: os que os títulos, os objetivos e as tabelas de conceitos usam; a definição fica no [glossário](../glossario.md))
+- **Título e subtítulo:** "A História da Contagem", com o subtítulo "Do osso de Ishango aos algarismos da Índia". Descartados: "A História da Contagem e dos Sistemas de Numeração", o nome com que o repositório nasceu, longo para a capa; e o subtítulo "Dos riscos no osso aos algarismos", que não diz onde a história termina.
+- **Recorte:** a história começa em contar sem números, com o osso de Ishango como primeiro caso, e termina na Índia, quando nove algarismos e a posição já bastam para escrever qualquer número, com o zero só citado. O fio é como escrever números cada vez maiores com poucos sinais. Descartado: um capítulo final sobre as bases em uso, que encostaria nos volumes do zero, da chegada à Europa e do binário; as que sobrevivem, como os 60 minutos da hora, aparecem como exemplo.
+- **Páginas iniciais:** as mesmas quatro dos livros do C# e do .NET. O prefácio tem duas versões: a primeira na Estrutura inicial e a final com os Apêndices, porque ele só afirma o que está nos capítulos.
+- **Termos:** algarismo, base, casa, correspondência um a um, número, resto, sinal, sistema aditivo, sistema de numeração, sistema multiplicativo, sistema posicional e valor da posição. A definição de cada um fica no [glossário](../glossario.md). O termo técnico da coluna "Evitar" pode aparecer uma vez, em itálico.
+- **"Contar sem números", o que as fontes mudaram (29/12/2026):**
+  - o objetivo dizia "sem nome nem sinal"; passou a "sem palavra própria nem sinal", porque quem conta pelo corpo usa o nome da parte do corpo;
+  - o exemplo principal é o dos mundurucus, que usam a correspondência um a um por conta própria; os pirahãs entram como debate em aberto, porque os estudos discordam;
+  - a cena do pastor continua inventada e ganha ao lado o caso real de Nuzi, dito como lembrança contada cerca de 30 anos depois; a peça antiga de argila de Nuzi fica para "Da argila à escrita".
+- **"O osso de Ishango", o que as fontes mudaram (29/12/2026):**
+  - a idade é "entre 25 mil e 20 mil anos atrás, pela idade das camadas do sítio", com a ressalva de que nenhuma fonte traz uma datação do próprio osso; de Heinzelin o julgava bem mais novo;
+  - o livro não o chama de o mais antigo: o de Border Cave, que é o mesmo osso de Lebombo, tem mais de 40 mil anos;
+  - o que se afirma é o objeto (cabo de osso com quartzo na ponta e cerca de 168 riscos, em grupos, em três colunas); contagem, jogo com números, base 12 e calendário lunar são hipóteses, com o nome de quem as propôs; sai a de segurar melhor o objeto, sem fonte;
+  - a figura usa as quantidades de 1957 e marca os grupos duvidosos.
+- **"Contar em grupos", o que as fontes mudaram (29/12/2026):**
+  - a ligação da base dez com os dez dedos é hipótese; o que se afirma é que em muitas línguas as palavras para dez e vinte vêm de mãos e pés, com os yukis da Califórnia, que contavam de quatro em quatro, como contraexemplo;
+  - ninguém sabe ao certo por que 60: o capítulo traz os divisores e, como palpite antigo, a junção de dois sistemas; a contagem nas falanges sai, porque nenhuma fonte aberta a mostra entre os sumérios;
+  - o "quatre-vingts" entra como vestígio da contagem por vinte, com a origem discutida, sem a herança gaulesa;
+  - o 60 da hora veio da Mesopotâmia pela divisão do grau e só séculos depois entrou no uso diário; o capítulo não diz que os babilônios dividiram a hora.
+- **"Os sinais que se somam", o que as fontes mudaram (29/12/2026):**
+  - a demonstração vale só para a hieroglífica comum e até 999 999; a hierática entra em um parágrafo, como a saída egípcia para escrever menos;
+  - o objetivo dizia "os números grandes ficam longos"; o que alonga é a soma dos algarismos, e 1 000 é um sinal só;
+  - o 276 é o da contagem de gado de Tutmés III; a figura é dita como redesenho, porque o desenho exato da pedra não foi achado;
+  - IIII e VIIII eram mais comuns na Antiguidade que IV e IX; o C e o M não nasceram de "centum" e "mille", e a origem dos sinais romanos se conta como discussão aberta.
+- **"Da argila à escrita", o que as fontes mudaram (29/12/2026):**
+  - a sequência é aceita em linhas gerais e contestada como fila; as datas são as de Englund, que as chama de provisórias;
+  - as marcas dos envelopes se ligam só aos sinais de número; que as fichas complexas tenham virado palavras é contado como tese de Schmandt-Besserat, com a crítica;
+  - em Uruk o sistema de sinais dependia do tipo de coisa contada; quando o número passou a servir para qualquer coisa é contado como divergência, sem escolher data;
+  - o envelope de Nuzi não vale como prova, porque é de época que já escrevia; o texto diz 48 pedrinhas, pela nota do achado, e conta que a tabuleta irmã traz 49.
+- **"A posição muda o valor", o que as fontes mudaram (29/12/2026):**
+  - o exemplo vem de uma tabuleta real, a NBC 7344;
+  - a origem é dita da Mesopotâmia, com as provas mais antigas de cerca de 2112 a 2004 a.C.; os números se chamam babilônicos porque a maioria das tabuletas é babilônica antiga; "o primeiro sistema posicional conhecido" vai como afirmação de Chrisomalis;
+  - o capítulo diz que essa escrita servia às contas, e que animais e dias de trabalho iam em sistema aditivo;
+  - em todo o livro, o número na base 60 se transcreve com dois-pontos (1:15), porque a vírgula se confunde com a decimal.
+- **"O vinte dos maias", o que as fontes mudaram (29/12/2026):**
+  - os números maias em casas que sobraram contam só tempo; por isso 47 e 276 são dias, e com duas casas a conta é a da base vinte;
+  - a terceira casa vale 360; o livro não diz que havia escrita em casas na base vinte pura, porque nenhum documento conhecido a mostra. O 400 aparece na fala e no relato de Diego de Landa sobre o cacau;
+  - o número real é o 236 do Códice de Dresden;
+  - os pontos e as barras não são ditos invenção maia: os zapotecas já os usavam, com datas discutidas, e os olmecas ficam fora por falta de prova. Se a escrita maia é um sistema posicional completo é contado como divergência.
+- **"De uma base para outra", o que as fontes mudaram (29/12/2026):**
+  - a conta para quando o quociente é 0, e não quando "não sobra nada": o último resto de 4 000 é 1;
+  - o enunciado vale de 1 em diante, com o primeiro algarismo diferente de 0; o zero entra por convenção, numa frase;
+  - o exemplo real é o engano de base da tabuleta M. 8613, de Mari, contado por Chambon. A passagem da contagem comum da Mesopotâmia para a escrita em casas não serve de exemplo, porque as duas são de base sessenta;
+  - o capítulo não diz quem provou primeiro, porque nenhuma fonte aberta o diz; cita Pascal, por volta de 1654, e Caramuel, em 1670, por tratarem de outras bases. Cauchy não entra, e Harriot, ligado só ao binário nas fontes abertas, fica para o volume do binário.
+- **"Quantos de cada", o que as fontes mudaram (29/12/2026):**
+  - o exemplo dos ossos é o 164, e não o 276, porque nenhuma fonte aberta mostra o sinal de 70 deles;
+  - o livro não diz que cada grupo maior pede um sinal novo: há sinais para 10, 100, 1 000 e 10 000, e dali para cima se contam os dez mil;
+  - o grupo que falta não era escrito (206 era "dois, cem, seis"); o sinal chinês de zero e a data dele ficam para o volume do zero;
+  - as varetas entram em um parágrafo, como números montados em casas na hora da conta, com o uso garantido só a partir do século III ou do começo do II a.C.; o cálculo com elas fica fora do livro.
+- **"Os algarismos da Índia", o que as fontes mudaram (29/12/2026):**
+  - o 276 com posição é o da inscrição de Pehowa; a forma exata dos sinais na pedra não foi vista, e a figura que a mostrar diz que é reconstruída;
+  - o capítulo não diz quando nem quem inventou a escrita por posição; as pedras mais antigas sem disputa são do Camboja e de Sumatra, do ano 604 da era Saka (682 ou 683 d.C.), o que não prova que ela nasceu ali. A placa de 346 (cerca de 595 d.C.) é contada como contestada, e o manuscrito de Bakhshali não entra como prova antiga;
+  - a origem dos sinais brami e a influência da Babilônia ou da China são contadas como discussão aberta;
+  - a figura mostra só o 2 e o 3; do 4 ao 9 há tabelas de formas, e o livro não descreve os passos.
 
 ## Perguntas abertas
 
 A que for respondida sai daqui e vira decisão.
 
-- (preencher)
+- "O osso de Ishango": o trabalho de 2026 da equipe que examinou o osso ao microscópio, ["Was the Ishango Bone (...) a Mathematical Tool?"](https://escholarship.org/uc/item/5sk7g51r), ficou "não li", porque a página voltou vazia. Pode mudar o que se diz sobre a leitura como contagem. O PDF foi pedido ao autor em 29/12/2026; resolver antes de o capítulo ser escrito.
+- "A posição muda o valor": a linha do 75 na tabuleta NBC 7344 foi lida na foto, e nenhuma página aberta a transcreve. A transcrição impressa é a de Neugebauer e Sachs, *Mathematical Cuneiform Texts*, 1945, p. 22. Pede segunda conferência antes de o capítulo ser escrito.
+- "O vinte dos maias": o 16 do número 236, na p. 49 do Códice de Dresden, está gasto na reprodução de Förstemann e foi confirmado só pelo valor que ele e Aldana dão. Pede segunda conferência, numa foto do códice, antes da figura.
+- "De uma base para outra": quem primeiro enunciou ou provou que a escrita em cada base existe e é única, e quem criou o método das divisões sucessivas. Já se procurou em Knuth, Pascal, Cantor, Stolz e Strickland; falta Anton Glaser, *History of Binary and Other Nondecimal Numeration*, 1981 (livro impresso, não li). Sem resposta, o capítulo fica como está.
+- "Quantos de cada": os sinais de 70 e 90 nos ossos oraculares. Estariam em Redouane Djamouri, ["L'emploi des signes numériques dans les inscriptions Shang"](https://www.persee.fr/doc/oroc_0754-5010_1994_num_16_16_989), 1994, que não li, porque o site recusou o acesso automático. Sem resposta, o capítulo fica como está.
+- "Os algarismos da Índia": qual é a primeira data com posição dentro da Índia (as fontes dão 693, 791 ou 792 e 876) e o que se aceita hoje sobre a placa de 346. Estaria em Richard Salomon, *Indian Epigraphy*, 1998, pp. 58–63 (livro impresso, não li). Sem resposta, o capítulo conta a divergência.
