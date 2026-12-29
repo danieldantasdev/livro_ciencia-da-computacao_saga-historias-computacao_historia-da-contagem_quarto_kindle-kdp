@@ -12,7 +12,24 @@ As regras que este repositório segue. O agente lê este arquivo antes de mudar 
 
 ## Regras
 
-(preencher: as regras de código ou de texto deste repositório e, sem testes automatizados, como o conteúdo é conferido, uma por linha, por exemplo "Todo exemplo de código roda como está escrito")
+O livro ainda não tem testes próprios. O conteúdo é conferido assim, nesta ordem, em todo PR que muda o texto, uma figura ou o `referencias.bib`, salvo mudança mínima (skill `github-criar-pr`, "Verificação do texto do livro"):
+
+1. o agente `verificador-de-fatos` abre as fontes citadas e confere cada data, nome, número e causa;
+2. o agente `verificador-de-matematica` refaz as contas e as demonstrações, quando o PR muda fórmula, conta, demonstração ou figura de matemática;
+3. o agente `revisor-de-texto` confere o texto contra este arquivo e o glossário;
+4. o autor lê e aprova o texto.
+
+O CI gera o EPUB e o PDF e roda as conferências de texto em cada PR. As regras abaixo são só deste livro e vêm das decisões da [especificação](documentacoes/especificacoes/especificacao-do-livro.md).
+
+| Regra | Como conferir |
+| --- | --- |
+| O que um achado prova fica separado do que é hipótese, e a hipótese leva o nome de quem a propôs | Ler cada afirmação sobre um achado e perguntar se a fonte a prova ou a propõe |
+| Quando as fontes discordam, o texto conta a divergência, com quem defende cada lado, e não escolhe um deles sem fonte que decida | Ler o capítulo contra o bloco dele na especificação e as "Perguntas abertas" |
+| Cena inventada e exemplo montado pelo livro são ditos assim ao leitor, e a cena inventada traz ao lado um caso real | Procurar cada exemplo sem fonte e achar a frase que avisa |
+| O número na base 60 se transcreve com dois-pontos (1:15) em todo o livro, porque a vírgula se confunde com a decimal | Ler cada número babilônico do texto, das figuras e do gabarito |
+| O sinal antigo que nem todo leitor digital sabe mostrar entra como figura; redesenho e reconstrução são ditos assim na legenda | Abrir o EPUB no Kindle Previewer e procurar sinal que virou quadrado vazio; ler as legendas |
+| Fonte com licença que proíbe o uso comercial serve só para conferir: o livro não copia texto, tabela nem figura dela | Ler a licença de cada fonte de que o livro reproduz algo |
+| O relatório completo de fontes, com as citações, fica só na máquina; na issue-mãe vai a versão sem elas | `git ls-files documentacoes/especificacoes/relatorios-de-fontes` volta vazio |
 
 ## Testes
 
@@ -56,7 +73,14 @@ Estas regras valem onde o repositório tem scripts de shell.
 
 ## Portas sem volta
 
-Mudanças que não se desfazem com um revert pedem revisão atenta e são marcadas no PR, com o rótulo `revisão: porta sem volta` e a seção "Porta sem volta". Os tipos estão na tabela da skill `github-planejar-qa`; aqui ficam só os exemplos deste repositório (preencher; por exemplo: migração de dados, publicação de uma versão ou de um livro). A publicação da versão que o fechamento dispara é marcada nele, pela skill `github-mesclar-pr`, e o pedido de merge dado sabendo que publica vale como a leitura.
+Mudanças que não se desfazem com um revert pedem revisão atenta e são marcadas no PR, com o rótulo `revisão: porta sem volta` e a seção "Porta sem volta". Os tipos estão na tabela da skill `github-planejar-qa`; aqui ficam só os exemplos deste repositório:
+
+- enviar o livro à KDP, ou trocar nele a capa ou o número do volume (tipo "Fora do repositório"): o arquivo volta com um revert, mas o que já chegou ao leitor não;
+- fechar uma versão no `CHANGELOG.md` e mesclar o PR (tipo "Histórico"): o merge cria a tag e o release, com o EPUB e o PDF, que qualquer pessoa pode baixar, porque o repositório é público;
+- renomear ou apagar no `referencias.bib` a chave de uma fonte já citada num livro enviado à KDP (tipo "Fora do repositório"): o texto enviado não muda, e o repositório passa a divergir dele;
+- pôr no git um relatório completo de fontes, ou outro texto com direitos de terceiros (tipo "Histórico"): apagado depois, ele continua no histórico público.
+
+A publicação da versão que o fechamento dispara é marcada nele, pela skill `github-mesclar-pr`, e o pedido de merge dado sabendo que publica vale como a leitura.
 
 ## Regras do texto do livro
 

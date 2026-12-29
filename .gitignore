@@ -60,5 +60,5 @@ __pycache__/
 .ipynb_checkpoints/
 node_modules/
 
-# Relatórios das fontes, até irem para a issue-mãe (skill livro-planejar-volume)
+# Relatórios completos das fontes, com citações de terceiros: ficam só na máquina (ADR005)
 documentacoes/especificacoes/relatorios-de-fontes/
