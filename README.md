@@ -4,6 +4,30 @@ Ciência da Computação › Coleção A origem › Saga Histórias da Computaç
 
 O que o livro é, para quem e com que capítulos está na [especificação do livro](documentacoes/especificacoes/especificacao-do-livro.md), e as datas de entrega, no [sumário](documentacoes/sumario.md).
 
+## Para quem é
+
+Para o leitor curioso, que gosta de história e de ciência e não tem formação em matemática nem em computação; o estudante também acompanha. Basta saber as quatro operações com números inteiros. O livro mostra por que escrevemos os números como escrevemos e o que havia antes.
+
+## Como começar
+
+**Para ler:** o livro está em escrita. Cada versão lançada traz o EPUB e o PDF na página de [releases](../../releases), com o que já estava pronto naquela data; a primeira será a v0.1.0.
+
+**Para gerar o livro:** com o [Quarto](https://quarto.org/docs/get-started/) instalado e, para o PDF, uma instalação de LaTeX, como a do comando `quarto install tinytex`, rodar dentro de `codigos-fontes/`:
+
+```sh
+quarto render --to epub    # EPUB em _book/
+quarto render --to pdf     # PDF em _book/
+quarto preview             # pré-visualiza com recarga automática
+```
+
+**Para conferir o texto:** o CI gera o livro e roda as conferências em cada PR. Na máquina, elas pedem um clone do [repositório central](https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024) e rodam na raiz deste repositório:
+
+```sh
+sh <clone-do-central>/codigos-fontes/testes-de-livro/executar-conferencias.sh . termos aspas siglas versoes fontes referencias status
+```
+
+**Para contribuir:** começar pelo [CONTRIBUTING.md](CONTRIBUTING.md) e pelas regras de texto do [PADROES.md](PADROES.md). O conteúdo tem todos os direitos reservados, como diz a [licença](LICENSE).
+
 ## Situação das versões
 
 | Versão | Tema | Situação |

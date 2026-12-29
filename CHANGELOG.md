@@ -13,6 +13,9 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Entregas do livro no sumário, da estrutura inicial à leitura final, com a tabela de versões no README e a direção no ROADMAP.
 - Doze termos no glossário, da base ao valor da posição, os mesmos dos outros volumes da saga sobre a escrita dos números.
 - Página com a coleção e a saga do livro.
+- No README, para quem é o livro e como lê-lo, gerá-lo e contribuir.
+- No `PADROES.md`, como o conteúdo é conferido, as regras de texto que são só deste livro e as mudanças que não se desfazem com um revert.
+- Registros das quatro decisões que valem para o livro inteiro: o formato, o recorte da história, o leitor e a matemática, e as fontes.
 - Conferência automática, em cada PR, de que as versões do README, do ROADMAP e do sumário são as mesmas.
 
 ### Alterado
