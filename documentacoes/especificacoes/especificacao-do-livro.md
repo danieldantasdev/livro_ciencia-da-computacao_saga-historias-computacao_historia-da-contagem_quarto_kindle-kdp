@@ -314,7 +314,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - o livro não o chama de o mais antigo: o de Border Cave, que é o mesmo osso de Lebombo, tem mais de 40 mil anos;
   - o que se afirma é o objeto (cabo de osso com quartzo na ponta e cerca de 168 riscos, em grupos, em três colunas); contagem, jogo com números, base 12 e calendário lunar são hipóteses, com o nome de quem as propôs; sai a de segurar melhor o objeto, sem fonte;
   - a figura usa as quantidades de 1957 e marca os grupos duvidosos;
-  - os 90 mil anos que Pletser e Huylebrouck citam ficam de fora: são uma possibilidade para a civilização de Ishango, e não uma medida do osso;
+  - os 90 mil anos citados por Pletser (2012) e por Pletser e Huylebrouck (2016) ficam de fora: os dois textos os dão como possibilidade, e não como medida do osso;
   - o estudo de 2026, com réplicas do osso, entra como o teste da leitura numérica (30/12/2026): os participantes erraram demais para um uso exato, mas os próprios autores dizem que eles não tinham prática com riscos e que a função do osso continua em aberto. O capítulo não diz que o teste derrubou a contagem.
 - **"Contar em grupos", o que as fontes mudaram (29/12/2026):**
   - a ligação da base dez com os dez dedos é hipótese; o que se afirma é que em muitas línguas as palavras para dez e vinte vêm de mãos e pés, com os yukis da Califórnia, que contavam de quatro em quatro, como contraexemplo;
