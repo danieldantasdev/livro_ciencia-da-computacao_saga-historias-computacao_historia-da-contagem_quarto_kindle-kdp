@@ -25,10 +25,17 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Casa | O lugar de um sinal num sistema posicional | |
 | Conjunto | Qualquer reunião de coisas, como um rebanho ou um monte de pedras | |
 | Correspondência um a um | Ligação entre as coisas de dois conjuntos em que cada uma, de um lado e do outro, fica com uma, e só uma, do outro lado; o verbo é "combinar um a um" | bijeção, correspondência biunívoca |
+| Envelope | A bola oca de argila com fichas dentro, às vezes com marcas por fora | bula, bola de argila (depois da definição) |
+| Ficha | Pecinha, quase sempre de argila, de 1 a 3 centímetros, achada em sítios arqueológicos do Oriente Médio; na segunda metade do quarto milênio a.C., servia para contar | token (salvo na definição, em itálico) |
+| Ficha complexa | Ficha com linhas, furos ou outros enfeites | |
+| Ficha simples | Ficha lisa, como a esfera e o cone | |
 | Hipótese | Explicação proposta para um achado, quando o achado, sozinho, não basta para prová-la; leva o nome de quem a propôs | teoria (para o que ainda não está provado) |
+| Marca | A impressão deixada na argila por uma ficha, um dedo ou um estilete, por fora de um envelope ou numa tabuleta numérica; na escrita protocuneiforme, a marca que vale um número é um sinal | |
 | Mesma quantidade | O que dois conjuntos têm quando há uma correspondência um a um entre eles | |
 | Número | A quantidade, seja qual for a escrita | |
+| Número abstrato | O número separado da coisa contada, que serve para qualquer coisa; as fontes discordam sobre quando ele surgiu | |
 | Potência | O resultado da multiplicação de fatores iguais; na contagem, o tamanho do grupo de um andar, quando todos os andares usam a mesma base | |
+| Protocuneiforme | A primeira fase da escrita cuneiforme, a das tabuletas mais antigas de Uruk | |
 | Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |
 | Risco | Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. "Entalhe" fica para a marca que um relato explica, como a da faca do Estreito de Torres | sinal (para a marca que não se sabe se é número) |
 | Sinal | Cada marca usada para escrever um número, em qualquer sistema de numeração | símbolo (para a marca que escreve um número) |
@@ -36,4 +43,5 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Sistema de numeração | As regras para escrever os números | sistema numérico |
 | Sistema multiplicativo | Sistema de numeração que diz quantos há de cada grupo, como o chinês | sistema híbrido |
 | Sistema posicional | Sistema de numeração em que a casa muda o valor do sinal | notação posicional |
+| Tabuleta numérica | Pedaço achatado de argila só com impressões de selo e números, sem sinal que diga o que foi contado | tabuleta impressa |
 | Valor da posição | Quanto vale um sinal na casa em que está | valor posicional, valor relativo |

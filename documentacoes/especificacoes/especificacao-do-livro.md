@@ -166,6 +166,13 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [Paul Zimansky, resenha de *Before Writing*, 1993](https://urkesh.org/attach/Zimansky1993.pdf): lida. A crítica à ideia de que as fichas complexas viraram palavras.
   - [Peter Damerow, "The Origins of Writing and Arithmetic", 2012](https://www.mprl-series.mpg.de/media/studies/1/10/Studies1ch6.pdf): lida em parte (pp. 158–163, 166 e 167). A passagem lenta ao número abstrato.
   - [Jens Høyrup, "What Is a Number?", 2019](https://www.mprl-series.mpg.de/media/proceedings/11/3/Proceedings11Chap03.pdf): lida. A posição contrária: o número abstrato já estava em Uruk.
+  - [Robert K. Englund, "Proto-Cuneiform Account-Books and Journals", 2004](https://cdli.earth/files-up/publications/englund2004a.pdf): lida em parte (pp. 23–35). A marca redonda que vale 10 potes, cerca de 150 litros de cevada ou cerca de 6 hectares.
+  - [Robert K. Englund, "An Examination of the 'Textual' Witnesses to Late Uruk World Systems", 2006](https://cdli.earth/files-up/publications/englund2006a.pdf): lida em parte (pp. 14–28). As fichas simples como precursoras dos sinais de número, a recusa das complexas e quantos envelopes se conhecem.
+  - [Kathryn Kelley e outros, "Seals and signs", 2024](https://www.cambridge.org/core/product/B3C2D400F3F80A7A0162D9035C9C2804/core-reader): lida em parte (introdução e os trechos sobre fichas e selos). A data das tabuletas de Uruk e a ligação entre ficha e sinal, que raramente se demonstra fora dos números.
+  - [Lucy E. Bennison-Chapman, "Reconsidering 'Tokens'", 2019](https://www.cambridge.org/core/journals/cambridge-archaeological-journal/article/abs/reconsidering-tokens-the-neolithic-origins-of-accounting-or-multifunctional-utilitarian-tools/7E6C04CB040AD8AA0EA84B94D4D275C4): lida em parte (só o resumo). O começo das fichas e os vários usos delas no Neolítico.
+  - [Jürgen Renn, "Learning from Kushim About the Origins of Writing and Farming", 2019](https://www.mprl-series.mpg.de/media/proceedings/11/2/Proceedings11Chap02.pdf): lida em parte (pp. 12–18). A tabuleta de Kushim, com cinco sistemas, e a data de 2600 a.C. para os números abstratos.
+  - [Karenleigh A. Overmann, "Updating the Abstract-Concrete Distinction in Ancient Near Eastern Numbers", 2018](https://cdli.earth/articles/cdlj/2018-1): lida em parte (resumo e trechos). O número abstrato desde o começo.
+  - [Ficha do ovo de Nuzi, HSS 16, 449, na CDLI](https://cdli.earth/artifacts/409396): lida. O período de 1400 a 1100 a.C.
   - [A. Leo Oppenheim, "On an Operational Device in Mesopotamian Bureaucracy", 1959](https://urkesh.org/attach/Oppenheim1958.pdf): lida. O envelope de Nuzi, com 48 pedrinhas pela nota do achado, e a tabuleta irmã, que traz 49.
   - Tzvi Abusch, "Notes on a Pair of Matching Texts", 1981: não li (livro impresso). Decidiria entre 48 e 49 pedrinhas em Nuzi.
 - **Exemplo ou figura:** as fichas guardadas num envelope de argila, com as marcas delas por fora. O envelope de Nuzi entra como história curiosa. Figura: a sequência ficha, envelope marcado e tabuleta, com a legenda de que as datas são aproximadas e as três podem ter convivido.
@@ -339,6 +346,11 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - as marcas dos envelopes se ligam só aos sinais de número; que as fichas complexas tenham virado palavras é contado como tese de Schmandt-Besserat, com a crítica;
   - em Uruk o sistema de sinais dependia do tipo de coisa contada; quando o número passou a servir para qualquer coisa é contado como divergência, sem escolher data;
   - o envelope de Nuzi não vale como prova, porque é de época que já escrevia; o texto diz 48 pedrinhas, pela nota do achado, e conta que a tabuleta irmã traz 49.
+- **"Da argila à escrita", o destino de cada divergência do relatório de fontes (30/12/2026):**
+  - vão ao capítulo, com o nome de quem defende cada versão: o começo e o uso das fichas, as fichas complexas dentro dos envelopes, quantos envelopes há e quantos foram abertos, as datas dos envelopes, das tabuletas e da escrita, a quantidade, o uso, o valor como prova e a data do ovo de Nuzi, e quando o número se tornou abstrato;
+  - ficam de fora as contagens de envelopes tomografados em Chicago (15, 18 e "mais de 20"), porque só reportagens e um anúncio as dão, e nenhuma fonte aberta traz o resultado;
+  - fica de fora o que a página do projeto CDLI diz do sistema de sessenta (só coisas inanimadas): o capítulo segue Woods, que conta também animais e pessoas, porque a página é uma wiki sem autor;
+  - as críticas de Friberg e de Michalowski à explicação das fichas não entram: nenhuma das duas resenhas foi consultada.
 - **"A posição muda o valor", o que as fontes mudaram (29/12/2026):**
   - o exemplo vem de uma tabuleta real, a NBC 7344;
   - a origem é dita da Mesopotâmia, com as provas mais antigas de cerca de 2112 a 2004 a.C.; os números se chamam babilônicos porque a maioria das tabuletas é babilônica antiga; "o primeiro sistema posicional conhecido" vai como afirmação de Chrisomalis;

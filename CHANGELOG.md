@@ -6,6 +6,11 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Capítulo "Da argila à escrita", o primeiro da parte "Escrever o número": as fichas, os envelopes e as tabuletas de argila da Mesopotâmia, o que se aceita e o que se discute sobre a passagem deles à escrita, o sinal que mudava de valor com a coisa contada e a discussão sobre o número abstrato, com uma figura, exemplos e exercícios com gabarito.
+- "Envelope", "Ficha", "Ficha complexa", "Ficha simples", "Marca", "Número abstrato", "Protocuneiforme" e "Tabuleta numérica" no glossário, como o capítulo "Da argila à escrita" os usa.
+
 ## [0.2.0] · Parte I - 2026-12-30
 
 ### Adicionado
