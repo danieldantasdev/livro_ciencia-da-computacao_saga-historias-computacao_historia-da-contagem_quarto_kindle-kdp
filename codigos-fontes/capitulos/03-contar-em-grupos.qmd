@@ -7,7 +7,7 @@ Ao terminar este capítulo, você será capaz de:
 - Explicar o que é a base de uma contagem, com os grupos de dez, de vinte e de sessenta.
 - Juntar coisas em grupos do mesmo tamanho e dizer quantos grupos há e qual é o resto.
 - Explicar por que o resto é sempre menor que o grupo e por que o resultado é um só.
-- Ler uma potência como o tamanho de um grupo, quando se fazem grupos de grupos.
+- Ler uma potência como o tamanho de um grupo, quando se fazem grupos de grupos com a mesma base.
 - Separar, na origem do dez, do vinte e do sessenta, o que as fontes mostram do que é hipótese.
 
 ## Conteúdo
@@ -18,7 +18,7 @@ O feixe do Estreito de Torres que está no museu de Cambridge, visto no capítul
 
 Imagine que as varetas fossem amarradas em maços de dez. Nenhuma fonte deste capítulo diz que os ilhéus faziam isso: a ideia é do livro. Seriam 9 maços e 2 varetas soltas. Quem sabe contar até dez já consegue descrever o feixe inteiro, e a palavra em português faz o mesmo: noventa são nove dezenas, e dois é o que sobra.
 
-Em francês, a mesma quantidade se diz *quatre-vingt-douze*, que, ao pé da letra, é quatro vintes e doze. O exemplo está numa folha de aula de Bernard Comrie, sem data, consultada em dezembro de 2026 [@comrie-tipologia]. De 80 a 99, os números em francês são montados com grupos de vinte, segundo um capítulo do mesmo autor num atlas das línguas do mundo [@comrie-bases]. Seriam 4 maços de vinte e 12 varetas soltas.
+Em francês, a mesma quantidade se diz *quatre-vingt-douze*, que, ao pé da letra, é quatro vintes e doze. O exemplo está num documento de Bernard Comrie, sem data, consultado em dezembro de 2026 [@comrie-tipologia]. De 80 a 99, os números em francês são montados com grupos de vinte, segundo um capítulo do mesmo autor num atlas das línguas do mundo [@comrie-bases]. Seriam 4 maços de vinte e 12 varetas soltas.
 
 As varetas são as mesmas. O que mudou foi o tamanho do maço. Que diferença isso faz? E por que tanta gente conta de dez em dez? O capítulo responde à primeira pergunta com contas e deixa a segunda para depois delas.
 
@@ -65,7 +65,7 @@ Isso vale para o 47 e o 10. Para dizer que vale sempre, damos uma letra a cada q
 - $g$ é quantos grupos se completam; ali, 4;
 - $r$ é o resto; ali, 7.
 
-O sinal $<$ se lê "é menor que", como em $7 < 10$. O enunciado aceita até grupos de uma coisa só, que não são uma base, porque o raciocínio também vale para eles. Quem preferir pode saltar para o próximo "Em outras palavras".
+O sinal $<$ se lê "é menor que", como em $7 < 10$. O resultado a seguir vale até para grupos de uma coisa só, embora 1 não seja uma base: o raciocínio é o mesmo. Quem preferir pode saltar para o próximo "Em outras palavras".
 
 ::: {#thm-agrupamento}
 ## O resultado do agrupamento
@@ -80,7 +80,7 @@ Além disso, $g$ e $r$ são os únicos números inteiros, de 0 em diante, que cu
 ::: {.proof}
 Primeiro mostramos que o trabalho termina e que o resultado cumpre as duas condições. Depois, que nenhum outro par de números as cumpre.
 
-*O trabalho termina.* Cada grupo completado usa $b$ coisas, isto é, pelo menos uma. Então, a cada grupo, há menos coisas soltas. Como no começo são $c$, não dá para completar mais que $c$ grupos, e chega a hora em que não se completa mais nenhum. Chamamos de $g$ os grupos feitos até ali e de $r$ as coisas que ficaram soltas. Se elas fossem $b$ ou mais, daria para completar outro grupo. Como não dá, $r < b$. E, como os $g$ grupos têm juntos $g \times b$ coisas, somando as soltas chega-se ao total: $c = g \times b + r$.
+*O trabalho termina.* Cada grupo completado usa $b$ coisas, isto é, pelo menos uma. Então, a cada grupo, há menos coisas soltas. Como no começo são $c$, não dá para completar mais que $c$ grupos, e chega a hora em que não se completa mais nenhum. Chamamos de $g$ os grupos feitos até ali e de $r$ as coisas que ficaram soltas. Se elas fossem $b$ ou mais, daria para completar outro grupo. Como não dá, $r < b$. E, como os $g$ grupos têm juntos $g \times b$ coisas, somando as soltas, chega-se ao total: $c = g \times b + r$.
 
 *O resultado é um só.* Suponha que alguém chegue a um par, com $h$ grupos e resto $s$, inteiros de 0 em diante, que também cumpre as condições: $c = h \times b + s$ e $s < b$. Vamos mostrar que $h$ é igual a $g$ e que $s$ é igual a $r$.
 
@@ -99,7 +99,7 @@ Os maços resolvem o caso de 92 varetas. E se forem 347? Em maços de dez, são 
 
 A saída é fazer com os maços o que se fez com as varetas. Dez maços enchem uma caixa. Dos 34, saem 3 caixas, e ficam 4 maços fora delas. As 347 varetas viram 3 caixas, 4 maços e 7 varetas.
 
-A @fig-caixa-de-macos abre uma dessas caixas. Comece embaixo, pelas varetas. Dez delas formam um maço, e dez maços, ligados por linhas, formam a caixa. São dez vezes dez varetas, ou seja, cem. Chamamos de **andar** cada vez que se juntam coisas, ou grupos já feitos, num grupo maior. O primeiro andar é o do maço, e o segundo, o da caixa. O desenho mostra só a base 10 e para no segundo andar, mas nada obriga a parar ali.
+A @fig-caixa-de-macos abre uma dessas caixas. Comece embaixo, pelas varetas. Dez delas formam um maço, e dez maços formam a caixa, ligada a cada um por uma linha. São dez vezes dez varetas, ou seja, cem. Chamamos de **andar** cada nível de grupos: no primeiro, juntam-se as próprias coisas; em cada um dos seguintes, os grupos do andar de baixo. O primeiro andar é o do maço, e o segundo, o da caixa. O desenho mostra só a base 10 e para no segundo andar, mas nada obriga a parar ali.
 
 ![Uma caixa tem dez maços, e cada maço tem dez varetas: ao todo, cem varetas. Exemplo montado pelo livro, desenho do autor.](../figuras/caixa-de-macos.png){#fig-caixa-de-macos width=80% fig-alt="Uma árvore de cima para baixo. No alto, um retângulo com o rótulo 1 caixa. Dele saem dez linhas, cada uma até um contorno menor. Acima da fileira de contornos, à esquerda, o rótulo 10 maços. Dentro de cada contorno há dez traços, em duas fileiras de cinco, e abaixo de todos o rótulo 100 varetas."}
 
@@ -113,9 +113,9 @@ Nessas contas, o mesmo número é multiplicado várias vezes. Uma conta assim te
 Cada número que entra numa multiplicação é um fator. Sejam $b$ e $k$ dois números inteiros, $b$ de 2 em diante e $k$ de 1 em diante. A potência $b^k$, que se lê "$b$ elevado a $k$", é o resultado da multiplicação de $k$ fatores iguais a $b$. Quando $k$ é 1, a potência é o próprio $b$.
 :::
 
-O número pequeno, no alto, diz quantos são os fatores. Assim, $10^2 = 10 \times 10 = 100$ é o tamanho da caixa, e $10^3 = 10 \times 10 \times 10 = 1000$, o das dez caixas juntas. Com um fator só, não há o que multiplicar, e $10^1 = 10$ é o maço. Já $3 \times 10 = 30$ não é $10^3$: são três maços lado a lado, e não grupos dentro de grupos. E a conta $10 \times 20 = 200$ não é uma potência, porque os fatores são diferentes.
+O número pequeno, no alto, diz quantos são os fatores, isto é, quantas vezes o número entra na multiplicação. Assim, $10^2 = 10 \times 10 = 100$ é o tamanho da caixa, e $10^3 = 10 \times 10 \times 10 = 1000$, o das dez caixas juntas. Com um fator só, não há o que multiplicar, e $10^1 = 10$ é o maço. Já $3 \times 10 = 30$ não é $10^3$: são três maços lado a lado, e não grupos dentro de grupos. E a conta $10 \times 20 = 200$ não é uma potência, porque os fatores são diferentes.
 
-Em outras palavras: a potência é o mesmo número multiplicado várias vezes, e o número pequeno diz quantas vezes ele aparece. Quando todos os andares usam a mesma base, ela é o tamanho do grupo de cada andar.
+Em outras palavras: a potência é o mesmo número multiplicado várias vezes, e o número pequeno diz quantas vezes ele aparece. Quando todos os andares usam a mesma base, a potência é o tamanho do grupo de um andar, e o número pequeno diz qual: $10^1$ é o maço, do primeiro; $10^2$, a caixa, do segundo.
 
 O motivo está na figura. A cada andar que se sobe, juntam-se num grupo só tantos grupos quantos a base manda, e por isso o tamanho fica multiplicado por ela.
 
@@ -125,7 +125,7 @@ Os estudiosos, aliás, não definem base do mesmo modo. Para Stephen Chrisomalis
 
 ### Por que dez?
 
-No capítulo do atlas, Comrie comparou uma amostra de 196 línguas [@comrie-bases]. A @tbl-bases-na-amostra mostra o resultado.
+No atlas das línguas do mundo citado no começo, Comrie comparou uma amostra de 196 línguas [@comrie-bases]. A @tbl-bases-na-amostra mostra o resultado.
 
 | Como a língua conta | Línguas |
 | --- | --- |
@@ -146,9 +146,11 @@ As palavras dão apoio a ela. Numa palestra de 2008, Harald Hammarström afirmou
 
 Isso mostra que, em muitos lugares, nomes de alguns números vieram do corpo. Não mostra que ter dez dedos obrigue a contar de dez em dez.
 
-Um caso está num artigo de 1907, de Roland B. Dixon e A. L. Kroeber, que este livro consultou num texto reconhecido por máquina, no Internet Archive. Eles descrevem um dialeto do yuki, uma língua da Califórnia, sem nenhum traço de contagem por cinco, dez ou vinte. Muitas palavras desse sistema se referem aos dedos, e mesmo assim ele vai de quatro em quatro. Num teste, os dois pediram a um homem que contasse os dedos de outras pessoas, com as mãos postas no chão. Ele os separou de quatro em quatro. O costume dele era contar com varetas [@dixon-kroeber-california].
+Um caso que mostra isso está num artigo de 1907, de Roland B. Dixon e A. L. Kroeber, que este livro consultou num texto reconhecido por máquina, no Internet Archive. Eles descrevem um dialeto do yuki, uma língua da Califórnia, sem nenhum traço de contagem por cinco, dez ou vinte. Muitas palavras desse sistema se referem aos dedos, e mesmo assim ele vai de quatro em quatro [@dixon-kroeber-california].
 
-Um artigo de 2011 lembra outro caminho até o quatro: contar os espaços entre os dedos, em vez dos dedos [@bender-beller-dedos].
+O artigo conta também um teste. Pediu-se a um homem que contasse os dedos de outras pessoas, com as mãos postas no chão. Ele os separou de quatro em quatro. O costume dele era contar com varetas [@dixon-kroeber-california].
+
+Um artigo de 2011 lembra um modo de chegar ao quatro com a mão: contar os espaços entre os dedos, em vez dos dedos [@bender-beller-dedos].
 
 A leitura do livro é que a mão oferece mais de um jeito de agrupar, e nem todo povo a usou do mesmo modo.
 
@@ -162,19 +164,21 @@ A origem do costume é discutida. Mathieu Avanzi e André Thibault, num estudo d
 
 A base 60 também continua entre nós, nos relógios. Se um filme dura 75 minutos, dizemos que ele tem uma hora e quinze: $1 \times 60 + 15 = 75$. A hora é um grupo de sessenta minutos, e o minuto, um grupo de sessenta segundos. Uma hora tem, então, $60 \times 60 = 3600$ segundos, ou $60^2$.
 
-Na amostra de Comrie, o ekari, da Papua indonésia, conta por sessenta. O sumério, uma língua antiga do Oriente Próximo, também usava a base 60 [@comrie-bases]. Segundo Jöran Friberg, a contagem por sessenta da Mesopotâmia continuou em uso depois de inventada a escrita, por volta de 3300 a.C., e pode ser ainda mais antiga. Contava-se por unidades e por grupos de 10, de 60, de 600 e assim por diante [@friberg-sessenta]. Para subir de um andar ao outro, juntavam-se ora dez, ora seis: dez unidades, seis dezenas, dez sessentas.
+Na amostra de Comrie, o ekari, da Papua indonésia, conta por sessenta. O sumério, uma língua antiga do Oriente Próximo, também usava a base 60 [@comrie-bases]. Dos sumérios a herdaram os babilônios, que viviam na Mesopotâmia [@lombardi-divisao-da-hora].
 
-Por que chamar isso de base 60, se há grupos de dez pelo caminho? Segundo Comrie, todos os sistemas de base 20 ou maior montam com bases menores os números que não chegam à base [@comrie-bases]. O dez, ali, é um degrau até o sessenta.
+Segundo Jöran Friberg, a contagem por sessenta da Mesopotâmia continuou em uso depois de inventada a escrita, por volta de 3300 a.C., e pode ser ainda mais antiga. Contava-se por unidades e por grupos de 10, de 60, de 600 e assim por diante [@friberg-sessenta]. Para formar cada grupo, juntavam-se ora dez, ora seis: dez unidades, seis dezenas, dez sessentas.
+
+Por que chamar isso de base 60, se há grupos de dez pelo caminho? Segundo Comrie, todos os sistemas de base 20 ou maior montam com bases menores os números que não chegam à base [@comrie-bases]. O dez, ali, é um degrau até o sessenta. Acima dele, o 600 são dez sessentas: o sessenta passa a ser contado como antes se contavam as unidades. A leitura do livro é que por isso se fala em base 60, embora os grupos não cresçam sempre pelo mesmo número.
 
 Por que sessenta? Não se sabe [@lombardi-divisao-da-hora]. Há várias hipóteses, e três delas bastam para mostrar o que falta provar.
 
-**Os divisores.** No século IV, Téon de Alexandria explicava a escolha pela facilidade de dividir o 60. Quem conta é Marvin Powell, num artigo de 1972 [@powell-sessenta]. A conta está certa: 60 é o menor número maior que zero que se divide por 1, 2, 3, 4, 5 e 6 sem deixar resto [@lombardi-divisao-da-hora]. Mas saber que a base é cômoda não diz por que ela foi adotada. As pessoas podem ter descoberto a vantagem depois.
+**Os divisores.** No século IV, Téon de Alexandria explicava a escolha pela facilidade de dividir o 60. Quem conta é Marvin Powell, num artigo de 1972 [@powell-sessenta]. A conta está certa: tirando o zero, 60 é o menor número que se divide por 1, 2, 3, 4, 5 e 6 sem deixar resto [@lombardi-divisao-da-hora]. Mas saber que a base é cômoda não diz por que ela foi adotada. As pessoas podem ter descoberto a vantagem depois.
 
-**A mistura de dois sistemas.** O 60 teria nascido da união de um sistema de base 6 com um de base 10. Em 1919, Florian Cajori já registrava a ideia como palpite, num livro que este capítulo consultou numa transcrição do Wikisource. Ele não diz no texto de quem era e, em nota, remete a um livro de 1907 que este livro não consultou [@cajori-babilonios]. A troca entre dez e seis, vista acima, combina com ela, mas não a prova: a leitura deste livro é que um povo só também pode alternar os grupos.
+**A mistura de dois sistemas.** O 60 teria nascido da união de um sistema de base 6 com um de base 10. Em 1919, Florian Cajori já registrava a ideia como palpite, numa obra que consultamos numa transcrição do Wikisource. Ele não diz no texto de quem era a ideia e, em nota, remete a outra, de 1907, que não consultamos [@cajori-babilonios]. A troca entre dez e seis, vista acima, combina com ela, mas não a prova: a leitura deste livro é que um povo só também pode alternar os grupos.
 
 **Os pesos e as medidas.** Segundo Powell, Otto Neugebauer explicava o 60, desde 1927, por um sistema decimal em contato com a pesagem e a medição. Este livro não consultou o texto de Neugebauer. Powell considera falsa essa conclusão [@powell-sessenta]. Jens Høyrup, num texto de 2010, acrescenta o motivo das datas: sabe-se agora que o sistema de pesos foi criado muito depois da contagem por sessenta [@hoyrup-historiografia].
 
-O caminho até o relógio foi longo. No tratado *Almagesto*, de cerca do ano 150, Cláudio Ptolomeu dividiu cada grau de latitude e de longitude em 60 partes, e cada parte em outras 60. Os astrônomos gregos usavam técnicas criadas antes pelos babilônios, que faziam na base 60 as contas da astronomia. A primeira divisão, chamada em latim *partes minutae primae*, ficou conhecida simplesmente como "minuto". O que Ptolomeu dividiu foi o grau, e não a hora. Os minutos só entraram na medida diária do tempo muitos séculos depois, e os primeiros relógios mecânicos que os mostravam apareceram perto do fim do século XVI [@lombardi-divisao-da-hora].
+O caminho até o relógio foi longo. No tratado *Almagesto*, de cerca do ano 150, Cláudio Ptolomeu dividiu cada grau de latitude e de longitude em 60 partes, e cada parte em outras 60. Os astrônomos gregos usavam técnicas criadas antes pelos babilônios, que faziam na base 60 as contas da astronomia. A primeira divisão, chamada *partes minutae primae*, ficou conhecida simplesmente como "minuto". O que Ptolomeu dividiu foi o grau, e não a hora. Os minutos só entraram na medida diária do tempo muitos séculos depois, e os primeiros relógios mecânicos que os mostravam apareceram perto do fim do século XVI [@lombardi-divisao-da-hora].
 
 ## Exemplos
 
@@ -192,7 +196,7 @@ Os três exemplos foram montados pelo livro.
 - Para contar em uma base, juntam-se as coisas até não dar para completar outro grupo, e dizem-se os grupos e o resto: 75 minutos são 1 grupo de sessenta, e o resto é 15.
 - O resto é sempre menor que o grupo, porque, se não fosse, daria para completar mais um. E o resultado é um só, seja qual for a ordem em que se juntam as coisas.
 - Quando se fazem grupos de grupos com a mesma base em todos os andares, as potências são os tamanhos deles: $10^2$ são dez grupos de dez, e $60^2$, os 3600 segundos de uma hora.
-- O dez é a base mais comum na amostra de 196 línguas, e muitos nomes de números vêm de mãos e pés. Que os dedos expliquem a base 10 é hipótese, e o yuki, com palavras tiradas dos dedos, contava de quatro em quatro. A origem do vinte francês não tem conclusão firme, e ninguém sabe ao certo por que a Mesopotâmia contou por sessenta.
+- O dez é a base mais comum na amostra de 196 línguas, e, em muitas línguas, nomes de alguns números vêm de mãos e pés. Que os dedos expliquem a base 10 é hipótese, e um dialeto do yuki, com palavras tiradas dos dedos, contava de quatro em quatro. A origem do vinte francês não tem conclusão firme, e ninguém sabe ao certo por que a Mesopotâmia contou por sessenta.
 
 ## Exercícios
 
@@ -210,4 +214,4 @@ A situação do exercício 1 e as quantidades do 2 foram montadas pelo livro.
 2. Na base 10, 13 grupos e resto 0, porque $13 \times 10 = 130$. Na base 20, 6 grupos e resto 10, porque $6 \times 20 = 120$ e $130 - 120 = 10$. Na base 60, 2 grupos e resto 10, porque $2 \times 60 = 120$ e $130 - 120 = 10$.
 3. Quinze grupos de vinte são $15 \times 20 = 300$ membros [@paris-quinze-vingts]. Em grupos de sessenta, são 5 grupos e resto 0, porque $5 \times 60 = 300$.
 4. São quatro fatores iguais a 20, e por isso a potência é $20^4$. Do capítulo, $20^3 = 8000$; falta multiplicar por 20 mais uma vez: $8000 \times 20 = 160\,000$. É o grupo do quarto andar: os tamanhos, um por andar, são 20, 400, 8000 e $160\,000$.
-5. Uma resposta possível: "A base 10 é a mais comum numa amostra de 196 línguas [@comrie-bases], e, em muitas línguas, nomes de números vêm de mãos e pés [@hammarstrom-numerais]. Que os dez dedos expliquem a base 10 é hipótese; Michael Lombardi, por exemplo, a dá como provável [@lombardi-divisao-da-hora]". O yuki, com palavras tiradas dos dedos e contagem de quatro em quatro, mostra que os dedos não obrigam ao dez [@dixon-kroeber-california].
+5. Uma resposta possível: "A base 10 é a mais comum numa amostra de 196 línguas [@comrie-bases], e, em muitas línguas, nomes de alguns números vêm de mãos e pés [@hammarstrom-numerais]. Que os dez dedos expliquem a base 10 é hipótese; Michael Lombardi, por exemplo, a dá como provável [@lombardi-divisao-da-hora]". Um dialeto do yuki, com palavras tiradas dos dedos e contagem de quatro em quatro, mostra que os dedos não obrigam ao dez [@dixon-kroeber-california].

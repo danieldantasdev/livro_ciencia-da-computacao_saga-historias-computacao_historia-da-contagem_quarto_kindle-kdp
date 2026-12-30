@@ -20,7 +20,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Plano de lançamento | O `documentacoes/plano-de-lancamento.md`: o que fazer antes, no dia e depois da publicação | plano de marketing |
 | Algarismo | Cada sinal de 0 a 9 e as formas indianas de que eles vieram | dígito, cifra |
 | Agrupamento | O trabalho de juntar coisas em grupos do mesmo tamanho, até não dar para completar mais nenhum | |
-| Andar | Cada vez que se juntam coisas, ou grupos já feitos, num grupo maior; o primeiro andar é o do grupo de coisas soltas | |
+| Andar | Cada nível, quando se fazem grupos de grupos; no primeiro andar juntam-se as próprias coisas, e em cada um dos seguintes, os grupos do andar de baixo | |
 | Base | O tamanho do grupo com que se conta, seja com as próprias coisas, na fala ou na escrita | |
 | Casa | O lugar de um sinal num sistema posicional | |
 | Conjunto | Qualquer reunião de coisas, como um rebanho ou um monte de pedras | |
@@ -28,7 +28,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Hipótese | Explicação proposta para um achado, quando o achado, sozinho, não basta para prová-la; leva o nome de quem a propôs | teoria (para o que ainda não está provado) |
 | Mesma quantidade | O que dois conjuntos têm quando há uma correspondência um a um entre eles | |
 | Número | A quantidade, seja qual for a escrita | |
-| Potência | O resultado da multiplicação de fatores iguais; na contagem, o tamanho do grupo de cada andar, quando todos os andares usam a mesma base | |
+| Potência | O resultado da multiplicação de fatores iguais; na contagem, o tamanho do grupo de um andar, quando todos os andares usam a mesma base | |
 | Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |
 | Risco | Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. "Entalhe" fica para a marca que um relato explica, como a da faca do Estreito de Torres | sinal (para a marca que não se sabe se é número) |
 | Sinal | Cada marca usada para escrever um número, em qualquer sistema de numeração | símbolo (para a marca que escreve um número) |
