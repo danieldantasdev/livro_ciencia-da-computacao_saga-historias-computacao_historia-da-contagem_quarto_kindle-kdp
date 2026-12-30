@@ -9,7 +9,9 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Adicionado
 
 - Capítulo "Contar sem números", o primeiro do livro: como se compara e se guarda uma quantidade com sementes, pedras, varetas, entalhes e partes do corpo, com a demonstração de que dois rebanhos que combinam com o mesmo monte de pedras têm a mesma quantidade, uma figura, exemplos e exercícios com gabarito.
-- "Conjunto" e "Mesma quantidade" no glossário, como o capítulo os define.
+- Capítulo "O osso de Ishango": o que o osso prova, a idade das camadas do sítio, as leituras dos riscos como jogo com números, base 12 e calendário lunar, com quem propôs cada uma e o que falta para prová-la, e o teste de 2026 com réplicas, com uma figura, exemplos e exercícios com gabarito.
+- "Conjunto" e "Mesma quantidade" no glossário, como o capítulo "Contar sem números" os define.
+- "Hipótese" e "Risco" no glossário, como o capítulo "O osso de Ishango" os usa.
 
 ### Alterado
 
