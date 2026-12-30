@@ -197,7 +197,8 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [Filippo Canali De Rossi, "Due note di epigrafia tardo-repubblicana", sem data na parte aberta](https://publicacions.iec.cat/repository/pdf/00000368%5C00000036.pdf): lida em parte (pp. 231–235). O 84 como XXCIIII na pedra de Polla e a data em disputa.
   - [Annette Imhausen, "Some uses and associations of mathematics", 2022](https://ems.press/content/book-chapter-files/33357?nt=1): lida em parte (seções 1 e 2). A maça de Narmer por volta de 3000 a.C. e as cerca de 100 etiquetas com incisões da tumba U-j.
   - [Instituto de Arte e Arqueologia Egípcias da Universidade de Memphis, "Timeline of Ancient Egypt"](https://www.memphis.edu/egypt/resources/timeline.php): lida. As datas das épocas do Egito antigo.
-  - [National Geographic Society, "Rome's Transition from Republic to Empire", 2025](https://education.nationalgeographic.org/resource/romes-transition-republic-empire/): lida em parte. O começo e o fim da República romana.
+  - [National Geographic Society, "Rome's Transition from Republic to Empire", 2025](https://education.nationalgeographic.org/resource/romes-transition-republic-empire/): lida. O começo da República romana, em 509 a.C., o do Império, em 27 a.C., e Augusto como primeiro imperador.
+  - [Instituto de Arte e Arqueologia Egípcias da Universidade de Memphis, "Pre-Dynastic Macehead"](https://www.memphis.edu/egypt/exhibit/macehead.php): lida. O que era uma maça.
   - [Héctor Horacio Gerván, "Beyond the Mathematical Papyri", 2025](https://rosetta.bham.ac.uk/wp-content/uploads/Gervan_Beyond-the-Mathematical-Papyri_Rosetta30.pdf): lida em parte (pp. 28 e 31–36). A escrita por multiplicação na hieroglífica desde o Novo Império.
   - [Paul Keyser, "The Origin of the Latin Numerals 1 to 1000", 1988](https://www.journals.uchicago.edu/doi/10.2307/505248): não li (acesso recusado). É em quem se apoiam os que defendem a origem em entalhes.
 - **Exemplo ou figura:** 276, a contagem de gado nos Anais de Tutmés III, em Karnak (104 bois e 172 bezerros e vacas), pede 15 sinais em hieróglifos (2 centenas, 7 dezenas e 6 unidades) e 7 em romano (CCLXXVI); 999 e 1 000 lado a lado; a lápide RIB 257, com IX e XIIII. Figura: 276 nos sinais hieroglíficos, dita como redesenho, e não como cópia da pedra.
@@ -354,7 +355,8 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - vão ao capítulo, com o nome de quem defende cada versão: o que desenham os sinais de 1 e de 10, a data da maça de Narmer, quão rara é a multiplicação na hieroglífica, a origem dos sinais romanos, quando o M passou a valer mil e desde quando se subtraía;
   - vai também quando o sinal do milhão deixou de ser usado, porque Chrisomalis e Imhausen dão épocas diferentes;
   - fica de fora a data de Sethe para Narmer (3300 a.C.), porque é de 1916, e as fontes recentes do capítulo dão datas mais novas;
-  - ficam de fora as outras duas origens que Chrisomalis discute para os números etruscos, a dos gregos de Micenas e a das colônias gregas do sul da Itália: ele não as dá como provadas, e o capítulo trata dos sinais romanos;
+  - ficam de fora as outras duas origens que Chrisomalis discute para os números etruscos, a dos gregos de Micenas e a das colônias gregas do sul da Itália: ele não as dá como provadas, e o capítulo, que trata dos sinais romanos, só avisa que a tese discute mais de uma resposta;
+  - vai ao capítulo a conta das etiquetas da tumba U-j, quase 200 no verbete de Imhausen de 2026 e cerca de 100, com incisões, no artigo de 2022, com o aviso de que não se sabe se falam do mesmo conjunto;
   - fica de fora o 83 que Cajori lê numa tábua de 130 a.C.: parece ser a pedra de Polla, que traz 84, mas nenhuma fonte liga as duas.
 - **"Da argila à escrita", o que as fontes mudaram (29/12/2026):**
   - a sequência é aceita em linhas gerais e contestada como fila; as datas são as de Englund, que as chama de provisórias;

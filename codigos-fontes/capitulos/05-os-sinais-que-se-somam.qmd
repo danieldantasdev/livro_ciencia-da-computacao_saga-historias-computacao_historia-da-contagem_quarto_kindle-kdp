@@ -24,7 +24,7 @@ No redesenho, o 276 tem 15 sinais, e o 4622, 14. O número maior gasta menos sin
 
 ### Sete desenhos
 
-A escrita das paredes e dos monumentos egípcios é a **hieroglífica**, feita de desenhos. Para os números, ela usava sete sinais: um para o 1 e um para cada potência de dez, que o capítulo [-@sec-contar-em-grupos] explicou, isto é, 10, 100, 1000 e assim por diante, até o milhão. É o que conta Stephen Chrisomalis, na tese de doutorado de 2003 sobre a história da escrita dos números, a fonte principal deste capítulo [@chrisomalis-tese]. A @tbl-sinais-egipcios traz os sete.
+A escrita das paredes e dos monumentos egípcios é a **hieroglífica**, feita de desenhos. Para os números, ela usava sete sinais: um para o 1 e um para cada potência de dez, isto é, 10, 100, 1000 e assim por diante, até o milhão. É o que conta Stephen Chrisomalis, na tese de doutorado de 2003 sobre a história da escrita dos números, a fonte principal deste capítulo [@chrisomalis-tese]. As potências estão explicadas no capítulo [-@sec-contar-em-grupos], e a @tbl-sinais-egipcios traz os sete sinais.
 
 | Valor | O que o sinal desenha |
 | --- | --- |
@@ -70,15 +70,15 @@ O sistema da @fig-duzentos-e-setenta-e-seis é aditivo. Se alguém embaralhasse 
 
 Em outras palavras: num sistema aditivo, ler é somar, e a ordem dos sinais não altera o valor.
 
-Some agora os algarismos do nosso 276: $2 + 7 + 6 = 15$. Essa soma não serve para ler o nosso número, mas é a quantidade de sinais do 276 egípcio. Guarde-a.
+Guarde a soma dos algarismos do nosso 276, $2 + 7 + 6 = 15$. Ela não serve para ler o nosso número, mas é a quantidade de sinais do 276 egípcio.
 
 ### As cabras do rei Narmer
 
 A regra de repetir até nove não nasceu pronta. Os números egípcios mais antigos que se conhecem vêm de uma tumba de Abidos, chamada U-j, de cerca de 3250 a.C. Os das tabuletas de Uruk, do capítulo [-@sec-da-argila-a-escrita], já estavam em uso mais ou menos nessa época, mas Chrisomalis acha provável que o sistema egípcio tenha nascido sem influência da Mesopotâmia [@chrisomalis-tese].
 
-Na tumba havia quase 200 etiquetas de osso e marfim, e 45 delas trazem números, diz Annette Imhausen num verbete de 2026 [@imhausen-calculo]. Num artigo de 2022, ela falava em cerca de 100 etiquetas com incisões [@imhausen-usos-da-matematica]. Não aparece nenhum sinal para o 10, e há etiquetas com mais de nove traços [@chrisomalis-tese].
+Na tumba havia quase 200 etiquetas de osso e marfim, e 45 delas trazem números, diz Annette Imhausen num verbete de 2026 [@imhausen-calculo]. Num artigo de 2022, ela falava em cerca de 100 etiquetas com incisões [@imhausen-usos-da-matematica]. Este livro não sabe se as duas contas falam do mesmo conjunto. Nos números, não aparece nenhum sinal para o 10, e há etiquetas com mais de nove traços [@chrisomalis-tese].
 
-Uns dois séculos depois, já havia sinais até o milhão. A maça era um bastão de cabeça pesada, usado como arma. A cabeça de maça do rei Narmer, um objeto de cerimônia, é a prova mais antiga dos quatro sinais maiores, do 1000 ao milhão. Ela atribui ao rei 400 mil touros, 1 milhão e 422 mil cabras e 120 mil presos [@imhausen-calculo]. Pela regra da repetição, a conta das cabras cabe em nove sinais: um deus, quatro girinos, dois dedos e dois lótus.
+Uns dois séculos depois, já havia sinais até o milhão. A prova mais antiga dos quatro maiores, do 1000 ao milhão, é a cabeça de maça do rei Narmer, um objeto de cerimônia [@imhausen-calculo]. A maça era um bastão de cabeça pesada, usado como arma [@memphis-macas]. A peça atribui ao rei 400 mil touros, 1 milhão e 422 mil cabras e 120 mil presos [@imhausen-calculo]. Pela regra da repetição, a conta das cabras cabe em nove sinais: um deus, quatro girinos, dois dedos e dois lótus.
 
 Ninguém precisa acreditar nas cabras. Imhausen, no verbete de 2026, diz que números assim servem para mostrar o poder do rei [@imhausen-calculo]. Chrisomalis os acha muito exagerados, mas não duvida de que sejam números. A data da peça também varia: por volta de 3100 a.C. para Chrisomalis [@chrisomalis-tese], e por volta de 3000 a.C. no artigo de Imhausen de 2022 [@imhausen-usos-da-matematica].
 
@@ -90,7 +90,7 @@ Olhe de novo para a @fig-duzentos-e-setenta-e-seis. Ela tem duas cordas, sete ar
 
 No 4622, são quatro lótus, seis cordas, dois arcos e dois traços. A conta é $4 + 6 + 2 + 2 = 14$. No 999, são nove cordas, nove arcos e nove traços: $9 + 9 + 9 = 27$. E o número seguinte, 1000, é um lótus sozinho.
 
-Falta saber se é sempre assim. A resposta vale para o modo de escrever que você acabou de ver, o mais usual nos monumentos, que este livro chama de **escrita hieroglífica comum**.
+Falta saber se é sempre assim. A resposta vale para o modo de escrever que você acabou de ver, o mais usual nos monumentos [@chrisomalis-tese]. Este livro o chama de **escrita hieroglífica comum**.
 
 No enunciado, a letra $n$ é o número que se quer escrever, como o 276. A regra de não repetir um sinal mais de nove vezes entra como condição, porque sem ela o 10 poderia ser um arco ou dez traços. Quem preferir pode saltar para o próximo "Em outras palavras".
 
@@ -129,11 +129,11 @@ E por que tantos números ficam longos? Porque cada algarismo pode acrescentar a
 
 O resultado só fala da escrita hieroglífica comum, e até $999\,999$. Os egípcios tinham outros modos de escrever os números.
 
-**Acima de $999\,999$.** O sinal do milhão deixou cedo de ser usado como número. Para Chrisomalis, foi depois da época das duas primeiras dinastias [@chrisomalis-tese]; para Imhausen, parece ter sido a partir do Médio Império [@imhausen-calculo]. Entre uma época e outra vão séculos: numa cronologia da Universidade de Memphis, em página sem data, consultada em dezembro de 2026, a primeira termina por volta de 2675 a.C., e o Médio Império começa por volta de 1980 a.C. [@memphis-cronologia].
+**Acima de $999\,999$.** O sinal do milhão deixou cedo de ser usado como número. Para Chrisomalis, foi depois da época das duas primeiras dinastias [@chrisomalis-tese]; para Imhausen, parece ter sido a partir do Médio Império [@imhausen-calculo]. Entre uma época e outra vão séculos. As duas primeiras dinastias terminam por volta de 2675 a.C., e o Médio Império começa por volta de 1980 a.C., segundo uma cronologia da Universidade de Memphis, nos Estados Unidos, em página sem data, consultada em dezembro de 2026 [@memphis-cronologia].
 
-Sem o sinal do milhão, um número muito grande pediria montes de girinos. A saída foi multiplicar. Um texto da época dos Ptolomeus, que Sethe data de 332 a 30 a.C., traz um girino e, debaixo dele, o número 270: são 270 vezes cem mil, ou 27 milhões [@sethe-numeros; @chrisomalis-tese]. Em vez de 270 girinos, bastam um girino, duas cordas e sete arcos.
+Sem o sinal do milhão, um número muito grande pediria montes de girinos. A saída foi multiplicar. Um texto da época dos Ptolomeus, que para Sethe foi de 332 a 30 a.C. [@sethe-numeros], traz um girino e, debaixo dele, o número 270: são 270 vezes cem mil, ou 27 milhões [@chrisomalis-tese]. Em vez de 270 girinos, bastam um girino, duas cordas e sete arcos.
 
-Isso era raro? Chrisomalis, em 2003, só conhecia dois documentos hieroglíficos com esse recurso [@chrisomalis-tese]. Héctor Horacio Gerván, num artigo de 2025, o vê em uso para $100\,000$ e $10\,000$ desde o Novo Império, e raramente para 1000 [@gervan-numeros]. Na cronologia de Memphis, o Novo Império vai de cerca de 1539 a 1075 a.C. [@memphis-cronologia].
+Isso era raro? Chrisomalis, em 2003, só conhecia dois documentos hieroglíficos com esse recurso [@chrisomalis-tese]. Héctor Horacio Gerván, num artigo de 2025, o vê em uso para $100\,000$ e $10\,000$ desde o Novo Império, e raramente para 1000 [@gervan-numeros]. Na mesma cronologia, o Novo Império vai de cerca de 1539 a 1075 a.C. [@memphis-cronologia].
 
 **Sinais especiais.** Também na época dos Ptolomeus, alguns números ganharam sinal próprio nas paredes de certos templos. O mais comum era uma estrela de cinco pontas para o 5 [@chrisomalis-tese].
 
@@ -178,7 +178,7 @@ E o M? Para Chrisomalis, ele só passou a valer 1000 na Idade Média; antes, abr
 
 ### IIII ou IV?
 
-Na escola se aprende que quatro é IV e nove é IX. O sinal menor, posto antes do maior, é tirado dele: $5 - 1 = 4$ e $10 - 1 = 9$. Do mesmo modo, 40 é XL, e 90 é XC. É a **escrita por subtração**: um ou mais sinais menores vêm antes de um maior, para serem tirados dele. Com ela, o sistema deixa de ser só aditivo, porque o lugar do I passa a importar: XI é 11, e IX é 9.
+Na escola se aprende que quatro é IV e nove é IX. O sinal menor, posto antes do maior, é tirado dele: $5 - 1 = 4$ e $10 - 1 = 9$. Do mesmo modo, 40 é XL, e 90 é XC. É a **escrita por subtração**, que às vezes põe mais de um sinal menor antes do maior. Com ela, o sistema deixa de ser só aditivo, porque o lugar do I passa a importar: XI é 11, e IX é 9.
 
 Os romanos escreviam assim? Às vezes. É o que mostram três pedras de um catálogo de inscrições romanas da Grã-Bretanha, em páginas sem autor, consultadas em dezembro de 2026.
 
@@ -188,25 +188,25 @@ Outra lápide da cidade, da parte mais tardia do século I, traz a mesma legião
 
 Para Chrisomalis, a **escrita por soma**, a de IIII e VIIII, é a mais antiga e continuou a ser a mais usual nas inscrições da Antiguidade. A subtração ficou mais comum na Idade Média, sem acabar com o IIII [@chrisomalis-tese]. Egbert conta o mesmo das inscrições: o IX é raro, e o IV vem da escrita popular [@egbert-inscricoes].
 
-Desde quando se subtraía? Chrisomalis põe a mudança perto do fim da República romana [@chrisomalis-tese], que durou de 509 a 27 a.C. [@natgeo-republica]. Duas inscrições podem recuar essa data, e a idade das duas é discutida.
+Desde quando se subtraía? Chrisomalis põe a mudança perto do fim da República romana [@chrisomalis-tese]. A República começou em 509 a.C., e o Império, em 27 a.C. [@natgeo-republica]. Duas inscrições podem levar a subtração mais para trás, mas a idade das duas é discutida.
 
-A primeira está num marco de estrada, em que 268 aparece como CCLXIIX, isto é, $200 + 50 + 10 + 8$, com o 8 escrito como dez menos dois. Gordon Laing, num artigo de 1908, datava de 187 a.C. esse marco e outros dois da mesma estrada. O próprio artigo avisava que Theodor Mommsen, historiador do século XIX, duvidava da idade deles [@laing-marcos]. O texto de Laing foi consultado numa transcrição feita por terceiros.
+A primeira está num marco de estrada, em que 268 aparece como CCLXIIX, isto é, $200 + 50 + 10 + 8$, com o 8 escrito como dez menos dois. Gordon Laing, num artigo de 1908, datava de 187 a.C. esse marco e outros dois da mesma estrada. O próprio artigo avisava que o historiador Theodor Mommsen duvidava da idade deles [@laing-marcos]. O texto de Laing foi consultado numa transcrição feita por terceiros.
 
-A segunda é a pedra de Polla, no sul da Itália, que traz 84 como XXCIIII: cem menos vinte, mais quatro. Costuma-se atribuí-la a um cônsul de 132 a.C. Filippo Canali De Rossi lembra que nenhuma das atribuições está livre de objeções e propõe outra, que a deixaria mais nova que 59 a.C. O artigo, sem data na parte aberta, foi consultado em dezembro de 2026 [@canali-de-rossi-polla].
+A segunda é a pedra de Polla, no sul da Itália, que traz 84 como XXCIIII: cem menos vinte, mais quatro. Costuma-se atribuí-la a um cônsul de 132 a.C. Filippo Canali De Rossi lembra que nenhuma das atribuições está livre de objeções e propõe outra, que a deixaria mais nova que 59 a.C. O artigo foi consultado em dezembro de 2026, e a parte dele aberta ao público não traz a data [@canali-de-rossi-polla].
 
 O que dá para dizer é que a subtração já existia no século II a.C., se estiver certa a data de Laing ou a atribuição mais comum da pedra de Polla.
 
 ### De onde vieram os sinais romanos?
 
-É tentador responder que o C vem de *centum*, cem, e o M, de *mille*, mil. Chrisomalis rejeita qualquer origem nas letras do alfabeto. O I, o V e o X não são as iniciais dos números que escrevem, o L e o D só tomaram a forma de letra mais tarde, e o C de *centum* é provavelmente uma coincidência [@chrisomalis-tese]. A inicial pode ter ajudado depois: Cajori cita G. Friedlein, que este livro não consultou e para quem as abreviaturas de *centum* e *mille* levaram às formas C e M [@cajori-notacoes].
+É tentador responder que o C vem de *centum*, cem, e o M, de *mille*, mil. Chrisomalis rejeita qualquer origem nas letras do alfabeto. O I, o V e o X não são as iniciais dos números que escrevem, o L e o D só tomaram a forma de letra mais tarde, e o C de *centum* é provavelmente uma coincidência [@chrisomalis-tese]. A inicial pode ter ajudado depois: Cajori cita G. Friedlein, para quem as abreviaturas de *centum* e *mille* levaram às formas C e M; este livro não consultou Friedlein [@cajori-notacoes].
 
-O que Chrisomalis dá como quase certo é que os sinais menores que mil vieram dos etruscos, povo vizinho que dominou Roma nos primeiros tempos. Os sinais dos dois são muito parecidos [@chrisomalis-tese]. E de onde os etruscos os tiraram? A resposta que a tese aceita, por enquanto, são os entalhes. Há ainda outras duas explicações, a das letras gregas e a das mãos, mas elas falam direto dos sinais romanos e disputam com a origem etrusca.
+O que Chrisomalis dá como quase certo é que os sinais menores que mil vieram dos etruscos, povo vizinho que dominou Roma nos primeiros tempos. Os sinais dos dois são muito parecidos [@chrisomalis-tese]. E de onde os etruscos os tiraram? A tese discute mais de uma resposta e aceita, por enquanto, a dos cortes numa vara de contagem [@chrisomalis-tese]. Já as letras gregas foram propostas para alguns sinais romanos, sem passar pelos etruscos. E as mãos explicariam sinais que Mommsen dava como comuns aos dois povos [@mommsen-roma].
 
-**De entalhes.** Os sinais etruscos de 1, 5 e 10 nasceriam de cortes numa vara de contagem, e os outros sinais, de novos riscos e círculos em volta deles. É o que Paul Keyser defende num artigo de 1988, que este livro não consultou e só conhece por Chrisomalis. Chrisomalis aponta a fraqueza da explicação: varas costumam ser de madeira, e não chegou até nós nenhuma prova de que os etruscos contassem assim [@chrisomalis-tese].
+**De entalhes.** Os sinais etruscos de 1, 5 e 10 nasceriam de cortes numa vara de contagem, e os outros sinais, de novos riscos e círculos em volta deles. É o que Paul Keyser defende num artigo de 1988, que este livro não consultou e só conhece por Chrisomalis. A tese aponta a fraqueza da explicação: varas costumam ser de madeira, e não chegou até nós nenhuma prova de que os etruscos contassem assim [@chrisomalis-tese].
 
-**De letras gregas.** Mommsen achava provável que os sinais romanos de 50, 100 e 1000 viessem de três letras gregas que o latim não usava [@mommsen-roma]. Egbert o seguia [@egbert-inscricoes]. Chrisomalis diz que a explicação ainda estava na maioria dos manuais em 2003, mas a considera ultrapassada: o sinal de 100, por exemplo, não se parece com a letra de que teria vindo [@chrisomalis-tese]. O livro de Mommsen foi consultado em dezembro de 2026, numa tradução inglesa do Wikisource, em página sem data.
+**De letras gregas.** Mommsen achava provável que os sinais romanos de 50, 100 e 1000 viessem de três letras gregas que o latim não usava [@mommsen-roma]. Egbert o seguia [@egbert-inscricoes]. Chrisomalis diz que a explicação, de meados do século XIX, ainda estava na maioria dos manuais em 2003, mas a considera ultrapassada: o sinal de 100, por exemplo, não se parece com a letra de que teria vindo [@chrisomalis-tese]. O livro de Mommsen foi consultado em dezembro de 2026, numa tradução inglesa do Wikisource, em página sem data.
 
-**Das mãos.** O I romano seria um dedo, o V, a mão aberta, e o X, as duas mãos. Mommsen dava isso como evidente [@mommsen-roma]. Para Chrisomalis, falta prova [@chrisomalis-tese].
+**Das mãos.** O I seria um dedo, o V, a mão aberta, e o X, as duas mãos. Mommsen dava isso como evidente [@mommsen-roma]. Para Chrisomalis, falta prova [@chrisomalis-tese].
 
 O livro não escolhe. Cajori já dizia, em 1928, que pouco se sabe ao certo sobre essa origem [@cajori-notacoes].
 
@@ -214,9 +214,9 @@ O livro não escolhe. Cajori já dizia, em 1928, que pouco se sabe ao certo sobr
 
 Somar sinais tem um limite, e os romanos bateram nele. Uma coluna erguida em Roma em 260 a.C. celebrava uma vitória naval contra Cartago e contava um butim de mais de dois milhões de moedas. O texto que existe foi regravado no século I d.C. Como não havia sinal maior que o de cem mil, ele foi repetido: ao menos 22 vezes, talvez 32, porque a pedra está quebrada [@chrisomalis-tese]. Egbert fala em umas trinta [@egbert-inscricoes].
 
-No fim da República, veio um atalho. Um traço em cima do número o multiplicava por mil: um V com o traço valia 5 mil. A primeira prova é uma lei escrita entre 49 e 42 a.C. [@chrisomalis-tese]. Mas é preciso cuidado ao ler uma inscrição, porque, no tempo de Augusto, o primeiro imperador, o traço em cima também servia só para avisar que aquelas letras eram um número [@egbert-inscricoes].
+No fim da República, veio um atalho. Um traço em cima do número o multiplicava por mil: um V com o traço valia 5 mil. A primeira prova é uma lei escrita entre 49 e 42 a.C. [@chrisomalis-tese]. Mas é preciso cuidado ao ler uma inscrição, porque, no tempo de Augusto, o primeiro imperador [@natgeo-republica], o traço em cima também servia só para avisar que aquelas letras eram um número [@egbert-inscricoes].
 
-O girino com um 270 embaixo e o V com um traço em cima são a mesma ideia: em vez de repetir o sinal grande, dizer quantas vezes ele entra na conta. Nos dois lugares, ela foi um remendo: fora dele, o sistema continuou aditivo. O próximo capítulo traz uma ideia mais ousada: usar o mesmo sinal para valores diferentes e deixar que o lugar diga qual.
+O girino com um 270 embaixo e o V com um traço em cima são a mesma ideia: em vez de repetir o sinal grande, dizer quantas vezes ele entra na conta. Nos dois lugares, ela foi um remendo: fora dele, os sinais continuaram a se somar, salvo quando os romanos usavam a subtração. O próximo capítulo traz uma ideia mais ousada: usar o mesmo sinal para valores diferentes e deixar que o lugar diga qual.
 
 ## Exemplos
 
@@ -234,7 +234,7 @@ Os três exemplos foram montados pelo livro.
 - Num sistema aditivo, o valor do número é a soma dos valores dos sinais, e trocar os sinais de lugar não altera a soma. No nosso, o lugar do algarismo também conta.
 - Na escrita hieroglífica comum e até $999\,999$, um número gasta tantos sinais quanto a soma dos nossos algarismos. Por isso 999 pede 27 sinais, e 1000, um só.
 - Para escrever menos, a hierática deu um sinal a cada grupo, e 999 passou a caber em 3. Os romanos usaram sinais para o 5, o 50 e o 500 e, às vezes, a subtração. Nos números muito grandes, os dois povos recorreram à multiplicação.
-- Nas inscrições da Antiguidade, IIII e VIIII eram mais usuais que IV e IX. De onde vieram os sinais romanos é discussão aberta. Para Chrisomalis, é quase certo que os menores que mil vieram dos etruscos, e o C e o M não nasceram de *centum* e *mille*; para Mommsen, uns vieram das mãos e outros, de letras gregas.
+- Nas inscrições da Antiguidade, IIII e VIIII eram mais usuais que IV e IX. De onde vieram os sinais romanos é discussão aberta. Chrisomalis dá como quase certo que os menores que mil vieram dos etruscos, aceita, por enquanto, que os etruscos os tiraram de entalhes e rejeita a origem em *centum* e *mille*. Mommsen via em uns as mãos e, em outros, letras gregas.
 
 ## Exercícios
 
@@ -252,4 +252,4 @@ As situações dos exercícios 1 e 4 e a frase do exercício 5 foram montadas pe
 2. O 5070 leva cinco lótus e sete arcos: $5000 + 70$. O número dez vezes maior é $50\,700$, com cinco dedos e sete cordas. Mudam os sinais, porque cada um dá lugar ao de valor dez vezes maior. A quantidade não muda: são $5 + 7 = 12$ nos dois, porque os algarismos são os mesmos, com um 0 a mais.
 3. O menor é 19, com um arco e nove traços. A soma dos algarismos tem de ser 10. Com um algarismo só, ela vai no máximo a 9, e o número precisa ter dois. Os que começam com 1 são os menores deles, e só o 19 soma 10. O que pede mais sinais é $999\,999$: são seis algarismos, nenhum passa de 9, e só ele tem todos iguais a 9. A conta é $9 + 9 + 9 + 9 + 9 + 9 = 54$.
 4. É 299: CC vale 200, LXXXX vale 90, e VIIII vale 9. Com a subtração, 90 é XC, 9 é IX, e o número fica CCXCIX. A primeira forma tem $2 + 5 + 5 = 12$ sinais, e a segunda, $2 + 2 + 2 = 6$.
-5. Uma resposta possível: "Os romanos às vezes escreviam IV e IX, mas o mais usual nas inscrições era IIII e VIIII [@chrisomalis-tese; @egbert-inscricoes]. O sinal romano de mil era outro, parecido com (I). O M abreviava a palavra *mille* e, segundo Chrisomalis, só passou a valer como número na Idade Média [@chrisomalis-tese]". Vale lembrar que Cajori discorda em parte e punha o M entre os sinais romanos de mil [@cajori-notacoes].
+5. Uma resposta possível: "Os romanos às vezes escreviam IV e IX, mas o mais usual nas inscrições era IIII e VIIII [@chrisomalis-tese; @egbert-inscricoes]. O sinal romano de mil era outro, parecido com (I). O M abreviava a palavra *mille* e, segundo Chrisomalis, só passou a valer como número na Idade Média [@chrisomalis-tese]". Vale lembrar que Cajori punha o M entre os sinais romanos de mil [@cajori-notacoes].
