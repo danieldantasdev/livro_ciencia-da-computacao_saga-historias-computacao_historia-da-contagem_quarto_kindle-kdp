@@ -22,9 +22,12 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Algarismo | Cada sinal de 0 a 9 e as formas indianas de que eles vieram | dígito, cifra |
 | Andar | Cada nível, quando se fazem grupos de grupos; no primeiro andar juntam-se as próprias coisas, e em cada um dos seguintes, os grupos do andar de baixo | |
 | Base | O tamanho do grupo com que se conta, seja com as próprias coisas, na fala ou na escrita | |
-| Casa | O lugar de um sinal num sistema posicional | |
+| Casa | Cada lugar em que se escreve uma quantidade, num sistema posicional; o valor da casa é quanto ali vale uma unidade, como 60 na segunda casa dos números babilônicos | |
+| Casa vazia | A casa sem nenhum sinal, em que a quantidade é 0; cria dúvida quando fica no fim ou no meio do número e, na transcrição, leva 0 | |
 | Conjunto | Qualquer reunião de coisas, como um rebanho ou um monte de pedras | |
 | Correspondência um a um | Ligação entre as coisas de dois conjuntos em que cada uma, de um lado e do outro, fica com uma, e só uma, do outro lado; o verbo é "combinar um a um" | bijeção, correspondência biunívoca |
+| Cunha de canto | O sinal de 10 dos números babilônicos, parecido com uma ponta de seta virada para a esquerda | |
+| Cunha vertical | O sinal de 1 dos números babilônicos | |
 | Envelope | A bola oca de argila com fichas dentro, às vezes com marcas por fora | bula, bola de argila (depois da definição) |
 | Escrita hieroglífica comum | O modo mais usual de escrever os números nos monumentos egípcios: só os sinais do 1 e das potências de dez, cada um até nove vezes, sem multiplicação nem sinais especiais | |
 | Escrita por soma | Nos números romanos, a que só soma os valores dos sinais, como IIII e VIIII | notação aditiva |
@@ -40,6 +43,8 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Mesma quantidade | O que dois conjuntos têm quando há uma correspondência um a um entre eles | |
 | Número | A quantidade, seja qual for a escrita | |
 | Número abstrato | O número separado da coisa contada, que serve para qualquer coisa; as fontes discordam sobre quando ele surgiu | |
+| Números babilônicos | Os números de base 60 escritos em casas, com a cunha vertical e a cunha de canto; o nome vem do período da maioria das tabuletas, e não do lugar em que nasceram | |
+| Passar uma casa | Levar a quantidade de cada casa para a casa vizinha, à esquerda, o que multiplica o número pela base | andar uma casa ("andar" é o nível de um grupo) |
 | Potência | O resultado da multiplicação de fatores iguais; na contagem, o tamanho do grupo de um andar, quando todos os andares usam a mesma base | |
 | Protocuneiforme | A primeira fase da escrita cuneiforme, a das tabuletas de Uruk de cerca de 3350 a 3000 a.C. | |
 | Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |
@@ -49,6 +54,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Sistema aditivo | Sistema de numeração em que o valor do número escrito é a soma dos valores dos seus sinais, e cada sinal vale sempre o mesmo, esteja onde estiver | |
 | Sistema de numeração | As regras para escrever os números | sistema numérico |
 | Sistema multiplicativo | Sistema de numeração que diz quantos há de cada grupo, como o chinês | sistema híbrido |
-| Sistema posicional | Sistema de numeração em que a casa muda o valor do sinal | notação posicional |
+| Sistema posicional | Sistema de numeração em que o número se escreve em casas, cada casa tem um valor, e o valor de um sinal depende da casa em que ele está | notação posicional |
 | Tabuleta numérica | Pedaço achatado de argila só com impressões de selo e números, sem sinal que diga o que foi contado | tabuleta impressa |
-| Valor da posição | Quanto vale um sinal na casa em que está | valor posicional, valor relativo |
+| Transcrição | O número antigo passado para os nossos algarismos, sem mudar de base; na base 60, com dois-pontos entre as casas, como 1:15 | |
+| Valor da posição | Quanto vale um sinal na casa em que está: o que ele vale sozinho multiplicado pelo valor da casa | valor posicional, valor relativo |

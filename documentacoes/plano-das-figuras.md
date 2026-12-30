@@ -15,6 +15,7 @@ Cada figura está em uma de três situações: **fazer** entra na tarefa que a d
 | Contar em grupos | #7 | `quarenta-e-sete-em-grupos` e `caixa-de-macos` | nenhuma |
 | Da argila à escrita | #8 | `da-ficha-a-tabuleta` | nenhuma |
 | Os sinais que se somam | #9 | `sete-sinais-egipcios` e `duzentos-e-setenta-e-seis` | nenhuma |
+| A posição muda o valor | #10 | `cunhas-de-um-a-cinquenta`, `setenta-e-cinco-em-casas`, `passar-uma-casa` e `duas-cunhas-tres-numeros` | nenhuma |
 
 ## Capítulo 1. Contar sem números
 
@@ -84,3 +85,20 @@ As duas figuras passam dos 12 elementos do `PADROES.md`. A dos sete sinais tem s
 - O 999 em 27 sinais ao lado do 1000 em um: a tabela da seção "O cinco no meio do caminho" já traz a comparação.
 - A lápide de Gaius Valerius: pediria copiar a pedra ou a foto dela, e o texto transcreve o que interessa, IX e XIIII.
 - Os sinais romanos antigos de 1000, 10 mil e 100 mil: o texto os imita com parênteses, como Cajori descreve.
+
+## Capítulo 6. A posição muda o valor
+
+| Arquivo | Tipo | O que mostra e onde entra | Fontes e tabela |
+| --- | --- | --- | --- |
+| `cunhas-de-um-a-cinquenta` | figura geométrica | as unidades, de 1 a 9, e as dezenas, de 10 a 50, com o valor embaixo; entra na seção "Dois sinais bastam", porque a especificação pede como figura o sinal que nem todo leitor digital mostra, e o leitor precisa desenhá-los nos exercícios | Chrisomalis, 2003, p. 372, para a forma dos dois sinais e o arranjo do 4, do 7, do 8, do 9 e do 40; Jones, 2010, para conferir os demais; não substitui tabela |
+| `setenta-e-cinco-em-casas` | figura geométrica | o 75 em duas casas lado a lado, com o valor de cada uma; entra na seção "Um lugar para os sessentas" | a linha do 15 da NBC 7344, lida nas fotos de Yale; Chrisomalis, 2003, p. 372, para a forma; as casas desenhadas e as contas são do livro, e a legenda diz isso; não substitui tabela |
+| `passar-uma-casa` | algoritmo passo a passo | os mesmos sinais em três casas, antes e depois de passar uma casa, com o número ao lado; entra na seção "Uma casa para a esquerda" e volta na da casa vazia | nenhuma fonte para o exemplo, que é do livro; Chrisomalis, 2003, p. 372, para a forma; não substitui tabela |
+| `duas-cunhas-tres-numeros` | figura geométrica | duas cunhas verticais juntas, um pouco separadas e bem separadas, com as leituras 2, 61 e 3601; entra na seção "Quando a casa fica vazia" | Chrisomalis, 2003, p. 373, e Schlimm e Skosnik, 2010, p. 8, para o uso do espaço; os números e as distâncias são do livro, e a legenda diz isso; não substitui tabela |
+
+A `cunhas-de-um-a-cinquenta` passa dos 12 elementos do `PADROES.md`: são 14 grupos de sinais e o valor de cada um. Fica como exceção, porque dividi-la separaria sinais que o leitor consulta juntos. A `setenta-e-cinco-em-casas` tem 14, contados os sete sinais um a um, dois quadros, dois títulos e três contas; sem a conta um a um, tem nove. A `passar-uma-casa` é uma sequência de dois passos, um por linha, e segue a conta por passo do `PADROES.md`: cada passo tem três casas, um rótulo, dois grupos de sinais e um resultado, sete itens.
+
+**Não fazer:**
+
+- A foto da NBC 7344: a licença é livre, mas a linha do 15 é difícil de ler para quem não conhece os sinais, e o resultado do 12 está quebrado. A tabela da primeira seção traz o que interessa.
+- O sinal de casa vazia da época selêucida: a história dele é do volume sobre o zero.
+- A tabuada inteira em cunhas: passaria muito do limite de elementos e repetiria a tabela.

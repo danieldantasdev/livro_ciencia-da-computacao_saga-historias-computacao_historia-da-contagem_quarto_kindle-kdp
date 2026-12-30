@@ -1,0 +1,228 @@
+# A posição muda o valor {#sec-a-posicao-muda-o-valor}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Ler e escrever números babilônicos na base 60, com os dois sinais que eles usam.
+- Dizer o que é um sistema posicional e em que ele difere de um sistema em que os sinais só se somam.
+- Explicar por que passar uma casa para a esquerda multiplica o número por 60.
+- Reconhecer a dúvida que uma casa vazia cria e dizer o que ajudava o escriba a resolvê-la.
+- Contar para que serviam esses números e separar, na história da origem deles, o que as fontes sustentam do que discutem.
+
+## Conteúdo
+
+### A tabuada em que doze vezes cinco dá um
+
+A Coleção Babilônica de Yale, nos Estados Unidos, guarda uma tabuleta de argila menor que um cartão de banco: 6,4 por 4,1 centímetros. Ela é conhecida pelo número NBC 7344, é de cerca de 1900 a 1600 a.C., e não se sabe ao certo de onde saiu. É o que diz a ficha dela num catálogo digital de textos cuneiformes, sem autor, só com os nomes de quem editou os dados, consultada em dezembro de 2026 [@cdli-nbc-7344].
+
+O que ela traz qualquer criança reconhece: a tabuada do 5. Uma página da Universidade de Stony Brook, sem autor nem data, consultada em dezembro de 2026, transcreve as primeiras linhas. Uma vez, 5. Duas vezes, 10. Três vezes, 15. E assim até onze vezes, 55 [@stony-brook-tabuadas]. Nenhuma surpresa.
+
+Então se vira a tabuleta. O verso começa com doze vezes, e doze vezes cinco são sessenta. A página transcreve o resultado como 1 [@stony-brook-tabuadas]. A @tbl-tabuada-do-cinco mostra essa linha e algumas outras.
+
+| Quantas vezes 5 | O que a tabuleta traz | Na nossa escrita |
+| --- | --- | --- |
+| 11 | 55 | 55 |
+| 12 | 1 | 60 |
+| 15 | 1:15 | 75 |
+| 20 | 1:40 | 100 |
+| 30 | 2:30 | 150 |
+| 50 | 4:10 | 250 |
+
+: Seis linhas da tabuada do 5 da tabuleta NBC 7344. A transcrição é a da página de Stony Brook [@stony-brook-tabuadas], menos a da linha do 15, que é deste livro. Os dois-pontos, explicados mais adiante, ficam no lugar de um espaço da página. {#tbl-tabuada-do-cinco}
+
+Duas dessas linhas pedem um aviso. Na do 12, a argila está quebrada bem no lugar do resultado, e a foto não deixa ver o 1 com clareza. A do 15 está inteira, mas nenhuma página consultada a transcreve. O livro a leu no desenho da página de Stony Brook e nas fotos do museu de Yale, numa ficha sem autor, consultada em dezembro de 2026 [@yale-nbc-7344].
+
+A leitura tem um apoio. Outra tabuada do 5, da mesma época, no Metropolitan Museum, em Nova York, traz 1 e 15 na linha do 15. A transcrição dela, que o mesmo catálogo digital credita a Daniel A. Foxvog, está na ficha da peça [@cdli-tabuada-metropolitan].
+
+Não há erro de conta: aquele 1 quer dizer sessenta. Que jeito de escrever é esse, em que 60 e 1 ficam iguais?
+
+### Dois sinais bastam
+
+Os números da tabuleta são feitos com dois sinais. O mesmo estilete imprimia os dois na argila, e a inclinação dele decidia qual saía [@jones-numeros-na-argila]. A **cunha vertical** vale 1, e a **cunha de canto**, 10 [@melville-numeros]. A segunda lembra uma ponta de seta virada para a esquerda.
+
+De 1 a 59, as regras são as que você já conhece do capítulo [-@sec-os-sinais-que-se-somam]: cada sinal se repete quantas vezes for preciso, e os valores se somam. As dezenas ficam à esquerda das unidades [@jones-numeros-na-argila]. O 47 leva quatro cunhas de canto e, depois delas, sete verticais: $40 + 7$. A @fig-cunhas-de-um-a-cinquenta mostra as unidades e as dezenas.
+
+![As unidades, de 1 a 9, e as dezenas, de 10 a 50, nos números babilônicos. É um redesenho: a forma dos dois sinais e o arranjo do 4, do 7, do 8, do 9 e do 40, em fileiras de até três, seguem Stephen Chrisomalis [@chrisomalis-tese]; os demais, Alexander Jones [@jones-numeros-na-argila]. O traço variava de escriba para escriba [@melville-numeros]. Desenho do autor.](../figuras/cunhas-de-um-a-cinquenta.png){#fig-cunhas-de-um-a-cinquenta width=85% fig-alt="Catorze grupos de sinais em três fileiras, com o valor embaixo de cada um. Nas duas primeiras, de 1 a 9, há de uma a nove cunhas verticais, em linhas de até três. Na última, de 10 a 50, há de uma a cinco cunhas de canto, também em linhas de até três."}
+
+Agrupar os sinais em fileiras de até três talvez facilitasse a leitura: ninguém precisava contar quatro ou cinco cunhas lado a lado [@chrisomalis-tese].
+
+Às vezes, havia um atalho. Em vez de uma cunha de canto e nove verticais, a NBC 7344 escreve o 19 como 20 menos 1 [@stony-brook-tabuadas]. Entre o 20 e o 1 ia uma palavra, *lal*, que fazia o papel do nosso menos [@chrisomalis-tese]. A ideia é a mesma do IX romano.
+
+Fora esse atalho, até aqui tudo se soma. Se o sistema fosse só isso, o 75 pediria sete cunhas de canto e cinco verticais. Não é o que está na tabuleta.
+
+### Um lugar para os sessentas
+
+Na linha do 15, o resultado começa por uma cunha vertical. Depois dela vêm uma cunha de canto e cinco cunhas verticais. São sete sinais. Se todos se somassem, dariam $1 + 10 + 5 = 16$, e não 75.
+
+A pista está na ordem. As dezenas ficam à esquerda das unidades, mas aqui há uma cunha vertical antes da cunha de canto. Ela não pode ser uma das unidades do 15. Está em outro lugar, reservado para outra conta: a dos sessentas. É a regra desses números: um sinal vale sessenta vezes o que valeria no lugar vizinho, à direita [@proust-calculo-flutuante].
+
+É o que você faz com a hora, como no capítulo [-@sec-contar-em-grupos]: um filme de 75 minutos dura uma hora e quinze. O 1 e o 15 contam coisas de tamanhos diferentes, e ninguém soma os dois.
+
+A @fig-setenta-e-cinco-em-casas separa os dois lugares. Olhe a cunha vertical da esquerda e uma das cinco da direita. O desenho é o mesmo. O valor, não. Nas contas, o sinal × indica a multiplicação.
+
+![O 75 nos números babilônicos, com os dois lugares separados. As linhas, os títulos e as contas são do livro: no resultado da tabuleta NBC 7344 há só os sete sinais. É um redesenho, com a forma dos sinais descrita por Stephen Chrisomalis [@chrisomalis-tese]. Desenho do autor.](../figuras/setenta-e-cinco-em-casas.png){#fig-setenta-e-cinco-em-casas width=80% fig-alt="Dois quadros lado a lado. O da esquerda tem o título casa de 60, uma cunha vertical e, embaixo, a conta 1 × 60 = 60. O da direita tem o título casa de 1, uma cunha de canto seguida de cinco cunhas verticais e, embaixo, a conta 15 × 1 = 15. Abaixo dos quadros, está escrito 60 + 15 = 75."}
+
+A conta inteira é $1 \times 60 + 15 \times 1 = 60 + 15 = 75$.
+
+Cada um desses lugares se chama **casa**. Numa casa cabe uma quantidade de 1 a 59, ou nada; a casa vazia tem uma seção só para ela, mais adiante. Quando se juntam sessenta unidades numa casa, elas viram 1 na casa seguinte, à esquerda. É por isso que doze vezes cinco dá uma cunha só: um grupo de sessenta, na casa de 60.
+
+E depois dos sessentas? Sessenta grupos de sessenta são $60 \times 60 = 3600$, que é a potência $60^2$, explicada no capítulo [-@sec-contar-em-grupos]. A terceira casa vale 3600, e cada nova casa vale sessenta vezes a anterior. A definição a seguir diz isso para qualquer base. Nela, a letra $b$ é a base: 60 para os babilônios, 10 para nós.
+
+Quem quiser pode saltar a definição e retomar no parágrafo que começa com "O nosso sistema também é posicional".
+
+::: {#def-sistema-posicional}
+## Sistema posicional
+
+Um sistema de numeração é posicional quando um número se escreve em casas, cada casa tem um valor, e o valor de um sinal depende da casa em que ele está. A quantidade escrita numa casa é a soma do que os sinais dela valem sozinhos. Se não há nenhum, a casa está vazia, e a quantidade é 0.
+
+O valor da posição de um sinal é o que ele vale sozinho multiplicado pelo valor da casa. O valor do número é a soma dos valores da posição de todos os seus sinais.
+
+Seja $b$ um número inteiro, de 2 em diante. Num sistema posicional de base $b$, a casa da direita vale 1, e cada uma das outras vale $b$ vezes a casa vizinha à direita.
+:::
+
+O 75 da tabuleta cabe na definição. O valor da posição da cunha da esquerda é $1 \times 60 = 60$. O da cunha de canto é $10 \times 1 = 10$, e o de cada uma das cinco da direita, 1. A soma é 75. Só atalhos como o do 19 fogem à regra, porque neles se subtrai; para usar a definição, é preciso antes trocar o 19 por uma cunha de canto e nove verticais.
+
+O nosso sistema também é posicional, de base 10. O capítulo passado mostrou que 276 e 672 são diferentes, embora tenham os mesmos algarismos, e deixou o motivo para adiante. Aqui está ele: nossas casas valem 1, 10, 100 e assim por diante, e $276 = 2 \times 100 + 7 \times 10 + 6 \times 1$. O 7 de 276 vale 70, porque está na casa das dezenas.
+
+O sistema egípcio, do capítulo [-@sec-os-sinais-que-se-somam], não é. O arco dele vale 10 no começo, no meio ou no fim do número. Não há casa que mude o valor dele.
+
+Em outras palavras: num sistema posicional, ler ainda é somar, mas cada sinal entra na soma com o valor que o lugar lhe dá. Por isso, a escrita em casas dispensa um terceiro sinal para os sessentas: basta pôr o de 1 em outro lugar.
+
+No capítulo [-@sec-da-argila-a-escrita], um mesmo sinal também tinha valores diferentes, mas quem decidia era a coisa contada. Aqui, quem decide é o lugar, seja qual for a coisa.
+
+### Como este livro transcreve
+
+Passar um número antigo para os nossos algarismos, sem mudar de base, é fazer a **transcrição** dele. Há um cuidado a tomar. A tabuleta não tem nenhuma marca entre uma casa e outra: é quem lê que as separa, pela ordem dos sinais. Para evitar confusão, quem transcreve põe uma. A pesquisadora Christine Proust usa os dois-pontos, como nos relógios digitais, mas conta que o costume entre os historiadores é o ponto ou a vírgula [@proust-calculo-flutuante]. No Brasil, a vírgula se confundiria com a dos decimais. Por isso, este livro também usa os dois-pontos.
+
+O 75 fica, então, 1:15. Lado a lado, as duas escritas são estas: na babilônica, uma cunha vertical, uma de canto e cinco verticais; na transcrição moderna, 1:15. Os algarismos dentro de cada casa são os nossos, e os dois-pontos também.
+
+Salvo aviso, a última casa da transcrição vale 1. Isso também é uma combinação nossa, porque a argila não o diz, como mostra a seção sobre a casa vazia.
+
+### Uma casa para a esquerda
+
+Um relógio de cozinha mostra 1:15. É um minuto e quinze segundos ou uma hora e quinze minutos? O mostrador é o mesmo. Quantas vezes o tempo menor cabe no maior?
+
+A cena é do livro, e nenhuma fonte consultada diz quem pensou primeiro nessa conta. Já sabemos quanto cresce um sinal que muda de casa. Falta ver o que acontece com o número inteiro quando todos os sinais mudam de casa juntos.
+
+A @fig-passar-uma-casa mostra o 75 antes e depois. Siga primeiro a cunha sozinha: ela sai da casa de 60 e vai para a de 3600. Depois siga o 15, que sai da casa de 1 e vai para a de 60. Os sinais não mudam. A casa da direita fica vazia.
+
+![O mesmo grupo de sinais antes e depois de passar uma casa para a esquerda. As casas, os títulos e as contas são do livro: as tabuletas não os trazem. É um redesenho, com a forma dos sinais descrita por Stephen Chrisomalis [@chrisomalis-tese]. Desenho do autor.](../figuras/passar-uma-casa.png){#fig-passar-uma-casa width=85% fig-alt="Duas linhas com três casas cada uma, de títulos 3600, 60 e 1. Na linha de cima, com o rótulo antes, a primeira casa está vazia, a segunda tem uma cunha vertical, e a terceira, uma cunha de canto e cinco verticais; ao lado, está escrito 75. Na de baixo, com o rótulo depois, a primeira casa tem uma cunha vertical, a segunda, uma cunha de canto e cinco verticais, e a terceira está vazia; ao lado, está escrito 4500."}
+
+Antes, o número é $1 \times 60 + 15 = 75$. Depois, é $1 \times 3600 + 15 \times 60 = 3600 + 900 = 4500$. E $60 \times 75$ são exatamente 4500.
+
+No relógio, um minuto e quinze são 75 segundos, e uma hora e quinze são 4500 segundos. Sessenta vezes mais.
+
+A figura mostra só o 75. Para saber se vale sempre, é preciso um motivo que sirva para qualquer número. No enunciado, a letra $n$ é esse número. Quem preferir pode saltar para o próximo "Em outras palavras".
+
+::: {#thm-passar-uma-casa}
+## Passar uma casa
+
+Seja $n$ um número inteiro, de 1 em diante, escrito num sistema posicional de base 60. Suponha que a quantidade escrita em cada casa passe para a casa vizinha à esquerda, e que a casa da direita fique vazia. Então o número que resulta é $60 \times n$.
+:::
+
+::: {.proof}
+Primeiro vemos o que acontece com uma casa. Depois, juntamos todas.
+
+*Uma casa.* Seja $q$ a quantidade escrita numa casa, e $v$ o valor dessa casa. Cada sinal dela entra na soma que dá o número multiplicado por $v$. Multiplicar cada um e somar é o mesmo que somar primeiro e multiplicar depois. Por isso, a casa contribui com $q \times v$. Passando para a esquerda, a quantidade continua a ser $q$. O valor da casa, pela @def-sistema-posicional, passa a ser $60 \times v$. A contribuição nova é $q \times (60 \times v)$. A ordem em que se multiplica não altera o resultado, e por isso ela é igual a $60 \times (q \times v)$: sessenta vezes a antiga.
+
+*Todas as casas.* Cada quantidade foi para uma casa só dela, porque todas passaram uma casa, no mesmo sentido. A casa da direita ficou vazia e não contribui com nada. O número novo é, então, a soma das contribuições antigas, cada uma tomada sessenta vezes. Tomar sessenta vezes cada parcela e somar é o mesmo que tomar sessenta vezes a soma. E a soma das contribuições antigas é $n$. Logo, o número novo é $60 \times n$.
+:::
+
+A demonstração só usou uma coisa do 60: que cada casa vale sessenta vezes a vizinha da direita. Com 10 no lugar de 60, o mesmo raciocínio vale para a nossa escrita. É o truque de pôr um zero no fim para multiplicar por dez: 276 vira 2760, porque cada algarismo passou uma casa.
+
+Em outras palavras: ao passar uma casa para a esquerda, os sinais ficam iguais, mas cada um passa a valer sessenta vezes mais. Se todas as parcelas crescem sessenta vezes, a soma também cresce. Por isso, uma hora e quinze minutos é sessenta vezes um minuto e quinze segundos.
+
+### Quando a casa fica vazia
+
+Há um detalhe na @fig-passar-uma-casa que nós vemos porque o livro desenhou as casas. Apague as linhas e os títulos. O que sobra em cima? Uma cunha vertical, uma de canto e cinco verticais. E embaixo? A mesma coisa.
+
+No período babilônico antigo, o da tabuleta, que Stephen Chrisomalis põe entre 2000 e 1600 a.C., não havia sinal para a casa vazia [@chrisomalis-tese]. No fim do número, nada avisava que faltava uma casa. O 75 e o 4500 se escreviam do mesmo modo. O 1, o 60 e o 3600 também, todos com uma cunha vertical, e a mesma cunha servia ainda para $1/60$ [@proust-calculo-flutuante]. As frações ficam fora deste livro.
+
+Agora a linha do 12 está explicada. A cunha era um 60, e quem lia sabia disso pela vizinhança: a linha anterior dava 55, e a seguinte, 65. A página de Stony Brook diz o mesmo de modo geral: o tamanho do número sai do contexto [@stony-brook-tabuadas].
+
+Isso é menos estranho do que parece. Dirk Schlimm e Katherine Skosnik lembram que, em inglês, a mesma expressão, *four-fifty*, quatro e cinquenta, serve para um imóvel de 450 mil dólares e para um sanduíche de 4 dólares e 50 centavos. Provavelmente, quem ouve entende [@schlimm-skosnik-nada].
+
+Mais delicada é a casa vazia no meio. A @fig-duas-cunhas-tres-numeros mostra três números feitos com as mesmas duas cunhas. O que muda é a distância entre elas.
+
+![Duas cunhas verticais e três leituras. Juntas, são as duas unidades do 2; um pouco separadas, uma casa de 60 e uma de 1; bem separadas, uma casa de 3600 e uma de 1, com a do meio vazia. Os números e as distâncias foram escolhidos pelo livro; o uso do espaço segue Stephen Chrisomalis [@chrisomalis-tese] e Dirk Schlimm e Katherine Skosnik [@schlimm-skosnik-nada]. Desenho do autor.](../figuras/duas-cunhas-tres-numeros.png){#fig-duas-cunhas-tres-numeros width=80% fig-alt="Três linhas, cada uma com duas cunhas verticais e uma transcrição. Na primeira, as cunhas estão juntas, ao lado de 2. Na segunda, um pouco separadas, ao lado de 1:1 = 61. Na terceira, bem separadas, ao lado de 1:0:1 = 3601."}
+
+O 0 de 1:0:1 é da transcrição moderna. Na argila, havia só um espaço. Às vezes, deixava-se um espaço maior quando a casa do meio estava vazia, e assim 80, que é 1:20, se distinguia de 3620, que é 1:0:20. Mas isso não era feito em toda parte, e há textos com espaços grandes que não querem dizer nada [@chrisomalis-tese]. Também há tabuletas sem espaços de tamanhos diferentes, e nelas é difícil decidir o que é um espaço grande [@schlimm-skosnik-nada].
+
+Outra ajuda eram as colunas. Com os números alinhados casa sobre casa, havia menos risco de ler errado. Chrisomalis acha que, com as colunas e o bom senso, os matemáticos babilônios não teriam dificuldade insuperável [@chrisomalis-tese].
+
+Mais de mil anos depois do período babilônico antigo, na época selêucida, já se usava um sinal para marcar a casa vazia do meio [@schlimm-skosnik-nada]. Chrisomalis faz essa época começar com a conquista de Alexandre, em 332 a.C. [@chrisomalis-tese].
+
+No fim do número, as fontes discordam. Schlimm e Skosnik dizem que o sinal não era usado ali [@schlimm-skosnik-nada]. Chrisomalis fala em casos muito raros e cita Georges Ifrah [@chrisomalis-tese]. Este livro não consultou Ifrah. A história desse sinal fica para o volume sobre o zero.
+
+### As ovelhas ficavam de fora
+
+Seria de esperar que uma ideia tão econômica tomasse conta de tudo. Não tomou. As ovelhas, as cabras e os trabalhadores nunca se contavam com esses números. Para eles, os escribas usavam o velho sistema aditivo de sessenta [@proust-calculo-flutuante], o do capítulo [-@sec-da-argila-a-escrita], com sinais para 1, 10, 60, 600 e 3600.
+
+O motivo se adivinha. Numa tabuada, as linhas vizinhas tiram a dúvida entre 1 e 60. Num recibo de ovelhas, nada a tira. A explicação é deste livro, mas Jens Høyrup diz algo próximo: o resultado que ia para um contrato não podia ser ambíguo e era passado para outra escrita [@hoyrup-algebra].
+
+Havia ainda um terceiro sistema. Chrisomalis conta que o aditivo de sessenta começou a dar lugar, no período babilônico antigo, a um sistema comum, decimal, que somava os sinais até 100 e, daí em diante, dizia quantas centenas e quantos milhares havia. Foi este que acabou dominando a economia, os monumentos e a literatura. Os três conviveram por séculos, e o das casas é uma parte pequena da história: ficou nos textos de matemática e, na época selêucida, também nos de astronomia [@chrisomalis-tese].
+
+Os números em casas serviam para fazer a conta ou só para anotar o resultado? As fontes se dividem.
+
+**Para a conta.** Para Høyrup, a escrita em casas parece ter sido criada para atender a administração, que precisava de um jeito prático de calcular. Fora da escola, ela só servia às contas intermediárias, como a régua de cálculo dos engenheiros de antes da calculadora [@hoyrup-algebra].
+
+**Falta prova.** Chrisomalis vê poucos indícios de que se calculasse com esses números, em vez de só registrar resultados. Ele mesmo conta, porém, que Marvin Powell achou sinais de tabuletas molhadas e usadas de novo, como um rascunho que se apaga [@chrisomalis-tese]. Este livro só conhece esse trabalho de Powell pela tese.
+
+Se Powell estiver certo, a falta de prova tem explicação: o que se fazia no rascunho era feito para sumir. Essa ligação é leitura deste livro.
+
+### Desde quando?
+
+Até aqui, o livro falou em números babilônicos. O nome é cômodo, mas engana um pouco. A maioria dos textos com esses números é babilônica antiga [@chrisomalis-tese]. A ideia pode ser mais velha.
+
+As provas mais antigas de uso regular estão em textos matemáticos da época chamada Ur III, de cerca de 2112 a 2004 a.C., segundo Xiaoli Ouyang e Christine Proust [@ouyang-proust-ur]. Do estudo delas, de 2022, este livro só consultou uma parte. A língua oficial desse reino, com centro na cidade de Ur, ainda era o sumério, e só uns dois séculos depois de 2000 a.C. faz sentido chamar a região de Babilônia [@hoyrup-algebra].
+
+Nos textos administrativos dessa época, eles são raros. Entre dezenas de milhares de tabuletas, só algumas dezenas os trazem, quase sempre anotados na margem [@ouyang-proust-ur]. Parecem rascunho, na leitura deste livro.
+
+A data não é pacífica. Powell defendia uma origem ainda mais antiga. Já Hans Nissen, Peter Damerow e Robert Englund, num livro de 1993, tinham dúvidas até sobre Ur III [@ouyang-proust-ur]. Este livro não consultou nenhum dos dois trabalhos. Num texto publicado em 2016, Damerow já punha a invenção em Ur III, embora com provas muito escassas [@damerow-notacoes].
+
+Chrisomalis aceita Ur III como possível e dá como limite o século que vai de 2000 a 1901 a.C.: nessa altura, o sistema já estava em uso. Para ele, foi o primeiro sistema posicional do mundo [@chrisomalis-tese]. É a única fonte especializada do capítulo que faz essa comparação.
+
+De onde veio a ideia? Uma pista está no sistema aditivo. Segundo Chrisomalis, o sinal de 60 era ali uma cunha de 1 em tamanho maior; a diferença era mínima, e logo os dois ficaram idênticos. Ele avisa que isso não basta para fazer um sistema posicional, mas pode ter ajudado [@chrisomalis-tese].
+
+As fontes não contam isso do mesmo modo. Em 2016, Proust escrevia que, no sistema aditivo, os dois sinais não são os mesmos [@proust-calculo-flutuante]. No estudo de 2022, ela e Ouyang contam que eles tenderam ao mesmo tamanho e que a confusão se tornou inevitável [@ouyang-proust-ur].
+
+Chrisomalis conta que, depois de cerca de 1600 a.C., o sistema parece ter ficado sem uso por mais de mil anos, e que voltou na época selêucida [@chrisomalis-tese].
+
+A ideia de deixar o lugar dizer o valor voltará neste livro, entre os maias e na Índia. Antes disso, o próximo capítulo mostra outra saída, a chinesa: escrever, ao lado de cada quantidade, de que grupo ela é.
+
+## Exemplos
+
+Os três exemplos foram montados pelo livro.
+
+**Na casa da esquerda há três cunhas verticais. Na da direita, duas cunhas de canto e quatro verticais. Que número é, se a última casa vale 1?** A casa da esquerda tem 3 sessentas, ou $3 \times 60 = 180$. Na da direita, as cunhas de canto valem 20, e as verticais, 4: são 24. O número é $180 + 24 = 204$, e se transcreve 3:24.
+
+**Como se escreve com cunhas o 276, o gado de Karnak do capítulo [-@sec-os-sinais-que-se-somam]?** É o agrupamento do capítulo [-@sec-contar-em-grupos], com grupos de sessenta: $4 \times 60 = 240$, e um quinto grupo passaria de 276. O resto é $276 - 240 = 36$. Vão quatro cunhas verticais na casa da esquerda e, na da direita, três de canto e seis verticais. Fica 4:36. São $4 + 3 + 6 = 13$ sinais, contra os 15 da pedra egípcia e os 7 de CCLXXVI.
+
+**Um caco de tabuleta traz só isto: uma cunha vertical e, um pouco adiante, duas de canto. É 80?** Pode ser: 1:20 é $60 + 20 = 80$. Mas, se faltar uma casa no fim, é 1:20:0, ou $60 \times 80 = 4800$. E, se o escriba não cuidou do espaço, talvez haja uma casa vazia no meio: 1:0:20, ou $3600 + 20 = 3620$. O caco, sozinho, não decide. Se ele viesse da tabuada do 5, na linha do 16, o contexto diria: $16 \times 5 = 80$.
+
+## Resumo
+
+- Os números babilônicos usam dois sinais, a cunha vertical, que vale 1, e a cunha de canto, que vale 10. Dentro de cada casa, eles se somam, de 1 a 59, salvo em atalhos como o 19 escrito como 20 menos 1. O 75 é 1:15, ou seja, $1 \times 60 + 15$.
+- Num sistema posicional, o valor de um sinal depende da casa em que ele está. Num aditivo, como o egípcio, cada sinal vale sempre o mesmo. O nosso sistema também é posicional, com casas de 1, 10, 100 e assim por diante.
+- Na base 60, passar uma casa para a esquerda multiplica o número por 60, porque cada casa vale sessenta vezes a vizinha da direita. Com o 10 no lugar do 60, é o nosso zero acrescentado no fim.
+- No período babilônico antigo, não havia sinal para a casa vazia. No fim do número, só o contexto separava 1 de 60. No meio, um espaço maior às vezes avisava. Um sinal para a casa vazia do meio estava em uso na época selêucida, mais de mil anos depois.
+- Esses números aparecem em textos de matemática, às vezes em anotações na margem de textos administrativos e, na época selêucida, também em textos de astronomia. Ovelhas e trabalhadores se contavam num sistema aditivo. As provas mais antigas do uso regular são de Ur III, de cerca de 2112 a 2004 a.C. Discute-se a data da origem e também se eles serviam para calcular ou só para anotar. Que tenha sido o primeiro sistema posicional do mundo é afirmação de Chrisomalis.
+
+## Exercícios
+
+As situações dos exercícios 2 e 3 e a frase do 5 foram montadas pelo livro. O número do 1 é um exemplo de Chrisomalis [@chrisomalis-tese], e a tabuada do 10, no exercício 4, vem da página de Stony Brook [@stony-brook-tabuadas].
+
+1. Uma tabuleta traz sinais em duas casas. Na da esquerda, há uma cunha de canto e duas verticais; na da direita, três verticais. Que número é, se a segunda delas vale 1? E se ela vale 60, com uma casa vazia no fim?
+2. Escreva 500 com cunhas, dizendo quantas de cada tipo há em cada casa. Quantos sinais são ao todo? E quantos pediria a escrita hieroglífica comum?
+3. O número 2:5 passa uma casa para a esquerda. Calcule o resultado somando os valores das casas e confira com o @thm-passar-uma-casa. E se ele passar duas casas?
+4. Numa tabuada do 10, o resultado da linha do 6 é uma cunha vertical, e o da linha do 7, uma cunha vertical seguida de uma de canto. Que números são? Por que a primeira cunha não se confunde com um 1? E como seria, em cunhas, o resultado da linha do 12?
+5. Corrija a frase com o que as fontes do capítulo sustentam: "Os babilônios inventaram os números em casas para contar os rebanhos e, desde o começo, tinham um sinal para a casa vazia".
+
+## Gabarito dos exercícios {.unnumbered}
+
+1. Na casa da esquerda há $10 + 2 = 12$, e na da direita, 3. Se a segunda vale 1, a outra vale 60, e o número é $12 \times 60 + 3 = 720 + 3 = 723$. Se a segunda vale 60, a outra vale 3600, e o número é $12 \times 3600 + 3 \times 60 = 43\,200 + 180 = 43\,380$. É o mesmo que passar uma casa: $60 \times 723 = 43\,380$.
+2. Oito sessentas são $8 \times 60 = 480$, e o resto é $500 - 480 = 20$. Fica 8:20: oito cunhas verticais na casa da esquerda e duas de canto na da direita. São $8 + 2 = 10$ sinais. Na escrita hieroglífica comum, bastam cinco cordas, porque a soma dos algarismos de 500 é 5. Nem sempre a escrita em casas é a mais curta.
+3. O 2:5 vale $2 \times 60 + 5 = 125$. Passando uma casa, o 2 vai para a de 3600, e o 5, para a de 60: $2 \times 3600 + 5 \times 60 = 7200 + 300 = 7500$. Pelo teorema, $60 \times 125 = 7500$. Passar mais uma casa multiplica de novo por 60: $60 \times 7500 = 450\,000$. Em duas casas, o número fica $60 \times 60 = 3600$ vezes maior.
+4. A linha do 6 dá $6 \times 10 = 60$, um grupo de sessenta, e a do 7, $7 \times 10 = 70$, que é $60 + 10$, ou 1:10. A cunha da linha do 6 não pode ser 1, porque a linha anterior, a do 5, dá 50, e a seguinte, 70: o número tem de estar entre os dois. Na linha do 12, $12 \times 10 = 120$, que são dois grupos de sessenta e nada mais: 2:0, duas cunhas verticais. Sem a vizinhança, elas se leriam como 2.
+5. Uma resposta possível: "Os números em casas mais antigos que se conhecem, em uso regular, estão em textos matemáticos de Ur III, de cerca de 2112 a 2004 a.C. [@ouyang-proust-ur], antes de se poder falar em Babilônia [@hoyrup-algebra]. Rebanhos se contavam com um sistema aditivo [@proust-calculo-flutuante]. No período babilônico antigo, não havia sinal para a casa vazia; ele aparece na época selêucida, mais de mil anos depois [@schlimm-skosnik-nada]".
