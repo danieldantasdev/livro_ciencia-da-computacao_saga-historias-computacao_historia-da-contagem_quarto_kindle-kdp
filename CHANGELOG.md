@@ -22,7 +22,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
-- No EPUB, as tabelas e os endereços longos das referências cabem na tela do celular, sem passar da margem.
+- No EPUB, os endereços longos das referências cabem na tela do celular, sem passar da margem.
 
 ### Removido
 

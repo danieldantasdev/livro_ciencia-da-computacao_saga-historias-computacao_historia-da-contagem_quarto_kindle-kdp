@@ -149,7 +149,7 @@ As frases entre aspas dos dois primeiros exemplos e a cena do terceiro foram mon
 
 ## Gabarito dos exercícios {.unnumbered}
 
-1. \(a) O que se vê. (b) Hipótese, de Alexander Marshack [@huylebrouck-entalhes]. (c) O que se mediu [@heinzelin-ishango]. (d) Hipótese, de Jean de Heinzelin [@heinzelin-ishango].
+1. **(a)** O que se vê. **(b)** Hipótese, de Alexander Marshack [@huylebrouck-entalhes]. **(c)** O que se mediu [@heinzelin-ishango]. **(d)** Hipótese, de Jean de Heinzelin [@heinzelin-ishango].
 2. A coluna do meio soma 3 + 6 + 4 + 8 + 9 + 4 + 5 + 7 = 46, e o osso tem 60 + 46 + 60 = 166 riscos. Como 3 vezes 12 são 36, 46 dividido por 12 deixa resto 10, e a soma do meio deixa de apoiar a leitura. As somas dos lados, 60 e 60, não mudam. O total fica abaixo dos 167 ou 168 que de Heinzelin contou; ele não explica qual dos riscos faz a diferença entre os dois números [@heinzelin-ishango].
 3. À esquerda, 11 + 13 + 18 + 19 = 61. À direita, 11 + 21 + 20 + 9 = 61 [@huylebrouck-entalhes]. Eram 60 em cada uma. Dois meses lunares são cerca de 59 dias [@espenak-mes-lunar], e a soma, que já passava deles, fica um pouco mais longe.
 4. Uma resposta possível: "Num teste de 2026, estudantes sem prática com ossos riscados acertaram de 30% a 63% das vezes nas tarefas exatas com réplicas do osso de Ishango, o que pesa contra a ideia de que ele servia para contas exatas" [@parkinson-coombs-replicas]. A frase do jornal erra em dois pontos: o teste não prova para que o osso servia, e não exclui uma contagem aproximada.
