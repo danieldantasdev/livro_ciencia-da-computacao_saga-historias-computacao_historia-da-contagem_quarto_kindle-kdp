@@ -173,7 +173,7 @@ Mudar o estilo depois de publicar um volume obriga a refazer as figuras publicad
 
 ## Matemática
 
-O livro é técnico e traz a matemática formal, e quem não a domina também o acompanha. As regras valem para todo trecho com fórmula, definição, teorema ou conta; o capítulo de exemplo do modelo mostra a forma, e a skill `livro-escrever-matematica` dá o roteiro de escrita.
+O livro é técnico e traz a matemática formal, e quem não a domina também o acompanha. As regras valem para todo trecho com fórmula, definição, teorema ou conta; o capítulo de exemplo do [modelo de livro](https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/blob/main/codigos-fontes/plugins/base/modelos/livro/quarto/codigos-fontes/capitulos/01-introducao.qmd) do repositório central mostra a forma, e a skill `livro-escrever-matematica` dá o roteiro de escrita.
 
 | Regra | Como conferir |
 | --- | --- |
