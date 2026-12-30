@@ -23,7 +23,7 @@ quarto preview             # pré-visualiza com recarga automática
 **Para conferir o texto:** o CI gera o livro e roda as conferências em cada PR. Na máquina, elas pedem um clone do [repositório central](https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024) e rodam na raiz deste repositório:
 
 ```sh
-sh <clone-do-central>/codigos-fontes/testes-de-livro/executar-conferencias.sh . termos aspas siglas versoes fontes referencias status
+sh <clone-do-central>/codigos-fontes/testes-de-livro/executar-conferencias.sh . termos aspas siglas versoes fontes referencias status citacoes
 ```
 
 **Para contribuir:** começar pelo [CONTRIBUTING.md](CONTRIBUTING.md) e pelas regras de texto do [PADROES.md](PADROES.md). O conteúdo tem todos os direitos reservados, como diz a [licença](LICENSE).

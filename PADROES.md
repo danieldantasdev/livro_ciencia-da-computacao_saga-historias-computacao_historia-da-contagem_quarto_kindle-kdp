@@ -90,7 +90,7 @@ As seções "Código do livro" a "Termos e língua" e "Referências cruzadas do 
 | Conferência | Situação no livro novo |
 | --- | --- |
 | `termos`, `aspas`, `siglas`, `versoes`, `fontes` e `referencias` | Ligadas desde o começo |
-| `citacoes` | Ligar no PR que traz a primeira entrada do `codigos-fontes/referencias.bib` |
+| `citacoes` | Ligada, com a primeira entrada do `codigos-fontes/referencias.bib` |
 | `status` | Ligada; a versão "em andamento" é a que está em "Agora" no `ROADMAP.md` |
 | `glossario` | Ligar no PR que cria o glossário para o leitor, `codigos-fontes/apendices/c-glossario.qmd`, com um verbete em negrito por termo e a linha "- São N termos" no resumo |
 | `apendices` | Ligar no PR que traz a linha do tempo (`codigos-fontes/apendices/a-linha-do-tempo.qmd`, com a coluna "Cap." em referência cruzada) e a lista de fontes (`d-fontes.qmd`) |
