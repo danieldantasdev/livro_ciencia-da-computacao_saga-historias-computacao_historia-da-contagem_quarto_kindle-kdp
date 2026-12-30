@@ -14,7 +14,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### A caçada do rei Wu Ding
 
-Um museu de Taiwan, o do Instituto de História e Filologia da Academia Sinica, guarda um casco de tartaruga de 19,4 por 18,2 centímetros, achado em Anyang, na China. Segundo a ficha da peça, sem autor nem data, consultada em dezembro de 2026, nele está gravado o resultado de uma caçada do rei Wu Ding: um tigre, 40 cervos, 159 filhotes de cervo e 164 raposas [@academia-sinica-casco].
+Um museu de Taiwan, o do Instituto de História e Filologia da Academia Sinica, guarda um casco de tartaruga de 19,4 por 18,2 centímetros, achado em Anyang, na China. A ficha da peça, sem autor nem data, foi consultada em dezembro de 2026. Segundo ela, o casco traz o resultado de uma caçada do rei Wu Ding: um tigre, 40 cervos, 159 filhotes de cervo e 164 raposas [@academia-sinica-casco].
 
 Tigre era difícil de pegar, e os registros falam de um ou dois por caçada. Já a captura de raposas, diz a mesma ficha, é a maior de que se tem notícia naquela época [@academia-sinica-casco].
 
@@ -134,7 +134,7 @@ A @tbl-numeros-de-chrisomalis traz quatro números que Chrisomalis dá como exem
 
 : Quatro números na escrita chinesa clássica. Os números e os sinais são de Stephen Chrisomalis [@chrisomalis-tese]; os nomes em português e as contas são do livro. {#tbl-numeros-de-chrisomalis}
 
-Antes de *dez*, *cem* e *mil*, a quantidade é um sinal só, de 1 a 9. No quarto número, a quantidade antes de *dez mil* não é um sinal, e sim um número inteiro: *cem, sete*, ou 107. São 107 grupos de dez mil. A quantidade que vai ali pode ser qualquer uma, de 1 a 9999, e se escreve do mesmo modo que os outros números [@chrisomalis-tese].
+Antes de *dez*, *cem* e *mil*, a quantidade, quando se escreve, é um sinal só, de 1 a 9. No quarto número, a quantidade antes de *dez mil* não é um sinal, e sim um número inteiro: *cem, sete*, ou 107. São 107 grupos de dez mil. A quantidade que vai ali pode ser qualquer uma, de 1 a 9999, e se escreve do mesmo modo que os outros números [@chrisomalis-tese].
 
 Com isso se chega a quase cem milhões. Para cem milhões, há duas saídas: um sinal próprio ou *dez mil* escrito duas vezes, isto é, dez mil vezes dez mil. A segunda não tem fim, porque se pode repetir de novo. Chrisomalis põe a escrita chinesa clássica entre as poucas que somam as partes e, ainda assim, crescem sem precisar de sinal novo [@chrisomalis-tese].
 
@@ -160,11 +160,11 @@ A ideia também apareceu longe dali. A escrita tradicional dos números em tâmi
 
 Os sinais serviam para escrever. Para calcular, a China tinha varetas, em geral de bambu, arrumadas sobre uma superfície. Elas formavam números em casas de base dez, como os nossos, e a casa sem nada ficava vazia. Chrisomalis recua esse uso até cerca de 400 a.C., por causa de moedas com números na forma das varetas [@chrisomalis-tese].
 
-Alexei Volkov desconfia da prova. Com varetas, o 6 se faz com uma deitada e outra em pé. Ele cita uma tabela de Chen Liangzuo com números tirados de moedas. Dos 31 que têm algum sinal de 5 a 9, só um, o 657, traz esses sinais na forma das varetas; os outros 30 usam os sinais comuns da escrita. Para Volkov, o uso só é seguro a partir do século III ou do começo do II a.C. [@volkov-varetas].
+Alexei Volkov desconfia da prova. Com varetas, o 6 se faz com uma deitada e outra em pé. Ele cita uma tabela de Chen Liangzuo, que este livro não consultou, com números tirados de moedas. Nela, 31 números têm algum sinal de 5 a 9. Só um, o 657, traz esses sinais na forma das varetas; os outros 30 usam os sinais comuns da escrita. Para Volkov, o uso só é seguro a partir do século III ou do começo do II a.C. [@volkov-varetas].
 
 As duas escritas não se misturavam, conta Karine Chemla numa palestra de 2021: os sinais iam nas frases, e as varetas ficavam na conta [@chemla-numeros]. O leitor já viu essa divisão na Mesopotâmia, onde as ovelhas ficavam fora dos números em casas. Como se calculava com as varetas fica fora deste livro. Se elas influenciaram os algarismos da Índia é uma pergunta para o fim dele.
 
-O egípcio desenhava cada grupo, o babilônio dizia o grupo pelo lugar, e o chinês escrevia o nome dele. Do outro lado do oceano, outro povo escrevia com pontos e barras e contava em grupos de vinte. Se o lugar também dizia o valor, as fontes discutem [@chrisomalis-tese]. É o assunto do próximo capítulo, sobre os maias.
+O egípcio desenhava cada grupo, o babilônio dizia o grupo pelo lugar, e o chinês escrevia o nome dele. Do outro lado do oceano, outro povo escrevia os números com pontos e barras e contava em grupos de vinte. Se o lugar também dizia o valor, os estudiosos discutem [@chrisomalis-tese]. Esse povo, o maia, é o assunto do próximo capítulo.
 
 ## Exemplos
 
