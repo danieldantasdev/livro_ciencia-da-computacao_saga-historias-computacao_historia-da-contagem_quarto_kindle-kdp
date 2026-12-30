@@ -1,3 +1,19 @@
 # Prefácio {.unnumbered}
 
-(rascunho do prefácio)
+Contamos em grupos de dez, mas dividimos a hora em sessenta minutos. Usamos as duas contas todos os dias, e poucas vezes alguém pergunta de onde elas vieram. Este livro procura responder por que escrevemos os números como escrevemos e o que havia antes.
+
+Comecei pela hora. Quis saber por que são sessenta minutos, e a busca me levou a um tempo muito anterior às máquinas. Eu já tinha feito esse tipo de pergunta sobre duas ferramentas do meu trabalho: o C#, uma linguagem de programação, e o .NET, a plataforma em que ela roda. Usava as duas todo dia e quis entender por que elas são como são. Cada resposta trazia uma pergunta mais antiga, e a pergunta da hora me levou à que vem antes de todas: como aprendemos a contar e a escrever os números?
+
+Este livro faz parte da saga *Histórias da Computação*. A história começa com quem conta sem ter palavra própria nem sinal para os números. Depois examina o osso de Ishango, um achado pré-histórico com riscos separados em grupos. O sentido desses riscos ainda se discute [@courtenay-ishango]. O livro passa pela argila da Mesopotâmia e pelos sinais dos egípcios, dos romanos, dos babilônios, dos chineses e dos maias, e termina na Índia, onde tomou forma a escrita de que descendem os nossos algarismos [@chrisomalis-tese].
+
+O ábaco, a história do zero, a passagem dos algarismos pelo mundo islâmico, a chegada deles à Europa e o sistema binário ficam para os volumes sobre esses assuntos.
+
+Uma história tão antiga tem muitos vazios, e é fácil preenchê-los com o que parece bonito. Por isso o livro adota uma regra: toda data, número e afirmação sobre o que aconteceu vem de uma fonte consultada, e a fonte está citada. O que um achado prova fica separado do que é hipótese, e a hipótese leva o nome de quem a propôs.
+
+Quando os estudiosos discordam, o texto conta a discordância; quando nenhuma fonte responde, diz isso. É o caso dos sessenta minutos: a conta por sessenta vem da Mesopotâmia, mas não se sabe por que esse número foi o escolhido [@lombardi-divisao-da-hora].
+
+Os dez capítulos formam três partes: "Contar sem escrever", "Escrever o número" e "Nove algarismos bastam". Pelo caminho, o livro explica o que é a base de um sistema de numeração e como passar um número de uma base para outra. Cada capítulo abre com objetivos, parte de um caso concreto e fecha com um resumo e exercícios com gabarito. Três apêndices reúnem a linha do tempo, o glossário e as fontes, para consulta rápida.
+
+Para acompanhar, bastam as quatro operações com números inteiros; o que passar disso é explicado no caminho. Alguns capítulos trazem uma demonstração, o raciocínio que prova um resultado, explicada passo a passo. Quem quiser pulá-la não perde o fio.
+
+Espero que, ao terminar, você olhe para um número escrito e veja ali uma invenção, feita aos poucos por muita gente. E que, diante da próxima história antiga que lhe contarem, pergunte o que está provado e o que é palpite.

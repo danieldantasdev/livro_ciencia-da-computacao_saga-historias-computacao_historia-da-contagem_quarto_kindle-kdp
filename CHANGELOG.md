@@ -6,13 +6,15 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.1.0] · Estrutura inicial - 2026-12-29
+
 ### Adicionado
 
 - Estrutura inicial do repositório: README, CLAUDE.md, licença, guias de contribuição, conduta, segurança, suporte e governança, modelos de issue e de PR, e proteção local da `main`.
 - Especificação do livro, aprovada pelo autor: público, o que o leitor aprende, recorte, nível de matemática, páginas iniciais, os dez capítulos com as fontes consultadas e as perguntas em aberto.
 - Entregas do livro no sumário, da estrutura inicial à leitura final, com a tabela de versões no README e a direção no ROADMAP.
 - Doze termos no glossário, da base ao valor da posição, os mesmos dos outros volumes da saga sobre a escrita dos números.
-- Página com a coleção e a saga do livro.
+- Páginas iniciais do livro: a primeira versão do prefácio, a coleção e a saga, os agradecimentos e "sobre o autor", com um aviso provisório no lugar dos capítulos, que chegam nas próximas versões.
 - No README, para quem é o livro e como lê-lo, gerá-lo e contribuir.
 - No `PADROES.md`, como o conteúdo é conferido, as regras de texto que são só deste livro e as mudanças que não se desfazem com um revert.
 - Registros das quatro decisões que valem para o livro inteiro: o formato, o recorte da história, o leitor e a matemática, e as fontes.

@@ -90,7 +90,7 @@ As seções "Código do livro" a "Termos e língua" e "Referências cruzadas do 
 | Conferência | Situação no livro novo |
 | --- | --- |
 | `termos`, `aspas`, `siglas`, `versoes`, `fontes` e `referencias` | Ligadas desde o começo |
-| `citacoes` | Ligar no PR que traz a primeira entrada do `codigos-fontes/referencias.bib` |
+| `citacoes` | Ligada, com a primeira entrada do `codigos-fontes/referencias.bib` |
 | `status` | Ligada; a versão "em andamento" é a que está em "Agora" no `ROADMAP.md` |
 | `glossario` | Ligar no PR que cria o glossário para o leitor, `codigos-fontes/apendices/c-glossario.qmd`, com um verbete em negrito por termo e a linha "- São N termos" no resumo |
 | `apendices` | Ligar no PR que traz a linha do tempo (`codigos-fontes/apendices/a-linha-do-tempo.qmd`, com a coluna "Cap." em referência cruzada) e a lista de fontes (`d-fontes.qmd`) |
@@ -173,7 +173,7 @@ Mudar o estilo depois de publicar um volume obriga a refazer as figuras publicad
 
 ## Matemática
 
-O livro é técnico e traz a matemática formal, e quem não a domina também o acompanha. As regras valem para todo trecho com fórmula, definição, teorema ou conta; o capítulo de exemplo do modelo mostra a forma, e a skill `livro-escrever-matematica` dá o roteiro de escrita.
+O livro é técnico e traz a matemática formal, e quem não a domina também o acompanha. As regras valem para todo trecho com fórmula, definição, teorema ou conta; o capítulo de exemplo do [modelo de livro](https://github.com/danieldantasdev/claude-code-vertical_marketplace-skills-agents-hooks_personal-toolkit_github-actions_posix-sh-2024/blob/main/codigos-fontes/plugins/base/modelos/livro/quarto/codigos-fontes/capitulos/01-introducao.qmd) do repositório central mostra a forma, e a skill `livro-escrever-matematica` dá o roteiro de escrita.
 
 | Regra | Como conferir |
 | --- | --- |
