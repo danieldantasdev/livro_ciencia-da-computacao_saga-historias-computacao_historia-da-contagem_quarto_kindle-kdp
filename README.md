@@ -10,7 +10,7 @@ Para o leitor curioso, que gosta de história e de ciência e não tem formaçã
 
 ## Como começar
 
-**Para ler:** o livro está em escrita. Cada versão lançada traz o EPUB e o PDF na página de [releases](../../releases), com o que já estava pronto naquela data; a primeira será a v0.1.0.
+**Para ler:** o livro está em escrita. Cada versão lançada traz o EPUB e o PDF na página de [releases](../../releases), com o que já estava pronto naquela data; a primeira, a v0.1.0, traz só as páginas iniciais.
 
 **Para gerar o livro:** com o [Quarto](https://quarto.org/docs/get-started/) instalado e, para o PDF, uma instalação de LaTeX, como a do comando `quarto install tinytex`, rodar dentro de `codigos-fontes/`:
 
@@ -32,8 +32,8 @@ sh <clone-do-central>/codigos-fontes/testes-de-livro/executar-conferencias.sh . 
 
 | Versão | Tema | Situação |
 | --- | --- | --- |
-| v0.1.0 | Estrutura inicial | em andamento |
-| v0.2.0 | Parte I | a fazer |
+| v0.1.0 | Estrutura inicial | lançada |
+| v0.2.0 | Parte I | em andamento |
 | v0.3.0 | Parte II | a fazer |
 | v0.4.0 | Parte III | a fazer |
 | v0.5.0 | Apêndices | a fazer |
