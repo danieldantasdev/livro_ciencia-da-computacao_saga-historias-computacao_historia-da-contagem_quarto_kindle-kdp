@@ -30,7 +30,7 @@ A @fig-cento-e-sessenta-e-quatro mostra os três sinais na ordem do casco, de ci
 
 ![O número das raposas, 164, com os três sinais do casco e a conta de cada um. É um redesenho, feito sobre a imagem que o museu publica [@academia-sinica-casco]; as contas são do livro. Desenho do autor.](../figuras/cento-e-sessenta-e-quatro.png){#fig-cento-e-sessenta-e-quatro width=80% fig-alt="Três sinais, um embaixo do outro, com uma conta ao lado de cada um. O primeiro é um traço deitado sobre uma forma de gota com um triângulo dentro, ao lado de 1 × 100 = 100. O segundo é um traço em pé sobre uma forma de telhado com duas paredes, ao lado de 6 × 10 = 60. O terceiro são quatro traços deitados, ao lado de 4. Embaixo, está escrito 100 + 60 + 4 = 164."}
 
-**O primeiro sinal** é o de 100, com um traço deitado em cima. O traço é o sinal de 1, que nas centenas ia em cima do 100 [@chrisomalis-tese]: ali há uma centena. A transcrição do museu não traz esse 1.
+**O primeiro sinal** é o de 100, com um traço deitado em cima. O traço é o sinal de 1: nas centenas, a quantidade ia em cima do 100 [@chrisomalis-tese]. Há ali, portanto, uma centena. A transcrição do museu não traz esse 1.
 
 **O segundo** junta o traço em pé, que vale 10, e o sinal de 6, parecido com um telhado. Não são seis traços de dez. É um 10 e um 6, e o 6 diz quantos dezes são: $6 \times 10 = 60$.
 
@@ -109,7 +109,7 @@ Por que funciona? Compare 206, *dois, cem, seis*, com 26, *dois, dez, seis*. Nos
 
 No chinês moderno, a escrita literária muitas vezes ainda deixa o vão sem sinal. Na prosa comum e na fala, o costume é outro. Para dizer 203, conta Chrisomalis, prefere-se pôr uma palavra no vão, *ling* [@chrisomalis-tese]. Anicotte vai além e a trata como obrigatória [@anicotte-numeros-chineses].
 
-Na fala, o 150 pode perder o *dez* do fim e ficar *um, cem, cinco*. Ninguém o toma por 105, porque o 105 leva o *ling* [@anicotte-numeros-chineses]. Assim, *dois, cem, seis*, que na escrita clássica é 206, na fala moderna se entenderia como 260; a aplicação ao 206 é deste livro. A história do sinal que veio ocupar o vão fica para o volume sobre o zero.
+Na fala moderna, o 150 é *um, cem, cinco, dez*. Dito sozinho, sem a coisa contada, ele pode perder o *dez* do fim e ficar *um, cem, cinco*. Não se confunde com o 105, que leva o *ling*: *um, cem, ling, cinco* [@anicotte-numeros-chineses]. Assim, *dois, cem, seis*, que na escrita clássica é 206, na fala moderna se entenderia como 260; a aplicação ao 206 é deste livro. A história do sinal que veio ocupar o vão fica para o volume sobre o zero.
 
 ### Precisa dizer "um"?
 
@@ -156,7 +156,7 @@ Se a escrita chinesa segue a fala tão de perto, ela escreve números ou palavra
 
 Para Chrisomalis, a ligação entre sinal e palavra sugere que aqueles números nasceram da língua. Já os sinais clássicos fazem, para ele, as duas coisas: escrevem a palavra e escrevem o número. Ele vê vantagem nisso [@chrisomalis-tese].
 
-A ideia também apareceu longe dali. A escrita tradicional dos números em tâmil, língua do sul da Índia, funciona do mesmo modo. Os sinais dela, porém, não se parecem com os chineses, e Chrisomalis não acredita que ela tenha vindo da China. Para ele, o contato com budistas chineses pode ter estimulado essa escrita ou, mais provavelmente, ajudado a conservá-la [@chrisomalis-tese].
+A ideia também apareceu longe dali. A escrita tradicional dos números em tâmil, língua do sul da Índia, funciona do mesmo modo. Os sinais dela, porém, não se parecem com os chineses, e Chrisomalis não acredita que ela tenha vindo da China. Ainda assim, para ele, o contato com budistas chineses pode ter estimulado essa escrita ou, mais provavelmente, ajudado a conservá-la [@chrisomalis-tese].
 
 ### Na mesa, varetas
 
