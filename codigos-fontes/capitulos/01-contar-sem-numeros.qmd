@@ -112,9 +112,9 @@ Esse fato vale sempre que os dois conjuntos têm fim, como um rebanho e um monte
 
 Com conjuntos sem fim, o fato falha. Imagine duas filas, cada uma com todos os números: 1, 2, 3 e assim por diante. Se cada número da primeira fila for ligado ao mesmo número da segunda, tudo combina. Mas, se o 1 for ligado ao 1, o 2 ao 3, o 3 ao 5 e assim por diante, a primeira fila inteira combina só com o 1, o 3, o 5 e os outros ímpares da segunda, e o 2, o 4, o 6 e os outros números pares ficam sem ligação [@sundstrom-demonstracoes]. Sobraram números e, mesmo assim, havia outro jeito de ligar em que tudo combinava. Por isso, sem fim, ter coisas sem par de um lado não prova que ali há mais.
 
-Definir a mesma quantidade pela correspondência um a um é também o caminho da matemática moderna. O matemático Georg Cantor fez assim num artigo de 1895, que este livro consultou numa reimpressão da tradução inglesa de 1915, guardada no Internet Archive: dois conjuntos são equivalentes quando a cada elemento de cada um deles corresponde um, e só um, do outro. *Equivalentes* é o nome dele para o que aqui se chama ter a mesma quantidade. Logo depois, ele afirma que dois conjuntos equivalentes a um terceiro são equivalentes entre si, sem trazer ali a demonstração [@cantor-transfinitos].
+O livro de Sundstrom também define a mesma quantidade pela correspondência um a um, que nele se chama ainda *bijeção* [@sundstrom-demonstracoes].
 
-Em livros de matemática, como o de Sundstrom, a correspondência um a um também se chama *bijeção* [@sundstrom-demonstracoes]. Nenhuma fonte do capítulo diz quem usou a ideia primeiro.
+O matemático Georg Cantor já ligava as duas ideias num artigo de 1895, que este livro consultou numa reimpressão da tradução inglesa de 1915, guardada no Internet Archive. Ele chama de *equivalentes* dois conjuntos em que a cada elemento de cada um corresponde um, e só um, do outro. Mais adiante, afirma que dois conjuntos equivalentes a um terceiro são equivalentes entre si, sem trazer ali a demonstração. Por fim, justifica que dois conjuntos têm a mesma quantidade, que ele chama de número cardinal, quando são equivalentes, e só nesse caso [@cantor-transfinitos]. Nenhuma fonte do capítulo, na parte consultada, diz quem usou a ideia primeiro.
 
 ### Guardar a contagem: varetas, entalhes e o corpo
 
