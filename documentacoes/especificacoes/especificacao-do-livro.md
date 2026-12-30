@@ -214,15 +214,19 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 
 - **Objetivo:** ler e escrever números babilônicos, na base 60, e ver a dúvida que a casa vazia cria.
 - **Fontes:**
-  - [Xiaoli Ouyang e Christine Proust, "Place-Value Notations in the Ur III Period", 2023](https://link.springer.com/10.1007/978-3-030-98361-1_5): lida em parte (entre elas, a seção 5.1). As provas mais antigas, de Ur III (cerca de 2112 a 2004 a.C.), a data em debate e o sistema aditivo para animais e dias de trabalho.
-  - [Christine Proust, "Floating calculation in Mesopotamia", 2016](https://cdli.mpiwg-berlin.mpg.de/articles/cdlp/5.0.pdf): lida em parte (pp. 1–8, 10, 23 e 24). Os dois sinais, a soma dentro da casa e a casa que vale 60 vezes a da direita.
+  - [Xiaoli Ouyang e Christine Proust, "Place-Value Notations in the Ur III Period", 2022](https://link.springer.com/10.1007/978-3-030-98361-1_5): lida em parte (entre elas, a seção 5.1). As provas mais antigas, de Ur III (cerca de 2112 a 2004 a.C.), a data em debate e o sistema aditivo para animais e dias de trabalho.
+  - [Christine Proust, "Floating calculation in Mesopotamia", 2016](https://cdli.mpiwg-berlin.mpg.de/articles/cdlp/5.0.pdf): lida em parte (pp. 1–8, 10 e 22–24). Os dois sinais, a soma dentro da casa e a casa que vale 60 vezes a da direita.
   - [Ficha e foto da tabuleta NBC 7344, na CDLI](https://cdli.earth/artifacts/254767): lida. A tabuada do 5, da Coleção Babilônica de Yale, de cerca de 1900 a 1600 a.C., com foto de licença livre.
+  - [Ficha e fotos da NBC 7344 no Museu Peabody de Yale](https://peabody.collections.yale.edu/view/object/e0a3c5d7-989e-4e14-94a6-53338343c5cf): lida. As fotos em que a linha do 15 se lê como 1 e 15, e o lugar do resultado do 12, quebrado.
+  - [Tabuadas e recíprocos babilônicos, página da Universidade de Stony Brook, sem autor nem data](https://www.math.stonybrook.edu/~tony/whatsnew/may12/tablets/bab-mult2.html): lida. A transcrição de parte da NBC 7344, com 1 na linha do 12 e o 19 como 20 menos 1.
+  - [Ficha e transcrição da tabuleta MMA 57.16.02, na CDLI](https://cdli.earth/artifacts/273569): lida. Outra tabuada do 5, do Metropolitan Museum, com 1 e 15 na linha do 15.
+  - [Peter Damerow, "The Impact of Notation Systems", 2016](https://mprl-series.mpg.de/studies/8/4/index.html): lida em parte (seção 3.6). A invenção posta em Ur III, com provas muito escassas.
+  - [Alexander Jones, "Numbers on Clay", 2010](https://isaw.nyu.edu/exhibitions/before-pythagoras/pamphlet.pdf): lida (o texto). As dezenas à esquerda das unidades e os sinais de 1 a 50.
   - [Duncan J. Melville, "Cuneiform numbers", 2003](https://myslu.stlawu.edu/~dmel/mesomath/Numbers.html): lida (o texto). A cunha vertical para 1 e a de canto para 10.
   - [Dirk Schlimm e Katherine Skosnik, "Symbols for nothing", 2010](https://www.cs.mcgill.ca/~dirk/schlimm_skosnik_2010-CSHPM-symbolsfornothing.pdf): lida em parte (pp. 1 e 4–9). O espaço na casa vazia, a dúvida que ele cria e o sinal separador da era selêucida. Não se usa para a forma dos sinais.
-  - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (pp. 364–365, 375 e 377–378). O babilônico como o primeiro sistema posicional.
+  - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (pp. 362–376). O babilônico como o primeiro sistema posicional, a forma dos sinais, a casa vazia e onde esses números eram usados.
   - [Jens Høyrup, *Algebra in Cuneiform*, introdução, 2017](https://mprl-series.mpg.de/textbooks/2/2/index.html): lida em parte (o contexto histórico e o quadro da p. 14). A escrita por posição servia às contas intermediárias.
-  - [Michelle Manes, *Mathematics for Elementary Teachers*, seção 2.5](https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematics_for_Elementary_Teachers_(Manes)/02%3A_Place_Value/2.05%3A_Number_Systems): lida em parte (as definições). O valor da posição, só para comparar.
-- **Exemplo ou figura:** a tabuada do 5 da tabuleta NBC 7344, de Yale, em que 12 × 5 = 60 é uma cunha só, igual ao 1, e 15 × 5 = 75 é 1:15, ou seja, 1 × 60 + 15; o mesmo sinal pode valer 1 ou 60, e só o contexto diz qual. Figura: 75 nos sinais babilônicos, com o valor de cada casa.
+- **Exemplo ou figura:** a tabuada do 5 da tabuleta NBC 7344, de Yale, em que 12 × 5 = 60 é uma cunha só, igual ao 1, e 15 × 5 = 75 é 1:15, ou seja, 1 × 60 + 15; o mesmo sinal pode valer 1 ou 60, e só o contexto diz qual. Figuras: os sinais de 1 a 9 e de 10 a 50; o 75 nos sinais babilônicos, com o valor de cada casa; o 75 antes e depois de passar uma casa; e duas cunhas verticais lidas como 2, 61 e 3601, conforme o espaço.
 - **Matemática:** demonstra que passar uma casa para a esquerda multiplica o número por 60.
 
 | Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
@@ -373,9 +377,17 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
 - **"A posição muda o valor", o que as fontes mudaram (29/12/2026):**
   - o exemplo vem de uma tabuleta real, a NBC 7344;
   - a origem é dita da Mesopotâmia, com as provas mais antigas de cerca de 2112 a 2004 a.C.; os números se chamam babilônicos porque a maioria das tabuletas é babilônica antiga; "o primeiro sistema posicional conhecido" vai como afirmação de Chrisomalis;
-  - o capítulo diz que essa escrita servia às contas, e que animais e dias de trabalho iam em sistema aditivo;
+  - o capítulo diz que essa escrita servia às contas, e que animais e trabalhadores se contavam em sistema aditivo;
   - em todo o livro, o número na base 60 se transcreve com dois-pontos (1:15), porque a vírgula se confunde com a decimal;
   - o conceito se chama "passar uma casa", e não "andar uma casa", porque "andar" já é, em "Contar em grupos", o nível de um grupo (decisão do autor, 30/12/2026).
+- **"A posição muda o valor", a linha do 75 e o destino de cada divergência do relatório de fontes (30/12/2026):**
+  - a linha do 15 da NBC 7344 traz 1 e 15: foi relida nas fotos de Yale e no desenho da página de Stony Brook, e a tabuada irmã do Metropolitan Museum, transcrita na CDLI, traz o mesmo. O capítulo diz que a leitura é do livro;
+  - a ficha de Yale dá a tabuleta como inédita, com remissão a Neugebauer e Sachs, *Mathematical Cuneiform Texts*, 1945, p. 22; Melville diz que ela saiu nesse livro. O capítulo não entra nisso, porque a obra não foi consultada;
+  - vão ao capítulo, com o nome de quem defende cada versão: a data da origem, se o sistema servia para calcular ou para anotar, se o 1 e o 60 do sistema aditivo eram o mesmo sinal, se o sinal selêucida aparecia no fim do número e quando começa a época selêucida (332 a.C. em Chrisomalis, 300 a.C. em Schlimm e Skosnik);
+  - ficam de fora a data de cerca de 400 a.C. que o MacTutor dá ao sinal da casa vazia e os casos discutidos por Fincke, Horowitz e Ratzon: a história desse sinal é do volume sobre o zero;
+  - ficam de fora o ano e o rei da tabuleta YBC 1793, em que as fontes divergem: o capítulo só dá o período de Ur III;
+  - fica de fora a data que a CDLI dá à tabuada HS 217a, de cerca de 1400 a 1100 a.C., que destoa do intervalo de mais de mil anos sem o sistema: o capítulo dá o intervalo como afirmação de Chrisomalis, com o "ao que parece" dele;
+  - sai a seção 2.5 de Michelle Manes: o capítulo não precisou dela, e a afirmação do primeiro sistema posicional vai só com o nome de Chrisomalis.
 - **"O vinte dos maias", o que as fontes mudaram (29/12/2026):**
   - os números maias em casas que sobraram contam só tempo; por isso 47 e 276 são dias, e com duas casas a conta é a da base vinte;
   - a terceira casa vale 360; o livro não diz que havia escrita em casas na base vinte pura, porque nenhum documento conhecido a mostra. O 400 aparece na fala e no relato de Diego de Landa sobre o cacau;
@@ -401,7 +413,6 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
 
 A que for respondida sai daqui e vira decisão.
 
-- "A posição muda o valor": a linha do 75 na tabuleta NBC 7344 foi lida na foto, e nenhuma página aberta a transcreve. A transcrição impressa é a de Neugebauer e Sachs, *Mathematical Cuneiform Texts*, 1945, p. 22. Pede segunda conferência antes de o capítulo ser escrito.
 - "O vinte dos maias": o 16 do número 236, na p. 49 do Códice de Dresden, está gasto na reprodução de Förstemann e foi confirmado só pelo valor que ele e Aldana dão. Pede segunda conferência, numa foto do códice, antes da figura.
 - "De uma base para outra": quem primeiro enunciou ou provou que a escrita em cada base existe e é única, e quem criou o método das divisões sucessivas. Já se procurou em Knuth, Pascal, Cantor, Stolz e Strickland; falta Anton Glaser, *History of Binary and Other Nondecimal Numeration*, 1981 (livro impresso, não li). Sem resposta, o capítulo fica como está.
 - "Quantos de cada": os sinais de 70 e 90 nos ossos oraculares. Estariam em Redouane Djamouri, ["L'emploi des signes numériques dans les inscriptions Shang"](https://www.persee.fr/doc/oroc_0754-5010_1994_num_16_16_989), 1994, que não li, porque o site recusou o acesso automático. Sem resposta, o capítulo fica como está.
