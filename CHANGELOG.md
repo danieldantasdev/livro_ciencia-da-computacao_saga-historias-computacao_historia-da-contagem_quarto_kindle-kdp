@@ -20,6 +20,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Definição de "Correspondência um a um" no glossário: agora vale nas duas direções, de um conjunto para o outro e de volta.
 - Definição de "Base" no glossário: agora vale também para a contagem com as próprias coisas e na fala, e não só para a escrita.
 
+### Corrigido
+
+- No EPUB, as tabelas e os endereços longos das referências cabem na tela do celular, sem passar da margem.
+
 ### Removido
 
 - Página provisória que avisava que os capítulos ainda não tinham chegado.
