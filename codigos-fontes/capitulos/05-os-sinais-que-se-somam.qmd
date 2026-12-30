@@ -78,7 +78,7 @@ Guarde esse 15, a soma dos algarismos do nosso 276. Ele não serve para ler o no
 
 A regra de repetir até nove não nasceu pronta. Os números egípcios mais antigos que se conhecem vêm de uma tumba de Abidos, chamada U-j, de cerca de 3250 a.C. Os das tabuletas de Uruk, do capítulo [-@sec-da-argila-a-escrita], já estavam em uso mais ou menos nessa época, mas Chrisomalis acha provável que o sistema egípcio tenha nascido sem influência da Mesopotâmia [@chrisomalis-tese].
 
-Na tumba havia quase 200 etiquetas de osso e marfim, e 45 delas trazem números, diz Annette Imhausen num verbete de 2026 [@imhausen-calculo]. Num artigo de 2022, ela falava em cerca de 100 etiquetas com incisões [@imhausen-usos-da-matematica]. Nenhuma fonte do capítulo diz se as duas contagens falam do mesmo conjunto. Nos números dessas etiquetas, não aparece nenhum sinal para o 10, e há etiquetas com mais de nove traços [@chrisomalis-tese].
+Na tumba havia quase 200 etiquetas de osso e marfim, e 45 delas trazem números, diz Annette Imhausen num verbete de 2026 [@imhausen-calculo]. Num artigo de 2022, ela falava em cerca de 100 etiquetas com incisões [@imhausen-usos-da-matematica]. Nenhuma fonte do capítulo diz se as duas contagens falam do mesmo conjunto. Nos números dessas etiquetas, não aparece nenhum sinal para o 10, e alguns têm mais de nove traços [@chrisomalis-tese].
 
 Uns dois séculos depois, já havia sinais até o milhão. A prova mais antiga dos quatro maiores, do 1000 ao milhão, é a cabeça de maça do rei Narmer [@imhausen-calculo], um objeto ritual [@imhausen-usos-da-matematica]. A maça era um bastão de cabeça pesada, usado como arma [@memphis-macas]. A definição é de uma página da Universidade de Memphis, nos Estados Unidos, sem autor nem data, consultada em dezembro de 2026.
 
@@ -135,7 +135,7 @@ O resultado só fala da escrita hieroglífica comum, e até $999\,999$. Os egíp
 
 **Acima de $999\,999$.** O sinal do milhão deixou cedo de ser usado como número. Para Chrisomalis, foi depois da época das duas primeiras dinastias [@chrisomalis-tese]; para Imhausen, parece ter sido a partir do Médio Império [@imhausen-calculo]. Entre uma época e outra vão séculos. As duas primeiras dinastias terminam por volta de 2675 a.C., e o Médio Império começa por volta de 1980 a.C., segundo uma cronologia da mesma Universidade de Memphis, também em página sem autor nem data, consultada em dezembro de 2026 [@memphis-cronologia].
 
-Sem o sinal do milhão, um número muito grande pediria montes de girinos. A saída foi multiplicar. Um texto da época dos Ptolomeus, de 332 a 30 a.C. para Sethe [@sethe-numeros], traz um girino e, debaixo dele, o número 270: são 270 vezes cem mil, ou 27 milhões [@chrisomalis-tese]. Em vez de 270 girinos, bastam um girino, duas cordas e sete arcos.
+Sem o sinal do milhão, um número muito grande pediria montes de girinos. A saída foi multiplicar. Um texto da época dos Ptolomeus, que Sethe põe entre 332 e 30 a.C. [@sethe-numeros], traz um girino e, debaixo dele, o número 270: são 270 vezes cem mil, ou 27 milhões [@chrisomalis-tese]. Em vez de 270 girinos, bastam um girino, duas cordas e sete arcos.
 
 Isso era raro? Chrisomalis, em 2003, só conhecia dois documentos hieroglíficos com esse recurso [@chrisomalis-tese]. Héctor Horacio Gerván, num artigo de 2025, o vê em uso para $100\,000$ e $10\,000$ desde o Novo Império, e raramente para 1000 [@gervan-numeros]. Na cronologia da Universidade de Memphis, o Novo Império vai de cerca de 1539 a 1075 a.C. [@memphis-cronologia].
 
@@ -206,7 +206,9 @@ O que dá para dizer é que a subtração já existia no século II a.C., se est
 
 O que Chrisomalis dá como quase certo é que os sinais menores que mil vieram dos etruscos, povo vizinho que dominou Roma nos primeiros tempos. Os sinais dos dois são muito parecidos [@chrisomalis-tese].
 
-E de onde os etruscos os tiraram? A tese discute mais de uma resposta e aceita, por enquanto, a dos entalhes, isto é, cortes numa vara de contagem [@chrisomalis-tese]. Outras duas explicações estão em Theodor Mommsen. A das letras gregas serve aos sinais romanos de 50, 100 e 1000 e, ao que lhe parecia, também ao 100 etrusco. A das mãos serve aos sinais de 1, 5 e 10, que ele dava como comuns aos dois povos [@mommsen-roma]. O livro dele foi consultado em dezembro de 2026, numa tradução inglesa do Wikisource, em página sem data.
+E de onde os etruscos os tiraram? A tese discute mais de uma resposta e aceita, por enquanto, a dos entalhes, isto é, cortes numa vara de contagem [@chrisomalis-tese].
+
+Theodor Mommsen contava outra história. Os sinais de 1, 5 e 10, comuns a romanos, etruscos e outros povos da Itália, viriam das mãos. Os romanos de 50, 100 e 1000 viriam de letras gregas, e o 100 etrusco também, ao que lhe parecia. E, para ele, foram os etruscos que tomaram dos romanos ao menos o sinal de 50 [@mommsen-roma]. O livro dele foi consultado em dezembro de 2026, numa tradução inglesa do Wikisource, em página sem data.
 
 **De entalhes.** Os sinais etruscos de 1, 5 e 10 nasceriam de cortes numa vara de contagem, e os outros sinais, de novos riscos e círculos em volta deles. É o que Paul Keyser defende num artigo de 1988, que este livro não consultou e só conhece por Chrisomalis. A tese aponta a fraqueza da explicação: varas costumam ser de madeira, e não chegou até nós nenhuma prova de que os etruscos contassem assim [@chrisomalis-tese].
 
