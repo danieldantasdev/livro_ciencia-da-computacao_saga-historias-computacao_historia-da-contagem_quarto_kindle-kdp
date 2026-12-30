@@ -16,7 +16,9 @@ book:
     - colecao.qmd
     - agradecimentos.qmd
     - sobre-o-autor.qmd
-    - capitulos/01-introducao.qmd
+    - part: "Contar sem escrever"
+      chapters:
+        - capitulos/01-contar-sem-numeros.qmd
     - referencias.qmd
 
 bibliography: referencias.bib

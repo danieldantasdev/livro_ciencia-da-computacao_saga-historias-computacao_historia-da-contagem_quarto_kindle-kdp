@@ -21,7 +21,9 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Algarismo | Cada sinal de 0 a 9 e as formas indianas de que eles vieram | dígito, cifra |
 | Base | O tamanho do grupo com que um sistema de numeração conta | |
 | Casa | O lugar de um sinal num sistema posicional | |
-| Correspondência um a um | Ligar cada coisa de um conjunto a uma, e só uma, do outro | bijeção, correspondência biunívoca |
+| Conjunto | Qualquer reunião de coisas, como um rebanho ou um monte de pedras | |
+| Correspondência um a um | Ligação entre as coisas de dois conjuntos em que cada uma, de um lado e do outro, fica com uma, e só uma, do outro lado; o verbo é "combinar um a um" | bijeção, correspondência biunívoca |
+| Mesma quantidade | O que dois conjuntos têm quando há uma correspondência um a um entre eles | |
 | Número | A quantidade, seja qual for a escrita | |
 | Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |
 | Sinal | Cada marca usada para escrever um número, em qualquer sistema de numeração | símbolo (para a marca que escreve um número) |
