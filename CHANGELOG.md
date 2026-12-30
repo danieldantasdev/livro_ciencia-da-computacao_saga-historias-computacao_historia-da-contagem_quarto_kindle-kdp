@@ -13,12 +13,12 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Capítulo "Contar em grupos": o que é a base, pelos grupos de dez, de vinte e de sessenta, a demonstração de que o resto é menor que o grupo e de que o resultado é um só, a potência como grupo de grupos, e o que se sabe e o que se supõe sobre a origem do dez, do vinte e do sessenta, com duas figuras, exemplos e exercícios com gabarito.
 - "Conjunto" e "Mesma quantidade" no glossário, como o capítulo "Contar sem números" os define.
 - "Hipótese" e "Risco" no glossário, como o capítulo "O osso de Ishango" os usa.
-- "Potência" no glossário, como o capítulo "Contar em grupos" a define.
+- "Agrupamento", "Andar" e "Potência" no glossário, como o capítulo "Contar em grupos" os usa.
 
 ### Alterado
 
 - Definição de "Correspondência um a um" no glossário: agora vale nas duas direções, de um conjunto para o outro e de volta.
-- Definição de "Base" no glossário: agora vale também para a contagem falada, e não só para a escrita.
+- Definição de "Base" no glossário: agora vale também para a contagem com as próprias coisas e na fala, e não só para a escrita.
 
 ### Removido
 

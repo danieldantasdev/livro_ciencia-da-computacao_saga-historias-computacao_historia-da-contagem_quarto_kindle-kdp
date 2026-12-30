@@ -45,7 +45,7 @@ A figura passa dos 12 elementos do `PADROES.md`: são 16 grupos com a quantidade
 | `quarenta-e-sete-em-grupos` | figura geométrica | os mesmos 47 pontos, nos mesmos lugares, com contornos de dez e com contornos de vinte, e o resto em pontos vazios; entra na seção "O mesmo rebanho, dois agrupamentos" e volta na do resto | nenhuma fonte: o exemplo é do livro, e a legenda diz isso; não substitui tabela |
 | `caixa-de-macos` | árvore | uma caixa com dez maços, e cada maço com dez varetas; entra na seção "Grupos de grupos" | nenhuma fonte: o exemplo é do livro, e a legenda diz isso; não substitui tabela |
 
-Contados os pontos e as varetas um a um, as duas passam dos 12 elementos do `PADROES.md`. Ficam como exceção, porque a quantidade é o que elas mostram: com menos pontos, a primeira deixaria de ser o 47 do texto, e, com menos varetas, a segunda deixaria de ser cem. Sem essa conta, a primeira tem 12 elementos: dois títulos, seis contornos, dois restos e o rótulo de cada um.
+Contados os pontos e as varetas um a um, as duas passam dos 12 elementos do `PADROES.md`. Ficam como exceção, porque a quantidade é o que elas mostram: com menos pontos, a primeira deixaria de ser o 47 do texto, e, com menos varetas, a segunda deixaria de ser cem. Sem essa conta, a primeira tem 12 elementos: dois títulos, seis contornos, dois restos e o rótulo de cada um. A segunda passa do limite mesmo sem as varetas, com 24: uma caixa, dez linhas, dez maços e três rótulos. Os dez maços são o que ela mostra.
 
 **Não fazer:**
 
