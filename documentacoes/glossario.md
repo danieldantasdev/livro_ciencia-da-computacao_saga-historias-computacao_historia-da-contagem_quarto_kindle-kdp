@@ -18,8 +18,8 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Sumário | O `documentacoes/sumario.md`: as milestones do livro, o que cada uma entrega e até quando | calendário do livro |
 | Plano das figuras | O `documentacoes/plano-das-figuras.md`: cada figura, decidida antes do desenho | roteiro de imagens |
 | Plano de lançamento | O `documentacoes/plano-de-lancamento.md`: o que fazer antes, no dia e depois da publicação | plano de marketing |
-| Algarismo | Cada sinal de 0 a 9 e as formas indianas de que eles vieram | dígito, cifra |
 | Agrupamento | O trabalho de juntar coisas em grupos do mesmo tamanho, até não dar para completar mais nenhum | |
+| Algarismo | Cada sinal de 0 a 9 e as formas indianas de que eles vieram | dígito, cifra |
 | Andar | Cada nível, quando se fazem grupos de grupos; no primeiro andar juntam-se as próprias coisas, e em cada um dos seguintes, os grupos do andar de baixo | |
 | Base | O tamanho do grupo com que se conta, seja com as próprias coisas, na fala ou na escrita | |
 | Casa | O lugar de um sinal num sistema posicional | |

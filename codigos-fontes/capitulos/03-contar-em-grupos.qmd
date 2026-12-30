@@ -28,7 +28,7 @@ Para comparar dois tamanhos de grupo, convém uma quantidade menor. Imagine um r
 
 ![Os mesmos 47 pontos, juntados de dez em dez e de vinte em vinte. Os pontos vazios são o resto. Exemplo montado pelo livro, desenho do autor.](../figuras/quarenta-e-sete-em-grupos.png){#fig-quarenta-e-sete-em-grupos width=80% fig-alt="Dois desenhos, um acima do outro, cada um com 47 pontos nos mesmos lugares. No de cima, com o título De dez em dez, quatro contornos cercam dez pontos cheios cada um, e sete pontos vazios ficam fora, com o rótulo resto 7. No de baixo, com o título De vinte em vinte, dois contornos cercam vinte pontos cheios cada um, e os mesmos sete pontos vazios ficam fora, com o rótulo resto 7."}
 
-Em cima, são 4 grupos de dez e sobram 7. A conta é $4 \times 10 + 7 = 47$, em que o sinal $\times$ se lê "vezes". Embaixo, são 2 grupos de vinte e sobram 7: $2 \times 20 + 7 = 47$. Em grupos de sessenta, o rebanho não completa nenhum: são 0 grupos e sobram as 47.
+Em cima, são 4 grupos de dez e sobram 7. A conta é $4 \times 10 + 7 = 47$, em que o símbolo $\times$ se lê "vezes". Embaixo, são 2 grupos de vinte e sobram 7: $2 \times 20 + 7 = 47$. Em grupos de sessenta, o rebanho não completa nenhum: são 0 grupos e sobram as 47.
 
 Quem quiser pode saltar a definição a seguir e ir para o parágrafo que começa com "Em outras palavras".
 
@@ -65,7 +65,7 @@ Isso vale para o 47 e o 10. Para dizer que vale sempre, damos uma letra a cada q
 - $g$ é quantos grupos se completam; ali, 4;
 - $r$ é o resto; ali, 7.
 
-O sinal $<$ se lê "é menor que", como em $7 < 10$. O resultado a seguir vale até para grupos de uma coisa só, embora 1 não seja uma base: o raciocínio é o mesmo. Quem preferir pode saltar para o próximo "Em outras palavras".
+O símbolo $<$ se lê "é menor que", como em $7 < 10$. O resultado a seguir vale até para grupos de uma coisa só, embora 1 não seja uma base: o raciocínio é o mesmo. Quem preferir pode saltar para o próximo "Em outras palavras".
 
 ::: {#thm-agrupamento}
 ## O resultado do agrupamento
@@ -150,7 +150,7 @@ Um caso que mostra isso está num artigo de 1907, de Roland B. Dixon e A. L. Kro
 
 O artigo conta também um teste. Pediu-se a um homem que contasse os dedos de outras pessoas, com as mãos postas no chão. Ele os separou de quatro em quatro. O costume dele era contar com varetas [@dixon-kroeber-california].
 
-Um artigo de 2011 lembra um modo de chegar ao quatro com a mão: contar os espaços entre os dedos, em vez dos dedos [@bender-beller-dedos].
+Um artigo de 2011 lembra um modo de chegar ao quatro com a mão: contar os espaços entre os dedos, em vez dos dedos [@bender-beller-dedos]. Comrie, no documento sem data, liga esses espaços ao oito, e não ao quatro, em línguas da Califórnia que ele não nomeia [@comrie-tipologia]. Uma mão tem quatro espaços, e as duas têm oito.
 
 A leitura do livro é que a mão oferece mais de um jeito de agrupar, e nem todo povo a usou do mesmo modo.
 
@@ -176,9 +176,11 @@ Por que sessenta? Não se sabe [@lombardi-divisao-da-hora]. Há várias hipótes
 
 **A mistura de dois sistemas.** O 60 teria nascido da união de um sistema de base 6 com um de base 10. Em 1919, Florian Cajori já registrava a ideia como palpite, numa obra que consultamos numa transcrição do Wikisource. Ele não diz no texto de quem era a ideia e, em nota, remete a outra, de 1907, que não consultamos [@cajori-babilonios]. A troca entre dez e seis, vista acima, combina com ela, mas não a prova: a leitura deste livro é que um povo só também pode alternar os grupos.
 
-**Os pesos e as medidas.** Segundo Powell, Otto Neugebauer explicava o 60, desde 1927, por um sistema decimal em contato com a pesagem e a medição. Este livro não consultou o texto de Neugebauer. Powell considera falsa essa conclusão [@powell-sessenta]. Jens Høyrup, num texto de 2010, acrescenta o motivo das datas: sabe-se agora que o sistema de pesos foi criado muito depois da contagem por sessenta [@hoyrup-historiografia].
+**Os pesos e as medidas.** Segundo Powell, Otto Neugebauer explicava o 60, desde 1927, por um sistema decimal em contato com a pesagem e a medição. Este livro não consultou o texto de Neugebauer. Powell considera falsa essa conclusão [@powell-sessenta]. Jens Høyrup, num texto de 2010, conta que François Thureau-Dangin mostrou, em 1932, que os sistemas de medida não podem ser o ponto de partida da contagem por sessenta [@hoyrup-historiografia]. Este livro também não consultou o texto de 1932.
 
-O caminho até o relógio foi longo. No tratado *Almagesto*, de cerca do ano 150, Cláudio Ptolomeu dividiu cada grau de latitude e de longitude em 60 partes, e cada parte em outras 60. Os astrônomos gregos usavam técnicas criadas antes pelos babilônios, que faziam na base 60 as contas da astronomia. A primeira divisão, chamada *partes minutae primae*, ficou conhecida simplesmente como "minuto". O que Ptolomeu dividiu foi o grau, e não a hora. Os minutos só entraram na medida diária do tempo muitos séculos depois, e os primeiros relógios mecânicos que os mostravam apareceram perto do fim do século XVI [@lombardi-divisao-da-hora].
+O caminho até o relógio foi longo, como conta Lombardi. No tratado *Almagesto*, de cerca do ano 150, Cláudio Ptolomeu dividiu cada grau de latitude e de longitude em 60 partes, e cada parte em outras 60. Os astrônomos gregos usavam técnicas criadas antes pelos babilônios, que faziam na base 60 as contas da astronomia. A primeira divisão, chamada *partes minutae primae*, ficou conhecida simplesmente como "minuto". O que Ptolomeu dividiu foi o grau, e não a hora. Os minutos só entraram na medida diária do tempo muitos séculos depois, e os primeiros relógios mecânicos que os mostravam apareceram perto do fim do século XVI [@lombardi-divisao-da-hora].
+
+Cajori registrava outra versão em 1919: a divisão da hora em minutos e segundos era atribuída aos babilônios. Ele não diz quem a atribuía [@cajori-babilonios]. Nenhuma fonte deste capítulo decide entre as duas versões.
 
 ## Exemplos
 

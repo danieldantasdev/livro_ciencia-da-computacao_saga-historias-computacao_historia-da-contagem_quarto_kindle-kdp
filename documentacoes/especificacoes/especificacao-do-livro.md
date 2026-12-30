@@ -325,10 +325,10 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - os 90 mil anos citados por Pletser (2012) e por Pletser e Huylebrouck (2016) ficam de fora: os dois textos os dão como possibilidade, e não como medida do osso;
   - o estudo de 2026, com réplicas do osso, entra como o teste da leitura numérica (30/12/2026): os participantes erraram demais para um uso exato, mas os próprios autores dizem que eles não tinham prática com riscos e que a função do osso continua em aberto. O capítulo não diz que o teste derrubou a contagem.
 - **"Contar em grupos", o que as fontes mudaram (29/12/2026):**
-  - a ligação da base dez com os dez dedos é hipótese; o que se afirma é que em muitas línguas as palavras para dez e vinte vêm de mãos e pés, com um dialeto do yuki, da Califórnia, que contava de quatro em quatro, como contraexemplo;
-  - ninguém sabe ao certo por que 60: o capítulo traz os divisores e, como palpite antigo, a junção de dois sistemas; a explicação de Neugebauer pelos pesos e medidas entra como hipótese que Powell e Høyrup recusam; a contagem nas falanges sai, porque nenhuma fonte aberta a mostra entre os sumérios;
+  - a ligação da base dez com os dez dedos é hipótese; o que se afirma é que em muitas línguas os nomes de alguns números vêm de mãos e pés, com um dialeto do yuki, da Califórnia, que contava de quatro em quatro, como contraexemplo (redação acertada em 30/12/2026);
+  - ninguém sabe ao certo por que 60: o capítulo traz os divisores e, como palpite antigo, a junção de dois sistemas; a explicação de Neugebauer pelos pesos e medidas entra como hipótese que Powell e Høyrup recusam (acrescentada em 30/12/2026); a contagem nas falanges sai, porque nenhuma fonte aberta a mostra entre os sumérios;
   - o "quatre-vingts" entra como vestígio da contagem por vinte, com a origem discutida, sem a herança gaulesa;
-  - o 60 da hora veio da Mesopotâmia pela divisão do grau e só séculos depois entrou no uso diário; o capítulo não diz que os babilônios dividiram a hora.
+  - o 60 da hora veio da Mesopotâmia pela divisão do grau e só séculos depois entrou no uso diário; o capítulo não diz que os babilônios dividiram a hora, mas conta que Cajori, em 1919, registrava essa versão, porque as duas fontes discordam (acrescentado em 30/12/2026).
 - **"Os sinais que se somam", o que as fontes mudaram (29/12/2026):**
   - a demonstração vale só para a hieroglífica comum e até 999 999; a hierática entra em um parágrafo, como a saída egípcia para escrever menos;
   - o objetivo dizia "os números grandes ficam longos"; o que alonga é a soma dos algarismos, e 1 000 é um sinal só;
