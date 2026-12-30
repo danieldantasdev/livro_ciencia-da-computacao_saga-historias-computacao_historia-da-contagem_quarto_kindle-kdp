@@ -54,7 +54,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Sinal | Cada marca usada para escrever um número, em qualquer sistema de numeração | símbolo (para a marca que escreve um número) |
 | Sistema aditivo | Sistema de numeração em que o valor do número escrito é a soma dos valores dos seus sinais, e cada sinal vale sempre o mesmo, esteja onde estiver | |
 | Sistema de numeração | As regras para escrever os números | sistema numérico |
-| Sistema multiplicativo | Sistema de numeração que diz quantos há de cada grupo e soma tudo, como o chinês | sistema híbrido |
+| Sistema multiplicativo | Sistema de numeração que diz quantos há de cada tamanho de grupo e soma tudo, como o chinês | sistema híbrido |
 | Sistema posicional | Sistema de numeração em que o número se escreve em casas, cada casa tem um valor, e o valor de um sinal depende da casa em que ele está | notação posicional |
 | Tabuleta numérica | Pedaço achatado de argila só com impressões de selo e números, sem sinal que diga o que foi contado | tabuleta impressa |
 | Transcrição | O número antigo passado para os nossos algarismos, sem mudar de base; na base 60, com dois-pontos entre as casas, como 1:15 | |
