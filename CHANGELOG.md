@@ -6,6 +6,14 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Capítulo "Contar sem números", o primeiro do livro: como se compara e se guarda uma quantidade com sementes, pedras, varetas, entalhes e partes do corpo, com a demonstração de que dois rebanhos que combinam com o mesmo monte de pedras têm a mesma quantidade, uma figura, exemplos e exercícios com gabarito.
+
+### Removido
+
+- Página provisória que avisava que os capítulos ainda não tinham chegado.
+
 ## [0.1.0] · Estrutura inicial - 2026-12-29
 
 ### Adicionado

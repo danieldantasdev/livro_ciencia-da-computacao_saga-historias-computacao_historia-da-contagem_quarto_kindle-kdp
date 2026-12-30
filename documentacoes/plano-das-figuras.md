@@ -10,16 +10,15 @@ Cada figura está em uma de três situações: **fazer** entra na tarefa que a d
 
 | Capítulos | Tarefa | Fazer | Opcional |
 | --- | --- | --- | --- |
-| (preencher) | (preencher: `#N`) | (preencher) | (preencher) |
+| Contar sem números | #5 | `ovelhas-e-pedras` | nenhuma |
 
-## Capítulo 1. (preencher o título)
+## Capítulo 1. Contar sem números
 
 | Arquivo | Tipo | O que mostra e onde entra | Fontes e tabela |
 | --- | --- | --- | --- |
-| (preencher: nome sem acento, com hífen) | (preencher) | (preencher: o que o desenho traz e em que seção fica) | (preencher: as chaves do `referencias.bib` e a tabela que a figura substitui, ou "nenhuma") |
-
-**Opcional:** (preencher, ou apagar a linha)
+| `ovelhas-e-pedras` | grafo | três ovelhas ligadas uma a uma a três pedras do monte, e uma quarta pedra sem par; entra na seção "O pastor e o monte de pedras" | nenhuma fonte: a cena é inventada, e a legenda diz isso; não substitui tabela |
 
 **Não fazer:**
 
-- (preencher: o que foi descartado e por quê)
+- Os dois rebanhos ligados pelo mesmo monte: a tabela da seção "O mesmo monte, a mesma quantidade" já mostra os pares, e a figura a repetiria.
+- As posições da contagem pelo corpo: pediria o desenho de uma pessoa, que o estilo das figuras não admite.
