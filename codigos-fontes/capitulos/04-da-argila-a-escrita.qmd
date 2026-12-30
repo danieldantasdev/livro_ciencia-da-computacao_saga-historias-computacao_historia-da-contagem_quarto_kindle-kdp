@@ -27,7 +27,7 @@ Uma pedra para cada animal, sem repetir nem esquecer nenhum: é a correspondênc
 
 Há ainda a idade. O ovo de Nuzi é de cerca de 1500 a.C., segundo a pesquisadora Denise Schmandt-Besserat [@schmandt-besserat-fichas]. Um catálogo digital de textos cuneiformes, a escrita da Mesopotâmia feita de traços em forma de cunha, o põe num período que vai de cerca de 1400 a 1100 a.C.; o registro, consultado em dezembro de 2026, não tem autor, só os nomes de quem editou os dados [@cdli-ovo-de-nuzi]. Nos dois casos, a escrita já era bem conhecida em Nuzi. Objetos parecidos, mas sem texto, são uns 2 mil anos mais velhos [@woods-escrita-mesopotamica].
 
-Schmandt-Besserat dá muito valor à peça: chama-a de Pedra de Roseta, como a pedra que ajudou a decifrar os hieróglifos egípcios, porque ela teria revelado para que serviam os objetos da próxima seção [@schmandt-besserat-fichas]. A leitura deste livro é mais cautelosa. O ovo é uma curiosidade, e não a prova de como os números começaram a ser escritos. Essa história está nos objetos mais velhos.
+Schmandt-Besserat dá muito valor à peça: chama-a de Pedra de Roseta, como a pedra que ajudou a decifrar os hieróglifos egípcios, porque ela teria revelado para que serviam os objetos da próxima seção [@schmandt-besserat-fichas]. Woods também não duvida de que ela tenha servido para registrar uma entrega de ovelhas [@woods-escrita-mesopotamica]. A leitura deste livro é mais cautelosa. O ovo é uma curiosidade, e não a prova de como os números começaram a ser escritos. Essa história está nos objetos mais velhos.
 
 ### Fichas de argila
 
@@ -45,13 +45,13 @@ Entre cerca de 3500 e 3400 a.C., aparece outro jeito de guardar as fichas: fecha
 
 As bolas têm de 5 a 9 centímetros de diâmetro [@schmandt-besserat-fichas]. Os estudiosos as chamam de *bullae* ou de **envelopes** [@englund-uruk-tardio]. Este livro fica com a segunda palavra.
 
-O envelope protege, mas também esconde: para saber o que há dentro, é preciso quebrá-lo. Em alguns deles, alguém deixou a resposta do lado de fora. Antes de fechar a bola, apertou as fichas contra a argila, e cada uma deixou ali a sua marca [@woods-escrita-mesopotamica]. Outras marcas foram feitas com os dedos ou com um **estilete**, a haste de escrever na argila [@damerow-escrita-e-aritmetica].
+O envelope protege, mas também esconde: para saber o que há dentro, é preciso quebrá-lo. Em alguns deles, alguém deixou a resposta do lado de fora. Antes de fechar o envelope, apertou as fichas contra a argila, e cada uma deixou ali a sua marca [@woods-escrita-mesopotamica]. Outras marcas foram feitas com os dedos ou com um **estilete**, a haste de escrever na argila [@damerow-escrita-e-aritmetica].
 
 A ideia de que isso levou à escrita é do arqueólogo Pierre Amiet, que estudou envelopes de Susa, no Irã, na década de 1960. Conhecemos o argumento dele pelo catálogo de 2010: com as marcas por fora, ninguém precisaria quebrar o envelope para conferir a conta, e do hábito de marcar quantidades na argila poderia ter nascido a escrita [@woods-escrita-mesopotamica].
 
 E as marcas dizem a verdade? Quase sempre, segundo Schmandt-Besserat. Em 1986, ela contou 16 envelopes marcados e escreveu que as marcas repetiam o número e a forma das fichas de dentro, salvo em dois, ambos de Susa. Num, há três marcas redondas e, ao que parece, só havia duas esferas. No outro, a quantidade bate, mas as formas não [@schmandt-besserat-fichas].
 
-Falta saber como ela conferiu os 16, porque o mesmo artigo só fala em 14 envelopes abertos, e não explica [@schmandt-besserat-fichas]. E o que se pôde conferir é pouco. Englund tratou, em 2006, só dos envelopes de povoados do fim do período de Uruk, no quarto milênio a.C. Conheciam-se cerca de 130, e 80 continuavam intactos. Até pouco antes, só de cinco se sabia com certeza o conteúdo [@englund-uruk-tardio]. Os 14 de Schmandt-Besserat incluem outros lugares e épocas, e por isso as duas contas não se comparam diretamente.
+Falta saber como ela conferiu os 16, porque o mesmo artigo só fala em 14 envelopes abertos, e não explica [@schmandt-besserat-fichas]. E o que se pôde conferir é pouco. Englund tratou, em 2006, só dos envelopes de povoados do fim do período de Uruk, no quarto milênio a.C. Conheciam-se cerca de 130, e 80 continuavam intactos. Até pouco antes, só de cinco se sabia com certeza o conteúdo; depois se somaram 13, já abertos, de uma coleção norueguesa [@englund-uruk-tardio]. Os 14 de Schmandt-Besserat incluem outros lugares e épocas, e por isso as duas contas não se comparam diretamente.
 
 ### Do envelope à tabuleta
 
@@ -65,7 +65,7 @@ Na divisão de Englund, as fichas soltas vêm antes de cerca de 3500 a.C., os en
 
 O passo que falta à figura veio, nessa divisão, por volta de 3300 a.C. Ao lado dos números, aparecem um ou dois sinais que dizem o que foi contado, como ovelhas e cabras, tecidos ou gordura de leite [@englund-proto-elamita]. Agora a tabuleta conta quantos e de quê.
 
-Repare que a figura não tem setas. Elas sugeririam uma fila, em que cada objeto aposenta o anterior, e isso não está provado. Dahl divide a história em outros três passos: as fichas fechadas em bolas de argila; as marcas por fora e, depois, as tabuletas numéricas; e, por fim, as tabuletas com números e sinais de coisa. Ele avisa que os passos podem ter se sobreposto, e que o mais provável é que tenham [@dahl-escrita-cuneiforme]. Para Damerow, os envelopes e as tabuletas numéricas surgiram mais ou menos na mesma época [@damerow-escrita-e-aritmetica].
+Repare que a figura não tem setas. Elas sugeririam uma fila, em que cada objeto aposenta o anterior, e isso não está provado. Dahl divide a história em outros três passos: as fichas fechadas em envelopes; as marcas por fora e, depois, as tabuletas numéricas; e, por fim, as tabuletas com números e sinais de coisa. Ele avisa que os passos podem ter se sobreposto, e que o mais provável é que tenham [@dahl-escrita-cuneiforme]. Para Damerow, os envelopes e as tabuletas numéricas surgiram mais ou menos na mesma época [@damerow-escrita-e-aritmetica].
 
 As datas também mudam de autor para autor. Em 1986, Schmandt-Besserat punha os envelopes entre 3400 e 3200 a.C. e as primeiras tabuletas com marcas entre 3150 e 3100 a.C. Ela mesma avisava que esses passos não podem ser datados com precisão [@schmandt-besserat-fichas].
 
@@ -75,7 +75,7 @@ No capítulo [-@sec-contar-em-grupos], a data dada para essa invenção foi por 
 
 ### O que se aceita e o que se discute
 
-As fichas ficaram famosas por causa de uma explicação de Schmandt-Besserat, que tem duas partes. A primeira trata das **fichas simples**, lisas, como a esfera e o cone: delas teriam vindo os sinais dos números. A segunda trata das **fichas complexas**, com linhas, furos e outros enfeites, comuns no quarto milênio: delas teriam vindo os sinais das palavras [@woods-escrita-mesopotamica; @schmandt-besserat-fichas]. Para a autora, todas as fichas formavam um sistema só, em uso durante cinco milênios [@schmandt-besserat-fichas].
+As fichas ficaram famosas por causa de uma explicação de Schmandt-Besserat, que tem duas partes. A primeira trata das **fichas simples**, lisas, como a esfera e o cone: delas teriam vindo os sinais dos números. A segunda trata das **fichas complexas**, com linhas, furos e outros enfeites [@schmandt-besserat-fichas], comuns no quarto milênio: delas teriam vindo os sinais das palavras [@woods-escrita-mesopotamica]. Para a autora, todas as fichas formavam um sistema só, em uso durante cinco milênios [@schmandt-besserat-fichas].
 
 Quase todas as fontes deste capítulo aceitam a primeira parte, ao menos em linhas gerais. Woods, que vê problemas na explicação, diz que só uma coisa se pode afirmar com alguma certeza: as marcas dos envelopes têm relação com os sinais dos números [@woods-escrita-mesopotamica]. Englund escreve que as fichas simples são precursoras desses sinais [@englund-uruk-tardio].
 
@@ -146,7 +146,7 @@ As situações dos dois primeiros exemplos e a frase do terceiro foram montadas 
 
 **Um envelope traz quatro marcas redondas por fora. Aberto, mostra três esferas. O que dá para concluir?** Que, nesse envelope, as marcas e as fichas não combinam uma a uma: uma marca ficou sem par. Não dá para saber por quê. Quem fez as marcas pode ter errado, uma ficha pode ter se perdido ou a quarta marca pode ter outro sentido. Também não dá para concluir que as marcas não serviam para contar: num envelope de Susa há três marcas para, ao que parece, duas esferas, e, segundo Schmandt-Besserat, nos outros marcados a quantidade bate [@schmandt-besserat-fichas].
 
-**Alguém acha uma tabuleta numérica com a mesma marca, a que vale 1, repetida cinco vezes. O que ela conta, e o que ela não conta?** Ela diz que há cinco unidades de alguma coisa. Não diz de quê: podem ser cinco ovelhas ou cinco medidas de cevada. Os sinais de coisa, postos ao lado dos números por volta de 3300 a.C., vieram preencher essa falta [@englund-proto-elamita]. Antes deles, o selo talvez desse uma pista: há quem pense que ele indicava quem garantia o negócio [@englund-uruk-tardio].
+**Alguém acha uma tabuleta numérica com a mesma marca, a que vale 1, repetida cinco vezes. O que ela conta, e o que ela não conta?** Ela diz que há cinco unidades de alguma coisa. Não diz de quê: podem ser cinco ovelhas ou cinco medidas de cevada. Os sinais de coisa, postos ao lado dos números por volta de 3300 a.C., vieram preencher essa falta [@englund-proto-elamita]. Antes deles, o selo talvez desse uma pista: segundo Englund, R. Dittmann observou em 1986 que ele indicava quem garantia o negócio [@englund-uruk-tardio]. Este livro não consultou Dittmann.
 
 **"A escrita nasceu das fichas de argila." Como reescrever a frase para que ela só diga o que as fontes sustentam?** Uma resposta possível: "Os sinais dos números têm relação com as marcas que se faziam em envelopes de argila com fichas dentro; que os sinais das palavras também tenham vindo das fichas é uma hipótese de Denise Schmandt-Besserat, muito criticada" [@woods-escrita-mesopotamica]. A frase original junta duas afirmações, uma aceita por quase todas as fontes e outra não.
 

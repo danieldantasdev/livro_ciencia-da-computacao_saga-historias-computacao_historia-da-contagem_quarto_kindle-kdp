@@ -26,6 +26,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Conjunto | Qualquer reunião de coisas, como um rebanho ou um monte de pedras | |
 | Correspondência um a um | Ligação entre as coisas de dois conjuntos em que cada uma, de um lado e do outro, fica com uma, e só uma, do outro lado; o verbo é "combinar um a um" | bijeção, correspondência biunívoca |
 | Envelope | A bola oca de argila com fichas dentro, às vezes com marcas por fora | bula, bola de argila (depois da definição) |
+| Estilete | A haste de escrever na argila | |
 | Ficha | Pecinha, quase sempre de argila, de 1 a 3 centímetros, achada em sítios arqueológicos do Oriente Médio; na segunda metade do quarto milênio a.C., servia para contar | token (salvo na definição, em itálico) |
 | Ficha complexa | Ficha com linhas, furos ou outros enfeites | |
 | Ficha simples | Ficha lisa, como a esfera e o cone | |
@@ -35,9 +36,10 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Número | A quantidade, seja qual for a escrita | |
 | Número abstrato | O número separado da coisa contada, que serve para qualquer coisa; as fontes discordam sobre quando ele surgiu | |
 | Potência | O resultado da multiplicação de fatores iguais; na contagem, o tamanho do grupo de um andar, quando todos os andares usam a mesma base | |
-| Protocuneiforme | A primeira fase da escrita cuneiforme, a das tabuletas mais antigas de Uruk | |
+| Protocuneiforme | A primeira fase da escrita cuneiforme, a das primeiras tabuletas de Uruk com sinais de coisa ao lado dos números | |
 | Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |
 | Risco | Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. "Entalhe" fica para a marca que um relato explica, como a da faca do Estreito de Torres | sinal (para a marca que não se sabe se é número) |
+| Selo cilíndrico | Rolinho gravado que se rolava sobre a argila para deixar nela o seu desenho | |
 | Sinal | Cada marca usada para escrever um número, em qualquer sistema de numeração | símbolo (para a marca que escreve um número) |
 | Sistema aditivo | Sistema de numeração em que os valores dos sinais se somam | |
 | Sistema de numeração | As regras para escrever os números | sistema numérico |
