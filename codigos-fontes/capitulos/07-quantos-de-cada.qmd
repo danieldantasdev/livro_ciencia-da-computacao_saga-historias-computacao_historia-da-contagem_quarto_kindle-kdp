@@ -14,9 +14,9 @@ Ao terminar este capítulo, você será capaz de:
 
 ### A caçada do rei Wu Ding
 
-Um museu de Taiwan, o do Instituto de História e Filologia da Academia Sinica, guarda um casco de tartaruga de 19,4 por 18,2 centímetros, achado em Anyang, na China. Nele está gravado o resultado de uma caçada do rei Wu Ding: um tigre, 40 cervos, 159 filhotes de cervo e 164 raposas [@academia-sinica-casco].
+Um museu de Taiwan, o do Instituto de História e Filologia da Academia Sinica, guarda um casco de tartaruga de 19,4 por 18,2 centímetros, achado em Anyang, na China. Segundo a ficha da peça, sem autor nem data, consultada em dezembro de 2026, nele está gravado o resultado de uma caçada do rei Wu Ding: um tigre, 40 cervos, 159 filhotes de cervo e 164 raposas [@academia-sinica-casco].
 
-Tigre era difícil de pegar, e os registros falam de um ou dois por caçada. Já a captura de raposas é a maior de que se tem notícia naquela época. É o que conta a ficha da peça, sem autor nem data, consultada em dezembro de 2026 [@academia-sinica-casco].
+Tigre era difícil de pegar, e os registros falam de um ou dois por caçada. Já a captura de raposas, diz a mesma ficha, é a maior de que se tem notícia naquela época [@academia-sinica-casco].
 
 Wu Ding foi rei da dinastia Shang por volta de 1200 a.C. [@schwartz-animais-shang]. É dessa época que vêm os textos mais antigos que se conhecem em chinês [@boltz-escrita-chinesa]. Muitos registram adivinhações feitas para a corte, e neles há números de caça, de tributo e de vítimas de sacrifício [@chrisomalis-tese].
 
@@ -46,7 +46,7 @@ Chrisomalis não vê nesses números influência estrangeira. Para ele, a escrit
 
 ### Dois, cem, sete, dez, seis
 
-Mil anos depois do casco, a escrita dos números tinha outra cara. Os sinais ficaram separados, um para cada quantidade e um para cada grupo. Este livro a chama de **escrita chinesa clássica**, o nome que Chrisomalis usa. Os sinais da dinastia Qin, que ele põe entre 221 e 206 a.C., são praticamente iguais aos da literatura chinesa moderna [@chrisomalis-tese]. Quem os aprende aqui reconhece quase todos num texto moderno. O de $10\,000$ tem também uma forma mais simples, que o mesmo autor põe ao lado desta.
+Mil anos depois do casco, a escrita dos números tinha outra cara. Os sinais ficaram separados, um para cada quantidade e um para cada grupo. Este livro a chama de **escrita chinesa clássica**, o nome que Chrisomalis usa. Os sinais da dinastia Qin, que ele põe entre 221 e 206 a.C., são praticamente iguais aos da literatura chinesa moderna [@chrisomalis-tese]. Quem os aprende aqui reconhece quase todos num texto moderno. O de $10\,000$ tem também uma forma mais simples, que o mesmo autor põe ao lado da que este livro desenha.
 
 Havia também formas próprias para 20, 30 e 40, usadas em poesia e em dias do mês, por exemplo [@chrisomalis-tese]. Elas ficam de fora. Os sinais deste capítulo são treze, e a @fig-treze-sinais-chineses mostra todos. Acima da linha estão os que dizem *quantos*, de 1 a 9. Abaixo dela, os que dizem *de quê*: 10, 100, 1000 e $10\,000$.
 
@@ -64,14 +64,16 @@ A conta segue a árvore. Primeiro, as multiplicações: $2 \times 100 = 200$ e $
 
 Somar os cinco sinais, sem multiplicar, daria outra coisa: $2 + 100 + 7 + 10 + 6 = 125$. O 2 não entra na conta como dois. Ele diz quantas centenas há.
 
-A quantidade e o sinal do grupo dela formam um par. A ordem importa? Dentro do par, sim. *Dois, cem* são duas centenas, ou 200. *Cem, dois* são uma centena e duas unidades, ou 102; na escrita clássica, *cem* sozinho já é uma centena. A quantidade vem antes do grupo; o que vem depois dele já é outra conta. Os pares vão do maior grupo para o menor [@chrisomalis-tese], com as unidades no fim. Mas é o sinal do grupo, e não o lugar, que diz quanto o par vale.
+A quantidade e o sinal do grupo dela formam um par. A ordem importa? Dentro do par, sim. *Dois, cem* são duas centenas, ou 200. *Cem, dois* são uma centena e duas unidades, ou 102; na escrita clássica, *cem* sozinho já é uma centena. A quantidade vem antes do grupo; o que vem depois dele já é outra conta.
+
+Os pares vão do maior grupo para o menor [@chrisomalis-tese], com as unidades no fim. Mas é o sinal do grupo, e não o lugar, que diz quanto o par vale.
 
 Nenhuma fonte deste capítulo diz quem teve primeiro a ideia de escrever o número assim. Este livro chama esse tipo de escrita de **sistema multiplicativo**, e a definição abaixo diz com exatidão o que é. Quem quiser pode saltá-la e ir para o parágrafo que começa com "Em outras palavras".
 
 ::: {#def-sistema-multiplicativo}
 ## Sistema multiplicativo
 
-Um sistema de numeração é multiplicativo quando o número se escreve em partes: uma para cada tamanho de grupo que ele tem, como as centenas e as dezenas, e uma para as unidades. A parte de um grupo é um par, com a quantidade e o sinal do grupo, e vale a quantidade multiplicada pelo tamanho do grupo. A parte das unidades leva só a quantidade. O valor do número é a soma dos valores das partes.
+Um sistema de numeração é multiplicativo quando o número se escreve em partes: uma para cada tamanho de grupo que ele tem, como as centenas e as dezenas, e, quando há unidades, mais uma para elas. A parte de um grupo é um par, com a quantidade e o sinal do grupo, e vale a quantidade multiplicada pelo tamanho do grupo. A parte das unidades leva só a quantidade. O valor do número é a soma dos valores das partes.
 
 O grupo de que não há nenhum não precisa ser escrito. Num par, quando a quantidade é 1, o sinal dela pode faltar; nas unidades, não pode.
 :::
@@ -101,11 +103,11 @@ O 999 mostra o ganho sobre o Egito: cinco sinais em vez de 27. O 1000 mostra que
 
 E o 206? Ele tem duas centenas, nenhuma dezena e seis unidades. Um leitor de cunhas babilônicas já desconfia: no capítulo [-@sec-a-posicao-muda-o-valor], uma casa vazia no meio do número criava uma dúvida que o espaço, as colunas e o contexto nem sempre resolviam.
 
-Aqui não há dúvida nenhuma. O 206 é *dois, cem, seis*. As dezenas não aparecem porque não existem. Chrisomalis descreve a regra: quando falta um grupo, omitem-se a quantidade e o sinal do grupo [@chrisomalis-tese]. Um caso real está num manuscrito em tiras de bambu, o *Suan shu shu*, escrito provavelmente no começo do século II a.C. Ele traz 1089 como *mil, oito, dez, nove*, sem uma palavra sobre as centenas. Quem o transcreve é Rémi Anicotte, num artigo de 2015, que este livro consultou na cópia posta na internet em 2018 [@anicotte-numeros-chineses].
+Aqui não há dúvida nenhuma. O 206 é *dois, cem, seis*. As dezenas não aparecem porque não existem. Chrisomalis descreve a regra: quando falta um grupo, omitem-se a quantidade e o sinal do grupo [@chrisomalis-tese]. Um caso real está num manuscrito em tiras de bambu, o *Suan shu shu*, escrito provavelmente no começo do século II a.C. Ele traz 1089 como *mil, oito, dez, nove*, sem uma palavra sobre as centenas. Quem o transcreve é Rémi Anicotte, num trabalho de 2015, que este livro consultou na cópia posta na internet em 2018 [@anicotte-numeros-chineses].
 
-Por que funciona? Compare 206, *dois, cem, seis*, com 26, *dois, dez, seis*. Nos dois, as quantidades são 2 e 6. O que os separa é o sinal do grupo, que está escrito. Numa escrita em casas, tirar uma casa empurra as outras para um lugar que não é o delas. Aqui não há o que empurrar: o 2 continua a ser de cem, porque o sinal de cem vem logo depois dele.
+Por que funciona? Compare 206, *dois, cem, seis*, com 26, *dois, dez, seis*. Nos dois, as quantidades são 2 e 6. O que os separa é o sinal do grupo, que está escrito. Numa escrita em casas, tirar uma casa empurra as outras para um lugar que não é o delas. Aqui não há o que empurrar: o 2 continua a ser de cem, porque o sinal de cem vem logo depois dele. Por isso, a escrita chinesa clássica não precisava de um sinal para dizer "aqui não há nada".
 
-Por isso, a escrita chinesa clássica não precisava de um sinal para dizer "aqui não há nada". No chinês moderno, o costume é outro. Para dizer 203, prefere-se pôr uma palavra no vão, *ling* [@chrisomalis-tese]. E quem abrevia muda o sentido: *um, cem, cinco* não é 105, e sim 150, com o dez subentendido [@anicotte-numeros-chineses]. Do mesmo modo, *dois, cem, seis* se entenderia como 260; a aplicação ao 206 é deste livro. A história do sinal que veio ocupar o vão fica para o volume sobre o zero.
+No chinês moderno, o costume é outro. Para dizer 203, prefere-se pôr uma palavra no vão, *ling* [@chrisomalis-tese]. E quem abrevia muda o sentido: *um, cem, cinco* não é 105, e sim 150, com o dez subentendido [@anicotte-numeros-chineses]. Assim, *dois, cem, seis*, que na escrita clássica é 206, no chinês moderno se entenderia como 260; a aplicação ao 206 é deste livro. A história do sinal que veio ocupar o vão fica para o volume sobre o zero.
 
 ### Precisa dizer "um"?
 
@@ -132,7 +134,7 @@ A @tbl-numeros-de-chrisomalis traz quatro números que Chrisomalis dá como exem
 
 : Quatro números na escrita chinesa clássica. Os números e os sinais são de Stephen Chrisomalis [@chrisomalis-tese]; os nomes em português e as contas são do livro. {#tbl-numeros-de-chrisomalis}
 
-No quarto, a quantidade antes de *dez mil* não é um sinal, e sim um número inteiro: *cem, sete*, ou 107. São 107 grupos de dez mil. A quantidade que vai ali pode ser qualquer uma, de 1 a 9999, e se escreve do mesmo modo que os outros números [@chrisomalis-tese].
+Antes de *dez*, *cem* e *mil*, a quantidade é um sinal só, de 1 a 9. No quarto número, a quantidade antes de *dez mil* não é um sinal, e sim um número inteiro: *cem, sete*, ou 107. São 107 grupos de dez mil. A quantidade que vai ali pode ser qualquer uma, de 1 a 9999, e se escreve do mesmo modo que os outros números [@chrisomalis-tese].
 
 Com isso se chega a quase cem milhões. Para cem milhões, há duas saídas: um sinal próprio ou *dez mil* escrito duas vezes, isto é, dez mil vezes dez mil. A segunda não tem fim, porque se pode repetir de novo. Chrisomalis põe a escrita chinesa clássica entre as poucas que somam as partes e, ainda assim, crescem sem precisar de sinal novo [@chrisomalis-tese].
 
@@ -144,21 +146,25 @@ O que essa escrita ainda exige é o nome do grupo, a cada passo. Em *cinco, mil,
 
 Diga em voz alta: quatro mil, seiscentos e vinte e dois. O "quatro" diz quantos, e o "mil", de quê. Em "seiscentos" ainda se ouve o "seis" ao lado do "cento". Você faz falando o que o escriba chinês fazia escrevendo.
 
-Juliana Vignado, num artigo de 2020, analisa os nomes compostos dos números em português e em outras duas línguas por meio da adição e da multiplicação. O "mil" aceita um número antes dele, como em "duas mil pessoas" [@vignado-numerais]. Chrisomalis diz que, nas línguas que contam com uma base, esse é, de longe, o modo mais comum, e dá como exemplo a palavra inglesa para 3624. Na escrita dos números, ao contrário, ele é raro. Já repetir a mesma palavra, como o egípcio repetia o arco, quase não se vê na fala: em nenhuma língua conhecida, trinta é "dez dez dez" [@chrisomalis-tese].
+Há quem estude a língua por esse caminho. Juliana Vignado, num artigo de 2020, analisa os nomes compostos dos números em português e em outras duas línguas por meio da adição e da multiplicação. O "mil" aceita um número antes dele, como em "duas mil pessoas" [@vignado-numerais]. Chrisomalis diz que, nas línguas que contam com uma base, esse é, de longe, o modo mais comum, e dá como exemplo a palavra inglesa para 3624. Na escrita dos números, ao contrário, ele é raro. Já repetir a mesma palavra, como o egípcio repetia o arco, quase não se vê na fala: em nenhuma língua conhecida, trinta é "dez dez dez" [@chrisomalis-tese].
 
 O português também tem as suas exceções. "Vinte" não deixa ouvir o dois nem o dez. É parecido com o que acontecia com o 20, o 30 e o 40 do tempo do casco. A comparação é deste livro.
 
-Se a escrita chinesa segue a fala tão de perto, ela escreve números ou palavras? Chrisomalis conta que, nas inscrições mais antigas, cada sinal, como o de 6 ou o de 10, corresponde a um único elemento da língua, como uma palavra. Por isso Redouane Djamouri, num trabalho de 1994, vê ali um fato da língua, e não uma escrita de números à parte. Este livro não consultou Djamouri. Para Chrisomalis, essa ligação sugere que aqueles números nasceram da língua, e os sinais clássicos fazem as duas coisas: escrevem a palavra e escrevem o número. Ele vê vantagem nisso [@chrisomalis-tese].
+Se a escrita chinesa segue a fala tão de perto, ela escreve números ou palavras? Chrisomalis conta que, nas inscrições mais antigas, cada sinal simples, como o de 6 ou o de 10, corresponde a um único elemento da língua, como uma palavra. Por isso Redouane Djamouri, num trabalho de 1994, vê ali um fato da língua, e não uma escrita de números à parte [@chrisomalis-tese]. Este livro não consultou Djamouri.
+
+Para Chrisomalis, a ligação entre sinal e palavra sugere que aqueles números nasceram da língua. Já os sinais clássicos fazem, para ele, as duas coisas: escrevem a palavra e escrevem o número. Ele vê vantagem nisso [@chrisomalis-tese].
 
 A ideia também apareceu longe dali. A escrita tradicional dos números em tâmil, língua do sul da Índia, funciona do mesmo modo. Os sinais dela, porém, não se parecem com os chineses, e Chrisomalis não acredita que ela tenha vindo da China [@chrisomalis-tese].
 
 ### Na mesa, varetas
 
-Os sinais serviam para escrever. Para calcular, a China tinha varetas, em geral de bambu, arrumadas sobre uma superfície. Elas formavam números em casas de base dez, como os nossos, e a casa sem nada ficava vazia. Chrisomalis recua esse uso até cerca de 400 a.C., por causa de moedas com números na forma das varetas [@chrisomalis-tese]. Alexei Volkov desconfia da prova: numa tabela de números tirados de moedas, 31 têm algarismo de 5 em diante, e só um deles tem a forma das varetas. Para ele, o uso só é seguro a partir do século III ou do começo do II a.C. [@volkov-varetas].
+Os sinais serviam para escrever. Para calcular, a China tinha varetas, em geral de bambu, arrumadas sobre uma superfície. Elas formavam números em casas de base dez, como os nossos, e a casa sem nada ficava vazia. Chrisomalis recua esse uso até cerca de 400 a.C., por causa de moedas com números na forma das varetas [@chrisomalis-tese].
+
+Alexei Volkov desconfia da prova. Com varetas, o 6 se faz com uma deitada e outra em pé. Ele cita uma tabela de Chen Liangzuo com números tirados de moedas. Dos 31 que têm algum sinal de 5 a 9, só um, o 657, traz esses sinais na forma das varetas; os outros 30 usam os sinais comuns da escrita. Para Volkov, o uso só é seguro a partir do século III ou do começo do II a.C. [@volkov-varetas].
 
 As duas escritas não se misturavam, conta Karine Chemla numa palestra de 2021: os sinais iam nas frases, e as varetas ficavam na conta [@chemla-numeros]. O leitor já viu essa divisão na Mesopotâmia, onde as ovelhas ficavam fora dos números em casas. Como se calculava com as varetas fica fora deste livro. Se elas influenciaram os algarismos da Índia é uma pergunta para o fim dele.
 
-O egípcio desenhava cada grupo, o babilônio dizia o grupo pelo lugar, e o chinês escrevia o nome dele. Do outro lado do oceano, outro povo também usou o lugar, com pontos, barras e grupos de vinte [@chrisomalis-tese]. É o assunto do próximo capítulo, sobre os maias.
+O egípcio desenhava cada grupo, o babilônio dizia o grupo pelo lugar, e o chinês escrevia o nome dele. Do outro lado do oceano, outro povo escrevia com pontos e barras e contava em grupos de vinte. Se o lugar também dizia o valor, as fontes discutem [@chrisomalis-tese]. É o assunto do próximo capítulo, sobre os maias.
 
 ## Exemplos
 
@@ -194,7 +200,7 @@ Os números dos exercícios 1, 2 e 3 e a frase do 5 foram escolhidos pelo livro.
 ## Gabarito dos exercícios {.unnumbered}
 
 1. A coluna A traz *dez, oito*: $10 + 8 = 18$. A B traz *três, cem, nove*: $3 \times 100 + 9 = 309$, sem dezenas. A C traz *sete, mil, seis, dez*: $7 \times 1000 + 6 \times 10 = 7060$, sem centenas nem unidades.
-2. O 930 é *nove, cem, três, dez*, com 4 sinais. O 7045 é *sete, mil, quatro, dez, cinco*, com 5; as centenas, que faltam, não aparecem. O $12\,000$ é *dez mil, dois, mil*, com 3 sinais, ou *um, dez mil, dois, mil*, com 4, se o 1 for escrito. À moda do português, sairia *dez, dois, mil*, que foge à regra: o grupo de dez mil tem sinal próprio.
-3. Não. O 5000 é *cinco, mil*, com 2 sinais, contra 4 dos nossos. O 7777 é *sete, mil, sete, cem, sete, dez, sete*, com 7, contra 4. A chinesa pode ganhar quando faltam grupos, porque não gasta nada com eles. Quando não falta nenhum, ela nunca ganha: no máximo empata, como no 15, que é *dez, cinco*, e quase sempre perde, porque ainda tem de dizer cada grupo.
+2. O 930 é *nove, cem, três, dez*, com 4 sinais. O 7045 é *sete, mil, quatro, dez, cinco*, com 5; as centenas, que faltam, não aparecem. O $12\,000$ é *dez mil, dois, mil*, com 3 sinais, ou *um, dez mil, dois, mil*, com 4, se o 1 for escrito. À moda do português, sairia *dez, dois, mil*, que foge à regra: antes de *mil* só vai um sinal de 1 a 9, e o grupo de dez mil tem sinal próprio.
+3. Não. O 5000 é *cinco, mil*, com 2 sinais, contra 4 dos nossos. O 7777 é *sete, mil, sete, cem, sete, dez, sete*, com 7, contra 4. A chinesa pode ganhar quando o número tem zeros na nossa escrita, porque não gasta nada com o que falta. Quando ele não tem nenhum zero, ela nunca ganha: no máximo empata, como no 15, que é *dez, cinco*, e quase sempre perde, porque ainda tem de dizer cada grupo.
 4. Em três sinais, como o 164. O primeiro é o 100 com um traço em cima: $1 \times 100$. O segundo junta o 10 e, embaixo dele, o 5: $5 \times 10 = 50$. O terceiro é o 9. A soma é $100 + 50 + 9 = 159$. O 40 não segue o modelo porque, naquela época, 20, 30 e 40 se escreviam repetindo o traço do 10, e só de 50 em diante se punha a quantidade embaixo dele [@chrisomalis-tese].
 5. Uma resposta possível: "Na escrita chinesa clássica, 206, *dois, cem, seis*, e 26, *dois, dez, seis*, não se confundem, porque o sinal do grupo está escrito [@chrisomalis-tese]. As varetas serviam para calcular, mas o uso delas só está garantido a partir do século III ou do começo do II a.C. [@volkov-varetas]; pelas moedas, Chrisomalis o recua até cerca de 400 a.C. [@chrisomalis-tese]". A frase ainda errava ao ligar uma coisa à outra: nenhuma fonte do capítulo diz que as varetas nasceram para resolver uma dúvida da escrita.

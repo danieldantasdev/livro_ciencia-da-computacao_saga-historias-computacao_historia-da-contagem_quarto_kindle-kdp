@@ -243,7 +243,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [Rémi Anicotte, "Chinese Names for Integers", 2015, na cópia de 2018](https://arxiv.org/pdf/1810.11233v1.pdf): lida. O 7 129 de um manuscrito do século II a.C. e a regra do sinal de 1.
   - [Adam C. Schwartz, "Shang Sacrificial Animals"](https://doi.org/10.1017/9781108551571.003): lida em parte (p. 20 e um trecho da p. 28). A data do rei Wu Ding e do fim da dinastia Shang.
   - [William G. Boltz, sobre a origem da escrita chinesa, 2019](https://mprl-series.mpg.de/proceedings/11/5/index.html): lida em parte (o trecho sobre os ossos). Os ossos oraculares e a data deles.
-  - [Alexei Volkov, "Chinese Counting Rods", 2019](https://rd.springer.com/chapter/10.1007/978-3-319-73396-8_7): lida em parte (resumo, introdução, história e representação dos números). As varetas, com a data discutida.
+  - [Alexei Volkov, "Chinese Counting Rods", 2018](https://link.springer.com/chapter/10.1007/978-3-319-73396-8_7): lida em parte (resumo, introdução, história e representação dos números). As varetas, com a data discutida.
   - [Karine Chemla, "Histories of Numbers", 2021](https://www.gresham.ac.uk/sites/default/files/transcript/2021-10-20-1600_CHEMLA_BSHM-T.pdf): lida. Os caracteres no texto e as varetas na conta.
   - [Juliana Vignado, sobre os numerais do português, 2020](https://cadernos.abralin.org/index.php/cadernos/article/download/159/171): lida em parte (resumo e pp. 3, 5, 6 e 10). A mesma ideia na fala, como em "duas mil pessoas".
   - Redouane Djamouri, "L'emploi des signes numériques dans les inscriptions Shang", 1994: não li (o site recusou o acesso automático). Traria os sinais de 70 e 90 dos ossos.
@@ -403,7 +403,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - o exemplo dos ossos é o 164, e não o 276, porque nenhuma fonte aberta mostra o sinal de 70 deles;
   - o livro não diz que cada grupo maior pede um sinal novo: há sinais para 10, 100, 1 000 e 10 000, e dali para cima se contam os dez mil;
   - o grupo que falta não era escrito (206 era "dois, cem, seis"); o sinal chinês de zero e a data dele ficam para o volume do zero;
-  - as varetas entram em dois parágrafos curtos, como números montados em casas na hora da conta, com o uso garantido só a partir do século III ou do começo do II a.C.; o cálculo com elas fica fora do livro;
+  - as varetas entram em três parágrafos curtos, como números montados em casas na hora da conta, com o uso garantido só a partir do século III ou do começo do II a.C.; o cálculo com elas fica fora do livro;
   - duas divergências são contadas no texto: se o sinal de 1 ia antes do grupo (Chrisomalis e Anicotte) e desde quando há varetas (Chrisomalis e Volkov). A de quando as varetas foram para as páginas (Chrisomalis e Chemla) fica de fora, porque o livro não trata do cálculo com elas; a da data dos ossos também, e o capítulo diz "por volta de 1200 a.C.".
 - **"Os algarismos da Índia", o que as fontes mudaram (29/12/2026):**
   - o 276 com posição é o da inscrição de Pehowa; a forma exata dos sinais na pedra não foi vista, e a figura que a mostrar diz que é reconstruída;
