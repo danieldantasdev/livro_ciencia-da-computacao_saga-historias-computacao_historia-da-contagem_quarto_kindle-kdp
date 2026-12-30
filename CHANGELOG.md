@@ -9,7 +9,13 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Adicionado
 
 - Capítulo "Da argila à escrita", o primeiro da parte "Escrever o número": as fichas, os envelopes e as tabuletas de argila da Mesopotâmia, o que se aceita e o que se discute sobre a passagem deles à escrita, o sinal que mudava de valor com a coisa contada e a discussão sobre o número abstrato, com uma figura, exemplos e exercícios com gabarito.
+- Capítulo "Os sinais que se somam": ler e escrever números egípcios e romanos, o que é um sistema aditivo, a demonstração de que um número hieroglífico gasta tantos sinais quanto a soma dos nossos algarismos, até onde isso vale, o que as inscrições mostram sobre IIII e IV e o que se discute sobre a origem dos sinais romanos, com duas figuras, exemplos e exercícios com gabarito.
 - "Envelope", "Estilete", "Ficha", "Ficha complexa", "Ficha simples", "Marca", "Número abstrato", "Protocuneiforme", "Selo cilíndrico" e "Tabuleta numérica" no glossário, como o capítulo "Da argila à escrita" os usa.
+- "Escrita hieroglífica comum", "Escrita por soma", "Escrita por subtração", "Hierática" e "Hieroglífica" no glossário, como o capítulo "Os sinais que se somam" os usa.
+
+### Alterado
+
+- Definição de "Sistema aditivo" no glossário: agora diz também que cada sinal vale sempre o mesmo, esteja onde estiver.
 
 ## [0.2.0] · Parte I - 2026-12-30
 

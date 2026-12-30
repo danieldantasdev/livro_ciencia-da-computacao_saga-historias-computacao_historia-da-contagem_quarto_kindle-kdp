@@ -24,6 +24,7 @@ book:
     - part: "Escrever o número"
       chapters:
         - capitulos/04-da-argila-a-escrita.qmd
+        - capitulos/05-os-sinais-que-se-somam.qmd
     - referencias.qmd
 
 bibliography: referencias.bib

@@ -1,0 +1,263 @@
+# Os sinais que se somam {#sec-os-sinais-que-se-somam}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Ler e escrever números com os sinais do Egito antigo e com os de Roma.
+- Reconhecer um sistema em que os valores dos sinais se somam e dizer em que ele difere do nosso.
+- Explicar por que um número egípcio gasta tantos sinais quanto a soma dos nossos algarismos, e até onde isso vale.
+- Contar como egípcios e romanos encurtaram a escrita dos números.
+- Separar, na história dos números romanos, o que as fontes sustentam do que é hipótese.
+
+## Conteúdo
+
+### Uma conta de gado na parede
+
+Nas paredes do templo de Amon, em Karnak, no Egito, estão gravados os Anais do faraó Tutmés III, com o relato das suas campanhas de guerra. O do ano 31 do reinado traz a lista do tributo pago pelos príncipes de Retenu, na Ásia. Entre a prata, os carros de guerra e o cobre, vem o gado: 104 bois com novilhos e 172 bezerros e vacas. A própria inscrição faz a soma, 276, e segue com 4622 cabeças de gado miúdo. É o que diz a tradução de James Henry Breasted, de 1906, consultada num texto reconhecido por máquina, no Internet Archive [@breasted-anais].
+
+A soma está certa: $104 + 172 = 276$. O curioso é quantos sinais cada total gasta.
+
+Parte daquelas paredes foi arrancada e levada para o Museu do Louvre, em Paris [@breasted-anais]. Uma página da Universidade de St Andrews, de 2000, redesenha o 276 e o 4622 de uma pedra de Karnak de cerca de 1500 a.C. e diz que ela está no Louvre [@mactutor-numeros-egipcios]. A página não diz de que inscrição se trata; a leitura deste livro é que são os números da lista de Tutmés III.
+
+No redesenho, o 276 tem 15 sinais, e o 4622, 14. O número maior gasta menos sinais. Como pode?
+
+### Sete desenhos
+
+A escrita das paredes e dos monumentos egípcios é a **hieroglífica**, feita de desenhos. Para os números, ela usava sete sinais: um para o 1 e um para cada potência de dez, isto é, 10, 100, 1000 e assim por diante, até o milhão. É o que conta Stephen Chrisomalis, na tese de doutorado de 2003 sobre a história da escrita dos números, a fonte principal deste capítulo [@chrisomalis-tese]. O capítulo [-@sec-contar-em-grupos] explicou as potências. A @fig-sete-sinais-egipcios mostra os sete sinais, e a @tbl-sinais-egipcios diz o que cada um desenha.
+
+![Os sete sinais de número da escrita hieroglífica, com o valor embaixo. É um redesenho: a forma segue a tabela de Stephen Chrisomalis [@chrisomalis-tese] para a escrita da esquerda para a direita, e o contorno dos quatro maiores vem de uma fonte de letras de licença aberta, a Noto Sans Egyptian Hieroglyphs [@noto-hieroglifos]. Composição do autor.](../figuras/sete-sinais-egipcios.png){#fig-sete-sinais-egipcios width=85% fig-alt="Sete sinais em duas fileiras, com o valor embaixo de cada um. Na de cima, um traço em pé, 1; um arco com as pontas para baixo, 10; uma corda enrolada em espiral, 100; e um lótus de haste comprida, 1000. Na de baixo, um dedo em pé, 10 000; um girino de cauda comprida, com patas, 100 000; e um deus sentado, de braços erguidos, 1 000 000."}
+
+| Valor | O que o sinal desenha |
+| --- | --- |
+| 1 | um traço em pé |
+| 10 | um arco, com as pontas para baixo |
+| 100 | uma corda enrolada |
+| 1000 | um lótus, a planta |
+| $10\,000$ | um dedo |
+| $100\,000$ | um girino |
+| $1\,000\,000$ | um deus sentado, de braços erguidos |
+
+: Os sete sinais de número da escrita hieroglífica. O que cada um desenha segue Kurt Sethe [@sethe-numeros] e Stephen Chrisomalis [@chrisomalis-tese]; a posição do arco e a do deus são descrição do livro. O texto conta quais desenhos são discutidos. {#tbl-sinais-egipcios}
+
+Por que um girino valeria cem mil? Kurt Sethe, num livro de 1916, em alemão, deu uma resposta que lhe parecia valer para todos os sinais, menos o traço. O desenho servia pelo som: era o de uma coisa cujo nome tinha as mesmas consoantes que o nome do número [@sethe-numeros]. Em português, seria como desenhar um pote de mel para escrever "mil", porque as duas palavras têm o M e o L. A comparação é deste livro, que consultou o de Sethe num texto reconhecido por máquina, no Internet Archive.
+
+O valor de cada sinal é certo; o que ele desenha, nem sempre. Que o de 100 seja uma corda, para Chrisomalis, é provável [@chrisomalis-tese]. No traço e no arco, há mais dúvida.
+
+**O traço.** Para Chrisomalis, é só um traço, sem figura por trás. A tese conta que Battiscombe Gunn, em 1916, pensou num objeto de osso ou de madeira usado para contar [@chrisomalis-tese]. Este livro não consultou Gunn. Sethe não descartava que o traço viesse de um dedo [@sethe-numeros].
+
+**O arco.** Sethe usa uma palavra alemã que serve para arco e para alça [@sethe-numeros]. Chrisomalis o segue e fala em gancho, alça ou tira, mas lista quem já viu ali um osso de calcanhar ou uma folha dobrada para amarrar [@chrisomalis-tese].
+
+### Valores que se somam
+
+Para escrever um número, repetia-se cada sinal quantas vezes fosse preciso, até nove, e começava-se pelo de maior valor [@chrisomalis-tese]. O 276 leva duas cordas, sete arcos e seis traços.
+
+A @fig-duzentos-e-setenta-e-seis separa os três grupos. Conte primeiro quantos sinais há em cada um e, depois, quanto eles valem juntos.
+
+![O número 276 na escrita hieroglífica, com os sinais separados por valor. É um redesenho, e não uma cópia da pedra de Karnak: a forma e o arranjo dos sinais seguem a descrição de Stephen Chrisomalis para a escrita da esquerda para a direita [@chrisomalis-tese]. Desenho do autor.](../figuras/duzentos-e-setenta-e-seis.png){#fig-duzentos-e-setenta-e-seis width=85% fig-alt="Três grupos de sinais, lado a lado, separados por linhas verticais. No primeiro, duas cordas enroladas, com o rótulo 2 cordas e, embaixo, 200. No segundo, sete arcos, quatro em cima e três embaixo, com o rótulo 7 arcos e, embaixo, 70. No terceiro, seis traços em pé, em duas fileiras de três, com o rótulo 6 traços e, embaixo, 6."}
+
+As cordas valem $100 + 100 = 200$. Os arcos valem 70, e os traços, 6. Somando tudo, $200 + 70 + 6 = 276$. Para saber o valor, basta somar.
+
+Os sinais iguais, quando eram cinco ou mais, costumavam ir em fileiras, para facilitar a leitura. Lia-se no mesmo sentido do resto do texto, que nem sempre era o nosso: o mais comum era da direita para a esquerda, com os sinais virados, como num espelho [@chrisomalis-tese].
+
+Quem quiser pode saltar a definição a seguir e ir para o parágrafo que começa com "Em outras palavras".
+
+::: {#def-sistema-aditivo}
+## Sistema aditivo
+
+Um sistema de numeração é o conjunto das regras para escrever os números. Ele é aditivo quando o valor de um número escrito é a soma dos valores dos seus sinais, e cada sinal vale sempre o mesmo, esteja onde estiver.
+:::
+
+O sistema da @fig-duzentos-e-setenta-e-seis é aditivo. Se alguém embaralhasse os quinze sinais, a ordem fugiria do costume, mas a soma continuaria a dar 276. O nosso não é. Nele, os sinais são os algarismos, de 0 a 9. Somados, os de 276 dão $2 + 7 + 6 = 15$, e não 276. E, se eles trocarem de lugar, o número muda: 672 é outro. Na nossa escrita, o lugar do algarismo também conta. Como isso funciona fica para adiante.
+
+Em outras palavras: num sistema aditivo, ler é somar, e a ordem dos sinais não altera o valor.
+
+Guarde esse 15, a soma dos algarismos do nosso 276. Ele não serve para ler o nosso número, mas é a quantidade de sinais do 276 egípcio.
+
+### As cabras do rei Narmer
+
+A regra de repetir até nove não nasceu pronta. Os números egípcios mais antigos que se conhecem vêm de uma tumba de Abidos, chamada U-j, de cerca de 3250 a.C. Os das tabuletas de Uruk, do capítulo [-@sec-da-argila-a-escrita], já estavam em uso mais ou menos nessa época, mas Chrisomalis acha provável que o sistema egípcio tenha nascido sem influência da Mesopotâmia [@chrisomalis-tese].
+
+Na tumba havia quase 200 etiquetas de osso e marfim, e 45 delas trazem números, diz Annette Imhausen num verbete de 2026 [@imhausen-calculo]. Num artigo de 2022, ela falava em cerca de 100 etiquetas com incisões [@imhausen-usos-da-matematica]. Nenhuma fonte do capítulo diz se as duas contagens falam do mesmo conjunto. Nos números dessas etiquetas, não aparece nenhum sinal para o 10, e alguns têm mais de nove traços [@chrisomalis-tese].
+
+Uns dois séculos depois, já havia sinais até o milhão. A prova mais antiga dos quatro maiores, do 1000 ao milhão, é a cabeça de maça do rei Narmer [@imhausen-calculo], um objeto ritual [@imhausen-usos-da-matematica]. A maça era um bastão de cabeça pesada, usado como arma [@memphis-macas]. A definição é de uma página da Universidade de Memphis, nos Estados Unidos, sem autor nem data, consultada em dezembro de 2026.
+
+A peça atribui ao rei 400 mil touros, 1 milhão e 422 mil cabras e 120 mil presos [@imhausen-calculo]. Pela regra da repetição, a conta das cabras cabe em nove sinais: um deus, quatro girinos, dois dedos e dois lótus.
+
+Ninguém precisa acreditar nas cabras. Imhausen, no verbete de 2026, diz que números assim servem para mostrar o poder do rei [@imhausen-calculo]. Chrisomalis os acha muito exagerados, mas não duvida de que sejam números. A data da peça também varia: por volta de 3100 a.C. para Chrisomalis [@chrisomalis-tese], e por volta de 3000 a.C. no artigo de Imhausen de 2022 [@imhausen-usos-da-matematica].
+
+### Quantos sinais pede um número?
+
+Volte à pergunta do começo. O 276 pede 15 sinais, e o 4622, que é bem maior, pede 14. Nenhuma fonte deste capítulo diz quem reparou nisso primeiro.
+
+Olhe de novo para a @fig-duzentos-e-setenta-e-seis. Ela tem duas cordas, sete arcos e seis traços: 2, 7 e 6 são os algarismos com que escrevemos o número. O nosso 7 diz, com um sinal só, que há sete dezenas. O egípcio desenha as sete. A figura mostra um caso, e um caso não garante os outros.
+
+No 4622, são quatro lótus, seis cordas, dois arcos e dois traços. A conta é $4 + 6 + 2 + 2 = 14$. No 999, são nove cordas, nove arcos e nove traços: $9 + 9 + 9 = 27$. E o número seguinte, 1000, é um lótus sozinho.
+
+Falta saber se é sempre assim. A resposta vale para o modo de escrever que você acabou de ver, o mais usual nos monumentos [@chrisomalis-tese]. Este livro o chama de **escrita hieroglífica comum**.
+
+No enunciado, a letra $n$ é o número que se quer escrever, como o 276. A regra de não repetir um sinal mais de nove vezes entra como condição, porque sem ela o 10 poderia ser um arco ou dez traços. Quem preferir pode saltar para o próximo "Em outras palavras".
+
+::: {#thm-quantidade-de-sinais}
+## A quantidade de sinais
+
+Seja $n$ um número inteiro, de 1 a $999\,999$. Suponha que ele seja escrito com os sinais egípcios de 1, 10, 100, 1000, $10\,000$ e $100\,000$, de modo que:
+
+1. os valores dos sinais, somados, deem $n$;
+2. nenhum sinal apareça mais de nove vezes.
+
+Então só há uma quantidade possível de cada sinal, que é o algarismo correspondente de $n$ na nossa escrita: o das unidades para o sinal de 1, o das dezenas para o de 10, e assim por diante. Quando $n$ não tem esse algarismo, a quantidade é 0. O total de sinais é a soma dos algarismos de $n$.
+:::
+
+::: {.proof}
+Primeiro mostramos que dá para escrever $n$ desse modo. Depois, que as quantidades não podem ser outras.
+
+*Dá para escrever.* Na nossa escrita, $n$ tem até seis algarismos, que dizem quantas unidades, dezenas, centenas, unidades de milhar, dezenas de milhar e centenas de milhar ele tem. Se faltarem algarismos à esquerda, contamos 0. Para cada um, pomos tantos sinais quantos ele diz: para 276, seis traços, sete arcos e duas cordas. Os valores somam $n$, e nenhum sinal passa de nove, porque nenhum algarismo passa de 9.
+
+*Os traços não podem ser outros.* Suponha que alguém escreva $n$ de um modo que cumpra as duas condições. Todos os sinais, menos o traço, valem dezenas exatas: o arco é uma, a corda são dez, o lótus são cem, e assim por diante. Então juntar $n$ coisas em grupos de dez deixa de fora só as dos traços, que são menos de dez. Os traços são o resto desse agrupamento, e os outros sinais, juntos, dizem quantos são os grupos.
+
+Com os nossos algarismos acontece o mesmo. Todos, menos o último, contam dezenas exatas, e o último é menor que dez. Ele também é o resto do agrupamento de $n$ em grupos de dez. Mas o resultado de um agrupamento é um só, como provou o @thm-agrupamento. Logo, há tantos traços quanto diz o último algarismo, e a quantidade de grupos de dez também é a mesma nas duas escritas.
+
+*Os outros sinais também não.* Agora contamos só os grupos de dez. O arco vale um grupo, e todos os sinais maiores valem dezenas exatas de grupos. É a situação de antes, com o arco no papel do traço. O mesmo raciocínio mostra que há tantos arcos quanto diz o algarismo das dezenas. Repetindo-o para a corda, o lótus e o dedo, sobram as centenas de milhar. Quem as conta, de um lado, são só os girinos, e, do outro, só o primeiro dos seis algarismos. Como a quantidade delas é a mesma, há tantos girinos quanto diz esse algarismo.
+
+*O total.* Cada sinal aparece tantas vezes quanto diz o seu algarismo. Somando as seis quantidades, somam-se os seis algarismos.
+:::
+
+Em outras palavras: na escrita hieroglífica comum, e até $999\,999$, o que alonga um número não é o tamanho dele, e sim a soma dos nossos algarismos. Onde escrevemos um algarismo para dizer quantos há, o egípcio punha um sinal para cada um.
+
+Está respondida a pergunta da parede. Os algarismos de 4622 somam menos que os de 276, e por isso o rebanho maior coube em menos sinais.
+
+E por que tantos números ficam longos? Porque cada algarismo pode acrescentar até nove sinais. Com três algarismos, chega-se a 27, no 999; com seis, a 54, no $999\,999$. Curtos são os números em que essa soma é pequena, como o 1000. Ser redondo não basta: o 900 pede nove cordas.
+
+### Onde a conta não vale
+
+O resultado só fala da escrita hieroglífica comum, e até $999\,999$. Os egípcios tinham outros modos de escrever os números.
+
+**Acima de $999\,999$.** O sinal do milhão deixou cedo de ser usado como número. Para Chrisomalis, foi depois da época das duas primeiras dinastias [@chrisomalis-tese]; para Imhausen, parece ter sido a partir do Médio Império [@imhausen-calculo]. Entre uma época e outra vão séculos. As duas primeiras dinastias terminam por volta de 2675 a.C., e o Médio Império começa por volta de 1980 a.C., segundo uma cronologia da mesma Universidade de Memphis, também em página sem autor nem data, consultada em dezembro de 2026 [@memphis-cronologia].
+
+Sem o sinal do milhão, um número muito grande pediria montes de girinos. A saída foi multiplicar. Um texto da época dos Ptolomeus, que Sethe põe entre 332 e 30 a.C. [@sethe-numeros], traz um girino e, debaixo dele, o número 270: são 270 vezes cem mil, ou 27 milhões [@chrisomalis-tese]. Em vez de 270 girinos, bastam um girino, duas cordas e sete arcos.
+
+Isso era raro? Chrisomalis, em 2003, só conhecia dois documentos hieroglíficos com esse recurso [@chrisomalis-tese]. Héctor Horacio Gerván, num artigo de 2025, o vê em uso para $100\,000$ e $10\,000$ desde o Novo Império, e raramente para 1000 [@gervan-numeros]. Na cronologia da Universidade de Memphis, o Novo Império vai de cerca de 1539 a 1075 a.C. [@memphis-cronologia].
+
+**Sinais especiais.** Também na época dos Ptolomeus, alguns números ganharam sinal próprio nas paredes de certos templos. O mais comum era uma estrela de cinco pontas para o 5 [@chrisomalis-tese].
+
+**O papiro.** A maior diferença está na escrita à mão, a **hierática**, usada no papiro. Nela, os sinais repetidos foram se juntando num só, provavelmente para facilitar a escrita. Cada grupo acabou com o seu sinal: um para o 9, outro para o 90, outro para o 900. O 999, que pede 27 sinais na parede, cabe em 3 no papiro [@chrisomalis-tese].
+
+A economia tem preço. Só até 9999, são 36 sinais para decorar: nove para as unidades, nove para as dezenas, nove para as centenas e nove para os milhares [@mactutor-numeros-egipcios]. Na parede, bastam quatro. Ainda assim, todos os textos matemáticos do Egito estão na escrita hierática ou na que veio depois dela, a demótica [@chrisomalis-tese].
+
+### O cinco no meio do caminho
+
+Nos números romanos, os sinais também se somam, mas há uma novidade: sinais no meio do caminho entre uma potência de dez e a seguinte. A @tbl-sinais-romanos mostra os sete sinais, com a forma de letra que conhecemos.
+
+| Sinal | Valor |
+| --- | --- |
+| I | 1 |
+| V | 5 |
+| X | 10 |
+| L | 50 |
+| C | 100 |
+| D | 500 |
+| M | 1000 |
+
+: Os sinais romanos na forma de letra. As formas mais antigas eram outras, como o texto conta. {#tbl-sinais-romanos}
+
+O 276 fica CCLXXVI: $100 + 100 + 50 + 10 + 10 + 5 + 1$. São 7 sinais, contra os 15 da pedra egípcia. O ganho vem do V e do L. Com um sinal para o 5, o de 1 não precisa aparecer mais de quatro vezes, e o mesmo vale para o X e o C. O 9 vira VIIII, com cinco sinais em vez de nove.
+
+A @tbl-quantos-sinais compara as escritas. Na romana, os números vão só com somas, sem o IV e o IX, assunto da próxima seção.
+
+| Número | Hieroglífica | Hierática | Romana, só com somas |
+| --- | --- | --- | --- |
+| 276 | 15 | 3 | 7 |
+| 999 | 27 | 3 | 15 |
+| 1000 | 1 | 1 | 1 |
+| 4622 | 14 | 4 | 10 |
+
+: Quantos sinais pede cada número em três escritas. A contagem é do livro, pelas regras que Stephen Chrisomalis descreve [@chrisomalis-tese]. {#tbl-quantos-sinais}
+
+O 999 é DCCCCLXXXXVIIII. Continua longo, mas perdeu quase metade dos sinais do egípcio. E, também em Roma, o 1000 é muito mais curto que o 999. Já o 4622 pede quatro sinais de mil e mais DCXXII, com seis: dez ao todo.
+
+O M, porém, engana. Para escrever mil, os romanos tinham um sinal que se pode imitar assim: (I), uma haste entre duas curvas, explica Florian Cajori, num livro de 1928 [@cajori-notacoes]. A metade direita dele, I), valia 500 e, com o tempo, ficou com a forma do D. Cada curva a mais, de um lado e do outro, multiplicava por dez: ((I)) era 10 mil, e (((I))), 100 mil [@chrisomalis-tese]. O livro de Cajori foi consultado numa transcrição do Wikisource.
+
+E o M? Para Chrisomalis, ele só passou a valer 1000 na Idade Média; antes, abreviava a palavra *mille*, mil [@chrisomalis-tese]. James Egbert, num manual de 1896, dizia o mesmo: entre os romanos, o M nunca foi número [@egbert-inscricoes]. Já Cajori punha o M entre os sinais que os romanos tinham para mil [@cajori-notacoes]. O manual de Egbert foi consultado num texto reconhecido por máquina, numa cópia de terceiros.
+
+### IIII ou IV?
+
+Na escola se aprende que quatro é IV e nove é IX. O sinal menor, posto antes do maior, é tirado dele: $5 - 1 = 4$ e $10 - 1 = 9$. Do mesmo modo, 40 é XL, e 90 é XC. É a **escrita por subtração**, que às vezes põe mais de um sinal menor antes do maior. Com ela, o sistema deixa de ser só aditivo, porque o lugar do I passa a importar: XI é 11, e IX é 9.
+
+Os romanos escreviam assim? Às vezes. É o que mostram três pedras de um catálogo de inscrições romanas da Grã-Bretanha, em páginas sem autor, consultadas em dezembro de 2026.
+
+Em Lincoln, na Inglaterra, está a lápide de um soldado, Gaius Valerius, que serviu 14 anos. A legião dele, a nona, aparece como IX. Os 14 anos estão como XIIII [@rib-257]. Os dois modos cabem na mesma pedra.
+
+Outra lápide da cidade, da parte mais tardia do século I, traz a mesma legião como VIIII e os 40 anos do morto como XXXX [@rib-255]. E não era descuido de particulares: uma inscrição do imperador Trajano, de 107 ou 108, em York, também escreve VIIII [@rib-665].
+
+Para Chrisomalis, a **escrita por soma**, a de IIII e VIIII, é a mais antiga e continuou a ser a mais usual nas inscrições da Antiguidade. A subtração ficou mais comum na Idade Média, sem acabar com o IIII [@chrisomalis-tese]. Egbert conta o mesmo das inscrições: o IX é raro, e o IV vem da escrita popular [@egbert-inscricoes].
+
+Desde quando se subtraía? Chrisomalis põe a mudança perto do fim da República romana [@chrisomalis-tese]. A República começou em 509 a.C. e deu lugar ao Império em 27 a.C. [@natgeo-republica]. Duas inscrições podem levar a subtração mais para trás, mas a idade das duas é discutida.
+
+A primeira está num marco de estrada, em que 268 aparece como CCLXIIX, isto é, $200 + 50 + 10 + 8$, com o 8 escrito como dez menos dois. Gordon Laing, num artigo de 1908, datava de 187 a.C. esse marco e outros dois da mesma estrada. O próprio artigo avisava que o historiador Theodor Mommsen duvidava da idade deles [@laing-marcos]. O texto de Laing foi consultado numa transcrição feita por terceiros.
+
+A segunda é a pedra de Polla, no sul da Itália, que traz 84 como XXCIIII: cem menos vinte, mais quatro. Costuma-se atribuí-la a um cônsul de 132 a.C. Filippo Canali De Rossi lembra que nenhuma das atribuições está livre de objeções e propõe outra, que a deixaria mais nova que 59 a.C. O artigo foi consultado em dezembro de 2026, e a parte dele aberta ao público não traz a data [@canali-de-rossi-polla].
+
+O que dá para dizer é que a subtração já existia no século II a.C., se estiver certa a data de Laing ou a atribuição mais comum da pedra de Polla.
+
+### De onde vieram os sinais romanos?
+
+É tentador responder que o C vem de *centum*, cem, e o M, de *mille*, mil. Chrisomalis rejeita qualquer origem nas letras do alfabeto. O I, o V e o X não são as iniciais dos números que escrevem, o L e o D só tomaram a forma de letra mais tarde, e o C de *centum* é provavelmente uma coincidência [@chrisomalis-tese]. A inicial pode ter ajudado depois: Cajori cita G. Friedlein, para quem as abreviaturas de *centum* e *mille* levaram às formas C e M [@cajori-notacoes]. Este livro não consultou Friedlein.
+
+O que Chrisomalis dá como quase certo é que os sinais menores que mil vieram dos etruscos, povo vizinho que dominou Roma nos primeiros tempos. Os sinais dos dois são muito parecidos [@chrisomalis-tese].
+
+E de onde os etruscos os tiraram? A tese discute mais de uma resposta e aceita, por enquanto, a dos entalhes, isto é, cortes numa vara de contagem [@chrisomalis-tese].
+
+Theodor Mommsen contava outra história. Os sinais de 1, 5 e 10, comuns a romanos, etruscos e outros povos da Itália, viriam das mãos. Os romanos de 50, 100 e 1000 viriam de letras gregas, e o 100 etrusco também, ao que lhe parecia. E, para ele, foram os etruscos que tomaram dos romanos ao menos o sinal de 50 [@mommsen-roma]. O livro dele foi consultado em dezembro de 2026, numa tradução inglesa do Wikisource, em página sem data.
+
+**De entalhes.** Os sinais etruscos de 1, 5 e 10 nasceriam de cortes numa vara de contagem, e os outros sinais, de novos riscos e círculos em volta deles. É o que Paul Keyser defende num artigo de 1988, que este livro não consultou e só conhece por Chrisomalis. A tese aponta a fraqueza da explicação: varas costumam ser de madeira, e não chegou até nós nenhuma prova de que os etruscos contassem assim [@chrisomalis-tese].
+
+**De letras gregas.** Mommsen achava provável que os sinais romanos de 50, 100 e 1000 viessem de três letras gregas que o latim não usava [@mommsen-roma]. Egbert o seguia [@egbert-inscricoes]. Chrisomalis diz que a explicação, de meados do século XIX, ainda estava na maioria dos manuais em 2003, mas a considera ultrapassada: o sinal de 100, por exemplo, não se parece com a letra de que teria vindo [@chrisomalis-tese].
+
+**Das mãos.** O I seria um dedo, o V, a mão aberta, e o X, as duas mãos. Mommsen dava isso como evidente [@mommsen-roma]. Para Chrisomalis, falta prova [@chrisomalis-tese].
+
+O livro não escolhe. Cajori já dizia, em 1928, que pouco se sabe ao certo sobre essa origem [@cajori-notacoes].
+
+### Cem mil, repetido muitas vezes
+
+Somar sinais tem um limite, e os romanos bateram nele. Uma coluna erguida em Roma em 260 a.C. celebrava uma vitória naval contra Cartago e contava um butim de mais de dois milhões de moedas. O texto que existe foi regravado no século I d.C. Como não havia sinal maior que o de cem mil, ele foi repetido: ao menos 22 vezes, talvez 32, porque a pedra está quebrada [@chrisomalis-tese]. Egbert fala em umas trinta [@egbert-inscricoes].
+
+No fim da República, veio um atalho. Um traço em cima do número o multiplicava por mil: um V com o traço valia 5 mil. A primeira prova é uma lei escrita entre 49 e 42 a.C. [@chrisomalis-tese]. Mas é preciso cuidado ao ler uma inscrição, porque, no tempo de Augusto, o primeiro imperador [@natgeo-republica], o traço em cima também servia só para avisar que aquelas letras eram um número [@egbert-inscricoes].
+
+O girino com um 270 embaixo e o V com um traço em cima são a mesma ideia: em vez de repetir o sinal grande, dizer quantas vezes ele entra na conta. Nos dois lugares, ela foi um remendo: fora dele, os sinais continuaram a se somar, salvo quando os romanos usavam a subtração. O próximo capítulo traz uma ideia mais ousada: usar o mesmo sinal para valores diferentes e deixar que o lugar diga qual.
+
+## Exemplos
+
+Os três exemplos foram montados pelo livro.
+
+**Uma parede traz três lótus, duas cordas e cinco traços. Que número é, e quantos sinais ele gasta?** Os lótus valem 3000, as cordas, 200, e os traços, 5. A soma é $3000 + 200 + 5 = 3205$. São $3 + 2 + 5 = 10$ sinais, a soma dos algarismos de 3205. Não há nenhum arco, porque não há dezena. A escrita egípcia não precisa avisar que ela falta: o sinal simplesmente não aparece.
+
+**Como se escreve 1066 com os sinais egípcios e com os romanos?** No Egito, um lótus, seis arcos e seis traços: $1000 + 60 + 6$. São 13 sinais. Em Roma, só com somas, é preciso um sinal de 1000, depois LX, que vale 60, e VI, que vale 6. Com o M da Idade Média, fica MLXVI, com 5 sinais.
+
+**Um relógio traz IIII no lugar do quatro. Está errado?** Não. IIII é a escrita por soma, a mais usual nas inscrições da Antiguidade, e IV é a escrita por subtração. As duas valem 4. Chrisomalis até registra o costume moderno de pôr nos relógios o quatro por soma, IIII, e o nove por subtração, IX [@chrisomalis-tese].
+
+## Resumo
+
+- Nos números hieroglíficos, há um sinal para o 1 e um para cada potência de dez até o milhão, e cada um se repete até nove vezes. Nos romanos, há também sinais para 5, 50 e 500. O 276 egípcio tem 15 sinais, e o romano, CCLXXVI, tem 7.
+- Num sistema aditivo, o valor do número é a soma dos valores dos sinais, e trocar os sinais de lugar não altera a soma. No nosso, o lugar do algarismo também conta.
+- Na escrita hieroglífica comum e até $999\,999$, um número gasta tantos sinais quanto a soma dos nossos algarismos. Por isso 999 pede 27 sinais, e 1000, um só.
+- Para escrever menos, a hierática deu um sinal a cada grupo, e 999 passou a caber em 3. Os romanos usaram sinais para o 5, o 50 e o 500 e, às vezes, a subtração. Nos números muito grandes, os dois povos recorreram à multiplicação.
+- Nas inscrições da Antiguidade, IIII e VIIII eram mais usuais que IV e IX. De onde vieram os sinais romanos é discussão aberta. Chrisomalis dá como quase certo que os menores que mil vieram dos etruscos e aceita, por enquanto, que estes os tiraram de entalhes. Ele rejeita a origem em *centum* e *mille*. Mommsen via em uns as mãos e, em outros, letras gregas.
+
+## Exercícios
+
+As situações dos exercícios 1 e 4 e a frase do exercício 5 foram montadas pelo livro.
+
+1. Alguém leu dois dedos, quatro cordas, um arco e três traços como 2413. Qual foi o erro, e que número é? A soma dos algarismos acusaria o engano?
+2. Escreva 5070 com os sinais egípcios, dizendo quantos há de cada um. Depois faça o mesmo com o número dez vezes maior. O que muda e o que não muda?
+3. Qual é o menor número que pede dez sinais na escrita hieroglífica comum? E, de 1 a $999\,999$, qual é o que pede mais sinais, e quantos são?
+4. Uma lápide traz CCLXXXXVIIII. Que número é? Escreva-o com a subtração, como se aprende na escola, e diga quantos sinais tem cada forma.
+5. Alguém afirma: "Os romanos escreviam IV e IX, e o M de mil vem de *mille*". Corrija a frase com o que as fontes do capítulo sustentam.
+
+## Gabarito dos exercícios {.unnumbered}
+
+1. O erro foi contar os dedos como se fossem lótus. O lótus vale 1000, e o dedo, $10\,000$. Os dois dedos valem $20\,000$, as cordas, 400, o arco, 10, e os traços, 3. O número é $20\,413$. A soma dos algarismos não acusaria o engano: $2 + 4 + 1 + 3 = 10$ em 2413, e $2 + 0 + 4 + 1 + 3 = 10$ em $20\,413$. Ela confere quantos sinais há, e não quais são.
+2. O 5070 leva cinco lótus e sete arcos: $5000 + 70$. O número dez vezes maior é $50\,700$, com cinco dedos e sete cordas. Mudam os sinais, porque cada um dá lugar ao de valor dez vezes maior. A quantidade não muda: são $5 + 7 = 12$ nos dois, porque os algarismos são os mesmos, com um 0 a mais.
+3. O menor é 19, com um arco e nove traços. A soma dos algarismos tem de ser 10. Com um algarismo só, ela vai no máximo a 9, e o número precisa ter dois. Os que começam com 1 são os menores deles, e só o 19 soma 10. O que pede mais sinais é $999\,999$: são seis algarismos, nenhum passa de 9, e só ele tem todos iguais a 9. A conta é $9 + 9 + 9 + 9 + 9 + 9 = 54$.
+4. É 299: CC vale 200, LXXXX vale 90, e VIIII vale 9. Com a subtração, 90 é XC, 9 é IX, e o número fica CCXCIX. A primeira forma tem $2 + 5 + 5 = 12$ sinais, e a segunda, $2 + 2 + 2 = 6$.
+5. Uma resposta possível: "Os romanos às vezes escreviam IV e IX, mas o mais usual nas inscrições era IIII e VIIII [@chrisomalis-tese; @egbert-inscricoes]. O sinal romano de mil era outro, parecido com (I). O M abreviava a palavra *mille* e, segundo Chrisomalis, só passou a valer como número na Idade Média [@chrisomalis-tese]". Vale lembrar que Cajori punha o M entre os sinais romanos de mil [@cajori-notacoes].
