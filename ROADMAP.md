@@ -4,11 +4,10 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v0.2.0 · Parte I, "Contar sem escrever"
+- v0.3.0 · Parte II, "Escrever o número"
 
 ## Próximo
 
-- v0.3.0 · Parte II, "Escrever o número"
 - v0.4.0 · Parte III, "Nove algarismos bastam"
 
 ## Depois

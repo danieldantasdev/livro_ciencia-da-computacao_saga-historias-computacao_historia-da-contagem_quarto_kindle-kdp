@@ -53,7 +53,7 @@ As regras de como escrevê-la estão na seção "Matemática" do [PADROES.md](..
 | Contar sem números | dois rebanhos que combinam um a um com o mesmo monte de pedras têm a mesma quantidade | nada; o livro usa sem demonstrar, com a fonte, que, entre dois conjuntos com fim, se cada coisa do primeiro ganhou um par só seu e algo do segundo ficou sem par, nenhuma outra ligação faz tudo combinar |
 | Contar em grupos | o resto do agrupamento é menor que o grupo, e o resultado é um só | a potência, como grupo de grupos |
 | Os sinais que se somam | na escrita hieroglífica comum e até 999 999, um número gasta tantos sinais quanto a soma dos nossos algarismos | a escrita romana |
-| A posição muda o valor | andar uma casa para a esquerda multiplica o número por 60 | a dúvida criada pela casa vazia |
+| A posição muda o valor | passar uma casa para a esquerda multiplica o número por 60 | a dúvida criada pela casa vazia |
 | Quantos de cada | nada | o número como soma de quantidades multiplicadas por cem, dez e um |
 | O vinte dos maias | nada | a escrita na base vinte, com pontos e barras |
 | De uma base para outra | em cada base, todo número de 1 em diante tem uma escrita, e só uma | a conta de ida e a de volta entre as bases 10 e 60 |
@@ -130,13 +130,21 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 - **Fontes:**
   - [Bernard Comrie, "Numeral Bases", World Atlas of Language Structures, 2013](https://wals.info/chapter/131): lida. Numa amostra de 196 línguas, 125 contam por dez, 22 misturam vinte e cem e 20 contam só por vinte.
   - [Stephen Chrisomalis, *Numerical Notation: A Comparative History*](https://assets.cambridge.org/97805218/78180/excerpt/9780521878180_excerpt.pdf): lida em parte (pp. 1–10). A definição de base pelas potências e a base dez como comum, mas não universal.
-  - [Roland B. Dixon e A. L. Kroeber, "Numeral Systems of the Languages of California", 1907](https://archive.org/stream/jstor-659483/659483_djvu.txt): lida em parte (pp. 663, 665–669 e 684–685). Um dialeto do yuki contava nos dedos de quatro em quatro: ter dez dedos não obriga à base dez.
+  - [Roland B. Dixon e A. L. Kroeber, "Numeral Systems of the Languages of California", 1907](https://archive.org/stream/jstor-659483/659483_djvu.txt): lida em parte (pp. 663, 665–669 e 684–685). Um dialeto do yuki, com palavras tiradas dos dedos, contava de quatro em quatro: ter dez dedos não obriga à base dez.
   - [Mathieu Avanzi e André Thibault, sobre o sistema vigesimal em francês, 2019](https://hal.sorbonne-universite.fr/hal-02531919v1/document): lida em parte (resumo, pp. 1–4 e 14–16). O "quatre-vingts" como vestígio da contagem por vinte, de origem sem conclusão firme.
   - [Michael A. Lombardi, sobre a divisão da hora em 60 minutos, 2007](https://www.scientificamerican.com/article/experts-time-division-days-hours-minutes/): lida. O 60 no ângulo e na hora, os seis primeiros divisores e o fato de não se saber por que 60 foi escolhido. A data que dá para a base sessenta não se usa.
   - [Jöran Friberg, "Three thousand years of sexagesimal numbers in Mesopotamian mathematical texts", 2019](https://link.springer.com/article/10.1007/s00407-019-00221-3): lida em parte (resumo e começo da conclusão). A contagem por sessenta já no fim do quarto milênio a.C., alternando grupos de 10 e de 6.
-  - [Jens Høyrup, "As the Outsider Walked In", 2010](https://rucforsk.ruc.dk/ws/files/31560363/Hoyrup_2010_c_As_the_Outside_Walked_In_preprint.pdf): lida em parte (resumo, pp. 2, 12 e 19–22). O 60 não veio dos pesos e medidas.
+  - [Jens Høyrup, "As the Outsider Walked In", 2010](https://rucforsk.ruc.dk/ws/files/31560363/Hoyrup_2010_c_As_the_Outside_Walked_In_preprint.pdf): lida em parte (resumo, pp. 2, 12 e 19–22). Segundo ele, Thureau-Dangin mostrou em 1932 que o 60 não partiu dos pesos e medidas.
   - [Mike Barrus e W. Edwin Clark, *Elementary Number Theory*, seção 1.5](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Elementary_Number_Theory_(Barrus_and_Clark)/01%3A_Chapters/1.05%3A_The_Division_Algorithm): lida em parte (enunciado e prova). A divisão com resto, só para comparar: a licença proíbe o uso comercial.
-- **Exemplo ou figura:** 47 ovelhas são 4 grupos de dez e sobram 7, ou 2 grupos de vinte e sobram 7; 75 minutos são 1 grupo de sessenta e sobram 15. Figura: os mesmos 47 pontos em grupos de dez e em grupos de vinte.
+  - [Bernard Comrie, "Typology of Numeral Systems", documento sem data](https://lingweb.eva.mpg.de/channumerals/TypNumCuhk_11ho.pdf): lida. O *quatre-vingt-douze* como quatro vezes vinte mais doze, e os espaços entre os dedos ligados ao oito em línguas da Califórnia que ele não nomeia.
+  - [Harald Hammarström, "Numerals in the World's Languages", slides de palestra, 2008](https://lingvistkredsen.ku.dk/pdf/Oplaeg_Hammerstroem_08.pdf): lida. As palavras para mão, pé e homem em sistemas de cinco, dez e vinte no mundo todo. As porcentagens são estimativa do autor e não se usam.
+  - [Fridtjof Nansen, *Eskimo Life*, capítulo 12, tradução de 1893](https://en.wikisource.org/wiki/Eskimo_Life/Chapter_12): lida em parte (o trecho sobre os numerais). Na Groenlândia, o vinte dito como um homem inteiro. A linguagem da época não se repete.
+  - [Andrea Bender e Sieghard Beller, "Fingers as a Tool for Counting", 2011](https://www.frontiersin.org/articles/10.3389/fpsyg.2011.00256/full): lida em parte (o trecho sobre o tamanho da base). Contar os espaços entre os dedos leva à base 4.
+  - [Académie française, "Septante, octante, nonante", sem autor nem data](https://dictionnaire-academie.fr/article/QDL078): lida em parte. A contagem de vinte em vinte na França medieval. A origem que ela dá como possível não se usa.
+  - [Prefeitura de Paris, sobre os hospitais da cidade, sem autor, atualizada em abril de 2020](https://www.paris.fr/pages/grandes-et-petites-histoires-sur-les-hopitaux-parisiens-7694): lida em parte (o item sobre os Quinze-Vingts). O nome que diz quinze vezes vinte membros, para um exercício.
+  - [Marvin A. Powell, "The Origin of the Sexagesimal System", 1972](https://journals.uc.edu/index.php/vl/article/view/5115): lida em parte (pp. 5–15 e 18). A explicação de Téon de Alexandria pelos divisores e a de Neugebauer pelos pesos e medidas, com a crítica.
+  - [Florian Cajori, *A History of Mathematics*, 1919](https://en.wikisource.org/wiki/A_History_of_Mathematics_(1919)/The_Babylonians): lida em parte (os trechos sobre a base 60). A mistura das bases 6 e 10, já registrada como palpite, e a divisão da hora atribuída aos babilônios.
+- **Exemplo ou figura:** 47 ovelhas são 4 grupos de dez e sobram 7, ou 2 grupos de vinte e sobram 7; 75 minutos são 1 grupo de sessenta e sobram 15. O capítulo abre com as 92 varetas do feixe do Estreito de Torres, em maços de dez e, como no francês, de vinte. Figuras: os mesmos 47 pontos em grupos de dez e em grupos de vinte; e uma caixa com dez maços de dez varetas, para a potência.
 - **Matemática:** demonstra que, ao juntar em grupos do mesmo tamanho até não dar mais, o resto é sempre menor que o grupo e o resultado é um só. O capítulo "De uma base para outra" se apoia nela.
 
 | Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
@@ -197,12 +205,12 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [Jens Høyrup, *Algebra in Cuneiform*, introdução, 2017](https://mprl-series.mpg.de/textbooks/2/2/index.html): lida em parte (o contexto histórico e o quadro da p. 14). A escrita por posição servia às contas intermediárias.
   - [Michelle Manes, *Mathematics for Elementary Teachers*, seção 2.5](https://math.libretexts.org/Bookshelves/Applied_Mathematics/Mathematics_for_Elementary_Teachers_(Manes)/02%3A_Place_Value/2.05%3A_Number_Systems): lida em parte (as definições). O valor da posição, só para comparar.
 - **Exemplo ou figura:** a tabuada do 5 da tabuleta NBC 7344, de Yale, em que 12 × 5 = 60 é uma cunha só, igual ao 1, e 15 × 5 = 75 é 1:15, ou seja, 1 × 60 + 15; o mesmo sinal pode valer 1 ou 60, e só o contexto diz qual. Figura: 75 nos sinais babilônicos, com o valor de cada casa.
-- **Matemática:** demonstra que andar uma casa para a esquerda multiplica o número por 60.
+- **Matemática:** demonstra que passar uma casa para a esquerda multiplica o número por 60.
 
 | Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
 | --- | --- | --- |
 | Valor da posição | figura geométrica: as casas lado a lado, com o valor de cada uma | base e potência |
-| Andar uma casa | algoritmo passo a passo: o mesmo número antes e depois de andar | valor da posição |
+| Passar uma casa | algoritmo passo a passo: o mesmo número antes e depois de passar | valor da posição |
 
 #### Capítulo: Quantos de cada
 
@@ -317,10 +325,10 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - os 90 mil anos citados por Pletser (2012) e por Pletser e Huylebrouck (2016) ficam de fora: os dois textos os dão como possibilidade, e não como medida do osso;
   - o estudo de 2026, com réplicas do osso, entra como o teste da leitura numérica (30/12/2026): os participantes erraram demais para um uso exato, mas os próprios autores dizem que eles não tinham prática com riscos e que a função do osso continua em aberto. O capítulo não diz que o teste derrubou a contagem.
 - **"Contar em grupos", o que as fontes mudaram (29/12/2026):**
-  - a ligação da base dez com os dez dedos é hipótese; o que se afirma é que em muitas línguas as palavras para dez e vinte vêm de mãos e pés, com os yukis da Califórnia, que contavam de quatro em quatro, como contraexemplo;
-  - ninguém sabe ao certo por que 60: o capítulo traz os divisores e, como palpite antigo, a junção de dois sistemas; a contagem nas falanges sai, porque nenhuma fonte aberta a mostra entre os sumérios;
+  - a ligação da base dez com os dez dedos é hipótese; o que se afirma é que em muitas línguas os nomes de alguns números vêm de mãos e pés, com um dialeto do yuki, da Califórnia, que contava de quatro em quatro, como contraexemplo (redação acertada em 30/12/2026);
+  - ninguém sabe ao certo por que 60: o capítulo traz os divisores e, como palpite antigo, a junção de dois sistemas; a explicação de Neugebauer pelos pesos e medidas entra como hipótese que Powell recusa e que, segundo Høyrup, Thureau-Dangin já tinha afastado em 1932 (acrescentada em 30/12/2026); a contagem nas falanges sai, porque nenhuma fonte aberta a mostra entre os sumérios;
   - o "quatre-vingts" entra como vestígio da contagem por vinte, com a origem discutida, sem a herança gaulesa;
-  - o 60 da hora veio da Mesopotâmia pela divisão do grau e só séculos depois entrou no uso diário; o capítulo não diz que os babilônios dividiram a hora.
+  - segundo Lombardi, o minuto nasceu na divisão do grau, com técnicas vindas dos babilônios, e só séculos depois entrou no uso diário; o capítulo não diz que os babilônios dividiram a hora, mas conta que Cajori, em 1919, registrava essa versão, porque as duas fontes contam origens diferentes (acrescentado em 30/12/2026).
 - **"Os sinais que se somam", o que as fontes mudaram (29/12/2026):**
   - a demonstração vale só para a hieroglífica comum e até 999 999; a hierática entra em um parágrafo, como a saída egípcia para escrever menos;
   - o objetivo dizia "os números grandes ficam longos"; o que alonga é a soma dos algarismos, e 1 000 é um sinal só;
@@ -335,7 +343,8 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - o exemplo vem de uma tabuleta real, a NBC 7344;
   - a origem é dita da Mesopotâmia, com as provas mais antigas de cerca de 2112 a 2004 a.C.; os números se chamam babilônicos porque a maioria das tabuletas é babilônica antiga; "o primeiro sistema posicional conhecido" vai como afirmação de Chrisomalis;
   - o capítulo diz que essa escrita servia às contas, e que animais e dias de trabalho iam em sistema aditivo;
-  - em todo o livro, o número na base 60 se transcreve com dois-pontos (1:15), porque a vírgula se confunde com a decimal.
+  - em todo o livro, o número na base 60 se transcreve com dois-pontos (1:15), porque a vírgula se confunde com a decimal;
+  - o conceito se chama "passar uma casa", e não "andar uma casa", porque "andar" já é, em "Contar em grupos", o nível de um grupo (decisão do autor, 30/12/2026).
 - **"O vinte dos maias", o que as fontes mudaram (29/12/2026):**
   - os números maias em casas que sobraram contam só tempo; por isso 47 e 276 são dias, e com duas casas a conta é a da base vinte;
   - a terceira casa vale 360; o livro não diz que havia escrita em casas na base vinte pura, porque nenhum documento conhecido a mostra. O 400 aparece na fala e no relato de Diego de Landa sobre o cacau;
