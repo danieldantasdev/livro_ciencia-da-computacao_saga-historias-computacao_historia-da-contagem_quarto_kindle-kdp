@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 440" width="1000" height="440">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>O número 276 em cinco sinais chineses</title>
+<desc>Uma árvore: 276 se abre em 2 centenas, 7 dezenas e 6 unidades, e cada parte leva aos seus sinais.</desc>
+<rect width="1000" height="440" fill="#FFFFFF"/>
+<text x="500" y="56" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">276</text>
+<line x1="500" y1="76" x2="200" y2="128" stroke="#B794F6" stroke-width="4"/>
+<text x="200" y="168" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">2 centenas</text>
+<line x1="200" y1="186" x2="130" y2="232" stroke="#B794F6" stroke-width="4"/>
+<g transform="translate(75 250) scale(1.1)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M22 26 H78"/><path d="M10 78 H90"/></g>
+<text x="130" y="410" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">2</text>
+<line x1="200" y1="186" x2="270" y2="232" stroke="#B794F6" stroke-width="4"/>
+<g transform="translate(215 250) scale(1.1)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12 H90"/><path d="M50 12 L42 34"/><path d="M22 34 H78 V92 H22 Z"/><path d="M22 62 H78"/></g>
+<text x="270" y="410" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">100</text>
+<line x1="500" y1="76" x2="530" y2="128" stroke="#B794F6" stroke-width="4"/>
+<text x="530" y="168" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">7 dezenas</text>
+<line x1="530" y1="186" x2="460" y2="232" stroke="#B794F6" stroke-width="4"/>
+<g transform="translate(405 250) scale(1.1)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 50 L92 38"/><path d="M42 8 V74 Q42 86 56 86 H78 Q88 86 88 72"/></g>
+<text x="460" y="410" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">7</text>
+<line x1="530" y1="186" x2="600" y2="232" stroke="#B794F6" stroke-width="4"/>
+<g transform="translate(545 250) scale(1.1)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 48 H92"/><path d="M50 8 V92"/></g>
+<text x="600" y="410" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">10</text>
+<line x1="500" y1="76" x2="850" y2="128" stroke="#B794F6" stroke-width="4"/>
+<text x="850" y="168" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">6 unidades</text>
+<line x1="850" y1="186" x2="850" y2="232" stroke="#B794F6" stroke-width="4"/>
+<g transform="translate(795 250) scale(1.1)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M50 6 V28"/><path d="M10 32 H90"/><path d="M36 48 L14 90"/><path d="M64 48 L86 90"/></g>
+<text x="850" y="410" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">6</text>
+</svg>

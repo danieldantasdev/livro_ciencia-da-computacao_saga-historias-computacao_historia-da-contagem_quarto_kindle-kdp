@@ -29,6 +29,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Cunha de canto | O sinal de 10 dos números babilônicos, parecido com uma ponta de seta virada para a esquerda | |
 | Cunha vertical | O sinal de 1 dos números babilônicos | |
 | Envelope | A bola oca de argila com fichas dentro, às vezes com marcas por fora | bula, bola de argila (depois da definição) |
+| Escrita chinesa clássica | A escrita chinesa dos números com um sinal para cada quantidade, de 1 a 9, e um para cada grupo, de 10 a 10 000; os sinais são quase os mesmos desde a dinastia Qin (221 a 206 a.C.) | |
 | Escrita hieroglífica comum | O modo mais usual de escrever os números nos monumentos egípcios: só os sinais do 1 e das potências de dez, cada um até nove vezes, sem multiplicação nem sinais especiais | |
 | Escrita por soma | Nos números romanos, a que só soma os valores dos sinais, como IIII e VIIII | notação aditiva |
 | Escrita por subtração | Nos números romanos, a que põe um ou mais sinais menores antes de um maior, para tirá-los dele, como IV, IX e IIX | notação subtrativa, princípio subtrativo |
@@ -53,7 +54,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Sinal | Cada marca usada para escrever um número, em qualquer sistema de numeração | símbolo (para a marca que escreve um número) |
 | Sistema aditivo | Sistema de numeração em que o valor do número escrito é a soma dos valores dos seus sinais, e cada sinal vale sempre o mesmo, esteja onde estiver | |
 | Sistema de numeração | As regras para escrever os números | sistema numérico |
-| Sistema multiplicativo | Sistema de numeração que diz quantos há de cada grupo, como o chinês | sistema híbrido |
+| Sistema multiplicativo | Sistema de numeração que diz quantos há de cada tamanho de grupo e soma tudo, como o chinês | sistema híbrido |
 | Sistema posicional | Sistema de numeração em que o número se escreve em casas, cada casa tem um valor, e o valor de um sinal depende da casa em que ele está | notação posicional |
 | Tabuleta numérica | Pedaço achatado de argila só com impressões de selo e números, sem sinal que diga o que foi contado | tabuleta impressa |
 | Transcrição | O número antigo passado para os nossos algarismos, sem mudar de base; na base 60, com dois-pontos entre as casas, como 1:15 | |

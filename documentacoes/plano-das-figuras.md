@@ -16,6 +16,7 @@ Cada figura está em uma de três situações: **fazer** entra na tarefa que a d
 | Da argila à escrita | #8 | `da-ficha-a-tabuleta` | nenhuma |
 | Os sinais que se somam | #9 | `sete-sinais-egipcios` e `duzentos-e-setenta-e-seis` | nenhuma |
 | A posição muda o valor | #10 | `cunhas-de-um-a-cinquenta`, `setenta-e-cinco-em-casas`, `passar-uma-casa` e `duas-cunhas-tres-numeros` | nenhuma |
+| Quantos de cada | #11 | `cento-e-sessenta-e-quatro`, `treze-sinais-chineses`, `cinco-sinais-do-276` e `tres-numeros-para-ler` | nenhuma |
 
 ## Capítulo 1. Contar sem números
 
@@ -102,3 +103,21 @@ A `cunhas-de-um-a-cinquenta` passa dos 12 elementos do `PADROES.md`: são 14 gru
 - A foto da NBC 7344: a licença é livre, mas a linha do 15 é difícil de ler para quem não conhece os sinais, e o resultado do 12 está quebrado. A tabela da primeira seção traz o que interessa.
 - O sinal de casa vazia da época selêucida: a história dele é do volume sobre o zero.
 - A tabuada inteira em cunhas: passaria muito do limite de elementos e repetiria a tabela.
+
+## Capítulo 7. Quantos de cada
+
+| Arquivo | Tipo | O que mostra e onde entra | Fontes e tabela |
+| --- | --- | --- | --- |
+| `cento-e-sessenta-e-quatro` | figura geométrica | os três sinais do 164 no casco, de cima para baixo, com a conta de cada um; entra na seção "Três sinais para 164" | a imagem com os sinais realçados, na ficha do casco R041288; Chrisomalis, 2003, p. 385, para a regra; as contas são do livro, e a legenda diz isso; não substitui tabela |
+| `treze-sinais-chineses` | figura geométrica | os sinais de 1 a 9 e os de 10, 100, 1000 e 10 000, separados por uma linha, com o valor embaixo; entra na seção "Dois, cem, sete, dez, seis", porque nem todo leitor digital mostra os sinais chineses, e o leitor precisa deles nos exercícios | Chrisomalis, 2003, tabela 8.7, p. 398; não substitui tabela |
+| `cinco-sinais-do-276` | árvore | o 276 aberto em centenas, dezenas e unidades, e cada parte nos seus sinais; entra na mesma seção, antes da definição de sistema multiplicativo | Chrisomalis, 2003, pp. 398 e 399, para a regra e a forma; o número é do livro, e a legenda diz isso; não substitui tabela |
+| `tres-numeros-para-ler` | figura geométrica | 18, 309 e 7060 em colunas, para o leitor ler; entra no exercício 1, sem os valores | Chrisomalis, 2003, tabela 8.7, p. 398, para a forma; os números são do livro, e a legenda diz isso; não substitui tabela |
+
+Os sinais são desenhados traço a traço, sem fonte de letras de terceiros. A `treze-sinais-chineses` passa dos 12 elementos do `PADROES.md`: são 13 sinais e o valor de cada um. Fica como exceção, porque dividi-la separaria sinais que o leitor consulta juntos. A `cinco-sinais-do-276` tem 14: o número, três partes, cinco sinais e cinco valores. Também fica, porque os valores embaixo dos sinais são o que deixa a árvore legível para quem ainda não decorou nenhum.
+
+**Não fazer:**
+
+- A foto do casco: é do museu, e os sinais dos números são difíceis de achar entre os outros. O redesenho traz só os três que interessam.
+- O 276 nos sinais do tempo do casco: nenhuma fonte consultada mostra o sinal de 70, e desenhá-lo seria invenção.
+- As varetas arrumadas em casas: o cálculo com elas fica fora do livro.
+- O sinal chinês que hoje ocupa o lugar do grupo que falta: a história dele é do volume sobre o zero.
