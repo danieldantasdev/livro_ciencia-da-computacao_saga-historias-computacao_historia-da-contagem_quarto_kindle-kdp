@@ -27,7 +27,7 @@ Os riscos formam três colunas ao longo do osso. A @fig-osso-de-ishango-riscos m
 
 ![Os grupos de riscos do osso de Ishango, com a quantidade de cada um. Desenho do autor, feito a partir das contagens de Jean de Heinzelin, de 1957 [@heinzelin-ishango]. O tamanho dos riscos e a distância entre eles não são os do osso.](../figuras/osso-de-ishango-riscos.png){#fig-osso-de-ishango-riscos width=70% fig-alt="Três colunas de riscos deitados, separados em grupos, com a quantidade ao lado de cada grupo. No alto, o aviso: em cima, a ponta com o quartzo. De cima para baixo, a coluna Esquerda tem 11, 13, 17 e 19 riscos. A coluna Meio tem 3, 6, 4, 8, 10 com interrogação, 5 com interrogação, 5 e 7. A coluna Direita tem 11, 21, 19 e 9. O último risco do grupo de 10 e o primeiro do grupo de 5 que vem depois dele são tracejados, e a legenda do desenho diz: risco duvidoso."}
 
-Dois números da coluna do meio levam uma interrogação. Uma faixa da superfície se estragou, e ali a leitura é incerta. No grupo de 10, de Heinzelin via bem nove riscos e mais um, no fim, um pouco afastado. No grupo seguinte, via bem quatro e tinha dúvida sobre o primeiro. Hesitou também no outro grupo de 5, logo abaixo. Os números 10, 5 e 5 são a reconstituição que lhe pareceu mais provável [@heinzelin-ishango].
+Dois números da coluna do meio levam uma interrogação. Uma faixa da superfície se estragou, e ali a leitura é incerta. No grupo de 10, de Heinzelin via bem nove riscos e mais um, no fim, um pouco afastado. No grupo seguinte, via bem quatro e tinha dúvida sobre o primeiro. Os números 10 e 5 são a reconstituição que lhe pareceu mais provável. Ele hesitou também no outro grupo de 5, logo abaixo, porque os dois riscos de cima ficaram perto demais um do outro. Ali, porém, não deu nenhum dos cinco como duvidoso, e por isso a figura não os marca [@heinzelin-ishango].
 
 O pesquisador Vladimir Pletser, que mediu os riscos do meio mais tarde, também hesitou entre nove e dez [@pletser-base-12]. Guarde essa dúvida, porque um risco a mais ou a menos vai fazer diferença.
 
@@ -35,7 +35,7 @@ Com os números da figura, a coluna da esquerda soma 60, a do meio, 48, e a da d
 
 ### Quantos anos ele tem
 
-O próprio museu dá duas idades ao osso: 25 mil anos no folheto [@museu-folheto-ishango] e quase 20 mil na página da exposição [@museu-exposicao-ishango]. Nenhuma fonte deste capítulo, porém, diz que a medida foi feita no osso. As que contam o que foi medido falam de outras coisas achadas no sítio, e a história dessas datas mostra que uma medida também pede cuidado.
+O próprio museu dá duas idades ao osso: 25 mil anos no folheto [@museu-folheto-ishango] e quase 20 mil na página da exposição [@museu-exposicao-ishango]. Nenhuma fonte deste capítulo, porém, diz que essa idade foi medida no próprio osso. As que contam em que se fez a medida falam de outras coisas achadas no sítio, e a história dessas datas mostra que uma medida também pede cuidado.
 
 Na década de 1950, conchas da camada principal do sítio deram cerca de 21 mil anos. De Heinzelin não aceitou. Conchas modernas, colhidas numa praia da época, davam 3 mil anos. A explicação que ele adotou era que a água do lago recebia muito carbono de origem vulcânica, e isso fazia as conchas parecerem mais velhas. Com outros argumentos, chegou a uma data bem mais nova: entre 9000 e 5000 a.C., provavelmente perto de 6500 a 6000 a.C. [@heinzelin-ishango].
 
@@ -57,7 +57,7 @@ A resposta à terceira pergunta é uma **hipótese**: uma explicação proposta 
 
 A função do objeto é um exemplo. De Heinzelin propôs que ele servia para tatuar ou gravar [@heinzelin-ishango]. O quartzo na ponta se vê; o uso para tatuar se supõe.
 
-E contar? No capítulo [-@sec-introducao], um entalhe na faca de bambu podia valer uma cabeça, e só sabemos disso pelo relatório da expedição. Do osso de Ishango, restaram só os riscos. Mesmo que cada risco valesse uma coisa, faltaria saber que coisa era. E, como lembra o folheto do museu, quem marca um risco para cada coisa não precisa ter inventado os números [@museu-folheto-ishango]: basta a correspondência um a um.
+E contar? No capítulo [-@sec-introducao], um entalhe na faca de bambu podia valer uma cabeça, e só sabemos disso pelo relatório da expedição. O osso de Ishango chegou sem explicação: nenhuma fonte deste capítulo traz um relato de quem o usou. Mesmo que cada risco valesse uma coisa, faltaria saber que coisa era. E, como lembra o folheto do museu, quem marca um risco para cada coisa não precisa ter inventado os números [@museu-folheto-ishango]: basta a correspondência um a um.
 
 ### Três leituras dos mesmos riscos
 
@@ -77,9 +77,11 @@ Aqui a dúvida do décimo risco volta. Olivier Keller, um crítico dessas leitur
 
 Na mesma resposta, os dois, que o folheto do museu apresenta como matemáticos [@museu-folheto-ishango], chegam a uma conclusão mais modesta: o osso seria provavelmente um instrumento para contar acontecimentos ou coisas, de alguém que misturava as bases 10 e 12 [@pletser-huylebrouck-respostas].
 
-**Um calendário lunar.** Em 1972, o jornalista Alexander Marshack examinou o osso ao microscópio e comparou os riscos, de formas e tamanhos diferentes, com as fases da Lua. Quem conta é Huylebrouck, num capítulo de que este livro consultou só a parte aberta. Na explicação de Huylebrouck, a soma 60 poderia indicar dois meses lunares, e a soma 48, um mês e meio [@huylebrouck-entalhes].
+**Um calendário lunar.** Em 1972, o jornalista Alexander Marshack defendeu que o osso era um calendário da Lua. Ele examinou o osso ao microscópio e comparou os riscos, de formas e tamanhos diferentes, com as fases da Lua. Quem conta é Huylebrouck, num capítulo de que este livro consultou só a parte aberta. Na explicação de Huylebrouck, a soma 60 poderia indicar dois meses lunares, e a soma 48, um mês e meio [@huylebrouck-entalhes].
 
-O mês lunar, de uma lua nova à seguinte, tem cerca de 29 dias e meio, segundo uma página de Fred Espenak no site da agência espacial dos Estados Unidos, sem data própria, consultada em dezembro de 2026 [@espenak-mes-lunar]. Dois deles são 59 dias, perto de 60. Um mês e meio, porém, são pouco mais de 44 dias, e não 48. Além disso, Marshack acrescentou riscos à contagem: o 17 da esquerda virou 18, e o 19 da direita virou 20 [@huylebrouck-entalhes]. Com eles, cada lado já não soma 60.
+O mês lunar, de uma lua nova à seguinte, tem cerca de 29 dias e meio, segundo uma página de Fred Espenak no site da agência espacial dos Estados Unidos, atualizada em janeiro de 2012 [@espenak-mes-lunar]. A conta a seguir é deste livro. Dois meses são 59 dias, perto de 60. Um mês e meio, porém, são pouco mais de 44 dias, e não 48.
+
+Além disso, Marshack acrescentou riscos à contagem: o 17 da esquerda virou 18, e o 19 da direita virou 20 [@huylebrouck-entalhes]. Com eles, cada lado já não soma 60.
 
 O ensaio de Rosenberg traz uma crítica dura ao método, que ele atribui a muitos antropólogos: parecia não haver conjunto de marcas em que Marshack não achasse um ciclo da Lua [@rosenberg-marcas]. Uma explicação que serve para qualquer desenho não diz nada sobre este.
 
@@ -99,7 +101,9 @@ Repare que as três partem dos mesmos riscos, e uma delas ainda precisou acresce
 
 Dá para fazer mais do que olhar os números? Em abril de 2024, pesquisadores de um projeto internacional examinaram o osso em Bruxelas com microscópio. A notícia publicada pelo projeto dizia que boa parte das interpretações ainda não tinha passado por teste científico [@courtenay-ishango].
 
-Em 2026, uma equipe com alguns desses pesquisadores publicou um teste. A pergunta era simples: se o osso servia para guardar quantidades exatas, alguém consegue ler nele essas quantidades? A equipe digitalizou o osso em três dimensões e imprimiu réplicas, umas do tamanho real e outras com o dobro. Metade foi tingida com ocre, um pigmento que poderia deixar os riscos mais visíveis; no osso mesmo, não há sinal dele. Participaram 48 estudantes de duas universidades europeias. Foram quatro tarefas, e três pediam exatidão: num bom instrumento de contar, supôs a equipe, uma pessoa hábil acertaria 90% das vezes, isto é, 90 em cada 100 [@parkinson-coombs-replicas].
+Em 2026, uma equipe com alguns desses pesquisadores publicou um teste. A pergunta era simples: se o osso servia para guardar quantidades exatas, alguém consegue ler nele essas quantidades? A equipe digitalizou o osso em três dimensões e imprimiu réplicas, umas do tamanho real e outras com o dobro. Metade foi tingida com ocre, um pigmento que poderia deixar os riscos mais visíveis; no osso mesmo, não há sinal dele [@parkinson-coombs-replicas].
+
+Participaram 48 estudantes de duas universidades europeias. Foram quatro tarefas, e três pediam exatidão: num bom instrumento de contar, supôs a equipe, uma pessoa hábil acertaria 90% das vezes, isto é, 90 em cada 100 [@parkinson-coombs-replicas].
 
 Uma das três é velha conhecida do capítulo [-@sec-introducao]. Os participantes tinham de pôr numa tigela tantas miçangas azuis quantos eram os riscos de um grupo, repetindo uma frase sem parar, para não poderem contar com palavras. É uma correspondência um a um entre miçangas e riscos. Eles acertaram 36% das vezes. Noutra tarefa, diziam uma letra do alfabeto para cada risco, e acertaram 63%. Na última, podiam contar à vontade todos os riscos de um lado do osso, e acertaram 30%. As três taxas já deixam de fora as respostas mais distantes da certa, que a equipe descartou [@parkinson-coombs-replicas].
 
@@ -111,7 +115,7 @@ A leitura do livro é que o resultado pesa contra o osso como instrumento de con
 
 ### Que pista ajudaria a decidir
 
-Além das somas, há outra pista: o modo como os riscos foram feitos. O raciocínio, na leitura deste livro, é este. Quem anota coisas ao longo do tempo pode usar instrumentos diferentes, em dias diferentes. Quem enfeita um cabo pode fazer tudo de uma vez.
+Além das somas, há outra pista: o modo como os riscos foram feitos. A leitura deste livro é esta: quem anota coisas ao longo do tempo pode usar instrumentos diferentes, em dias diferentes. Quem enfeita um cabo pode fazer tudo de uma vez.
 
 Foi o que se procurou no osso de Border Cave. O exame ao microscópio dos 29 riscos sugere que eles foram cortados com quatro instrumentos. O arqueólogo Francesco d'Errico, um dos autores do teste com as réplicas, acha que isso aconteceu em quatro ocasiões, o que combina com um registro que cresce aos poucos. É a interpretação dele, contada numa reportagem da revista *Nature* [@barras-aprender-a-contar].
 
@@ -123,13 +127,13 @@ E no osso de Ishango? Marshack concluiu do exame ao microscópio que os grupos f
 
 **"Quem fez o osso de Ishango conhecia os números primos." O osso prova isso?** Não. O que se vê são grupos de 11, 13, 17 e 19 riscos. Esses números são primos, mas isso não diz o que a pessoa sabia. A frase é uma hipótese, e a forma correta de contá-la é: "Jean de Heinzelin achava que os grupos de 11, 13, 17 e 19 riscos deixavam supor o conhecimento da multiplicação e da divisão" [@heinzelin-ishango].
 
-**"O osso de Ishango tem 22 mil anos." O que perguntar antes de repetir a frase?** Duas coisas, porque é essa a data que Pletser e Huylebrouck dão como aceita [@pletser-huylebrouck-respostas]. A primeira: o que foi medido? Conchas e cascas de ovo do sítio; nenhuma fonte deste capítulo diz que foi o osso. A segunda: qual é a margem? As datas vão de cerca de 25,6 mil a 19,9 mil anos atrás [@crevecoeur-ishango]. Uma frase que se sustenta é: "Pela idade das camadas do sítio, em números redondos, o osso tem entre 25 mil e 20 mil anos" [@museu-folheto-ishango].
+**"O osso de Ishango tem 22 mil anos." O que perguntar antes de repetir a frase?** Duas coisas. A data não saiu do nada: Pletser e Huylebrouck a dão como aceita [@pletser-huylebrouck-respostas]. Mesmo assim, cabe perguntar em que se mediu a idade. Em conchas e cascas de ovo do sítio; nenhuma fonte deste capítulo diz que foi no osso. Cabe perguntar também qual é a margem. As datas vão de cerca de 25,6 mil a 19,9 mil anos atrás [@crevecoeur-ishango]. Uma frase que se sustenta é: "Pela idade das camadas do sítio, em números redondos, o osso tem entre 25 mil e 20 mil anos" [@museu-folheto-ishango].
 
 **Alguém acha numa gaveta uma régua velha com 12 riscos feitos a canivete e conclui: "O dono contava os meses". O que os riscos provam, e o que ajudaria a decidir?** O exemplo foi montado pelo livro. Os riscos provam que alguém cortou a régua 12 vezes. Os meses são uma hipótese, e há outras: 12 partidas ganhas, 12 centímetros ou um passatempo. Ajudaria saber se os cortes foram feitos com a mesma lâmina, no mesmo dia, ou aos poucos, e se há outra régua igual na casa. Melhor ainda seria um bilhete do dono, que é justamente o que falta em Ishango.
 
 ## Resumo
 
-- O osso de Ishango é um cabo de osso com quartzo na ponta, de 102 milímetros ao todo, e tem 167 ou 168 riscos, em grupos, em três colunas. A idade, entre 25 mil e 20 mil anos, é a das camadas do sítio; nenhuma fonte do capítulo diz que o osso foi medido.
+- O osso de Ishango é um cabo de osso com quartzo na ponta, de 102 milímetros ao todo, e tem 167 ou 168 riscos, em grupos, em três colunas. A idade, entre 25 mil e 20 mil anos, é a das camadas do sítio; nenhuma fonte do capítulo diz que ela foi medida no próprio osso.
 - O que se vê e o que se mede num achado podem ser conferidos. Para que ele servia é hipótese, que leva o nome de quem a propôs.
 - O jogo com números, de Jean de Heinzelin, a base 12, de Vladimir Pletser, e o calendário lunar, de Alexander Marshack, partem dos mesmos riscos. Falta à primeira afastar o acaso; à segunda, resolver os riscos duvidosos; à terceira, justificar os riscos acrescentados.
 - No teste de 2026, estudantes com réplicas do osso erraram muito: nas três tarefas que pediam exatidão, acertaram de 30% a 63% das vezes. Isso pesa contra um uso que exigisse exatidão, mas os participantes não tinham prática com riscos, e a função do osso continua em aberto.
@@ -144,6 +148,6 @@ E no osso de Ishango? Marshack concluiu do exame ao microscópio que os grupos f
 ## Gabarito dos exercícios {.unnumbered}
 
 1. (a) O que se vê. (b) Hipótese, de Alexander Marshack [@huylebrouck-entalhes]. (c) O que se mediu [@heinzelin-ishango]. (d) Hipótese, de Jean de Heinzelin [@heinzelin-ishango].
-2. A coluna do meio soma 3 + 6 + 4 + 8 + 9 + 4 + 5 + 7 = 46, e o osso tem 60 + 46 + 60 = 166 riscos. Como 3 vezes 12 são 36, 46 dividido por 12 deixa resto 10, e a soma do meio deixa de apoiar a leitura. As somas dos lados, 60 e 60, não mudam.
+2. A coluna do meio soma 3 + 6 + 4 + 8 + 9 + 4 + 5 + 7 = 46, e o osso tem 60 + 46 + 60 = 166 riscos. Como 3 vezes 12 são 36, 46 dividido por 12 deixa resto 10, e a soma do meio deixa de apoiar a leitura. As somas dos lados, 60 e 60, não mudam. O total fica abaixo dos 167 ou 168 que de Heinzelin contou; ele não explica qual dos riscos faz a diferença entre os dois números [@heinzelin-ishango].
 3. À esquerda, 11 + 13 + 18 + 19 = 61. À direita, 11 + 21 + 20 + 9 = 61 [@huylebrouck-entalhes]. Eram 60 em cada uma. Dois meses lunares são cerca de 59 dias [@espenak-mes-lunar], e a soma, que já passava deles, fica um pouco mais longe.
 4. Uma resposta possível: "Num teste de 2026, estudantes sem prática com ossos riscados acertaram de 30% a 63% das vezes nas tarefas exatas com réplicas do osso de Ishango, o que pesa contra a ideia de que ele servia para contas exatas" [@parkinson-coombs-replicas]. A frase do jornal erra em dois pontos: o teste não prova para que o osso servia, e não exclui uma contagem aproximada.
