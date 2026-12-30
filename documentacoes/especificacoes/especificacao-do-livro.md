@@ -240,7 +240,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 - **Fontes:**
   - [Ficha do casco R041288, no museu da Academia Sinica](https://museum.sinica.edu.tw/en/collection/7/item/776/): lida. A caçada com 164 raposas e 159 filhotes de cervo, do reinado de Wu Ding, com a transcrição do museu.
   - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (pp. 21–24, 52–54, 384–418, 527 e 555–564, com saltos). Os sinais dos ossos, a escrita clássica, as varetas e a definição de sistema multiplicativo.
-  - [Rémi Anicotte, "Chinese Names for Integers", 2015, na cópia de 2018](https://arxiv.org/pdf/1810.11233v1.pdf): lida. O 7 129 de um manuscrito do século II a.C. e a regra do sinal de 1.
+  - [Rémi Anicotte, "Chinese Names for Integers", 2015, na cópia de 2018](https://arxiv.org/pdf/1810.11233v1.pdf): lida. O 1 089 e o 210 de um manuscrito do século II a.C., a regra do sinal de 1 e a palavra posta no vão no chinês moderno.
   - [Adam C. Schwartz, "Shang Sacrificial Animals"](https://doi.org/10.1017/9781108551571.003): lida em parte (p. 20 e um trecho da p. 28). A data do rei Wu Ding e do fim da dinastia Shang.
   - [William G. Boltz, sobre a origem da escrita chinesa, 2019](https://mprl-series.mpg.de/proceedings/11/5/index.html): lida em parte (o trecho sobre os ossos). Os ossos oraculares e a data deles.
   - [Alexei Volkov, "Chinese Counting Rods", 2018](https://link.springer.com/chapter/10.1007/978-3-319-73396-8_7): lida em parte (resumo, introdução, história e representação dos números). As varetas, com a data discutida.
@@ -399,7 +399,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - o enunciado vale de 1 em diante, com o primeiro algarismo diferente de 0; o zero entra por convenção, numa frase;
   - o exemplo real é o engano de base da tabuleta M. 8613, de Mari, contado por Chambon. A passagem da contagem comum da Mesopotâmia para a escrita em casas não serve de exemplo, porque as duas são de base sessenta;
   - o capítulo não diz quem provou primeiro, porque nenhuma fonte aberta o diz; cita Pascal, por volta de 1654, e Caramuel, em 1670, por tratarem de outras bases. Cauchy não entra, e Harriot, ligado só ao binário nas fontes abertas, fica para o volume do binário.
-- **"Quantos de cada", o que as fontes mudaram (29/12/2026):**
+- **"Quantos de cada", o que as fontes mudaram (29/12/2026, revisto em 30/12/2026):**
   - o exemplo dos ossos é o 164, e não o 276, porque nenhuma fonte aberta mostra o sinal de 70 deles;
   - o livro não diz que cada grupo maior pede um sinal novo: há sinais para 10, 100, 1 000 e 10 000, e dali para cima se contam os dez mil;
   - o grupo que falta não era escrito (206 era "dois, cem, seis"); o sinal chinês de zero e a data dele ficam para o volume do zero;

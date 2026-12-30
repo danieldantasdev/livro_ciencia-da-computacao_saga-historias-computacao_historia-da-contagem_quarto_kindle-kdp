@@ -30,7 +30,7 @@ A @fig-cento-e-sessenta-e-quatro mostra os três sinais na ordem do casco, de ci
 
 ![O número das raposas, 164, com os três sinais do casco e a conta de cada um. É um redesenho, feito sobre a imagem que o museu publica [@academia-sinica-casco]; as contas são do livro. Desenho do autor.](../figuras/cento-e-sessenta-e-quatro.png){#fig-cento-e-sessenta-e-quatro width=80% fig-alt="Três sinais, um embaixo do outro, com uma conta ao lado de cada um. O primeiro é um traço deitado sobre uma forma de gota com um triângulo dentro, ao lado de 1 × 100 = 100. O segundo é um traço em pé sobre uma forma de telhado com duas paredes, ao lado de 6 × 10 = 60. O terceiro são quatro traços deitados, ao lado de 4. Embaixo, está escrito 100 + 60 + 4 = 164."}
 
-**O primeiro sinal** é o de 100, com um traço deitado em cima. O traço é o sinal de 1: ali há uma centena.
+**O primeiro sinal** é o de 100, com um traço deitado em cima. O traço é o sinal de 1, que a transcrição do museu não traz e Chrisomalis explica [@chrisomalis-tese]: ali há uma centena.
 
 **O segundo** junta o traço em pé, que vale 10, e o sinal de 6, parecido com um telhado. Não são seis traços de dez. É um 10 e um 6, e o 6 diz quantos dezes são: $6 \times 10 = 60$.
 
@@ -82,7 +82,7 @@ O 276 chinês cabe na definição. As partes são *dois, cem*, que vale 200, *se
 
 A definição junta duas operações, e por isso Chrisomalis dá a esse tipo de escrita um nome mais comprido, *multiplicative-additive*, que multiplica e soma [@chrisomalis-tese]. Este livro fica com o mais curto.
 
-Em outras palavras: num sistema multiplicativo, cada quantidade vem com o nome do seu grupo, menos as unidades, que ficam sozinhas. O egípcio desenhava as centenas uma a uma, e nós deixamos que o lugar as indique. A escrita chinesa clássica diz quantas são e, ao lado, que são centenas. Ler é multiplicar cada par e somar tudo.
+Em outras palavras: num sistema multiplicativo, cada quantidade vem com o nome do seu grupo, menos as unidades, que ficam sozinhas. Ler é multiplicar cada par e somar tudo.
 
 Lado a lado, as duas escritas são estas: na escrita chinesa clássica, *dois, cem, sete, dez, seis*; na moderna, $2 \times 100 + 7 \times 10 + 6$, ou simplesmente 276. O que o chinês escreve com os sinais de cem e de dez, nós deixamos por conta das casas.
 
@@ -107,7 +107,7 @@ Aqui não há dúvida nenhuma. O 206 é *dois, cem, seis*. As dezenas não apare
 
 Por que funciona? Compare 206, *dois, cem, seis*, com 26, *dois, dez, seis*. Nos dois, as quantidades são 2 e 6. O que os separa é o sinal do grupo, que está escrito. Numa escrita em casas, tirar uma casa empurra as outras para um lugar que não é o delas. Aqui não há o que empurrar: o 2 continua a ser de cem, porque o sinal de cem vem logo depois dele. Por isso, a escrita chinesa clássica não precisava de um sinal para dizer "aqui não há nada".
 
-No chinês moderno, o costume é outro. Para dizer 203, prefere-se pôr uma palavra no vão, *ling* [@chrisomalis-tese]. E quem abrevia muda o sentido: *um, cem, cinco* não é 105, e sim 150, com o dez subentendido [@anicotte-numeros-chineses]. Assim, *dois, cem, seis*, que na escrita clássica é 206, no chinês moderno se entenderia como 260; a aplicação ao 206 é deste livro. A história do sinal que veio ocupar o vão fica para o volume sobre o zero.
+No chinês moderno, a escrita literária ainda deixa o vão sem sinal. Na prosa comum e na fala, o costume é outro. Para dizer 203, conta Chrisomalis, prefere-se pôr uma palavra no vão, *ling* [@chrisomalis-tese]. Anicotte vai além e a trata como obrigatória. Na fala, quem abrevia muda o sentido: *um, cem, cinco* não é 105, e sim 150, com o dez subentendido [@anicotte-numeros-chineses]. Assim, *dois, cem, seis*, que na escrita clássica é 206, na fala moderna se entenderia como 260; a aplicação ao 206 é deste livro. A história do sinal que veio ocupar o vão fica para o volume sobre o zero.
 
 ### Precisa dizer "um"?
 
@@ -146,7 +146,7 @@ O que essa escrita ainda exige é o nome do grupo, a cada passo. Em *cinco, mil,
 
 Diga em voz alta: quatro mil, seiscentos e vinte e dois. O "quatro" diz quantos, e o "mil", de quê. Em "seiscentos" ainda se ouve o "seis" ao lado do "cento". Você faz falando o que o escriba chinês fazia escrevendo.
 
-Há quem estude a língua por esse caminho. Juliana Vignado, num artigo de 2020, analisa os nomes compostos dos números em português e em outras duas línguas por meio da adição e da multiplicação. O "mil" aceita um número antes dele, como em "duas mil pessoas" [@vignado-numerais]. Chrisomalis diz que, nas línguas que contam com uma base, esse é, de longe, o modo mais comum, e dá como exemplo a palavra inglesa para 3624. Na escrita dos números, ao contrário, ele é raro. Já repetir a mesma palavra, como o egípcio repetia o arco, quase não se vê na fala: em nenhuma língua conhecida, trinta é "dez dez dez" [@chrisomalis-tese].
+Há quem estude a língua por esse caminho. Juliana Vignado, num artigo de 2020, analisa os nomes compostos dos números em português e em outras duas línguas por meio da adição e da multiplicação. O "mil" aceita um número antes dele, como em "duas mil pessoas" [@vignado-numerais]. Chrisomalis diz que, nas línguas que contam com uma base, esse é, de longe, o modo mais comum, e dá como exemplo as palavras inglesas para 3624. Na escrita dos números, ao contrário, ele é raro. Já repetir a mesma palavra, como o egípcio repetia o arco, quase não se vê na fala: em nenhuma língua conhecida, trinta é "dez dez dez" [@chrisomalis-tese].
 
 O português também tem as suas exceções. "Vinte" não deixa ouvir o dois nem o dez. É parecido com o que acontecia com o 20, o 30 e o 40 do tempo do casco. A comparação é deste livro.
 
@@ -154,7 +154,7 @@ Se a escrita chinesa segue a fala tão de perto, ela escreve números ou palavra
 
 Para Chrisomalis, a ligação entre sinal e palavra sugere que aqueles números nasceram da língua. Já os sinais clássicos fazem, para ele, as duas coisas: escrevem a palavra e escrevem o número. Ele vê vantagem nisso [@chrisomalis-tese].
 
-A ideia também apareceu longe dali. A escrita tradicional dos números em tâmil, língua do sul da Índia, funciona do mesmo modo. Os sinais dela, porém, não se parecem com os chineses, e Chrisomalis não acredita que ela tenha vindo da China [@chrisomalis-tese].
+A ideia também apareceu longe dali. A escrita tradicional dos números em tâmil, língua do sul da Índia, funciona do mesmo modo. Os sinais dela, porém, não se parecem com os chineses, e Chrisomalis não acredita que ela tenha vindo da China. Para ele, o contato com budistas chineses pode, no máximo, ter estimulado essa escrita ou, mais provavelmente, ajudado a conservá-la [@chrisomalis-tese].
 
 ### Na mesa, varetas
 
@@ -162,7 +162,7 @@ Os sinais serviam para escrever. Para calcular, a China tinha varetas, em geral 
 
 Alexei Volkov desconfia da prova. Com varetas, o 6 se faz com uma deitada e outra em pé. Ele cita uma tabela de Chen Liangzuo, que este livro não consultou, com números tirados de moedas. Nela, 31 números têm algum sinal de 5 a 9. Só um, o 657, traz esses sinais na forma das varetas; os outros 30 usam os sinais comuns da escrita. Para Volkov, o uso só é seguro a partir do século III ou do começo do II a.C. [@volkov-varetas].
 
-As duas escritas não se misturavam, conta Karine Chemla numa palestra de 2021: os sinais iam nas frases, e as varetas ficavam na conta [@chemla-numeros]. O leitor já viu essa divisão na Mesopotâmia, onde as ovelhas ficavam fora dos números em casas. Como se calculava com as varetas fica fora deste livro. Se elas influenciaram os algarismos da Índia é uma pergunta para o fim dele.
+As duas escritas não se misturavam, conta Karine Chemla numa palestra de 2021: os sinais iam nas frases, e as varetas ficavam na conta [@chemla-numeros]. Você já viu essa divisão na Mesopotâmia, onde as ovelhas ficavam fora dos números em casas. Como se calculava com as varetas fica fora deste livro. Se elas influenciaram os algarismos da Índia é uma pergunta para o fim dele.
 
 O egípcio desenhava cada grupo, o babilônio dizia o grupo pelo lugar, e o chinês escrevia o nome dele. Do outro lado do oceano, outro povo escrevia os números com pontos e barras e contava em grupos de vinte. Se o lugar também dizia o valor, os estudiosos discutem [@chrisomalis-tese]. Esse povo, o maia, é o assunto do próximo capítulo.
 
@@ -180,7 +180,7 @@ Os três exemplos foram montados pelo livro.
 
 - O capítulo usa treze sinais da escrita chinesa clássica: os de 1 a 9, que dizem quantos, e os de 10, 100, 1000 e $10\,000$, que dizem de quê. O 276 é *dois, cem, sete, dez, seis*: $2 \times 100 + 7 \times 10 + 6$. Acima de $10\,000$, conta-se quantos dez mil há, com um número escrito do mesmo modo.
 - Num sistema multiplicativo, cada quantidade forma um par com o sinal do seu grupo, menos as unidades, que ficam sozinhas; multiplica-se cada par e soma-se tudo. Num aditivo, o sinal do grupo se repete. Num posicional, o lugar diz o grupo.
-- O grupo que falta não se escreve: 206 é *dois, cem, seis*. Não há dúvida, porque o sinal do grupo está escrito ao lado da quantidade. No chinês moderno, prefere-se pôr uma palavra no vão.
+- O grupo que falta não se escreve: 206 é *dois, cem, seis*. Não há dúvida, porque o sinal do grupo está escrito ao lado da quantidade. No chinês moderno, a prosa comum e a fala põem uma palavra no vão.
 - No casco da caçada de Wu Ding, de cerca de 1200 a.C., 164 cabe em três sinais, e o 60 é um 10 com um 6 embaixo. O 20, o 30 e o 40 fugiam à regra: repetiam o traço do 10.
 - A fala faz quase o mesmo: em "quatro mil", o "quatro" diz quantos, e o "mil", de quê. As varetas, usadas para calcular, formavam números em casas, na base dez. Volkov só garante esse uso a partir do século III ou do começo do II a.C.; Chrisomalis o recua até cerca de 400 a.C.
 
