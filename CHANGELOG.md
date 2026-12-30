@@ -9,6 +9,11 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Adicionado
 
 - Capítulo "Contar sem números", o primeiro do livro: como se compara e se guarda uma quantidade com sementes, pedras, varetas, entalhes e partes do corpo, com a demonstração de que dois rebanhos que combinam com o mesmo monte de pedras têm a mesma quantidade, uma figura, exemplos e exercícios com gabarito.
+- "Conjunto" e "Mesma quantidade" no glossário, como o capítulo os define.
+
+### Alterado
+
+- Definição de "Correspondência um a um" no glossário: agora vale nas duas direções, de um conjunto para o outro e de volta.
 
 ### Removido
 
