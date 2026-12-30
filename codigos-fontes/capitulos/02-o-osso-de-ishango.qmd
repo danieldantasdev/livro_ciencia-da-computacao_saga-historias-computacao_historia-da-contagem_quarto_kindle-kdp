@@ -101,13 +101,13 @@ Repare que as três partem dos mesmos riscos, e uma delas ainda precisou acresce
 
 Dá para fazer mais do que olhar os números? Em abril de 2024, pesquisadores de um projeto internacional examinaram o osso em Bruxelas com microscópio. A notícia publicada pelo projeto dizia que boa parte das interpretações ainda não tinha passado por teste científico [@courtenay-ishango].
 
-Em 2026, uma equipe com alguns desses pesquisadores publicou um teste. A pergunta era simples: se o osso servia para guardar quantidades exatas, alguém consegue ler nele essas quantidades? A equipe digitalizou o osso em três dimensões e imprimiu réplicas, umas do tamanho real e outras com o dobro. Metade foi tingida com ocre, um pigmento que poderia deixar os riscos mais visíveis; no osso mesmo, não há sinal dele [@parkinson-coombs-replicas].
+Em 2026, uma equipe com alguns desses pesquisadores publicou um teste. A pergunta era simples: se o osso servia para guardar quantidades exatas, alguém consegue ler nele essas quantidades? A equipe digitalizou o osso em três dimensões e imprimiu réplicas, umas do tamanho real e outras com o dobro. Metade foi tingida com ocre, um pigmento que poderia deixar os riscos mais visíveis; no osso mesmo, não há vestígio dele [@parkinson-coombs-replicas].
 
 Participaram 48 estudantes de duas universidades europeias. Foram quatro tarefas, e três pediam exatidão: num bom instrumento de contar, supôs a equipe, uma pessoa hábil acertaria 90% das vezes, isto é, 90 em cada 100 [@parkinson-coombs-replicas].
 
 Uma das três é velha conhecida do capítulo [-@sec-introducao]. Os participantes tinham de pôr numa tigela tantas miçangas azuis quantos eram os riscos de um grupo, repetindo uma frase sem parar, para não poderem contar com palavras. É uma correspondência um a um entre miçangas e riscos. Eles acertaram 36% das vezes. Noutra tarefa, diziam uma letra do alfabeto para cada risco, e acertaram 63%. Na última, podiam contar à vontade todos os riscos de um lado do osso, e acertaram 30%. As três taxas já deixam de fora as respostas mais distantes da certa, que a equipe descartou [@parkinson-coombs-replicas].
 
-O tamanho pesou na contagem do lado inteiro. Pelo modelo estatístico da equipe, o acerto esperado subia de 14%, na réplica de tamanho real, para 39%, na que tinha o dobro. O ocre não ajudou. Daí a pergunta dos autores: se era para contar, por que fazer riscos tão pequenos? A conclusão deles é que o osso não parece permitir a precisão que uma conta exige, e que a função dele continua em estudo [@parkinson-coombs-replicas].
+O tamanho só pesou de forma clara na contagem do lado inteiro. Pelo modelo estatístico da equipe, o acerto esperado subia de 14%, na réplica de tamanho real, para 39%, na que tinha o dobro. O ocre não ajudou. Daí a pergunta dos autores: se era para contar, por que fazer riscos tão pequenos? A conclusão deles é que o osso não parece permitir a precisão que uma conta exige, e que a função dele continua em estudo [@parkinson-coombs-replicas].
 
 O teste também tem limites, e são os próprios autores que os apontam. Os estudantes não tinham prática com ossos riscados, e quem viveu há 20 mil anos talvez tivesse. O acerto de 90%, usado como comparação, foi suposto, e não medido em outro instrumento. E o teste não exclui que os riscos guardassem uma quantidade aproximada, nem que tenham sido feitos com cuidado, um a um, por alguém que depois não conseguiria relê-los com exatidão [@parkinson-coombs-replicas].
 
@@ -119,17 +119,19 @@ Além das somas, há outra pista: o modo como os riscos foram feitos. A leitura 
 
 Foi o que se procurou no osso de Border Cave. O exame ao microscópio dos 29 riscos sugere que eles foram cortados com quatro instrumentos. O arqueólogo Francesco d'Errico, um dos autores do teste com as réplicas, acha que isso aconteceu em quatro ocasiões, o que combina com um registro que cresce aos poucos. É a interpretação dele, contada numa reportagem da revista *Nature* [@barras-aprender-a-contar].
 
-Nem isso encerra o assunto. A mesma reportagem lembra os bastões de mensagem de povos da Austrália. Alguns têm marcas que parecem representar números, mas muitos não. O antropólogo Piers Kelly diz que elas lembram mais o ato de contar uma história que o de contar uma quantidade [@barras-aprender-a-contar]. Em português, aliás, o verbo é o mesmo.
+Nem isso encerra o assunto. A mesma reportagem lembra os bastões de mensagem de povos da Austrália. As marcas deles podem parecer números, mas em muitos não registram número nenhum. O antropólogo Piers Kelly diz que elas lembram mais o ato de contar uma história que o de contar uma quantidade [@barras-aprender-a-contar]. Em português, aliás, o verbo é o mesmo.
 
 E no osso de Ishango? Marshack concluiu do exame ao microscópio que os grupos foram feitos com pontas diferentes e, ao que parece, em momentos diferentes. O trecho está no capítulo de Huylebrouck [@huylebrouck-entalhes]. O artigo de 2026 trata a questão como aberta e volta a perguntar se os grupos foram feitos no mesmo momento ou se acumularam aos poucos [@parkinson-coombs-replicas].
 
 ## Exemplos
 
+As frases entre aspas dos dois primeiros exemplos e a cena do terceiro foram montadas pelo livro.
+
 **"Quem fez o osso de Ishango conhecia os números primos." O osso prova isso?** Não. O que se vê são grupos de 11, 13, 17 e 19 riscos. Esses números são primos, mas isso não diz o que a pessoa sabia. A frase é uma hipótese, e a forma correta de contá-la é: "Jean de Heinzelin achava que os grupos de 11, 13, 17 e 19 riscos deixavam supor o conhecimento da multiplicação e da divisão" [@heinzelin-ishango].
 
-**"O osso de Ishango tem 22 mil anos." O que perguntar antes de repetir a frase?** Duas coisas. A data não saiu do nada: Pletser e Huylebrouck a dão como aceita [@pletser-huylebrouck-respostas]. Mesmo assim, cabe perguntar em que se mediu a idade. Em conchas e cascas de ovo do sítio; nenhuma fonte deste capítulo diz que foi no osso. Cabe perguntar também qual é a margem. As datas vão de cerca de 25,6 mil a 19,9 mil anos atrás [@crevecoeur-ishango]. Uma frase que se sustenta é: "Pela idade das camadas do sítio, em números redondos, o osso tem entre 25 mil e 20 mil anos" [@museu-folheto-ishango].
+**"O osso de Ishango tem 22 mil anos." O que perguntar antes de repetir a frase?** Duas coisas. A data não saiu do nada: Pletser e Huylebrouck a dão como aceita e dizem que veio do carbono 14, confirmado por outros métodos, sem contar em que material ele foi medido [@pletser-huylebrouck-respostas]. Por isso, cabe perguntar em que se mediu a idade. As fontes que respondem falam de conchas e cascas de ovo do sítio; nenhuma fonte deste capítulo diz que foi no osso. Cabe perguntar também qual é a margem. As datas vão de cerca de 25,6 mil a 19,9 mil anos atrás [@crevecoeur-ishango]. Uma frase que se sustenta é: "Pela idade das camadas do sítio, em números redondos, o osso tem entre 25 mil e 20 mil anos" [@museu-folheto-ishango].
 
-**Alguém acha numa gaveta uma régua velha com 12 riscos feitos a canivete e conclui: "O dono contava os meses". O que os riscos provam, e o que ajudaria a decidir?** O exemplo foi montado pelo livro. Os riscos provam que alguém cortou a régua 12 vezes. Os meses são uma hipótese, e há outras: 12 partidas ganhas, 12 centímetros ou um passatempo. Ajudaria saber se os cortes foram feitos com a mesma lâmina, no mesmo dia, ou aos poucos, e se há outra régua igual na casa. Melhor ainda seria um bilhete do dono, que é justamente o que falta em Ishango.
+**Alguém acha numa gaveta uma régua velha com 12 riscos feitos a canivete e conclui: "O dono contava os meses". O que os riscos provam, e o que ajudaria a decidir?** Os riscos provam que alguém cortou a régua 12 vezes. Os meses são uma hipótese, e há outras: 12 partidas ganhas, 12 centímetros ou um passatempo. Ajudaria saber se os cortes foram feitos com a mesma lâmina, no mesmo dia, ou aos poucos, e se há outra régua igual na casa. Melhor ainda seria um bilhete do dono, que é justamente o que falta em Ishango.
 
 ## Resumo
 
@@ -143,7 +145,7 @@ E no osso de Ishango? Marshack concluiu do exame ao microscópio que os grupos f
 1. Diga se cada frase conta o que se vê, o que se mediu ou uma hipótese: (a) o osso tem três colunas de riscos; (b) o osso era um calendário; (c) o objeto tem 102 milímetros; (d) o osso servia para tatuar.
 2. Se nenhum dos dois riscos tracejados da @fig-osso-de-ishango-riscos existir, quanto soma a coluna do meio? E quantos riscos tem o osso? O que isso muda na leitura da base 12?
 3. Com os riscos que Marshack acrescentou, quanto passam a somar a coluna da esquerda e a da direita? O que isso faz com a ideia de que cada lado marca dois meses lunares?
-4. Um jornal escreve: "Teste prova que o osso de Ishango não servia para contar". Reescreva a frase para que ela diga só o que o teste mostrou.
+4. Imagine que um jornal escreva: "Teste prova que o osso de Ishango não servia para contar". Reescreva a frase para que ela diga só o que o teste mostrou.
 
 ## Gabarito dos exercícios {.unnumbered}
 
