@@ -13,6 +13,7 @@ Cada figura está em uma de três situações: **fazer** entra na tarefa que a d
 | Contar sem números | #5 | `ovelhas-e-pedras` | nenhuma |
 | O osso de Ishango | #6 | `osso-de-ishango-riscos` | nenhuma |
 | Contar em grupos | #7 | `quarenta-e-sete-em-grupos` e `caixa-de-macos` | nenhuma |
+| Da argila à escrita | #8 | `da-ficha-a-tabuleta` | nenhuma |
 
 ## Capítulo 1. Contar sem números
 
@@ -51,3 +52,19 @@ Contados os pontos e as varetas um a um, as duas passam dos 12 elementos do `PAD
 
 - As línguas da amostra em barras: a tabela da seção "Por que dez?" já traz os números, e a figura a repetiria.
 - A mão com os dedos agrupados de quatro em quatro: pediria um desenho do corpo, que o estilo das figuras não admite.
+
+## Capítulo 4. Da argila à escrita
+
+| Arquivo | Tipo | O que mostra e onde entra | Fontes e tabela |
+| --- | --- | --- | --- |
+| `da-ficha-a-tabuleta` | sequência em três faixas | as mesmas três formas como fichas soltas, como marcas num envelope e como marcas numa tabuleta numérica, com as datas; entra na seção "Do envelope à tabuleta" | Englund, 2004, p. 122, para as datas, que ele chama de provisórias; Englund, 2006, e Damerow, 2012, para o aviso de que os objetos podem ter convivido, que é leitura do livro; a quantidade e as formas são exemplo do livro, e a legenda diz isso; não substitui tabela |
+
+A figura não leva setas entre as faixas: a ordem é aceita em linhas gerais, mas nenhuma fonte prova que um objeto tenha aposentado o outro.
+
+A figura passa dos 12 elementos do `PADROES.md`: são três títulos, três datas, nove formas e dois contornos. Fica como exceção, porque as nove formas são as mesmas três, repetidas, e dividi-la separaria os objetos que o capítulo compara.
+
+**Não fazer:**
+
+- O ovo de Nuzi: o desenho publicado é de Elizabeth Oppenheim, e a forma não ajuda a entender a dúvida entre 48 e 49.
+- A marca redonda com os três valores dela: a tabela da seção "O mesmo sinal, três quantidades" já os mostra.
+- Uma tabuleta de Uruk com os sinais dela: pediria copiar o desenho de uma peça, e o capítulo não ensina a ler esses sinais.

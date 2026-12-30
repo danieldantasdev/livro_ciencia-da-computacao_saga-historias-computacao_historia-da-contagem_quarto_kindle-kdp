@@ -21,6 +21,9 @@ book:
         - capitulos/01-contar-sem-numeros.qmd
         - capitulos/02-o-osso-de-ishango.qmd
         - capitulos/03-contar-em-grupos.qmd
+    - part: "Escrever o número"
+      chapters:
+        - capitulos/04-da-argila-a-escrita.qmd
     - referencias.qmd
 
 bibliography: referencias.bib

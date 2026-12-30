@@ -1,0 +1,174 @@
+# Da argila à escrita {#sec-da-argila-a-escrita}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Narrar como fichas, envelopes e tabuletas de argila guardaram quantidades na Mesopotâmia, e dizer por que não se pode garantir que um tenha substituído o outro.
+- Separar, na explicação de que a escrita veio das fichas, o que quase todas as fontes aceitam do que é hipótese contestada.
+- Explicar por que, nas tabuletas de Uruk, o mesmo sinal podia valer quantidades diferentes.
+- Apresentar as respostas em disputa para a pergunta: quando o número passou a servir para qualquer coisa?
+
+## Conteúdo
+
+### Um ovo de argila com pedrinhas
+
+No capítulo [-@sec-introducao], um empregado da expedição a Nuzi acertou a conta das galinhas com pedrinhas guardadas. A equipe se interessou pela cena por um bom motivo. Naquela temporada, ou numa anterior, tinha aparecido na escavação um objeto de argila com pedrinhas dentro, que parecia ter servido para a mesma coisa [@oppenheim-nuzi].
+
+O objeto é oco, tem a forma de um ovo e traz uma inscrição. Ela anuncia pedras que se referem a ovelhas e cabras, e segue com a lista: 21 ovelhas que já tinham dado cria, 6 cordeiras, 8 carneiros adultos, 4 cordeiros, 6 cabras que já tinham dado cria, 1 bode e 2 cabritas. São 48 animais. Um papel preso à peça dizia que, quando ela foi achada, havia 48 pedrinhas lá dentro [@oppenheim-nuzi].
+
+Uma pedra para cada animal, sem repetir nem esquecer nenhum: é a correspondência um a um, fechada na argila. Parece um caso resolvido. Mas o capítulo [-@sec-osso-de-ishango] ensinou a separar o que se vê, o que se mediu e o que se supõe. Com esse cuidado, surgem outras perguntas.
+
+**Eram 48?** Uma tabuleta que registra a mesma entrega dá o total de 49, e A. Leo Oppenheim, o estudioso que contou a história das galinhas, o corrige para 48. Nas duas peças, falta justamente o número de cabritas: o 2 da lista é uma reconstituição dele [@oppenheim-nuzi]. Já o catálogo de uma exposição de 2010, num capítulo de Christopher Woods, fala em 49 pedrinhas e 49 ovelhas, e remete a um estudo de Tzvi Abusch, de 1981, que este livro não consultou [@woods-escrita-mesopotamica].
+
+**Dá para conferir?** Não. As pedras se perderam [@oppenheim-nuzi]. O pesquisador Jacob Dahl vai mais longe: para ele, falta registro de que elas estavam mesmo lá dentro e de que a quantidade batia com a inscrição. Por isso, recusa a peça como prova [@dahl-escrita-cuneiforme].
+
+**Para que servia?** Oppenheim pensou num pastor que não sabia ler, a quem as pedras mostrariam quantos animais tinha recebido, e descartou a ideia. Achava que elas iam de um escritório para outro, onde os rebanhos eram controlados com pedras guardadas em potes ou cestos [@oppenheim-nuzi]. O catálogo de 2010 volta ao pastor, como sugestão [@woods-escrita-mesopotamica].
+
+Há ainda a idade. O ovo de Nuzi é de cerca de 1500 a.C., segundo a pesquisadora Denise Schmandt-Besserat [@schmandt-besserat-fichas]. Um catálogo digital de textos cuneiformes, a escrita da Mesopotâmia feita de traços em forma de cunha, o põe num período que vai de cerca de 1400 a 1100 a.C.; o registro, consultado em dezembro de 2026, não tem autor, só os nomes de quem editou os dados [@cdli-ovo-de-nuzi]. Nos dois casos, a escrita já era bem conhecida em Nuzi. Objetos parecidos, mas sem texto, são uns 2 mil anos mais velhos [@woods-escrita-mesopotamica].
+
+Schmandt-Besserat dá muito valor à peça: chama-a de Pedra de Roseta, o nome da pedra que ajudou a decifrar os hieróglifos egípcios [@dalby-pedra-de-roseta], porque o ovo teria revelado para que serviam os objetos da próxima seção [@schmandt-besserat-fichas]. Woods, por sua vez, não duvida de que o ovo tenha servido para registrar uma entrega de ovelhas [@woods-escrita-mesopotamica]. A leitura deste livro é mais cautelosa. O ovo é uma curiosidade, e não a prova de como os números começaram a ser escritos. Essa história está nos objetos mais velhos.
+
+### Fichas de argila
+
+Em muitos sítios arqueológicos do Oriente Médio aparecem pecinhas de argila, e às vezes de pedra, quase sempre com 1 a 3 centímetros. São esferas, discos, cones, cilindros e outras formas. Numa contagem de 1986, os países com mais sítios desses eram o Iraque, com 45, e o Irã, com 42 [@schmandt-besserat-fichas]. Em inglês, essas peças se chamam *tokens*. Este livro as chama de **fichas**.
+
+Desde quando existem? As fontes não concordam. Schmandt-Besserat escreveu em 1986 que as mais antigas são de 8000 a 7500 a.C. [@schmandt-besserat-fichas]. Robert Englund, em 2006, fala no sétimo milênio a.C., de 7000 a 6001 a.C., com um ponto de interrogação [@englund-uruk-tardio]. Lucy Bennison-Chapman recua até o décimo, que vai de 10000 a 9001 a.C., num artigo de que este livro só consultou o resumo [@bennison-chapman-fichas].
+
+Também se discute para que serviam. Bennison-Chapman estudou as fichas do Neolítico, o período em que ali se começou a viver da lavoura e da criação de animais. Concluiu que elas tinham vários usos, até num mesmo lugar: contar era provavelmente um deles, mas não o único [@bennison-chapman-fichas].
+
+Já sobre a segunda metade do quarto milênio a.C., ou seja, de 3500 a 3001 a.C., há acordo. Segundo Peter Damerow, o consenso é que, ao menos nessa época, as fichas serviam para contar coisas ou medidas [@damerow-escrita-e-aritmetica]. É a pedra do pastor outra vez, agora feita de propósito.
+
+### Fichas dentro de um envelope
+
+Entre cerca de 3500 e 3400 a.C., aparece outro jeito de guardar as fichas: fechadas numa bola oca de argila, coberta de impressões de selos [@englund-proto-elamita]. O **selo cilíndrico** é um rolinho gravado, que se rolava sobre a argila [@kelley-selos]. O desenho que ele deixava podia dizer de quem era a coisa ou quem respondia por ela [@damerow-escrita-e-aritmetica].
+
+As bolas têm de 5 a 9 centímetros de diâmetro [@schmandt-besserat-fichas]. Os estudiosos as chamam de *bullae* ou de **envelopes** [@englund-uruk-tardio]. Este livro fica com a segunda palavra.
+
+O envelope protege, mas também esconde: para saber o que há dentro, é preciso quebrá-lo. Em alguns deles, alguém deixou a resposta do lado de fora. Antes de fechar o envelope, apertou as fichas contra a argila, e cada uma deixou ali a sua marca [@woods-escrita-mesopotamica]. Outras marcas foram feitas com os dedos ou com um **estilete**, a haste de escrever na argila [@damerow-escrita-e-aritmetica].
+
+A ideia de que isso levou à escrita é do arqueólogo Pierre Amiet, que estudou envelopes de Susa, no Irã, na década de 1960. Conhecemos o argumento dele pelo catálogo de 2010: com as marcas por fora, ninguém precisaria quebrar o envelope para conferir a conta, e do hábito de marcar quantidades na argila poderia ter nascido a escrita [@woods-escrita-mesopotamica].
+
+E as marcas dizem a verdade? Quase sempre, segundo Schmandt-Besserat. Em 1986, ela contou 16 envelopes marcados e escreveu que as marcas repetiam o número e a forma das fichas de dentro, salvo em dois, ambos de Susa. Num, há três marcas redondas e, ao que parece, só havia duas esferas. No outro, a quantidade bate, mas as formas não [@schmandt-besserat-fichas].
+
+Falta saber como ela conferiu os 16, porque o mesmo artigo só fala em 14 envelopes abertos, e não explica [@schmandt-besserat-fichas]. E o que se pôde conferir é pouco. Englund tratou, em 2006, só dos envelopes de povoados do fim do período de Uruk, no quarto milênio a.C. Conheciam-se cerca de 130, e 80 continuavam intactos. Até pouco antes, só de cinco se sabia com certeza o conteúdo; depois se somaram 13, já abertos, de uma coleção norueguesa [@englund-uruk-tardio]. Os 14 de Schmandt-Besserat incluem outros lugares e épocas, e por isso as duas contas não se comparam diretamente.
+
+### Do envelope à tabuleta
+
+Se as marcas de fora já dizem a quantidade, as fichas de dentro parecem sobrar. Existe um objeto que as dispensa: um pedaço achatado de argila, sem nada dentro, só com as marcas. Os estudiosos o chamam de **tabuleta numérica**. Ela traz impressões de selo e números, e nenhum sinal que diga o que foi contado [@englund-uruk-tardio].
+
+A @fig-da-ficha-a-tabuleta põe os três objetos juntos, com as mesmas quantidades. Compare as formas de cima para baixo: a mesma quantidade aparece em fichas soltas, em marcas no envelope e em marcas na tabuleta.
+
+![Três maneiras de guardar a mesma quantidade em argila. As datas são de Robert Englund, que chama a divisão de provisória [@englund-proto-elamita]. Na leitura deste livro, os três objetos podem ter convivido [@englund-uruk-tardio; @damerow-escrita-e-aritmetica]. A quantidade e as formas são um exemplo do livro. Desenho do autor.](../figuras/da-ficha-a-tabuleta.png){#fig-da-ficha-a-tabuleta width=70% fig-alt="Três faixas, uma embaixo da outra. Na primeira, com o rótulo Fichas soltas e a data antes de 3500 a.C., há dois círculos e um triângulo cheios. Na segunda, com o rótulo Envelope com marcas e a data 3500 a 3400 a.C., há um círculo grande e, sobre ele, dois círculos pequenos e um triângulo vazados. Na terceira, com o rótulo Tabuleta numérica e a data 3400 a 3300 a.C., há um retângulo de cantos arredondados e, sobre ele, dois círculos pequenos e um triângulo vazados."}
+
+Na divisão de Englund, as fichas soltas vêm antes de cerca de 3500 a.C., os envelopes, de cerca de 3500 a 3400, e as tabuletas numéricas, de cerca de 3400 a 3300 [@englund-proto-elamita]. Isso não quer dizer que as fichas tenham sumido em 3500: como se viu, ainda se contava com elas depois disso [@damerow-escrita-e-aritmetica].
+
+O passo que falta à figura veio, nessa divisão, por volta de 3300 a.C. Ao lado dos números, aparecem um ou dois sinais que dizem o que foi contado, como ovelhas e cabras, tecidos ou gordura de leite [@englund-proto-elamita]. Agora a tabuleta conta quantos e de quê.
+
+Repare que a figura não tem setas. Elas sugeririam uma fila, em que cada objeto aposenta o anterior, e isso não está provado. Dahl resume a história, seguindo Englund, em três passos que não são os da figura: as fichas fechadas em envelopes; as marcas por fora e, depois, as tabuletas numéricas; e, por fim, as tabuletas com números e sinais de coisa. Ele avisa que os passos podem ter se sobreposto, e que o mais provável é que tenham [@dahl-escrita-cuneiforme]. Para Damerow, os envelopes e as tabuletas numéricas surgiram mais ou menos na mesma época [@damerow-escrita-e-aritmetica].
+
+As datas também mudam de autor para autor. Em 1986, Schmandt-Besserat punha os envelopes entre 3400 e 3200 a.C. e as primeiras tabuletas com marcas entre 3150 e 3100 a.C. Ela mesma avisava que esses passos não podem ser datados com precisão [@schmandt-besserat-fichas].
+
+Um dos motivos é o lugar dos achados. Em Uruk, quase todas as tabuletas estavam no meio do lixo e do entulho usado para nivelar o chão de construções novas. Uma tabuleta jogada fora não diz quando foi escrita. Por isso, segundo Woods, a data de 3200 a.C., que se costuma dar à invenção da escrita na Mesopotâmia, é mais ou menos uma convenção [@woods-escrita-mesopotamica].
+
+No capítulo [-@sec-contar-em-grupos], a data dada para essa invenção foi por volta de 3300 a.C. [@friberg-sessenta]. Um artigo de 2024, de Kathryn Kelley e dois colegas, dá às tabuletas de Uruk de cerca de 3350 a 3000 a.C. [@kelley-selos]. As três respostas põem o começo da escrita na segunda metade do quarto milênio a.C., e este livro não tenta ser mais preciso que isso.
+
+### O que se aceita e o que se discute
+
+As fichas ficaram famosas por causa de uma explicação de Schmandt-Besserat, que tem duas partes. A primeira trata das **fichas simples**, lisas, como a esfera e o cone: delas teriam vindo os sinais dos números. A segunda trata das **fichas complexas**, com linhas, furos e outros enfeites [@schmandt-besserat-fichas], comuns no quarto milênio: delas teriam vindo os sinais das palavras [@woods-escrita-mesopotamica]. Para a autora, todas as fichas formavam um sistema só, em uso durante cinco milênios [@schmandt-besserat-fichas].
+
+Quase todas as fontes deste capítulo aceitam a primeira parte, ao menos em linhas gerais. Woods, que vê problemas na explicação, diz que só uma coisa se pode afirmar com alguma certeza: as marcas dos envelopes têm relação com os sinais dos números [@woods-escrita-mesopotamica]. Englund escreve que as fichas simples são precursoras desses sinais [@englund-uruk-tardio].
+
+A segunda parte é outra história. Um dos exemplos mais convincentes da autora é um disco com uma cruz, muito parecido com o sinal que mais tarde queria dizer "ovelha". Se a ficha também valia uma ovelha, deveria aparecer aos montes, numa região que criava tantos rebanhos. O arqueólogo Paul Zimansky foi contar no catálogo dela, de mais de 7 mil fichas, e achou 15. As que ela lia como "prego" eram 60. Ele não acha crível que se registrassem mais pregos que rebanhos. A resenha dele, de 1993, foi consultada numa cópia no site do projeto arqueológico de Urkesh [@zimansky-resenha].
+
+Há mais objeções. Schmandt-Besserat dizia que havia fichas complexas dentro de envelopes [@schmandt-besserat-fichas]. Englund responde que elas talvez nunca tenham sido achadas ali e que não fizeram parte do caminho até a escrita [@englund-uruk-tardio].
+
+Kelley e os colegas resumem: tirando os números, a ligação entre uma ficha e um sinal raramente se consegue demonstrar [@kelley-selos]. De onde vieram, então, os sinais das palavras? Para Woods, a maioria nasceu com a própria escrita [@woods-escrita-mesopotamica].
+
+E há quem recuse as duas partes. Segundo Dahl, que discorda dele, Jean-Jacques Glassner sustenta que nem as fichas nem as tabuletas numéricas têm a ver com a invenção da escrita [@dahl-escrita-cuneiforme]. Este livro não consultou Glassner.
+
+A @tbl-aceito-e-discutido resume o que se aceita e o que se discute.
+
+| Afirmação | Situação nas fontes |
+| --- | --- |
+| Na segunda metade do quarto milênio a.C., as fichas serviam para contar | aceita |
+| As marcas dos envelopes têm relação com os sinais dos números | aceita por quase todas |
+| Ficha, envelope e tabuleta se sucederam em fila | contestada: podem ter convivido |
+| As fichas complexas viraram palavras escritas | hipótese de Schmandt-Besserat, muito criticada |
+
+: O caminho das fichas à escrita, pelas fontes citadas no texto. O resumo é do livro. {#tbl-aceito-e-discutido}
+
+### A escrita começou fazendo contas
+
+Uruk ficava no sul do Iraque e tinha, no fim do quarto milênio a.C., entre 20 mil e 50 mil habitantes. Dali saíram cerca de 5 mil tabuletas do começo da escrita [@woods-escrita-mesopotamica]. Os estudiosos chamam essa escrita de **protocuneiforme**: é a primeira fase da cuneiforme.
+
+O que alguém registrava quando a escrita era novidade? Não eram poemas, cartas nem histórias de reis. Cerca de nove em cada dez tabuletas dessa fase são contas, com entradas e saídas de animais e de outros bens. O resto são listas de palavras, que serviam, entre outras coisas, para aprender a escrever [@woods-escrita-mesopotamica].
+
+Uma das tabuletas, de cerca de 3000 a.C., vem do escritório de um administrador que os estudiosos chamam de Kushim. O escriba calculou os ingredientes de nove produtos de cereal e de oito tipos de cerveja. Num dos cálculos, pôs o sinal de 1 onde devia estar o de 10. De resto, a conta está certa [@renn-kushim]. Cinco mil anos depois, ainda dá para corrigir a prova.
+
+### O mesmo sinal, três quantidades
+
+Os sinais dos números não eram desenhados como os outros. O escriba os fazia apertando na argila a ponta de um estilete redondo. E o valor deles dependia do que estava sendo contado [@woods-escrita-mesopotamica].
+
+A @tbl-marca-redonda mostra um caso. O sinal é um só, uma marca redonda pequena.
+
+| O que se conta | Quanto vale a marca redonda pequena |
+| --- | --- |
+| potes de óleo de manteiga | 10 potes |
+| cevada | cerca de 150 litros |
+| terra | cerca de 6 hectares |
+
+: Três valores do mesmo sinal em tabuletas de Uruk e em outras da mesma época [@englund-contas-de-uruk]. {#tbl-marca-redonda}
+
+Não mudava só a unidade, mas o tamanho do grupo. Para os potes, a marca redonda vale 10 vezes o sinal de 1. Para a cevada, vale 6 vezes. Antes se pensava que fosse 10 também nos cereais. Quando Jöran Friberg percebeu que era 6, muitas contas puderam ser lidas, ao menos em parte [@englund-contas-de-uruk].
+
+Havia ao menos cinco sistemas de numeração. Um era o de sessenta, com os grupos do capítulo [-@sec-contar-em-grupos]: 1, 10, 60, 600 e 3600. Outro ia igual até 60 e depois mudava: 120, 1200 e 7200. No primeiro se contavam animais, pessoas, ferramentas e potes. No segundo, produtos de cereal, queijos e, ao que parece, peixe fresco [@woods-escrita-mesopotamica]. O grão medido, como a cevada da tabela, seguia outro, o do grupo de 6 [@englund-contas-de-uruk]. Uma única tabuleta, a de Kushim, usa cinco sistemas [@renn-kushim].
+
+Isso não quer dizer que cada coisa tinha os seus números. O sistema de sessenta servia para coisas bem diferentes, de ovelhas a potes. O que decidia era o tipo da coisa. Quem lia precisava saber de que se tratava, porque o sinal, sozinho, não dizia.
+
+### Quando o número passou a servir para qualquer coisa?
+
+O nosso 7 serve para ovelhas, litros e dias, e continua a ser 7 quando não conta nada. Nesta discussão, o nome disso é **número abstrato**. Já era assim em Uruk? Aqui as fontes se dividem.
+
+**Ainda não.** Para Damerow, os sinais dependiam do que se contava, e não havia um jeito de fazer contas que valesse para tudo [@damerow-escrita-e-aritmetica]. Jürgen Renn, que parte do trabalho dele, diz que Kushim não usava números no nosso sentido. A possibilidade de escrever os números abstratos da matemática teria chegado, no mais tardar, por volta de 2600 a.C. [@renn-kushim].
+
+**Já, e provavelmente antes da escrita.** Jens Høyrup, que discutiu o assunto com Damerow, olha para o sistema de sessenta. Nele, os sinais dizem só a quantidade, e a coisa vem escrita à parte, como em "2 ovelhas". Para Høyrup, isso basta para provar que a ideia de número abstrato estava ali, e ela provavelmente já existia havia muito na fala [@hoyrup-numero].
+
+**Desde cerca de 3100 a.C.** É a data de Schmandt-Besserat. Quando a coisa contada ganha um sinal desenhado, a quantidade se separa dela, e os mesmos números passam a servir para qualquer mercadoria [@schmandt-besserat-fichas]. A leitura deste livro é que a @tbl-marca-redonda põe um limite nessa afirmação: os sinais eram os mesmos, mas não valiam o mesmo para tudo.
+
+**Desde o começo.** Karenleigh Overmann não aceita a pergunta como está feita. Para ela, os números são abstratos desde que surgem. O que mudou no fim do quarto milênio a.C. foi o jeito de escrevê-los, separados da mercadoria [@overmann-numero-abstrato].
+
+O livro não escolhe uma data, porque nenhuma fonte consultada decide. A leitura dele é que parte da discussão é sobre o que chamar de número. Se basta separar o "2" das ovelhas, Uruk já tinha chegado lá. Se é preciso que o mesmo sinal valha o mesmo em toda parte, ainda não.
+
+## Exemplos
+
+As situações dos dois primeiros exemplos e a frase do terceiro foram montadas pelo livro.
+
+**Um envelope traz quatro marcas redondas por fora. Aberto, mostra três esferas. O que dá para concluir?** Que, nesse envelope, as marcas e as fichas não combinam uma a uma: uma marca ficou sem par. Não dá para saber por quê. Quem fez as marcas pode ter errado, uma ficha pode ter se perdido ou a quarta marca pode ter outro sentido. Também não dá para concluir que as marcas não serviam para contar: num envelope de Susa há três marcas para, ao que parece, duas esferas, e, segundo Schmandt-Besserat, nos outros marcados a quantidade bate [@schmandt-besserat-fichas].
+
+**Alguém acha uma tabuleta numérica com a mesma marca, a que vale 1, repetida cinco vezes. O que ela conta, e o que ela não conta?** Ela diz que há cinco unidades de alguma coisa. Não diz de quê: podem ser cinco ovelhas ou cinco medidas de cevada. Os sinais de coisa, postos ao lado dos números por volta de 3300 a.C., vieram preencher essa falta [@englund-proto-elamita]. Antes deles, o selo talvez desse uma pista: segundo Englund, R. Dittmann observou em 1986 que ele indicava quem garantia o negócio [@englund-uruk-tardio]. Este livro não consultou Dittmann.
+
+**"A escrita nasceu das fichas de argila." Como reescrever a frase para que ela só diga o que as fontes sustentam?** Uma resposta possível: "Os sinais dos números têm relação com as marcas que se faziam em envelopes de argila com fichas dentro; que os sinais das palavras também tenham vindo das fichas é uma hipótese de Denise Schmandt-Besserat, muito criticada" [@woods-escrita-mesopotamica]. A frase original junta duas afirmações, uma aceita por quase todas as fontes e outra não.
+
+## Resumo
+
+- Na Mesopotâmia e nas regiões vizinhas, quantidades foram guardadas em fichas de argila, em envelopes com fichas dentro e, às vezes, marcas por fora, e em tabuletas só com números. Por volta de 3300 a.C., sinais ao lado dos números passaram a dizer o que foi contado. As datas são provisórias, e os objetos podem ter convivido.
+- Quase todas as fontes aceitam que as marcas dos envelopes têm relação com os sinais dos números. Que as fichas complexas tenham virado palavras é hipótese de Denise Schmandt-Besserat, e as críticas a ela são fortes. Na leitura deste livro, o ovo de Nuzi, muito mais novo, não prova nenhuma das duas coisas.
+- Nas tabuletas de Uruk, quase todas de contas, o sistema dependia do tipo de coisa contada. A mesma marca redonda pequena valia 10 potes, cerca de 150 litros de cevada ou cerca de 6 hectares de terra.
+- Não há acordo sobre quando o número passou a servir para qualquer coisa. Uns dizem que em Uruk ainda não; outros, que já, ou que desde cerca de 3100 a.C.; e há quem diga que ele foi abstrato desde o começo.
+
+## Exercícios
+
+As situações dos exercícios 2, 3 e 4 foram montadas pelo livro.
+
+1. Na lista do ovo de Nuzi, o número de cabritas está quebrado. Some os outros animais: 21, 6, 8, 4, 6 e 1. Quantas cabritas são precisas para o total de 48? E para o de 49? O que isso mostra sobre a dúvida entre os dois números?
+2. Uma tabuleta de Uruk traz três marcas redondas pequenas. Quanto elas valem se a conta for de potes de óleo de manteiga? E se for de cevada?
+3. Um envelope e uma tabuleta numérica aparecem no mesmo monte de entulho. Um visitante do museu diz: "O envelope é mais antigo, porque a tabuleta veio depois dele". O que está errado no raciocínio?
+4. Uma tabuleta traz o número 2 e, ao lado, o sinal de ovelha. Como Jens Høyrup usaria essa tabuleta na discussão sobre o número abstrato? E que outro fato das tabuletas de Uruk Peter Damerow lembraria?
+
+## Gabarito dos exercícios {.unnumbered}
+
+1. Os outros animais somam 21 + 6 + 8 + 4 + 6 + 1 = 46. Para 48, faltam 2 cabritas; para 49, faltam 3. O número que decidiria a dúvida é justamente o que se quebrou, nas duas peças. Oppenheim reconstitui 2 e corrige o total da tabuleta de 49 para 48 [@oppenheim-nuzi]. Sem as pedras, não há como conferir.
+2. Em potes, cada marca vale 10: são 30 potes. Em cevada, cada uma vale cerca de 150 litros: são cerca de 450 litros [@englund-contas-de-uruk]. O sinal é o mesmo, e só o que está sendo contado diz qual das respostas vale.
+3. A ordem ficha, envelope e tabuleta não vale para cada peça, porque, na leitura deste livro, os objetos podem ter convivido [@englund-uruk-tardio; @damerow-escrita-e-aritmetica]. E o entulho não ajuda: peças de épocas diferentes podem ter sido jogadas no mesmo monte, e o lugar em que foram achadas não diz quando foram feitas [@woods-escrita-mesopotamica].
+4. Høyrup diria que o "2" está separado da ovelha: o sinal diz só a quantidade, e isso prova que a ideia de número abstrato já existia [@hoyrup-numero]. Damerow lembraria que o valor dos sinais mudava com a coisa contada e que não havia um jeito de fazer contas que valesse para tudo [@damerow-escrita-e-aritmetica].
