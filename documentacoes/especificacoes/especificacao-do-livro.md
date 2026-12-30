@@ -184,7 +184,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 - **Objetivo:** ler e escrever números egípcios e romanos, e ver por que muitos números ficam longos.
 - **Fontes:**
   - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (entre elas, as pp. 81–105, 154–182 e 199). A escrita hieroglífica, a hierática e a romana; 999 em 27 sinais hieroglíficos e em 3 hieráticos. As médias de comprimento não se usam.
-  - [James Henry Breasted, *Ancient Records of Egypt*, v. II, 1906](https://archive.org/download/ancient-records-of-egypt-vol-2_202011/Ancient%20Records%20Of%20Egypt%20Vol-2.pdf): lida em parte (pp. 163–164, 193–195 e 198–200). O 276 e o 4 622 nos Anais de Tutmés III, em Karnak.
+  - [James Henry Breasted, *Ancient Records of Egypt*, v. II, 1906](https://archive.org/download/ancient-records-of-egypt-vol-2_202011/Ancient%20Records%20Of%20Egypt%20Vol-2.pdf): lida em parte (pp. 163–164, 193–195 e 198–200). O 276 e o 4622 nos Anais de Tutmés III, em Karnak.
   - [Kurt Sethe, *Von Zahlen und Zahlworten bei den alten Ägyptern*, 1916](https://archive.org/stream/vonzahlenundzahl00seth/vonzahlenundzahl00seth_djvu.txt): lida em parte (índice, pp. 1–4 e trechos até a 14). O que cada sinal egípcio desenha, com a dúvida nos de 1 e de 10.
   - [Annette Imhausen, "Calculation", UCLA Encyclopedia of Egyptology, 2026](https://journalpub.escholarship.org/nelc_uee/article/3928/galley/48753/download): lida em parte (pp. 1–7). Os sistemas de números do Egito antigo.
   - [J. J. O'Connor e E. F. Robertson, "Egyptian numerals", 2000](https://mathshistory.st-andrews.ac.uk/HistTopics/Egyptian_numerals/): lida. O redesenho dos sinais de 276 e de 4622, que serviu para conferir a quantidade de sinais da figura.
@@ -348,9 +348,9 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - segundo Lombardi, o minuto nasceu na divisão do grau, com técnicas vindas dos babilônios, e só séculos depois entrou no uso diário; o capítulo não diz que os babilônios dividiram a hora, mas conta que Cajori, em 1919, registrava essa versão, porque as duas fontes contam origens diferentes (acrescentado em 30/12/2026).
 - **"Os sinais que se somam", o que as fontes mudaram (29/12/2026):**
   - a demonstração vale só para a hieroglífica comum e até 999 999; a hierática entra em um parágrafo, como a saída egípcia para escrever menos;
-  - o objetivo dizia "os números grandes ficam longos"; o que alonga é a soma dos algarismos, e 1 000 é um sinal só;
+  - o objetivo dizia "os números grandes ficam longos"; o que alonga é a soma dos algarismos, e 1000 é um sinal só;
   - o 276 é o da contagem de gado de Tutmés III; a figura é dita como redesenho, porque o desenho exato da pedra não foi achado;
-  - IIII e VIIII eram mais comuns na Antiguidade que IV e IX; o C e o M não nasceram de "centum" e "mille", e a origem dos sinais romanos se conta como discussão aberta.
+  - IIII e VIIII eram mais comuns na Antiguidade que IV e IX; Chrisomalis rejeita que o C e o M tenham nascido de "centum" e "mille", e a origem dos sinais romanos se conta como discussão aberta.
 - **"Os sinais que se somam", o destino de cada divergência do relatório de fontes (30/12/2026):**
   - vão ao capítulo, com o nome de quem defende cada versão: o que desenham os sinais de 1 e de 10, a data da maça de Narmer, quão rara é a multiplicação na hieroglífica, a origem dos sinais romanos, quando o M passou a valer mil e desde quando se subtraía;
   - vai também quando o sinal do milhão deixou de ser usado, porque Chrisomalis e Imhausen dão épocas diferentes;

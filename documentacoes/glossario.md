@@ -26,6 +26,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Conjunto | Qualquer reunião de coisas, como um rebanho ou um monte de pedras | |
 | Correspondência um a um | Ligação entre as coisas de dois conjuntos em que cada uma, de um lado e do outro, fica com uma, e só uma, do outro lado; o verbo é "combinar um a um" | bijeção, correspondência biunívoca |
 | Envelope | A bola oca de argila com fichas dentro, às vezes com marcas por fora | bula, bola de argila (depois da definição) |
+| Escrita hieroglífica comum | O modo mais usual de escrever os números nos monumentos egípcios: só os sinais do 1 e das potências de dez, cada um até nove vezes, sem multiplicação nem sinais especiais | |
 | Escrita por soma | Nos números romanos, a que só soma os valores dos sinais, como IIII e VIIII | notação aditiva |
 | Escrita por subtração | Nos números romanos, a que põe um ou mais sinais menores antes de um maior, para tirá-los dele, como IV, IX e IIX | notação subtrativa, princípio subtrativo |
 | Estilete | A haste de escrever na argila | |
@@ -33,7 +34,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Ficha complexa | Ficha com linhas, furos ou outros enfeites | |
 | Ficha simples | Ficha lisa, como a esfera e o cone | |
 | Hierática | A escrita egípcia à mão, usada no papiro, com um sinal próprio para cada quantidade, de 1 a 9, de unidades, de dezenas, de centenas e de milhares | |
-| Hieroglífica | A escrita egípcia feita de desenhos, a das paredes e dos monumentos; nos números, um sinal para o 1 e um para cada potência de dez, até o milhão, repetidos até nove vezes. "Escrita hieroglífica comum" é esse modo de escrever os números, sem multiplicação nem sinais especiais | |
+| Hieroglífica | A escrita egípcia feita de desenhos, a das paredes e dos monumentos; nos números, um sinal para o 1 e um para cada potência de dez, até o milhão, repetidos até nove vezes | |
 | Hipótese | Explicação proposta para um achado, quando o achado, sozinho, não basta para prová-la; leva o nome de quem a propôs | teoria (para o que ainda não está provado) |
 | Marca | A impressão deixada na argila por uma ficha, um dedo ou um estilete, por fora de um envelope ou numa tabuleta numérica; na escrita protocuneiforme, a marca que vale um número é um sinal | |
 | Mesma quantidade | O que dois conjuntos têm quando há uma correspondência um a um entre eles | |

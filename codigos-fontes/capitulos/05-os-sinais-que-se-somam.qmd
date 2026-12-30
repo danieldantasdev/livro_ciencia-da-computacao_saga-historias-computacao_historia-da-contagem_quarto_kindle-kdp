@@ -24,7 +24,9 @@ No redesenho, o 276 tem 15 sinais, e o 4622, 14. O número maior gasta menos sin
 
 ### Sete desenhos
 
-A escrita das paredes e dos monumentos egípcios é a **hieroglífica**, feita de desenhos. Para os números, ela usava sete sinais: um para o 1 e um para cada potência de dez, isto é, 10, 100, 1000 e assim por diante, até o milhão. É o que conta Stephen Chrisomalis, na tese de doutorado de 2003 sobre a história da escrita dos números, a fonte principal deste capítulo [@chrisomalis-tese]. As potências estão explicadas no capítulo [-@sec-contar-em-grupos], e a @tbl-sinais-egipcios traz os sete sinais.
+A escrita das paredes e dos monumentos egípcios é a **hieroglífica**, feita de desenhos. Para os números, ela usava sete sinais: um para o 1 e um para cada potência de dez, isto é, 10, 100, 1000 e assim por diante, até o milhão. É o que conta Stephen Chrisomalis, na tese de doutorado de 2003 sobre a história da escrita dos números, a fonte principal deste capítulo [@chrisomalis-tese]. As potências estão explicadas no capítulo [-@sec-contar-em-grupos], a @fig-sete-sinais-egipcios mostra os sete sinais, e a @tbl-sinais-egipcios diz o que cada um desenha.
+
+![Os sete sinais de número da escrita hieroglífica, com o valor embaixo. É um redesenho: a forma segue a tabela de Stephen Chrisomalis [@chrisomalis-tese] para a escrita da esquerda para a direita, e o contorno dos quatro maiores vem de uma fonte de letras de licença aberta, a Noto Sans Egyptian Hieroglyphs [@noto-hieroglifos]. Desenho do autor.](../figuras/sete-sinais-egipcios.png){#fig-sete-sinais-egipcios width=85% fig-alt="Sete sinais em duas fileiras, com o valor embaixo de cada um. Na de cima, um traço em pé, 1; um arco com as pontas para baixo, 10; uma corda enrolada em espiral, 100; e um lótus de haste comprida, 1000. Na de baixo, um dedo em pé, 10 000; um girino de cauda comprida, com patas, 100 000; e um deus sentado, de braços erguidos, 1 000 000."}
 
 | Valor | O que o sinal desenha |
 | --- | --- |
@@ -78,7 +80,7 @@ A regra de repetir até nove não nasceu pronta. Os números egípcios mais anti
 
 Na tumba havia quase 200 etiquetas de osso e marfim, e 45 delas trazem números, diz Annette Imhausen num verbete de 2026 [@imhausen-calculo]. Num artigo de 2022, ela falava em cerca de 100 etiquetas com incisões [@imhausen-usos-da-matematica]. Este livro não sabe se as duas contas falam do mesmo conjunto. Nos números, não aparece nenhum sinal para o 10, e há etiquetas com mais de nove traços [@chrisomalis-tese].
 
-Uns dois séculos depois, já havia sinais até o milhão. A prova mais antiga dos quatro maiores, do 1000 ao milhão, é a cabeça de maça do rei Narmer, um objeto de cerimônia [@imhausen-calculo]. A maça era um bastão de cabeça pesada, usado como arma [@memphis-macas]. A peça atribui ao rei 400 mil touros, 1 milhão e 422 mil cabras e 120 mil presos [@imhausen-calculo]. Pela regra da repetição, a conta das cabras cabe em nove sinais: um deus, quatro girinos, dois dedos e dois lótus.
+Uns dois séculos depois, já havia sinais até o milhão. A prova mais antiga dos quatro maiores, do 1000 ao milhão, é a cabeça de maça do rei Narmer, um objeto de cerimônia [@imhausen-calculo]. A maça era um bastão de cabeça pesada, usado como arma, segundo uma página da Universidade de Memphis, nos Estados Unidos, sem autor nem data, consultada em dezembro de 2026 [@memphis-macas]. A peça atribui ao rei 400 mil touros, 1 milhão e 422 mil cabras e 120 mil presos [@imhausen-calculo]. Pela regra da repetição, a conta das cabras cabe em nove sinais: um deus, quatro girinos, dois dedos e dois lótus.
 
 Ninguém precisa acreditar nas cabras. Imhausen, no verbete de 2026, diz que números assim servem para mostrar o poder do rei [@imhausen-calculo]. Chrisomalis os acha muito exagerados, mas não duvida de que sejam números. A data da peça também varia: por volta de 3100 a.C. para Chrisomalis [@chrisomalis-tese], e por volta de 3000 a.C. no artigo de Imhausen de 2022 [@imhausen-usos-da-matematica].
 
@@ -129,11 +131,11 @@ E por que tantos números ficam longos? Porque cada algarismo pode acrescentar a
 
 O resultado só fala da escrita hieroglífica comum, e até $999\,999$. Os egípcios tinham outros modos de escrever os números.
 
-**Acima de $999\,999$.** O sinal do milhão deixou cedo de ser usado como número. Para Chrisomalis, foi depois da época das duas primeiras dinastias [@chrisomalis-tese]; para Imhausen, parece ter sido a partir do Médio Império [@imhausen-calculo]. Entre uma época e outra vão séculos. As duas primeiras dinastias terminam por volta de 2675 a.C., e o Médio Império começa por volta de 1980 a.C., segundo uma cronologia da Universidade de Memphis, nos Estados Unidos, em página sem data, consultada em dezembro de 2026 [@memphis-cronologia].
+**Acima de $999\,999$.** O sinal do milhão deixou cedo de ser usado como número. Para Chrisomalis, foi depois da época das duas primeiras dinastias [@chrisomalis-tese]; para Imhausen, parece ter sido a partir do Médio Império [@imhausen-calculo]. Entre uma época e outra vão séculos. As duas primeiras dinastias terminam por volta de 2675 a.C., e o Médio Império começa por volta de 1980 a.C., segundo uma cronologia da mesma Universidade de Memphis, também em página sem autor nem data, consultada em dezembro de 2026 [@memphis-cronologia].
 
 Sem o sinal do milhão, um número muito grande pediria montes de girinos. A saída foi multiplicar. Um texto da época dos Ptolomeus, que para Sethe foi de 332 a 30 a.C. [@sethe-numeros], traz um girino e, debaixo dele, o número 270: são 270 vezes cem mil, ou 27 milhões [@chrisomalis-tese]. Em vez de 270 girinos, bastam um girino, duas cordas e sete arcos.
 
-Isso era raro? Chrisomalis, em 2003, só conhecia dois documentos hieroglíficos com esse recurso [@chrisomalis-tese]. Héctor Horacio Gerván, num artigo de 2025, o vê em uso para $100\,000$ e $10\,000$ desde o Novo Império, e raramente para 1000 [@gervan-numeros]. Na mesma cronologia, o Novo Império vai de cerca de 1539 a 1075 a.C. [@memphis-cronologia].
+Isso era raro? Chrisomalis, em 2003, só conhecia dois documentos hieroglíficos com esse recurso [@chrisomalis-tese]. Héctor Horacio Gerván, num artigo de 2025, o vê em uso para $100\,000$ e $10\,000$ desde o Novo Império, e raramente para 1000 [@gervan-numeros]. Na cronologia da Universidade de Memphis, o Novo Império vai de cerca de 1539 a 1075 a.C. [@memphis-cronologia].
 
 **Sinais especiais.** Também na época dos Ptolomeus, alguns números ganharam sinal próprio nas paredes de certos templos. O mais comum era uma estrela de cinco pontas para o 5 [@chrisomalis-tese].
 
@@ -200,11 +202,11 @@ O que dá para dizer é que a subtração já existia no século II a.C., se est
 
 É tentador responder que o C vem de *centum*, cem, e o M, de *mille*, mil. Chrisomalis rejeita qualquer origem nas letras do alfabeto. O I, o V e o X não são as iniciais dos números que escrevem, o L e o D só tomaram a forma de letra mais tarde, e o C de *centum* é provavelmente uma coincidência [@chrisomalis-tese]. A inicial pode ter ajudado depois: Cajori cita G. Friedlein, para quem as abreviaturas de *centum* e *mille* levaram às formas C e M; este livro não consultou Friedlein [@cajori-notacoes].
 
-O que Chrisomalis dá como quase certo é que os sinais menores que mil vieram dos etruscos, povo vizinho que dominou Roma nos primeiros tempos. Os sinais dos dois são muito parecidos [@chrisomalis-tese]. E de onde os etruscos os tiraram? A tese discute mais de uma resposta e aceita, por enquanto, a dos cortes numa vara de contagem [@chrisomalis-tese]. Já as letras gregas foram propostas para alguns sinais romanos, sem passar pelos etruscos. E as mãos explicariam sinais que Mommsen dava como comuns aos dois povos [@mommsen-roma].
+O que Chrisomalis dá como quase certo é que os sinais menores que mil vieram dos etruscos, povo vizinho que dominou Roma nos primeiros tempos. Os sinais dos dois são muito parecidos [@chrisomalis-tese]. E de onde os etruscos os tiraram? A tese discute mais de uma resposta e aceita, por enquanto, a dos cortes numa vara de contagem [@chrisomalis-tese]. Já as letras gregas foram propostas para alguns sinais romanos, sem passar pelos etruscos. E as mãos explicariam sinais que Mommsen dava como comuns aos dois povos [@mommsen-roma]. O livro dele foi consultado em dezembro de 2026, numa tradução inglesa do Wikisource, em página sem data.
 
 **De entalhes.** Os sinais etruscos de 1, 5 e 10 nasceriam de cortes numa vara de contagem, e os outros sinais, de novos riscos e círculos em volta deles. É o que Paul Keyser defende num artigo de 1988, que este livro não consultou e só conhece por Chrisomalis. A tese aponta a fraqueza da explicação: varas costumam ser de madeira, e não chegou até nós nenhuma prova de que os etruscos contassem assim [@chrisomalis-tese].
 
-**De letras gregas.** Mommsen achava provável que os sinais romanos de 50, 100 e 1000 viessem de três letras gregas que o latim não usava [@mommsen-roma]. Egbert o seguia [@egbert-inscricoes]. Chrisomalis diz que a explicação, de meados do século XIX, ainda estava na maioria dos manuais em 2003, mas a considera ultrapassada: o sinal de 100, por exemplo, não se parece com a letra de que teria vindo [@chrisomalis-tese]. O livro de Mommsen foi consultado em dezembro de 2026, numa tradução inglesa do Wikisource, em página sem data.
+**De letras gregas.** Mommsen achava provável que os sinais romanos de 50, 100 e 1000 viessem de três letras gregas que o latim não usava [@mommsen-roma]. Egbert o seguia [@egbert-inscricoes]. Chrisomalis diz que a explicação, de meados do século XIX, ainda estava na maioria dos manuais em 2003, mas a considera ultrapassada: o sinal de 100, por exemplo, não se parece com a letra de que teria vindo [@chrisomalis-tese].
 
 **Das mãos.** O I seria um dedo, o V, a mão aberta, e o X, as duas mãos. Mommsen dava isso como evidente [@mommsen-roma]. Para Chrisomalis, falta prova [@chrisomalis-tese].
 
@@ -240,7 +242,7 @@ Os três exemplos foram montados pelo livro.
 
 As situações dos exercícios 1 e 4 e a frase do exercício 5 foram montadas pelo livro.
 
-1. Uma parede traz dois dedos, quatro cordas, um arco e três traços. Que número é? Confira a quantidade de sinais pela soma dos algarismos.
+1. Alguém leu dois dedos, quatro cordas, um arco e três traços como 2413. Qual foi o erro, e que número é? A soma dos algarismos acusaria o engano?
 2. Escreva 5070 com os sinais egípcios, dizendo quantos há de cada um. Depois faça o mesmo com o número dez vezes maior. O que muda e o que não muda?
 3. Qual é o menor número que pede dez sinais na escrita hieroglífica comum? E, de 1 a $999\,999$, qual é o que pede mais sinais, e quantos são?
 4. Uma lápide traz CCLXXXXVIIII. Que número é? Escreva-o com a subtração, como se aprende na escola, e diga quantos sinais tem cada forma.
@@ -248,7 +250,7 @@ As situações dos exercícios 1 e 4 e a frase do exercício 5 foram montadas pe
 
 ## Gabarito dos exercícios {.unnumbered}
 
-1. Os dedos valem $20\,000$, as cordas, 400, o arco, 10, e os traços, 3. O número é $20\,413$. São $2 + 4 + 1 + 3 = 10$ sinais, e a soma dos algarismos dá o mesmo: $2 + 0 + 4 + 1 + 3 = 10$.
+1. O erro foi contar os dedos como se fossem lótus. O lótus vale 1000, e o dedo, $10\,000$. Os dois dedos valem $20\,000$, as cordas, 400, o arco, 10, e os traços, 3. O número é $20\,413$. A soma dos algarismos não acusaria o engano: $2 + 4 + 1 + 3 = 10$ em 2413, e $2 + 0 + 4 + 1 + 3 = 10$ em $20\,413$. Ela confere quantos sinais há, e não quais são.
 2. O 5070 leva cinco lótus e sete arcos: $5000 + 70$. O número dez vezes maior é $50\,700$, com cinco dedos e sete cordas. Mudam os sinais, porque cada um dá lugar ao de valor dez vezes maior. A quantidade não muda: são $5 + 7 = 12$ nos dois, porque os algarismos são os mesmos, com um 0 a mais.
 3. O menor é 19, com um arco e nove traços. A soma dos algarismos tem de ser 10. Com um algarismo só, ela vai no máximo a 9, e o número precisa ter dois. Os que começam com 1 são os menores deles, e só o 19 soma 10. O que pede mais sinais é $999\,999$: são seis algarismos, nenhum passa de 9, e só ele tem todos iguais a 9. A conta é $9 + 9 + 9 + 9 + 9 + 9 = 54$.
 4. É 299: CC vale 200, LXXXX vale 90, e VIIII vale 9. Com a subtração, 90 é XC, 9 é IX, e o número fica CCXCIX. A primeira forma tem $2 + 5 + 5 = 12$ sinais, e a segunda, $2 + 2 + 2 = 6$.
