@@ -26,6 +26,7 @@ book:
         - capitulos/04-da-argila-a-escrita.qmd
         - capitulos/05-os-sinais-que-se-somam.qmd
         - capitulos/06-a-posicao-muda-o-valor.qmd
+        - capitulos/07-quantos-de-cada.qmd
     - referencias.qmd
 
 bibliography: referencias.bib

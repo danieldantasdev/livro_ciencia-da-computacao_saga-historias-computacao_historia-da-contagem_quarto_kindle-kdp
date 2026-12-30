@@ -1,0 +1,25 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 710" width="1000" height="710">
+<defs>
+<style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style>
+</defs>
+<title>Três números chineses para ler</title>
+<desc>Três colunas de sinais, A, B e C, lidas de cima para baixo.</desc>
+<rect width="1000" height="710" fill="#FFFFFF"/>
+<text x="180" y="54" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">A</text>
+<g transform="translate(122.5 90) scale(1.15)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 48 H92"/><path d="M50 8 V92"/></g>
+<g transform="translate(122.5 240) scale(1.15)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M38 18 Q36 62 10 88"/><path d="M58 14 Q62 62 92 88"/></g>
+<text x="500" y="54" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">B</text>
+<g transform="translate(442.5 90) scale(1.15)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M18 18 H82"/><path d="M24 50 H76"/><path d="M10 84 H90"/></g>
+<g transform="translate(442.5 240) scale(1.15)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M10 12 H90"/><path d="M50 12 L42 34"/><path d="M22 34 H78 V92 H22 Z"/><path d="M22 62 H78"/></g>
+<g transform="translate(442.5 390) scale(1.15)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M14 34 H66 V76 Q66 87 78 87 Q90 87 90 72"/><path d="M42 8 V34 Q40 70 12 90"/></g>
+<text x="820" y="54" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">C</text>
+<g transform="translate(762.5 90) scale(1.15)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 50 L92 38"/><path d="M42 8 V74 Q42 86 56 86 H78 Q88 86 88 72"/></g>
+<g transform="translate(762.5 240) scale(1.15)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M80 10 Q52 20 20 23"/><path d="M8 52 H92"/><path d="M50 20 V94"/></g>
+<g transform="translate(762.5 390) scale(1.15)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M50 6 V28"/><path d="M10 32 H90"/><path d="M36 48 L14 90"/><path d="M64 48 L86 90"/></g>
+<g transform="translate(762.5 540) scale(1.15)" fill="none" stroke="#5B3BB0" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"><path d="M8 48 H92"/><path d="M50 8 V92"/></g>
+<line x1="340" y1="30" x2="340" y2="680" stroke="#B794F6" stroke-width="3"/>
+<line x1="660" y1="30" x2="660" y2="680" stroke="#B794F6" stroke-width="3"/>
+</svg>
