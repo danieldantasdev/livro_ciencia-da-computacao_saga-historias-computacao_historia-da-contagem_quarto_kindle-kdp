@@ -26,10 +26,14 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Conjunto | Qualquer reunião de coisas, como um rebanho ou um monte de pedras | |
 | Correspondência um a um | Ligação entre as coisas de dois conjuntos em que cada uma, de um lado e do outro, fica com uma, e só uma, do outro lado; o verbo é "combinar um a um" | bijeção, correspondência biunívoca |
 | Envelope | A bola oca de argila com fichas dentro, às vezes com marcas por fora | bula, bola de argila (depois da definição) |
+| Escrita por soma | Nos números romanos, a que só soma os valores dos sinais, como IIII e VIIII | notação aditiva |
+| Escrita por subtração | Nos números romanos, a que põe um sinal menor antes de um maior para tirá-lo dele, como IV e IX | notação subtrativa, princípio subtrativo |
 | Estilete | A haste de escrever na argila | |
 | Ficha | Pecinha, quase sempre de argila, de 1 a 3 centímetros, achada em sítios arqueológicos do Oriente Médio; na segunda metade do quarto milênio a.C., servia para contar | token (salvo na definição, em itálico) |
 | Ficha complexa | Ficha com linhas, furos ou outros enfeites | |
 | Ficha simples | Ficha lisa, como a esfera e o cone | |
+| Hierática | A escrita egípcia à mão, usada no papiro, com um sinal para cada grupo de unidades, dezenas, centenas e milhares | |
+| Hieroglífica | A escrita egípcia feita de desenhos, a das paredes e dos monumentos; nos números, um sinal para o 1 e um para cada potência de dez, repetidos até nove vezes | |
 | Hipótese | Explicação proposta para um achado, quando o achado, sozinho, não basta para prová-la; leva o nome de quem a propôs | teoria (para o que ainda não está provado) |
 | Marca | A impressão deixada na argila por uma ficha, um dedo ou um estilete, por fora de um envelope ou numa tabuleta numérica; na escrita protocuneiforme, a marca que vale um número é um sinal | |
 | Mesma quantidade | O que dois conjuntos têm quando há uma correspondência um a um entre eles | |
@@ -41,7 +45,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Risco | Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. "Entalhe" fica para a marca que um relato explica, como a da faca do Estreito de Torres | sinal (para a marca que não se sabe se é número) |
 | Selo cilíndrico | Rolinho gravado que se rolava sobre a argila para deixar nela o seu desenho | |
 | Sinal | Cada marca usada para escrever um número, em qualquer sistema de numeração | símbolo (para a marca que escreve um número) |
-| Sistema aditivo | Sistema de numeração em que os valores dos sinais se somam | |
+| Sistema aditivo | Sistema de numeração em que o valor do número escrito é a soma dos valores dos seus sinais, e cada sinal vale sempre o mesmo, esteja onde estiver | |
 | Sistema de numeração | As regras para escrever os números | sistema numérico |
 | Sistema multiplicativo | Sistema de numeração que diz quantos há de cada grupo, como o chinês | sistema híbrido |
 | Sistema posicional | Sistema de numeração em que a casa muda o valor do sinal | notação posicional |
