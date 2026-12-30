@@ -39,7 +39,7 @@ Não há erro de conta: aquele 1 quer dizer sessenta. Que jeito de escrever é e
 
 ### Dois sinais bastam
 
-Os números da tabuleta são os que este livro chama de **números babilônicos**. Eles vêm da Mesopotâmia, a terra das fichas e dos envelopes do capítulo [-@sec-da-argila-a-escrita].
+Os números da tabuleta são os que este livro chama de **números babilônicos**. Eles vêm da Mesopotâmia [@schlimm-skosnik-nada], a terra das fichas e dos envelopes do capítulo [-@sec-da-argila-a-escrita].
 
 Dois sinais bastam para escrevê-los. O mesmo estilete imprimia os dois na argila, e a inclinação dele decidia qual saía [@jones-numeros-na-argila]. A **cunha vertical** vale 1, e a **cunha de canto**, 10 [@melville-numeros]. A primeira lembra um prego em pé, de cabeça larga; a segunda, uma ponta de seta virada para a esquerda.
 
@@ -161,9 +161,11 @@ No fim do número, as fontes discordam. Schlimm e Skosnik dizem que o sinal não
 
 Seria de esperar que uma ideia tão econômica tomasse conta de tudo. Não tomou. As ovelhas, as cabras e os trabalhadores nunca se contavam com esses números. Para eles, os escribas usavam o velho sistema aditivo de sessenta [@proust-calculo-flutuante], o do capítulo [-@sec-da-argila-a-escrita], com sinais para 1, 10, 60, 600 e 3600.
 
-Por quê? Jens Høyrup dá uma pista: o resultado que ia para um contrato não podia ser ambíguo e era passado para outra escrita [@hoyrup-algebra].
+Por quê? Christine Proust separa duas funções. O sistema aditivo servia para dizer quanto havia: a forma dos sinais, ou outro meio, mostrava se eram unidades, sessentas ou mais. Os números em casas serviam para calcular, porque, numa multiplicação, os sinais do resultado saem iguais, valha a última casa 1 ou 60. Ela tira isso de textos escolares da cidade de Nippur e avisa que parte dos seus argumentos não tem consenso [@proust-calculo-flutuante].
 
-Na escrita em casas, a dúvida atinge qualquer número, porque a última casa pode valer 1, 60 ou 3600. No sistema aditivo, 600 e 3600 tinham sinais próprios, e a dúvida ficava entre o 1 e o 60. Nesse caso, quando era preciso, o escriba do período babilônico antigo escrevia a palavra "sessenta" [@ouyang-proust-ur]. Que isso explique a escolha é leitura deste livro.
+Jens Høyrup diz algo próximo: o resultado que ia para um contrato não podia ser ambíguo e era passado para outra escrita [@hoyrup-algebra].
+
+O sistema aditivo também tinha a sua dúvida, mas menor. Os sinais de 600 e de 3600 eram próprios, mas os de 1 e de 60 acabaram com a mesma cunha, como se verá adiante. Quando era preciso, o escriba do período babilônico antigo escrevia a palavra "sessenta" [@ouyang-proust-ur].
 
 Havia ainda um terceiro sistema. Chrisomalis conta que o aditivo de sessenta começou a dar lugar, no período babilônico antigo, a um sistema comum, decimal, que somava os sinais até 100 e, daí em diante, dizia quantas centenas e quantos milhares havia. Foi este que acabou dominando a economia, os monumentos e a literatura [@chrisomalis-tese].
 
@@ -171,11 +173,13 @@ Os três conviveram por séculos, e o das casas é uma parte pequena da históri
 
 Os números em casas serviam para fazer a conta ou só para anotar o resultado? As fontes se dividem.
 
-**Para a conta.** Para Høyrup, a escrita em casas parece ter sido criada para atender a administração, que precisava de um jeito prático de calcular. Fora da escola, ela só servia às contas intermediárias, como a régua de cálculo, o instrumento de contas dos engenheiros antes da calculadora, que também não dizia a ordem de grandeza [@hoyrup-algebra].
+**Para a conta.** Proust diz que, no período babilônico antigo, eles eram basicamente instrumentos de calcular, e não de representar quantidades [@proust-calculo-flutuante]. Para Høyrup, a escrita em casas parece ter sido criada para atender a administração, que precisava de um jeito prático de calcular. Fora da escola, ela só servia às contas intermediárias, como a régua de cálculo, o instrumento de contas dos engenheiros antes da calculadora, que também não dizia se o resultado era 2, 20 ou 200 [@hoyrup-algebra].
 
-**Falta prova.** Chrisomalis vê poucos indícios de que se calculasse com esses números, em vez de só registrar resultados. Ele mesmo conta, porém, que Marvin Powell achou vestígios de tabuletas molhadas e usadas de novo, como um rascunho que se apaga [@chrisomalis-tese]. Este livro só conhece esse trabalho de Powell por quem o cita. É o caso também de Schlimm e Skosnik, para quem esses rascunhos trazem resultados intermediários, e não as contas passo a passo [@schlimm-skosnik-nada].
+**Falta prova.** Chrisomalis vê poucos indícios de que se calculasse com esses números, em vez de só registrar resultados. Ele mesmo conta, porém, que Marvin Powell achou vestígios de tabuletas molhadas e usadas de novo, como um rascunho que se apaga [@chrisomalis-tese]. Este livro só conhece esse trabalho de Powell por quem o cita.
 
-Se Powell estiver certo, a falta de prova tem explicação: o que se fazia no rascunho era feito para sumir. Essa ligação é leitura deste livro.
+Schlimm e Skosnik, que também o citam, dizem que esses rascunhos trazem só resultados intermediários, e não as contas passo a passo. Daí concluem que a conta em si era feita com algum instrumento [@schlimm-skosnik-nada].
+
+A falta de prova pode ter, então, duas explicações. Ou a conta ficava fora da argila, como pensam os dois, ou ficava num rascunho feito para sumir. A segunda é leitura deste livro, a partir do que Powell achou.
 
 ### Desde quando?
 
@@ -185,7 +189,7 @@ As provas mais antigas de uso regular também são da Mesopotâmia. Estão em te
 
 Ur III é também o nome de um reino, com centro na cidade de Ur. A língua oficial dele ainda era o sumério, e só uns dois séculos depois de 2000 a.C. faz sentido chamar a região de Babilônia [@hoyrup-algebra].
 
-Nos textos administrativos dessa época, esses números são raros. Entre dezenas de milhares de tabuletas, só algumas dezenas os trazem, quase sempre anotados na margem [@ouyang-proust-ur]. Powell já os ligava a uma espécie de rascunho, contam as duas autoras.
+Nos textos administrativos dessa época, esses números são raros. Entre dezenas de milhares de tabuletas, só algumas dezenas os trazem, quase sempre anotados na margem [@ouyang-proust-ur]. As duas autoras contam também que Powell sugeriu uma origem para os números em casas de Ur III: o uso de uma espécie de rascunho [@ouyang-proust-ur].
 
 A data não é pacífica. Powell defendia uma origem ainda mais antiga. Já Peter Damerow e Robert Englund, num livro de 1993 escrito com Hans Nissen, tinham dúvidas até sobre Ur III [@ouyang-proust-ur]. Este livro não consultou nenhum dos dois trabalhos. Num texto publicado em 2016, Damerow já punha a invenção em Ur III, embora com provas muito escassas [@damerow-notacoes].
 
@@ -222,7 +226,7 @@ Os três exemplos foram montados pelo livro.
 As situações dos exercícios 2 e 3 e a frase do 5 foram montadas pelo livro. O número do 1 é um exemplo de Chrisomalis [@chrisomalis-tese], e a tabuada do 10, no exercício 4, vem da página de Stony Brook [@stony-brook-tabuadas].
 
 1. Uma tabuleta traz sinais em duas casas. Na da esquerda, há uma cunha de canto e duas verticais; na da direita, três verticais. Que número é, se a da direita vale 1? E se ela vale 60, com uma casa vazia no fim?
-2. Escreva 500 com cunhas, dizendo quantas de cada tipo há em cada casa. Quantos sinais são ao todo? E quantos pediria a escrita hieroglífica comum?
+2. A escrita em casas gasta sempre menos sinais do que a hieroglífica comum? Compare as duas no 240 e no 500.
 3. O número 2:5 passa uma casa para a esquerda. Calcule o resultado somando os valores das casas e confira com o @thm-passar-uma-casa. E se ele passar duas casas?
 4. Numa tabuada do 10, o resultado da linha do 6 é uma cunha vertical, e o da linha do 7, uma cunha vertical seguida de uma de canto. Que números são? Por que a cunha da linha do 6 não se confunde com um 1? E como seria, em cunhas, o resultado da linha do 12?
 5. Corrija a frase com o que as fontes do capítulo sustentam: "Os babilônios inventaram os números em casas para contar os rebanhos e, desde o começo, tinham um sinal para a casa vazia".
@@ -230,7 +234,7 @@ As situações dos exercícios 2 e 3 e a frase do 5 foram montadas pelo livro. O
 ## Gabarito dos exercícios {.unnumbered}
 
 1. Na casa da esquerda há $10 + 2 = 12$, e na da direita, 3. Se a da direita vale 1, a outra vale 60, e o número é $12 \times 60 + 3 = 720 + 3 = 723$. Se a da direita vale 60, a outra vale 3600, e o número é $12 \times 3600 + 3 \times 60 = 43\,200 + 180 = 43\,380$. É o mesmo que passar uma casa: $60 \times 723 = 43\,380$.
-2. Oito sessentas são $8 \times 60 = 480$, e o resto é $500 - 480 = 20$. Fica 8:20: oito cunhas verticais na casa da esquerda e duas de canto na da direita. São $8 + 2 = 10$ sinais. Na escrita hieroglífica comum, bastam cinco cordas, porque a soma dos algarismos de 500 é 5. Nem sempre a escrita em casas é a mais curta.
+2. Não. O 240 é $4 \times 60$, sem resto: 4:0, com quatro cunhas verticais. Na hieroglífica comum, ele pede a soma dos algarismos, $2 + 4 + 0 = 6$ sinais. Aqui, as casas gastam menos. No 500, oito sessentas são $8 \times 60 = 480$, e o resto é $500 - 480 = 20$. Fica 8:20, com oito cunhas verticais e duas de canto: $8 + 2 = 10$ sinais. Na hieroglífica comum, bastam $5 + 0 + 0 = 5$. Aqui, as casas gastam mais.
 3. O 2:5 vale $2 \times 60 + 5 = 125$. Passando uma casa, o 2 vai para a de 3600, e o 5, para a de 60: $2 \times 3600 + 5 \times 60 = 7200 + 300 = 7500$. Pelo teorema, $60 \times 125 = 7500$. Passar mais uma casa multiplica de novo por 60: $60 \times 7500 = 450\,000$. Em duas casas, o número fica $60 \times 60 = 3600$ vezes maior.
 4. A linha do 6 dá $6 \times 10 = 60$, um grupo de sessenta, e a do 7, $7 \times 10 = 70$, que é $60 + 10$, ou 1:10. A cunha da linha do 6 não pode ser 1, porque a linha anterior, a do 5, dá 50, e a seguinte, 70: o número tem de estar entre os dois. Na linha do 12, $12 \times 10 = 120$, que são dois grupos de sessenta e nada mais: 2:0, duas cunhas verticais. Sem a vizinhança, elas se leriam como 2.
 5. Uma resposta possível: "Os números em casas mais antigos que se conhecem, em uso regular, estão em textos matemáticos de Ur III, de cerca de 2112 a 2004 a.C. [@ouyang-proust-ur], antes de se poder falar em Babilônia [@hoyrup-algebra]. Rebanhos se contavam com um sistema aditivo [@proust-calculo-flutuante]. No período babilônico antigo, não havia sinal para a casa vazia; ele aparece na época selêucida, mais de mil anos depois [@schlimm-skosnik-nada]".

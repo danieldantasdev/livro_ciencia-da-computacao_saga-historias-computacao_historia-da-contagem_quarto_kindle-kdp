@@ -215,7 +215,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 - **Objetivo:** ler e escrever números babilônicos, na base 60, e ver a dúvida que a casa vazia cria.
 - **Fontes:**
   - [Xiaoli Ouyang e Christine Proust, "Place-Value Notations in the Ur III Period", 2022](https://link.springer.com/10.1007/978-3-030-98361-1_5): lida em parte (entre elas, a seção 5.1). As provas mais antigas, de Ur III (cerca de 2112 a 2004 a.C.), a data em debate e o sistema aditivo para animais e dias de trabalho.
-  - [Christine Proust, "Floating calculation in Mesopotamia", 2016](https://cdli.mpiwg-berlin.mpg.de/articles/cdlp/5.0.pdf): lida em parte (pp. 1–8, 10, 23 e 24). Os dois sinais, a soma dentro da casa e a casa que vale 60 vezes a da direita.
+  - [Christine Proust, "Floating calculation in Mesopotamia", 2016](https://cdli.mpiwg-berlin.mpg.de/articles/cdlp/5.0.pdf): lida em parte (pp. 1–8, 10 e 22–24). Os dois sinais, a soma dentro da casa e a casa que vale 60 vezes a da direita.
   - [Ficha e foto da tabuleta NBC 7344, na CDLI](https://cdli.earth/artifacts/254767): lida. A tabuada do 5, da Coleção Babilônica de Yale, de cerca de 1900 a 1600 a.C., com foto de licença livre.
   - [Ficha e fotos da NBC 7344 no Museu Peabody de Yale](https://peabody.collections.yale.edu/view/object/e0a3c5d7-989e-4e14-94a6-53338343c5cf): lida. As fotos em que a linha do 15 se lê como 1 e 15, e o lugar do resultado do 12, quebrado.
   - [Tabuadas e recíprocos babilônicos, página da Universidade de Stony Brook, sem autor nem data](https://www.math.stonybrook.edu/~tony/whatsnew/may12/tablets/bab-mult2.html): lida. A transcrição de parte da NBC 7344, com 1 na linha do 12 e o 19 como 20 menos 1.
@@ -383,7 +383,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
 - **"A posição muda o valor", a linha do 75 e o destino de cada divergência do relatório de fontes (30/12/2026):**
   - a linha do 15 da NBC 7344 traz 1 e 15: foi relida nas fotos de Yale e no desenho da página de Stony Brook, e a tabuada irmã do Metropolitan Museum, transcrita na CDLI, traz o mesmo. O capítulo diz que a leitura é do livro;
   - a ficha de Yale dá a tabuleta como inédita, com remissão a Neugebauer e Sachs, *Mathematical Cuneiform Texts*, 1945, p. 22; Melville diz que ela saiu nesse livro. O capítulo não entra nisso, porque a obra não foi consultada;
-  - vão ao capítulo, com o nome de quem defende cada versão: a data da origem, se o sistema servia para calcular ou para anotar, se o 1 e o 60 do sistema aditivo eram o mesmo sinal, e se o sinal selêucida aparecia no fim do número;
+  - vão ao capítulo, com o nome de quem defende cada versão: a data da origem, se o sistema servia para calcular ou para anotar, se o 1 e o 60 do sistema aditivo eram o mesmo sinal, se o sinal selêucida aparecia no fim do número e quando começa a época selêucida (332 a.C. em Chrisomalis, 300 a.C. em Schlimm e Skosnik);
   - ficam de fora a data de cerca de 400 a.C. que o MacTutor dá ao sinal da casa vazia e os casos discutidos por Fincke, Horowitz e Ratzon: a história desse sinal é do volume sobre o zero;
   - ficam de fora o ano e o rei da tabuleta YBC 1793, em que as fontes divergem: o capítulo só dá o período de Ur III;
   - fica de fora a data que a CDLI dá à tabuada HS 217a, de cerca de 1400 a 1100 a.C., que destoa do intervalo de mais de mil anos sem o sistema: o capítulo dá o intervalo como afirmação de Chrisomalis, com o "ao que parece" dele;
