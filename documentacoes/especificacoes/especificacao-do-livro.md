@@ -50,7 +50,7 @@ As regras de como escrevê-la estão na seção "Matemática" do [PADROES.md](..
 
 | Capítulo com matemática | O que é demonstrado | O que é só mostrado com exemplo |
 | --- | --- | --- |
-| Contar sem números | dois rebanhos que combinam um a um com o mesmo monte de pedras têm a mesma quantidade | nada |
+| Contar sem números | dois rebanhos que combinam um a um com o mesmo monte de pedras têm a mesma quantidade | nada; o livro usa sem demonstrar, com a fonte, que numa coleção com fim ficar sem par não depende do modo de ligar |
 | Contar em grupos | o resto do agrupamento é menor que o grupo, e o resultado é um só | a potência, como grupo de grupos |
 | Os sinais que se somam | na escrita hieroglífica comum e até 999 999, um número gasta tantos sinais quanto a soma dos nossos algarismos | a escrita romana |
 | A posição muda o valor | andar uma casa para a esquerda multiplica o número por 60 | a dúvida criada pela casa vazia |
@@ -81,8 +81,8 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 - **Objetivo:** explicar como se compara e se registra uma quantidade com pedras, riscos e dedos, sem palavra própria nem sinal para o número.
 - **Fontes:**
   - [A. C. Haddon (org.), relatório da expedição de Cambridge ao Estreito de Torres, v. IV, 1912](https://archive.org/details/reportsofcambrid04hadd): lida em parte (pp. 199 e 232–235). Dois numerais, a contagem pelo corpo e o feixe de varetas, um deles com 92.
-  - [Barry Craig, "Tally Systems of the Upper Sepik and Central New Guinea", 2010](https://uscngp-web.pages.dev/s/17-02-TallySystems.pdf): lida. A contagem pelo corpo na Nova Guiné, com voltas de 18 a 68 posições, e a de 27 dos oksapmins.
-  - [Pierre Pica e outros, "Exact and Approximate Arithmetic in an Amazonian Indigene Group", 2004](https://hal.science/hal-00206219v1/document): lida, na cópia que os autores depositaram. Os mundurucus têm palavras de 1 a 5, quase todas aproximadas.
+  - [Barry Craig, "Tally Systems of the Upper Sepik and Central New Guinea", 2010](https://uscngp.com/s/17-02-TallySystems.pdf): lida. A contagem pelo corpo na Nova Guiné, com voltas de 18 a 68 posições, e a de 27 dos oksapmins.
+  - [Pierre Pica e outros, "Exact and Approximate Arithmetic in an Amazonian Indigene Group", 2004](https://hal.science/hal-00206219v1/document): lida, na cópia que os autores depositaram. Os mundurucus têm palavras próprias de 1 a 5; as de 3, 4 e 5 são aproximadas.
   - [Véronique Izard e outros, "Exact Equality and Successor Function", 2008](https://dash.harvard.edu/server/api/core/bitstreams/7312037c-bc72-6bd4-e053-0100007fdf3b/content): lida em parte (resumo e seção 5). Os mundurucus usam a correspondência um a um por conta própria.
   - [Michael C. Frank e outros, "Number as a cognitive technology", 2008](https://languagelog.ldc.upenn.edu/nll/?p=341): lida em parte (só o resumo, transcrito em outra página). Os pirahãs não têm palavra para quantidade exata e acertam a correspondência, salvo quando a tarefa pede memória.
   - [Universidade de Miami, nota sobre o estudo de Caleb Everett e Keren Madora, 2012](https://www.sciencedaily.com/releases/2012/02/120221104037.htm): lida. O resultado contrário: a correspondência falhou acima de dois ou três. O artigo ficou "não li".
@@ -93,7 +93,8 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [Charlton T. Lewis e Charles Short, *A Latin Dictionary*, verbete "calculus"](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionary-entries.atlas_v1:lat.ls.perseus-eng2-n6210): lida em parte (o verbete). A pedrinha usada para fazer contas dava nome à própria conta.
   - [Dicionário Priberam, verbete "cálculo"](https://dicionario.priberam.org/c%C3%A1lculo): lida em parte (a origem). A palavra portuguesa vem do latim *calculus*.
   - [Georg Cantor, *Contributions to the Founding of the Theory of Transfinite Numbers*, tradução de 1915](https://archive.org/details/contributionstof00cant): lida em parte (pp. 75 e 86–88). A definição de mesma quantidade pela correspondência um a um.
-- **Exemplo ou figura:** o exemplo principal é o dos mundurucus, que têm poucas palavras para números, quase todas aproximadas, e usam a correspondência um a um por conta própria. Para mostrar a ideia, um pastor guarda uma pedra para cada ovelha que sai e, na volta, sabe se falta alguma sem dizer nenhum número; o texto avisa que a cena é inventada e traz ao lado o caso real das galinhas de Nuzi, contado por Oppenheim. Figura: ovelhas e pedras ligadas uma a uma, com uma pedra sobrando.
+  - [Ted Sundstrom, *Mathematical Reasoning: Writing and Proof*, seção 9.1, 2021](https://gvsuoer.github.io/sundstrom-textbook/S_finitesets.html): lida em parte (o corolário 9.8 e as definições). Um conjunto com fim não combina, um a um, com uma parte dele, e o nome *bijeção*. Só para conferir e citar.
+- **Exemplo ou figura:** o exemplo principal é o dos mundurucus, que têm poucas palavras para números, a maioria aproximada, e usam a correspondência um a um por conta própria. Para mostrar a ideia, um pastor guarda uma pedra para cada ovelha que sai e, na volta, sabe se falta alguma sem dizer nenhum número; o texto avisa que a cena é inventada e traz ao lado o caso real das galinhas de Nuzi, contado por Oppenheim. Figura: ovelhas e pedras ligadas uma a uma, com uma pedra sobrando.
 - **Matemática:** demonstra que dois rebanhos que combinam, um a um, com o mesmo monte de pedras têm a mesma quantidade.
 
 | Conceito | Imagem (tipo) | O que o leitor precisa saber antes |

@@ -15,13 +15,15 @@ Ao terminar este capítulo, você será capaz de:
 
 Numa tela aparecem alguns pontos. Diante dela há sementes, e o pedido é separar tantas sementes quantos são os pontos. Você provavelmente contaria os pontos, guardaria o número na cabeça e contaria as sementes até chegar a ele. E quem fala uma língua sem palavra para esse número?
 
-Os mundurucus, um povo indígena da Amazônia, receberam esse pedido em testes descritos num artigo de 2008 [@izard-igualdade-exata]. A língua deles só tem palavras para as quantidades de 1 a 5 [@pica-mundurucus]. E mesmo essas são, quase todas, aproximadas: a palavra mais usada para três coisas serve também para duas ou para quatro [@izard-igualdade-exata].
+Os mundurucus, um povo indígena da Amazônia, receberam esse pedido em testes descritos num artigo de 2008 [@izard-igualdade-exata]. A língua deles só tem palavras próprias para as quantidades de 1 a 5 [@pica-mundurucus].
 
-Um estudo anterior já tinha mostrado isso. Em 2003, o linguista Pierre Pica visitou várias aldeias e reuniu dados de 55 falantes. Só as palavras para 1 e 2 tinham sentido exato, e a de cinco foi dita também diante de 6, 7, 8 e 9 pontos. Os participantes comparavam e somavam bem quantidades grandes de modo aproximado, mas falhavam na conta exata acima de 4 ou 5 [@pica-mundurucus].
+As quantidades maiores às vezes se dizem juntando essas palavras, mas nem todos os falantes entendem as combinações. E mesmo uma palavra própria pode ser aproximada: a mais usada para três coisas serve também para duas ou para quatro [@izard-igualdade-exata].
 
-Com as sementes, porém, o resultado foi outro. Nem todos acertaram sempre, mas as respostas exatas foram muito mais frequentes que as aproximadas. Segundo os autores, os participantes pareciam percorrer os pontos em silêncio, um por um, e pegar uma semente a cada ponto. Ninguém tinha sugerido esse caminho [@izard-igualdade-exata]. No estudo anterior, alguns já faziam algo parecido com o próprio corpo: devagar e sem falar, combinavam os dedos das mãos e dos pés com os pontos [@pica-mundurucus].
+Um artigo de 2004 já tinha mostrado que a maioria dessas palavras é aproximada. No ano anterior, o pesquisador Pierre Pica visitou várias aldeias e reuniu dados de 55 falantes. Só as palavras para 1 e 2 tinham sentido exato, e a de cinco foi dita também diante de 6, 7, 8 e 9 pontos. Os participantes comparavam e somavam bem quantidades grandes de modo aproximado, mas falhavam na conta exata acima de 4 ou 5 [@pica-mundurucus].
 
-A maioria dos mundurucus, segundo o mesmo artigo, sabe recitar os números em português. Os que falavam só a língua do povo, porém, davam a essas palavras o mesmo sentido aproximado das suas [@izard-igualdade-exata]. Saber a sequência de cor não é o mesmo que saber quantas coisas há.
+Com as sementes, porém, o resultado foi outro. Nem todos acertaram sempre, mas as respostas exatas foram muito mais frequentes que as aproximadas. Segundo os autores, os participantes pareciam percorrer os pontos em silêncio, um por um, e pegar uma semente a cada ponto. Ninguém tinha sugerido esse caminho [@izard-igualdade-exata]. No estudo de 2004, alguns conseguiam, quando lhes pediam que contassem, fazer algo parecido com o próprio corpo: devagar e sem falar, combinavam os dedos das mãos e dos pés com os pontos [@pica-mundurucus].
+
+A maioria dos mundurucus, segundo o artigo de 2008, sabe recitar os números em português. Os que falavam só a língua do povo, porém, davam aos números em português o mesmo sentido aproximado das palavras da própria língua, num resultado que os autores chamam de preliminar [@izard-igualdade-exata]. Saber a sequência de cor não é o mesmo que saber quantas coisas há.
 
 O que eles fizeram com as sementes dispensa a pergunta "quantos são?". Basta outra, bem mais simples: "ficou alguma coisa sem par?".
 
@@ -33,7 +35,7 @@ Para ver a ideia funcionar, imagine um pastor que não tem palavra para uma quan
 - A última ovelha passa e ainda há pedra no monte: falta ovelha.
 - O monte termina e ainda há ovelha para passar: há ovelha a mais.
 
-A @fig-ovelhas-e-pedras mostra o segundo caso. Olhe para as linhas: cada uma liga uma ovelha que voltou à pedra tirada por ela, e uma pedra ficou sem linha. É ela que avisa o pastor.
+A @fig-ovelhas-e-pedras mostra o segundo caso. Olhe para as linhas: cada uma une uma ovelha que voltou e a pedra tirada do monte por causa dela, e uma pedra ficou sem linha. É ela que avisa o pastor.
 
 ![Cada ovelha que voltou está ligada a uma pedra do monte. Uma pedra ficou sem par: falta uma ovelha. Cena inventada, desenho do autor.](../figuras/ovelhas-e-pedras.png){#fig-ovelhas-e-pedras fig-alt="Duas fileiras. Em cima, com o rótulo Ovelhas que voltaram, três quadrados. Embaixo, com o rótulo Pedras do monte, quatro círculos. Cada quadrado está ligado por uma linha ao círculo que fica abaixo dele. O quarto círculo não tem linha, tem o contorno mais grosso e traz o rótulo sem par."}
 
@@ -47,7 +49,9 @@ A pedrinha deixou marca até na nossa língua. Em latim, ela se chamava *calculu
 
 ### O mesmo monte, a mesma quantidade
 
-O monte de pedras faz mais do que vigiar um rebanho. Imagine dois pastores, Ana e Bento, que também são inventados. De manhã, Ana faz as ovelhas dela passarem uma por uma e, a cada ovelha, muda uma pedra do monte para o outro lado da porteira. A última pedra muda de lado com a última ovelha: nada fica sem par. É isso que o livro chama de **combinar** um a um. À tarde, Bento faz o mesmo com as ovelhas dele e as mesmas pedras, sem que ninguém tenha posto nem tirado nenhuma. De novo, nada fica sem par. Os dois rebanhos nunca se encontraram. Dá para garantir que têm a mesma quantidade?
+O monte de pedras faz mais do que vigiar um rebanho. Imagine dois pastores, Ana e Bento, que também são inventados. De manhã, Ana faz as ovelhas dela passarem uma por uma e, a cada ovelha, muda uma pedra do monte para o outro lado da porteira. A última pedra muda de lado com a última ovelha: nada fica sem par. É isso que o livro chama de **combinar** um a um, ou **correspondência um a um**: cada coisa de um lado fica com uma, e só uma, do outro.
+
+À tarde, Bento faz o mesmo com as ovelhas dele e as mesmas pedras, sem que ninguém tenha posto nem tirado nenhuma. De novo, nada fica sem par. Os dois rebanhos nunca se encontraram. Dá para garantir que têm a mesma quantidade?
 
 A @tbl-mesmo-monte mostra um monte pequeno, com quatro pedras. Cada linha é uma pedra, com a ovelha de Ana e a de Bento que ficaram com ela.
 
@@ -60,7 +64,7 @@ A @tbl-mesmo-monte mostra um monte pequeno, com quatro pedras. Cada linha é uma
 
 : As quatro pedras do monte e as ovelhas que ficaram com cada uma. Exemplo montado pelo livro. {#tbl-mesmo-monte}
 
-Agora cubra com a mão a coluna das pedras. Restam pares de ovelhas: Mansa com Estrela, Nuvem com Pintada, Fubá com Serena, Trovoada com Garoa. Nenhuma ovelha ficou sozinha, e nenhuma aparece em dois pares, porque cada uma tinha a sua pedra, e só uma. São quatro ovelhas de cada lado, mas foi possível emparelhá-las sem dizer "quatro".
+Agora cubra com a mão a coluna das pedras. Restam pares de ovelhas: Mansa com Estrela, Nuvem com Pintada, Fubá com Serena, Trovoada com Garoa. Nenhuma ovelha ficou sozinha, e nenhuma aparece em dois pares, porque cada ovelha tinha uma pedra, e só uma, e cada pedra tinha uma ovelha de cada rebanho, e só uma. São quatro ovelhas de cada lado, mas foi possível emparelhá-las sem dizer "quatro".
 
 A tabela mostra um caso só. Para garantir que vale com qualquer monte, é preciso dizer com exatidão o que é combinar um a um. Quem quiser pode saltar para o parágrafo que começa com "Em outras palavras".
 
@@ -78,43 +82,51 @@ Na @tbl-mesmo-monte, as pedras e as ovelhas de Ana estão em correspondência um
 Dois conjuntos têm a mesma quantidade quando há uma correspondência um a um entre eles.
 :::
 
-Repare que a definição não usa nenhum número. No enunciado a seguir, três letras dão nome aos conjuntos: $A$ é o rebanho de Ana, $B$ é o rebanho de Bento e $P$ é o monte de pedras.
+Repare que a definição não usa nenhum número. No enunciado a seguir, três letras dão nome a conjuntos quaisquer: $A$ e $B$ são os que queremos comparar, e $P$ é o que serve de intermediário. No nosso caso, $A$ é o rebanho de Ana, $B$ é o de Bento e $P$ é o monte de pedras.
 
 ::: {#thm-mesmo-monte}
 ## O mesmo monte
 
-Se há uma correspondência um a um entre $A$ e $P$ e outra entre $B$ e o mesmo $P$, então há uma correspondência um a um entre $A$ e $B$. Logo, $A$ e $B$ têm a mesma quantidade.
+Sejam $A$, $B$ e $P$ três conjuntos. Se há uma correspondência um a um entre $A$ e $P$ e outra entre $B$ e o mesmo $P$, então há uma correspondência um a um entre $A$ e $B$. Logo, $A$ e $B$ têm a mesma quantidade.
 :::
 
 ::: {.proof}
+Para facilitar a leitura, chamamos de ovelhas as coisas de $A$ e de $B$, e de pedras as de $P$. O raciocínio só usa as ligações, e por isso vale para quaisquer coisas.
+
 O caminho é usar a pedra como intermediária: ligamos cada ovelha de $A$ à ovelha de $B$ que ficou com a mesma pedra. Falta conferir que essa ligação cumpre a definição de correspondência um a um, nas duas direções.
 
 Primeiro, de $A$ para $B$. Tome uma ovelha qualquer de $A$. Ela tem uma pedra, e só uma, porque $A$ e $P$ estão em correspondência um a um. Essa pedra, por sua vez, tem uma ovelha de $B$, e só uma, porque $B$ e $P$ também estão. Então a ovelha de $A$ fica ligada a uma ovelha de $B$, e só uma.
 
 Agora, de $B$ para $A$. Tome uma ovelha qualquer de $B$. Pelo mesmo motivo, ela tem uma pedra, e só uma, e essa pedra tem uma ovelha de $A$, e só uma. Então a ovelha de $B$ fica ligada a uma ovelha de $A$, e só uma.
 
-A ligação é a mesma nas duas direções, porque a regra é uma só: duas ovelhas formam par quando têm a mesma pedra. As duas partes da definição estão cumpridas, e há uma correspondência um a um entre $A$ e $B$. Pela definição de mesma quantidade, os dois rebanhos têm a mesma quantidade.
+A ligação é a mesma nas duas direções, porque a regra é uma só: duas ovelhas formam par quando têm a mesma pedra. As duas partes da definição estão cumpridas, e há uma correspondência um a um entre $A$ e $B$. Pela definição de mesma quantidade, $A$ e $B$ têm a mesma quantidade.
 :::
 
-Em outras palavras: sim, dá para garantir. Se dois rebanhos combinam com o mesmo monte, combinam entre si, porque cada pedra junta uma ovelha de um a uma ovelha do outro, sem repetir nem esquecer nenhuma. O monte serve de intermediário entre coisas que nunca estiveram lado a lado, e ninguém precisa saber quantas são.
+Em outras palavras: sim, dá para garantir. Se dois rebanhos combinam com o mesmo monte, combinam entre si, porque cada pedra junta uma ovelha de um a uma ovelha do outro, sem repetir nem esquecer nenhuma.
 
-Essa forma de definir a mesma quantidade está também na matemática moderna. O matemático Georg Cantor a escreveu num artigo de 1895, que este livro consultou na tradução inglesa de 1915: dois conjuntos são equivalentes quando a cada elemento de um corresponde um, e só um, do outro. Na mesma página, ele afirma que dois conjuntos equivalentes a um terceiro são equivalentes entre si, sem trazer ali a demonstração [@cantor-transfinitos]. A ideia já nasceu escrita em palavras, como aqui. Nos livros de matemática, a correspondência um a um também se chama *bijeção*. Nenhuma fonte do capítulo diz quem usou a ideia primeiro.
+O monte serve de intermediário entre coisas que nunca estiveram lado a lado, e ninguém precisa saber quantas são.
 
-### Guardar a conta: varetas, entalhes e o corpo
+O teorema diz quando duas quantidades são iguais. Para concluir que são diferentes, como na @fig-ovelhas-e-pedras, o pastor conta com mais um fato: se uma pedra ficou sem par, nenhum outro jeito de ligar faria tudo combinar. Dizemos então que há mais pedras que ovelhas. O fato vale para toda coleção que tem fim, como um rebanho ou um monte, e só delas o capítulo trata. O livro o usa sem demonstrar, porque a prova pede ferramentas que ele não ensina; ela está no livro de Ted Sundstrom sobre demonstrações [@sundstrom-demonstracoes]. Com coleções sem fim, como a de todos os números, ele falha.
 
-Um monte de pedras serve para um dia de pasto. Para levar a conta de um lugar a outro, ou guardá-la por muito tempo, convém algo que não se espalhe.
+Essa forma de definir a mesma quantidade está também na matemática moderna. O matemático Georg Cantor a escreveu num artigo de 1895, que este livro consultou na tradução inglesa de 1915: dois conjuntos são equivalentes quando a cada elemento de cada um deles corresponde um, e só um, do outro. Logo depois, ele afirma que dois conjuntos equivalentes a um terceiro são equivalentes entre si, sem trazer ali a demonstração [@cantor-transfinitos].
 
-No Estreito de Torres, entre a Austrália e a Nova Guiné, uma expedição da Universidade de Cambridge encontrou uma solução. O relatório, publicado em 1912, conta que ali só havia, na prática, dois numerais, um e dois. Os outros se faziam por repetição: cinco era "dois dois um". Depois de seis, em geral se dizia apenas que eram muitos [@haddon-estreito-de-torres].
+Nos livros de matemática, a correspondência um a um também se chama *bijeção* [@sundstrom-demonstracoes]. Nenhuma fonte do capítulo diz quem usou a ideia primeiro.
 
-Para uma quantidade maior, os ilhéus separavam uma vareta para cada coisa e amarravam todas num barbante. O feixe, chamado *kupe* nas ilhas do leste, registrava, por exemplo, quantos dugongos ou tartarugas alguém tinha matado. O exemplar do museu de Cambridge tem 92 varetas [@haddon-estreito-de-torres]. Não era preciso ter uma palavra para 92: bastava uma vareta por animal.
+### Guardar a contagem: varetas, entalhes e o corpo
 
-O mesmo relatório descreve um registro por entalhes, e ele é sombrio. A faca de bambu usada para decapitar pessoas ganhava um entalhe cada vez que se fazia um fio novo na lâmina, e a série de entalhes acabava contando as pessoas decapitadas com ela. O autor avisa que nem todo entalhe representava uma cabeça [@haddon-estreito-de-torres]. O entalhe guarda a conta, mas não diz o que foi contado: isso alguém precisa explicar. O próximo capítulo trata de um osso com riscos que ninguém deixou explicados, o de Ishango.
+Um monte de pedras serve para um dia de pasto. Para levar a contagem de um lugar a outro, ou guardá-la por muito tempo, convém algo que não se espalhe.
 
-Também se contava com o próprio corpo. Nas ilhas do oeste, a série começava no dedo mínimo da mão esquerda e ia de 1 a 5 pelos dedos. O punho era a posição 6; o cotovelo, a 7; o ombro, a 8; o mamilo, a 9; e o meio do peito, a 10. Dali, descia pelo outro lado, na ordem inversa, até o dedo mínimo da mão direita, a posição 19. Os nomes eram os das partes do corpo, e não numerais. Outras ilhas, e até outros informantes, davam séries diferentes [@haddon-estreito-de-torres].
+No Estreito de Torres, entre a Austrália e a Nova Guiné, uma expedição da Universidade de Cambridge descreveu uma solução: o feixe de varetas. O relatório da viagem, publicado em 1912, conta que ali só havia, na prática, duas palavras para números, um e dois. As outras se faziam por repetição: cinco era "dois dois um". Depois de seis, em geral se dizia apenas que eram muitos [@haddon-estreito-de-torres].
 
-O corpo servia até para fazer negócio. Os dois homens lembravam em que ponto a contagem tinha parado e, recomeçando do dedo mínimo, recuperavam a quantidade [@haddon-estreito-de-torres]. A leitura do livro é que o corpo funciona como um monte de pedras que não se perde: as posições são sempre as mesmas, na mesma ordem, e cada coisa contada combina com uma delas.
+Para uma quantidade maior, os ilhéus separavam uma vareta para cada coisa e amarravam todas num barbante. O feixe, chamado *kupe* nas ilhas do leste, registrava, por exemplo, quantas tartarugas ou quantos dugongos, mamíferos marinhos parecidos com o peixe-boi, alguém tinha matado. O exemplar do museu de Cambridge tem 92 varetas. Ele veio de Mer, uma das ilhas do leste, onde o uso mais comum do *kupe* era outro: contar aventuras amorosas [@haddon-estreito-de-torres]. Não era preciso ter uma palavra para 92: bastava uma vareta para cada coisa contada.
 
-Na Nova Guiné, a contagem pelo corpo é comum em algumas regiões. Segundo o pesquisador Barry Craig, a volta completa vai de 18 a 68 posições, conforme o povo. Entre os oksapmins são 27, com o nariz no meio, e quem precisa de mais recomeça a volta. Alguns povos guardam essa contagem para quantidades grandes, como os bens entregues num casamento, e usam outra para as pequenas [@craig-contagem-pelo-corpo].
+O mesmo relatório descreve um registro por entalhes, e ele é sombrio. A faca de bambu usada para decapitar pessoas ganhava um entalhe cada vez que se fazia um fio novo na lâmina, e a série de entalhes acabava contando as pessoas decapitadas com ela. O autor avisa que um entalhe podia não representar uma cabeça, porque facas assim também serviam para cortar dugongos [@haddon-estreito-de-torres]. O entalhe guarda a contagem, mas não diz o que foi contado: isso alguém precisa explicar. O próximo capítulo trata de riscos que chegaram sem explicação, os do osso de Ishango, cujo sentido ainda se discute [@courtenay-ishango].
+
+Também se contava com o próprio corpo. Nas ilhas do oeste, a série começava no dedo mínimo da mão esquerda e ia de 1 a 5 pelos dedos. O punho era a posição 6; o cotovelo, a 7; o ombro, a 8; o mamilo, a 9; e o meio do peito, a 10. Dali, descia pelo outro lado, na ordem inversa, até o dedo mínimo da mão direita, a posição 19. Os nomes eram os das partes do corpo, e não palavras para números. Outras ilhas, e até outros informantes, davam séries diferentes [@haddon-estreito-de-torres].
+
+O corpo servia até para fazer negócio. Numa troca, os dois homens que negociavam lembravam em que ponto a contagem tinha parado e, recomeçando do dedo mínimo, recuperavam a quantidade [@haddon-estreito-de-torres]. A leitura do livro é que o corpo funciona como um monte de pedras que não se perde: as posições são sempre as mesmas, na mesma ordem, e cada coisa contada combina com uma delas.
+
+Na Nova Guiné, a contagem pelo corpo aparece em algumas regiões. O pesquisador Barry Craig cita um levantamento de Lean, que dá voltas completas de 18 a 68 posições na Austrália e na Nova Guiné. Em geral, quem precisa de mais pode recomeçar a volta. Entre os oksapmins, ela tem 27 posições, com o nariz no meio. Alguns povos guardam essa contagem para quantidades grandes, como os bens entregues num casamento, e usam outra para as pequenas [@craig-contagem-pelo-corpo].
 
 ### O que ainda se discute: os pirahãs
 
@@ -122,19 +134,19 @@ Combinar um a um parece tão simples que se poderia supor que todo mundo o faz. 
 
 Em 2004, o pesquisador Peter Gordon relatou que a língua deles só tinha palavras para, aproximadamente, um, dois e muitos. Ele mostrava um grupo de pilhas e pedia que os participantes alinhassem uma quantidade igual. Eles erravam quando havia mais de três, e erravam mais à medida que o número crescia [@pearson-tribo-sem-numeros]. Gordon concluiu que, sem palavras para os números, eles não tinham a noção de quantidade exata [@frank-interferencia-verbal].
 
-Em 2008, outra equipe voltou aos pirahãs e chegou a um resultado diferente. Segundo os próprios autores, nenhuma palavra da língua diz uma quantidade exata, nem mesmo "um". Ainda assim, os participantes acertavam a correspondência um a um simples, até com muitas coisas. Os erros voltavam quando a tarefa pedia memória. Para essa equipe, a palavra ajuda a lembrar a quantidade exata e a trabalhar com ela, mas não é o que faz entender a correspondência [@frank-interferencia-verbal].
+Em 2008, outra equipe publicou um resultado diferente. Segundo os próprios autores, nenhuma palavra da língua diz uma quantidade exata, nem mesmo "um". Ainda assim, os participantes acertavam a correspondência um a um simples, mesmo com quantidades grandes. Os erros voltavam quando a tarefa pedia memória. Para essa equipe, a palavra ajuda a lembrar a quantidade exata e a trabalhar com ela, mas não é o que faz entender a correspondência [@frank-interferencia-verbal].
 
-Em 2012, Caleb Everett e Keren Madora repetiram os testes. Numa aldeia, 14 adultos viam uma fila de carretéis de linha e deviam formar outra igual, com balões de borracha. Acima de dois ou três, não conseguiram. A explicação de Everett é que a aldeia do outro estudo tinha recebido de Madora um ensino básico de números [@miami-pirahas]. O laboratório de Edward Gibson, um dos autores do estudo de 2008, responde que nenhuma prova independente mostra que aqueles participantes sabiam contar [@gibson-cultura-e-cognicao].
+Em 2012, Caleb Everett publicou, com Keren Madora, uma repetição dos testes. Numa aldeia, 14 adultos viam uma fila de carretéis de linha e deviam formar outra igual, com balões de borracha. Acima de dois ou três, não conseguiram. A explicação de Everett é que a aldeia do outro estudo tinha recebido de Madora um ensino básico de números [@miami-pirahas]. O laboratório de Edward Gibson, um dos autores do estudo de 2008, responde que nenhuma prova independente mostra que aqueles participantes sabiam contar. Acrescenta que, quando alguém falha, não dá para saber se entendeu que a tarefa pedia a quantidade exata [@gibson-cultura-e-cognicao].
 
-As fontes desta seção pedem um aviso. O livro não consultou os artigos de Gordon nem de Everett e Madora: o primeiro aparece aqui por uma reportagem da revista *Nature* e pelo resumo feito pela equipe rival; o segundo, por uma nota da universidade de Everett. A resposta do laboratório de Gibson está na página dele. São, em boa parte, as versões dos próprios envolvidos.
+As fontes desta seção pedem um aviso. O livro não consultou os artigos de Gordon, da equipe de 2008 nem de Everett e Madora. O primeiro aparece aqui por uma reportagem da revista *Nature* e pelo resumo da equipe que discorda dele; o segundo, pelo que a própria equipe conta num artigo de 2012; o terceiro, por uma nota da universidade de Everett, sem autor, reproduzida no site ScienceDaily. A resposta do laboratório de Gibson está na página dele. São, em boa parte, as versões dos próprios envolvidos.
 
-O livro não escolhe um lado, porque nenhuma fonte consultada resolve a questão. Por isso, a prova de que a correspondência um a um dispensa a palavra exata não se apoia aqui nos pirahãs, e sim nos mundurucus. E o ponto em que Gordon e a equipe de 2008 concordam prepara o resto do livro: quando a quantidade precisa ficar na memória, combinar coisas já não basta [@frank-interferencia-verbal].
+O livro não escolhe um lado, porque nenhuma fonte consultada resolve a questão. Por isso, a afirmação de que a correspondência um a um dispensa a palavra exata não se apoia aqui nos pirahãs, e sim nos mundurucus. Gordon e a equipe de 2008 concordam num ponto: os erros aparecem quando a tarefa pede memória [@frank-interferencia-verbal]. A leitura do livro é que, sem pedras nem varetas à mão, combinar coisas já não basta.
 
 ## Exemplos
 
 Os três exemplos foram montados pelo livro.
 
-**Num salão, cada pessoa se senta numa cadeira, ninguém fica em pé e sobram duas cadeiras vazias. Há mais pessoas ou mais cadeiras? É preciso contar as pessoas?** Há mais cadeiras. Cada pessoa está ligada a uma cadeira, e há cadeiras sem par. Não é preciso contar as pessoas: basta ver de que lado ficou alguma coisa sem par.
+**Num salão, cada pessoa se senta sozinha numa cadeira, ninguém fica em pé e sobram duas cadeiras vazias. Há mais pessoas ou mais cadeiras? É preciso contar as pessoas?** Há mais cadeiras. Cada pessoa está ligada a uma cadeira, cada cadeira ocupada, a uma pessoa, e há cadeiras sem par. Não é preciso contar as pessoas: basta ver de que lado ficou alguma coisa sem par.
 
 **Duas caçadoras guardam, cada uma, um feixe com uma vareta para cada tartaruga que pegou. Como saber quem pegou mais, sem contar as varetas?** Cada uma tira uma vareta do seu feixe, as duas ao mesmo tempo, e as põem lado a lado. Repetem até que um feixe acabe. Se os dois acabarem juntos, elas pegaram a mesma quantidade. Se um acabar antes, a dona do outro pegou mais. As varetas combinam com as tartarugas, e por isso comparar os feixes é comparar as tartarugas.
 
@@ -142,10 +154,10 @@ Os três exemplos foram montados pelo livro.
 
 ## Resumo
 
-- Para comparar duas quantidades, basta combinar as coisas uma a uma e ver se alguma fica sem par. Os mundurucus, que têm poucas palavras para números, quase todas aproximadas, usaram esse caminho por conta própria, e as respostas exatas foram as mais frequentes.
+- Para comparar duas coleções que têm fim, basta combinar as coisas uma a uma e ver se alguma fica sem par. Os mundurucus, que têm poucas palavras para números, a maioria aproximada, usaram esse caminho por conta própria, e as respostas exatas foram as mais frequentes.
 - Dois rebanhos que combinam, um a um, com o mesmo monte de pedras têm a mesma quantidade, porque cada pedra liga uma ovelha de um a uma ovelha do outro.
-- A conta pode ser guardada em pedras, como as das galinhas de Nuzi; em varetas, como as 92 do feixe do Estreito de Torres; em entalhes; ou em posições do corpo, como as 27 dos oksapmins.
-- Os estudos com os pirahãs discordam: para uns, a correspondência falha acima de duas ou três coisas; para outros, funciona com muitas e falha quando exige memória. As fontes consultadas não resolvem a questão.
+- A contagem pode ser guardada em pedras, como as das galinhas de Nuzi; em varetas, como as 92 do feixe do Estreito de Torres; em entalhes; ou em posições do corpo, como as 27 dos oksapmins.
+- Os estudos com os pirahãs discordam: para uns, a correspondência falha acima de duas ou três coisas; para outros, funciona mesmo com quantidades grandes e falha quando exige memória. As fontes consultadas não resolvem a questão.
 
 ## Exercícios
 
@@ -153,7 +165,7 @@ As situações dos exercícios 1, 2 e 3 foram montadas pelo livro.
 
 1. Três ovelhas voltaram, e há quatro pedras no monte. Alguém dá duas pedras a uma das ovelhas, uma pedra a cada uma das outras e conclui: "Não ficou nada sem par; então voltaram todas". O que está errado?
 2. Ana combinou o rebanho dela, um a um, com um monte de pedras. Depois trocou o monte por um feixe de varetas, pondo uma vareta para cada pedra. Mais tarde, Bento combinou o rebanho dele, um a um, com o feixe. Os dois rebanhos têm a mesma quantidade? Use duas vezes o teorema do capítulo.
-3. No vale do Sibil, na Nova Guiné, a volta tem 27 posições: os dedos de uma mão vão de 1 a 5, e depois vêm punho (6), antebraço (7), cotovelo (8), braço (9), ombro (10), pescoço (11), orelha (12), olho (13) e nariz (14). Dali a contagem desce pelo outro lado, na ordem inversa [@craig-contagem-pelo-corpo]. Que posição é o cotovelo do segundo lado? E quantas coisas há se a contagem deu uma volta inteira, recomeçou na primeira mão e parou no punho?
+3. No vale do Sibil, na Nova Guiné, a volta tem 27 posições: os dedos de uma mão vão de 1 a 5, e depois vêm punho (6), antebraço (7), cotovelo (8), braço (9), ombro (10), pescoço (11), orelha (12), olho (13) e nariz (14). Dali a contagem desce pelo outro lado, na ordem inversa [@craig-contagem-pelo-corpo]. Que posição é o cotovelo do segundo lado? E quantas coisas há se a contagem deu uma volta inteira, recomeçou na primeira mão e parou no punho dela?
 4. Os estudos de 2008 e de 2012 com os pirahãs chegaram a resultados opostos na correspondência um a um. Como cada lado explica a diferença?
 
 ## Gabarito dos exercícios {.unnumbered}
@@ -161,4 +173,4 @@ As situações dos exercícios 1, 2 e 3 foram montadas pelo livro.
 1. A ligação não é uma correspondência um a um, porque uma das ovelhas ficou com duas pedras, e a definição pede uma, e só uma. Dando uma pedra a cada ovelha, as três ovelhas usam três pedras, e uma fica sem par: falta uma ovelha.
 2. Têm. Primeiro uso: o rebanho de Ana combina com o monte, e o feixe também combina com o monte; logo, o rebanho de Ana combina com o feixe. Segundo uso: o rebanho de Ana e o de Bento combinam com o mesmo feixe; logo, combinam entre si.
 3. O nariz é a posição 14, e as partes seguintes repetem as anteriores de trás para a frente: olho (15), orelha (16), pescoço (17), ombro (18), braço (19) e cotovelo (20). O cotovelo do segundo lado é a posição 20. Na segunda pergunta, a volta inteira vale 27 e o punho, mais 6: 27 + 6 = 33 coisas.
-4. Everett, do estudo de 2012, diz que a aldeia do estudo anterior tinha recebido um ensino básico de números, dado por Madora [@miami-pirahas]. O laboratório de Gibson, do estudo de 2008, responde que não há prova independente de que os participantes soubessem contar e supõe que, nos testes de Gordon, as instruções não foram entendidas [@gibson-cultura-e-cognicao].
+4. Everett, do estudo de 2012, diz que a aldeia do estudo anterior tinha recebido um ensino básico de números, dado por Madora [@miami-pirahas]. O laboratório de Gibson, do estudo de 2008, responde que não há prova independente de que os participantes soubessem contar e que, no estudo de 2012, não dá para saber se quem falhou tinha entendido que a tarefa pedia a quantidade exata [@gibson-cultura-e-cognicao].
