@@ -24,9 +24,9 @@ No redesenho, o 276 tem 15 sinais, e o 4622, 14. O número maior gasta menos sin
 
 ### Sete desenhos
 
-A escrita das paredes e dos monumentos egípcios é a **hieroglífica**, feita de desenhos. Para os números, ela usava sete sinais: um para o 1 e um para cada potência de dez, isto é, 10, 100, 1000 e assim por diante, até o milhão. É o que conta Stephen Chrisomalis, na tese de doutorado de 2003 sobre a história da escrita dos números, a fonte principal deste capítulo [@chrisomalis-tese]. As potências estão explicadas no capítulo [-@sec-contar-em-grupos], a @fig-sete-sinais-egipcios mostra os sete sinais, e a @tbl-sinais-egipcios diz o que cada um desenha.
+A escrita das paredes e dos monumentos egípcios é a **hieroglífica**, feita de desenhos. Para os números, ela usava sete sinais: um para o 1 e um para cada potência de dez, isto é, 10, 100, 1000 e assim por diante, até o milhão. É o que conta Stephen Chrisomalis, na tese de doutorado de 2003 sobre a história da escrita dos números, a fonte principal deste capítulo [@chrisomalis-tese]. O capítulo [-@sec-contar-em-grupos] explicou as potências. A @fig-sete-sinais-egipcios mostra os sete sinais, e a @tbl-sinais-egipcios diz o que cada um desenha.
 
-![Os sete sinais de número da escrita hieroglífica, com o valor embaixo. É um redesenho: a forma segue a tabela de Stephen Chrisomalis [@chrisomalis-tese] para a escrita da esquerda para a direita, e o contorno dos quatro maiores vem de uma fonte de letras de licença aberta, a Noto Sans Egyptian Hieroglyphs [@noto-hieroglifos]. Desenho do autor.](../figuras/sete-sinais-egipcios.png){#fig-sete-sinais-egipcios width=85% fig-alt="Sete sinais em duas fileiras, com o valor embaixo de cada um. Na de cima, um traço em pé, 1; um arco com as pontas para baixo, 10; uma corda enrolada em espiral, 100; e um lótus de haste comprida, 1000. Na de baixo, um dedo em pé, 10 000; um girino de cauda comprida, com patas, 100 000; e um deus sentado, de braços erguidos, 1 000 000."}
+![Os sete sinais de número da escrita hieroglífica, com o valor embaixo. É um redesenho: a forma segue a tabela de Stephen Chrisomalis [@chrisomalis-tese] para a escrita da esquerda para a direita, e o contorno dos quatro maiores vem de uma fonte de letras de licença aberta, a Noto Sans Egyptian Hieroglyphs [@noto-hieroglifos]. Composição do autor.](../figuras/sete-sinais-egipcios.png){#fig-sete-sinais-egipcios width=85% fig-alt="Sete sinais em duas fileiras, com o valor embaixo de cada um. Na de cima, um traço em pé, 1; um arco com as pontas para baixo, 10; uma corda enrolada em espiral, 100; e um lótus de haste comprida, 1000. Na de baixo, um dedo em pé, 10 000; um girino de cauda comprida, com patas, 100 000; e um deus sentado, de braços erguidos, 1 000 000."}
 
 | Valor | O que o sinal desenha |
 | --- | --- |
@@ -44,7 +44,7 @@ Por que um girino valeria cem mil? Kurt Sethe, num livro de 1916, em alemão, de
 
 O valor de cada sinal é certo; o que ele desenha, nem sempre. Que o de 100 seja uma corda, para Chrisomalis, é provável [@chrisomalis-tese]. No traço e no arco, há mais dúvida.
 
-**O traço.** Para Chrisomalis, é só um traço, sem figura por trás. A tese conta que Battiscombe Gunn, em 1916, pensou num objeto de osso ou de madeira usado para contar; este livro não consultou Gunn [@chrisomalis-tese]. Sethe não descartava que o traço viesse de um dedo [@sethe-numeros].
+**O traço.** Para Chrisomalis, é só um traço, sem figura por trás. A tese conta que Battiscombe Gunn, em 1916, pensou num objeto de osso ou de madeira usado para contar [@chrisomalis-tese]. Este livro não consultou Gunn. Sethe não descartava que o traço viesse de um dedo [@sethe-numeros].
 
 **O arco.** Sethe usa uma palavra alemã que serve para arco e para alça [@sethe-numeros]. Chrisomalis o segue e fala em gancho, alça ou tira, mas lista quem já viu ali um osso de calcanhar ou uma folha dobrada para amarrar [@chrisomalis-tese].
 
@@ -72,15 +72,17 @@ O sistema da @fig-duzentos-e-setenta-e-seis é aditivo. Se alguém embaralhasse 
 
 Em outras palavras: num sistema aditivo, ler é somar, e a ordem dos sinais não altera o valor.
 
-Guarde a soma dos algarismos do nosso 276, $2 + 7 + 6 = 15$. Ela não serve para ler o nosso número, mas é a quantidade de sinais do 276 egípcio.
+Guarde esse 15, a soma dos algarismos do nosso 276. Ele não serve para ler o nosso número, mas é a quantidade de sinais do 276 egípcio.
 
 ### As cabras do rei Narmer
 
 A regra de repetir até nove não nasceu pronta. Os números egípcios mais antigos que se conhecem vêm de uma tumba de Abidos, chamada U-j, de cerca de 3250 a.C. Os das tabuletas de Uruk, do capítulo [-@sec-da-argila-a-escrita], já estavam em uso mais ou menos nessa época, mas Chrisomalis acha provável que o sistema egípcio tenha nascido sem influência da Mesopotâmia [@chrisomalis-tese].
 
-Na tumba havia quase 200 etiquetas de osso e marfim, e 45 delas trazem números, diz Annette Imhausen num verbete de 2026 [@imhausen-calculo]. Num artigo de 2022, ela falava em cerca de 100 etiquetas com incisões [@imhausen-usos-da-matematica]. Este livro não sabe se as duas contas falam do mesmo conjunto. Nos números, não aparece nenhum sinal para o 10, e há etiquetas com mais de nove traços [@chrisomalis-tese].
+Na tumba havia quase 200 etiquetas de osso e marfim, e 45 delas trazem números, diz Annette Imhausen num verbete de 2026 [@imhausen-calculo]. Num artigo de 2022, ela falava em cerca de 100 etiquetas com incisões [@imhausen-usos-da-matematica]. Nenhuma fonte do capítulo diz se as duas contagens falam do mesmo conjunto. Nos números dessas etiquetas, não aparece nenhum sinal para o 10, e há etiquetas com mais de nove traços [@chrisomalis-tese].
 
-Uns dois séculos depois, já havia sinais até o milhão. A prova mais antiga dos quatro maiores, do 1000 ao milhão, é a cabeça de maça do rei Narmer, um objeto de cerimônia [@imhausen-calculo]. A maça era um bastão de cabeça pesada, usado como arma, segundo uma página da Universidade de Memphis, nos Estados Unidos, sem autor nem data, consultada em dezembro de 2026 [@memphis-macas]. A peça atribui ao rei 400 mil touros, 1 milhão e 422 mil cabras e 120 mil presos [@imhausen-calculo]. Pela regra da repetição, a conta das cabras cabe em nove sinais: um deus, quatro girinos, dois dedos e dois lótus.
+Uns dois séculos depois, já havia sinais até o milhão. A prova mais antiga dos quatro maiores, do 1000 ao milhão, é a cabeça de maça do rei Narmer [@imhausen-calculo], um objeto ritual [@imhausen-usos-da-matematica]. A maça era um bastão de cabeça pesada, usado como arma [@memphis-macas]. A definição é de uma página da Universidade de Memphis, nos Estados Unidos, sem autor nem data, consultada em dezembro de 2026.
+
+A peça atribui ao rei 400 mil touros, 1 milhão e 422 mil cabras e 120 mil presos [@imhausen-calculo]. Pela regra da repetição, a conta das cabras cabe em nove sinais: um deus, quatro girinos, dois dedos e dois lótus.
 
 Ninguém precisa acreditar nas cabras. Imhausen, no verbete de 2026, diz que números assim servem para mostrar o poder do rei [@imhausen-calculo]. Chrisomalis os acha muito exagerados, mas não duvida de que sejam números. A data da peça também varia: por volta de 3100 a.C. para Chrisomalis [@chrisomalis-tese], e por volta de 3000 a.C. no artigo de Imhausen de 2022 [@imhausen-usos-da-matematica].
 
@@ -133,7 +135,7 @@ O resultado só fala da escrita hieroglífica comum, e até $999\,999$. Os egíp
 
 **Acima de $999\,999$.** O sinal do milhão deixou cedo de ser usado como número. Para Chrisomalis, foi depois da época das duas primeiras dinastias [@chrisomalis-tese]; para Imhausen, parece ter sido a partir do Médio Império [@imhausen-calculo]. Entre uma época e outra vão séculos. As duas primeiras dinastias terminam por volta de 2675 a.C., e o Médio Império começa por volta de 1980 a.C., segundo uma cronologia da mesma Universidade de Memphis, também em página sem autor nem data, consultada em dezembro de 2026 [@memphis-cronologia].
 
-Sem o sinal do milhão, um número muito grande pediria montes de girinos. A saída foi multiplicar. Um texto da época dos Ptolomeus, que para Sethe foi de 332 a 30 a.C. [@sethe-numeros], traz um girino e, debaixo dele, o número 270: são 270 vezes cem mil, ou 27 milhões [@chrisomalis-tese]. Em vez de 270 girinos, bastam um girino, duas cordas e sete arcos.
+Sem o sinal do milhão, um número muito grande pediria montes de girinos. A saída foi multiplicar. Um texto da época dos Ptolomeus, de 332 a 30 a.C. para Sethe [@sethe-numeros], traz um girino e, debaixo dele, o número 270: são 270 vezes cem mil, ou 27 milhões [@chrisomalis-tese]. Em vez de 270 girinos, bastam um girino, duas cordas e sete arcos.
 
 Isso era raro? Chrisomalis, em 2003, só conhecia dois documentos hieroglíficos com esse recurso [@chrisomalis-tese]. Héctor Horacio Gerván, num artigo de 2025, o vê em uso para $100\,000$ e $10\,000$ desde o Novo Império, e raramente para 1000 [@gervan-numeros]. Na cronologia da Universidade de Memphis, o Novo Império vai de cerca de 1539 a 1075 a.C. [@memphis-cronologia].
 
@@ -190,7 +192,7 @@ Outra lápide da cidade, da parte mais tardia do século I, traz a mesma legião
 
 Para Chrisomalis, a **escrita por soma**, a de IIII e VIIII, é a mais antiga e continuou a ser a mais usual nas inscrições da Antiguidade. A subtração ficou mais comum na Idade Média, sem acabar com o IIII [@chrisomalis-tese]. Egbert conta o mesmo das inscrições: o IX é raro, e o IV vem da escrita popular [@egbert-inscricoes].
 
-Desde quando se subtraía? Chrisomalis põe a mudança perto do fim da República romana [@chrisomalis-tese]. A República começou em 509 a.C., e o Império, em 27 a.C. [@natgeo-republica]. Duas inscrições podem levar a subtração mais para trás, mas a idade das duas é discutida.
+Desde quando se subtraía? Chrisomalis põe a mudança perto do fim da República romana [@chrisomalis-tese]. A República começou em 509 a.C. e deu lugar ao Império em 27 a.C. [@natgeo-republica]. Duas inscrições podem levar a subtração mais para trás, mas a idade das duas é discutida.
 
 A primeira está num marco de estrada, em que 268 aparece como CCLXIIX, isto é, $200 + 50 + 10 + 8$, com o 8 escrito como dez menos dois. Gordon Laing, num artigo de 1908, datava de 187 a.C. esse marco e outros dois da mesma estrada. O próprio artigo avisava que o historiador Theodor Mommsen duvidava da idade deles [@laing-marcos]. O texto de Laing foi consultado numa transcrição feita por terceiros.
 
@@ -200,9 +202,11 @@ O que dá para dizer é que a subtração já existia no século II a.C., se est
 
 ### De onde vieram os sinais romanos?
 
-É tentador responder que o C vem de *centum*, cem, e o M, de *mille*, mil. Chrisomalis rejeita qualquer origem nas letras do alfabeto. O I, o V e o X não são as iniciais dos números que escrevem, o L e o D só tomaram a forma de letra mais tarde, e o C de *centum* é provavelmente uma coincidência [@chrisomalis-tese]. A inicial pode ter ajudado depois: Cajori cita G. Friedlein, para quem as abreviaturas de *centum* e *mille* levaram às formas C e M; este livro não consultou Friedlein [@cajori-notacoes].
+É tentador responder que o C vem de *centum*, cem, e o M, de *mille*, mil. Chrisomalis rejeita qualquer origem nas letras do alfabeto. O I, o V e o X não são as iniciais dos números que escrevem, o L e o D só tomaram a forma de letra mais tarde, e o C de *centum* é provavelmente uma coincidência [@chrisomalis-tese]. A inicial pode ter ajudado depois: Cajori cita G. Friedlein, para quem as abreviaturas de *centum* e *mille* levaram às formas C e M [@cajori-notacoes]. Este livro não consultou Friedlein.
 
-O que Chrisomalis dá como quase certo é que os sinais menores que mil vieram dos etruscos, povo vizinho que dominou Roma nos primeiros tempos. Os sinais dos dois são muito parecidos [@chrisomalis-tese]. E de onde os etruscos os tiraram? A tese discute mais de uma resposta e aceita, por enquanto, a dos cortes numa vara de contagem [@chrisomalis-tese]. Já as letras gregas foram propostas para alguns sinais romanos, sem passar pelos etruscos. E as mãos explicariam sinais que Mommsen dava como comuns aos dois povos [@mommsen-roma]. O livro dele foi consultado em dezembro de 2026, numa tradução inglesa do Wikisource, em página sem data.
+O que Chrisomalis dá como quase certo é que os sinais menores que mil vieram dos etruscos, povo vizinho que dominou Roma nos primeiros tempos. Os sinais dos dois são muito parecidos [@chrisomalis-tese].
+
+E de onde os etruscos os tiraram? A tese discute mais de uma resposta e aceita, por enquanto, a dos entalhes, isto é, cortes numa vara de contagem [@chrisomalis-tese]. Outras duas explicações estão em Theodor Mommsen. A das letras gregas serve aos sinais romanos de 50, 100 e 1000 e, ao que lhe parecia, também ao 100 etrusco. A das mãos serve aos sinais de 1, 5 e 10, que ele dava como comuns aos dois povos [@mommsen-roma]. O livro dele foi consultado em dezembro de 2026, numa tradução inglesa do Wikisource, em página sem data.
 
 **De entalhes.** Os sinais etruscos de 1, 5 e 10 nasceriam de cortes numa vara de contagem, e os outros sinais, de novos riscos e círculos em volta deles. É o que Paul Keyser defende num artigo de 1988, que este livro não consultou e só conhece por Chrisomalis. A tese aponta a fraqueza da explicação: varas costumam ser de madeira, e não chegou até nós nenhuma prova de que os etruscos contassem assim [@chrisomalis-tese].
 
@@ -236,7 +240,7 @@ Os três exemplos foram montados pelo livro.
 - Num sistema aditivo, o valor do número é a soma dos valores dos sinais, e trocar os sinais de lugar não altera a soma. No nosso, o lugar do algarismo também conta.
 - Na escrita hieroglífica comum e até $999\,999$, um número gasta tantos sinais quanto a soma dos nossos algarismos. Por isso 999 pede 27 sinais, e 1000, um só.
 - Para escrever menos, a hierática deu um sinal a cada grupo, e 999 passou a caber em 3. Os romanos usaram sinais para o 5, o 50 e o 500 e, às vezes, a subtração. Nos números muito grandes, os dois povos recorreram à multiplicação.
-- Nas inscrições da Antiguidade, IIII e VIIII eram mais usuais que IV e IX. De onde vieram os sinais romanos é discussão aberta. Chrisomalis dá como quase certo que os menores que mil vieram dos etruscos, aceita, por enquanto, que os etruscos os tiraram de entalhes e rejeita a origem em *centum* e *mille*. Mommsen via em uns as mãos e, em outros, letras gregas.
+- Nas inscrições da Antiguidade, IIII e VIIII eram mais usuais que IV e IX. De onde vieram os sinais romanos é discussão aberta. Chrisomalis dá como quase certo que os menores que mil vieram dos etruscos e aceita, por enquanto, que estes os tiraram de entalhes. Ele rejeita a origem em *centum* e *mille*. Mommsen via em uns as mãos e, em outros, letras gregas.
 
 ## Exercícios
 

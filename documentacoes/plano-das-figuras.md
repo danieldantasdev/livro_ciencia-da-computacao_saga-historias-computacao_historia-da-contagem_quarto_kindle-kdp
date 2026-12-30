@@ -74,10 +74,10 @@ A figura passa dos 12 elementos do `PADROES.md`: são três títulos, três data
 
 | Arquivo | Tipo | O que mostra e onde entra | Fontes e tabela |
 | --- | --- | --- | --- |
-| `sete-sinais-egipcios` | figura geométrica | os sete sinais de número da escrita hieroglífica, com o valor embaixo de cada um; entra na seção "Sete desenhos", porque a especificação pede como figura o sinal que nem todo leitor digital mostra | Chrisomalis, 2003, p. 84, para a forma e o sentido; Noto Sans Egyptian Hieroglyphs, de licença aberta, para o contorno do lótus, do dedo, do girino e do deus; os outros três têm o desenho da figura do 276; não substitui a tabela, que diz o que cada sinal desenha |
+| `sete-sinais-egipcios` | figura geométrica | os sete sinais de número da escrita hieroglífica, com o valor embaixo de cada um; entra na seção "Sete desenhos", porque a especificação pede como figura o sinal que nem todo leitor digital mostra | Chrisomalis, 2003, p. 84, para a forma e o sentido; Noto Sans Egyptian Hieroglyphs, versão 2.000, de licença aberta, para o contorno do lótus, do dedo, do girino e do deus; os outros três têm o desenho da figura do 276; não substitui a tabela, que diz o que cada sinal desenha |
 | `duzentos-e-setenta-e-seis` | figura geométrica | os quinze sinais do 276 na escrita hieroglífica, separados em três grupos, com a quantidade e o valor de cada um; entra na seção "Valores que se somam" e volta na da quantidade de sinais | Chrisomalis, 2003, p. 84, para a forma, o sentido e as fileiras; a página de O'Connor e Robertson, de 2000, para conferir a quantidade; redesenho, e não cópia da pedra; não substitui tabela |
 
-As duas figuras passam dos 12 elementos do `PADROES.md`. A dos sete sinais tem sete desenhos e sete valores, e dividi-la separaria sinais que o leitor compara. A do 276 tem 15 sinais e seis rótulos. Fica como exceção, porque os quinze sinais são o que ela mostra, e dividi-la impediria de contá-los.
+As duas figuras passam dos 12 elementos do `PADROES.md`. A dos sete sinais tem sete desenhos e sete valores, e a do 276, 15 sinais e seis rótulos. As duas ficam como exceção: dividir a primeira separaria sinais que o leitor compara, e dividir a segunda impediria de contar os quinze.
 
 **Não fazer:**
 
