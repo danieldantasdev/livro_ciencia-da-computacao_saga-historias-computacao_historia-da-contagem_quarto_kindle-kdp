@@ -114,6 +114,12 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [Lloyd A. Courtenay, projeto QUANTA, 2024](https://quanta.eva.mpg.de/?p=974): lida. As interpretações ainda não têm apoio em dados; o osso foi examinado ao microscópio em abril de 2024.
   - [Colin Barras, reportagem na Nature, 2021](https://www.nature.com/articles/d41586-021-01429-6): lida. O osso de Border Cave, com 29 riscos feitos com quatro instrumentos, e como se tenta separar registro de enfeite.
   - [Francesco d'Errico e outros, "From number sense to number symbols", 2018](https://eld.bl.uk/catalog/100056305845_0x000001): lida em parte (só o resumo). O osso de Border Cave tem de 42 a 44 mil anos.
+  - [Oisín Parkinson-Coombs e outros, "Was the Ishango Bone (...) a Mathematical Tool?", 2026](https://escholarship.org/uc/item/5sk7g51r): lida, no PDF que o autor baixou. O teste com réplicas do osso: 48 estudantes acertaram de 30% a 63% das vezes nas três tarefas exatas, e o dobro do tamanho ajudou na contagem de um lado inteiro.
+  - [Vladimir Pletser e Dirk Huylebrouck, resposta a Keller, 2016](https://arxiv.org/pdf/1607.00860): lida em parte (a versão em inglês, pp. 16–28). As objeções de Keller, copiadas por quem ele critica.
+  - [Dirk Huylebrouck, "Mathematical Carvings", em *Africa and Mathematics*, 2019](https://link.springer.com/chapter/10.1007/978-3-030-04037-6_8): lida em parte (o texto aberto). A conta do calendário de Marshack e os riscos que ele acrescentou.
+  - [Museu de Ciências Naturais da Bélgica, página da exposição, sem autor nem data](https://www.naturalsciences.be/en/museum/exhibitions-activities/exhibitions/250-years-of-natural-sciences/the-ishango-bone): lida. O achado em 1950, na margem congolesa do lago Eduardo.
+  - [Fred Espenak, "Eclipses and the Moon's Orbit", NASA](https://eclipse.gsfc.nasa.gov/SEhelp/moonorbit.html): lida em parte (a duração do mês lunar). Os 29 dias e meio de uma lua nova à seguinte.
+  - [Eric W. Weisstein, verbete "Lebombo Bone", MathWorld](https://mathworld.wolfram.com/LebomboBone.html): lida. Só para dizer que o osso de Lebombo é o de Border Cave.
   - Olivier Keller, "The fables of Ishango", 2010: não li (acesso barrado). Seria a crítica à leitura numérica na voz do crítico.
 - **Exemplo ou figura:** os mesmos riscos lidos como jogo com números, como base 12 e como calendário lunar, e o que cada leitura consegue provar. Figura: as três colunas de riscos do osso, com a quantidade de cada grupo no relatório de 1957 (11, 13, 17 e 19; 3, 6, 4, 8, 10, 5, 5 e 7; 11, 21, 19 e 9) e a marca de dúvida em dois grupos do meio, o 10 e o primeiro 5.
 - **Matemática:** não tem; só há contagem simples.
@@ -307,7 +313,8 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - a idade é "entre 25 mil e 20 mil anos atrás, pela idade das camadas do sítio", com a ressalva de que nenhuma fonte traz uma datação do próprio osso; de Heinzelin o julgava bem mais novo;
   - o livro não o chama de o mais antigo: o de Border Cave, que é o mesmo osso de Lebombo, tem mais de 40 mil anos;
   - o que se afirma é o objeto (cabo de osso com quartzo na ponta e cerca de 168 riscos, em grupos, em três colunas); contagem, jogo com números, base 12 e calendário lunar são hipóteses, com o nome de quem as propôs; sai a de segurar melhor o objeto, sem fonte;
-  - a figura usa as quantidades de 1957 e marca os grupos duvidosos.
+  - a figura usa as quantidades de 1957 e marca os grupos duvidosos;
+  - o estudo de 2026, com réplicas do osso, entra como o teste da leitura numérica (30/12/2026): os participantes erraram demais para um uso exato, mas os próprios autores dizem que eles não tinham prática com riscos e que a função do osso continua em aberto. O capítulo não diz que o teste derrubou a contagem.
 - **"Contar em grupos", o que as fontes mudaram (29/12/2026):**
   - a ligação da base dez com os dez dedos é hipótese; o que se afirma é que em muitas línguas as palavras para dez e vinte vêm de mãos e pés, com os yukis da Califórnia, que contavam de quatro em quatro, como contraexemplo;
   - ninguém sabe ao certo por que 60: o capítulo traz os divisores e, como palpite antigo, a junção de dois sistemas; a contagem nas falanges sai, porque nenhuma fonte aberta a mostra entre os sumérios;
@@ -353,7 +360,6 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
 
 A que for respondida sai daqui e vira decisão.
 
-- "O osso de Ishango": o trabalho de 2026 da equipe que examinou o osso ao microscópio, ["Was the Ishango Bone (...) a Mathematical Tool?"](https://escholarship.org/uc/item/5sk7g51r), ficou "não li", porque a página voltou vazia. Pode mudar o que se diz sobre a leitura como contagem. O PDF foi pedido ao autor em 29/12/2026; resolver antes de o capítulo ser escrito.
 - "A posição muda o valor": a linha do 75 na tabuleta NBC 7344 foi lida na foto, e nenhuma página aberta a transcreve. A transcrição impressa é a de Neugebauer e Sachs, *Mathematical Cuneiform Texts*, 1945, p. 22. Pede segunda conferência antes de o capítulo ser escrito.
 - "O vinte dos maias": o 16 do número 236, na p. 49 do Códice de Dresden, está gasto na reprodução de Förstemann e foi confirmado só pelo valor que ele e Aldana dão. Pede segunda conferência, numa foto do códice, antes da figura.
 - "De uma base para outra": quem primeiro enunciou ou provou que a escrita em cada base existe e é única, e quem criou o método das divisões sucessivas. Já se procurou em Knuth, Pascal, Cantor, Stolz e Strickland; falta Anton Glaser, *History of Binary and Other Nondecimal Numeration*, 1981 (livro impresso, não li). Sem resposta, o capítulo fica como está.

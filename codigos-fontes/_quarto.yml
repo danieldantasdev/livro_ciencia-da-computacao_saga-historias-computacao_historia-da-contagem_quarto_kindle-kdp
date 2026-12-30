@@ -19,6 +19,7 @@ book:
     - part: "Contar sem escrever"
       chapters:
         - capitulos/01-contar-sem-numeros.qmd
+        - capitulos/02-o-osso-de-ishango.qmd
     - referencias.qmd
 
 bibliography: referencias.bib

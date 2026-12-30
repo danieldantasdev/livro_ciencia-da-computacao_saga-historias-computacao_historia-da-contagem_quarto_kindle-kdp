@@ -23,9 +23,11 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Casa | O lugar de um sinal num sistema posicional | |
 | Conjunto | Qualquer reunião de coisas, como um rebanho ou um monte de pedras | |
 | Correspondência um a um | Ligação entre as coisas de dois conjuntos em que cada uma, de um lado e do outro, fica com uma, e só uma, do outro lado; o verbo é "combinar um a um" | bijeção, correspondência biunívoca |
+| Hipótese | Explicação proposta para um achado, quando o achado, sozinho, não basta para prová-la; leva o nome de quem a propôs | teoria (para o que ainda não está provado) |
 | Mesma quantidade | O que dois conjuntos têm quando há uma correspondência um a um entre eles | |
 | Número | A quantidade, seja qual for a escrita | |
 | Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |
+| Risco | Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. "Entalhe" fica para a marca que se sabe que guardava uma contagem, como a da faca do Estreito de Torres | sinal (para a marca que não se sabe se é número) |
 | Sinal | Cada marca usada para escrever um número, em qualquer sistema de numeração | símbolo (para a marca que escreve um número) |
 | Sistema aditivo | Sistema de numeração em que os valores dos sinais se somam | |
 | Sistema de numeração | As regras para escrever os números | sistema numérico |
