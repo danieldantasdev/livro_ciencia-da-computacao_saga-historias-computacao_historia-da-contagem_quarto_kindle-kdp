@@ -91,7 +91,7 @@ O mesmo raciocínio, com os dois pares trocados, mostra que $h$ não é maior qu
 
 Em outras palavras: não, Caio e Dora não podem chegar a resultados diferentes, se os dois forem até o fim. Um grupo a mais pediria mais ovelhas do que há, e um grupo a menos deixaria soltas ovelhas que ainda formam um grupo. Isso não depende de quais ovelhas cada um escolheu.
 
-É a mesma conta da divisão com resto: 47 dividido por 10 dá 4, e o resto é 7. A fala diz isso com palavras, quatro dezenas e sete; por escrito, a conta é $4 \times 10 + 7$. O resultado aparece, com outra demonstração, no livro didático de Mike Barrus e W. Edwin Clark, consultado numa página que não traz a data do original [@barrus-clark-divisao]. Nenhuma fonte deste capítulo, na parte consultada, diz quem o provou primeiro.
+É a mesma conta da divisão com resto: 47 dividido por 10 dá 4, e o resto é 7. A fala diz isso com palavras, quatro dezenas e sete; a conta que corresponde a elas é $4 \times 10 + 7$. O resultado aparece, com outra demonstração, no livro didático de Mike Barrus e W. Edwin Clark, consultado numa página que não traz a data do original [@barrus-clark-divisao]. Nenhuma fonte deste capítulo, na parte consultada, diz quem o provou primeiro.
 
 ### Grupos de grupos
 
@@ -150,7 +150,7 @@ Um caso que mostra isso está num artigo de 1907, de Roland B. Dixon e A. L. Kro
 
 O artigo conta também um teste. Pediu-se a um homem que contasse os dedos de outras pessoas, com as mãos postas no chão. Ele os separou de quatro em quatro. O costume dele era contar com varetas [@dixon-kroeber-california].
 
-Um artigo de 2011 lembra um modo de chegar ao quatro com a mão: contar os espaços entre os dedos, em vez dos dedos [@bender-beller-dedos]. Comrie, no documento sem data, liga esses espaços ao oito, em línguas da Califórnia que ele não nomeia [@comrie-tipologia]. Os dois números são possíveis: uma mão tem quatro espaços, e as duas mãos têm oito.
+Um artigo de 2011 lembra um modo de chegar ao quatro com a mão: contar os espaços entre os dedos, em vez dos dedos [@bender-beller-dedos]. Comrie, no documento sem data, liga esses espaços ao oito, em línguas da Califórnia que ele não nomeia [@comrie-tipologia]. Uma conta simples explica os dois números: uma mão tem quatro espaços, e as duas mãos têm oito.
 
 A leitura do livro é que a mão oferece mais de um jeito de agrupar, e nem todo povo a usou do mesmo modo.
 
@@ -176,11 +176,11 @@ Por que sessenta? Não se sabe [@lombardi-divisao-da-hora]. Há várias hipótes
 
 **A mistura de dois sistemas.** O 60 teria nascido da união de um sistema de base 6 com um de base 10. Em 1919, Florian Cajori já registrava a ideia como palpite, numa obra que consultamos numa transcrição do Wikisource. Ele não diz no texto de quem era a ideia e, em nota, remete a outra, de 1907, que não consultamos [@cajori-babilonios]. A troca entre dez e seis, vista acima, combina com ela, mas não a prova: a leitura deste livro é que um povo só também pode alternar os grupos.
 
-**Os pesos e as medidas.** Segundo Powell, Otto Neugebauer explicava o 60, desde 1927, por um sistema decimal em contato com a pesagem e a medição. Powell considera falsa essa conclusão [@powell-sessenta]. Jens Høyrup, num texto de 2010, conta que François Thureau-Dangin mostrou, em 1932, que os sistemas de pesos e medidas não podem ser o ponto de partida da contagem por sessenta [@hoyrup-historiografia]. Este livro não consultou o texto de Neugebauer nem o de Thureau-Dangin.
+**Os pesos e as medidas.** Segundo Powell, Otto Neugebauer explicava o 60, desde 1927, por um sistema decimal em contato com a pesagem e a medição. Powell considera falsa essa explicação [@powell-sessenta]. Jens Høyrup, num texto de 2010, conta que François Thureau-Dangin mostrou, em 1932, que os sistemas de pesos e medidas não podem ser o ponto de partida da contagem por sessenta [@hoyrup-historiografia]. Este livro não consultou o texto de Neugebauer nem o de Thureau-Dangin.
 
-O caminho até o relógio foi longo, como conta Lombardi. No tratado *Almagesto*, de cerca do ano 150, Cláudio Ptolomeu dividiu cada grau de latitude e de longitude em 60 partes, e cada parte em outras 60. Os astrônomos gregos usavam técnicas criadas antes pelos babilônios, que faziam na base 60 as contas da astronomia. A primeira divisão, chamada *partes minutae primae*, ficou conhecida simplesmente como "minuto". Nesse trecho, Lombardi fala da divisão do grau, e não da hora. Os minutos só entraram na medida diária do tempo muitos séculos depois, e os primeiros relógios mecânicos que os mostravam apareceram perto do fim do século XVI [@lombardi-divisao-da-hora].
+O caminho até o relógio foi longo, como conta Lombardi. No tratado *Almagesto*, de cerca do ano 150, Cláudio Ptolomeu dividiu cada grau de latitude e de longitude em 60 partes, e cada parte em outras 60. Os astrônomos gregos usavam técnicas criadas antes pelos babilônios, que faziam na base 60 as contas da astronomia. A primeira divisão, chamada *partes minutae primae*, ficou conhecida simplesmente como "minuto". Até aí, o minuto é uma parte do grau, e não da hora. Os minutos só entraram na medida diária do tempo muitos séculos depois, e os primeiros relógios mecânicos que os mostravam apareceram perto do fim do século XVI [@lombardi-divisao-da-hora].
 
-Em 1919, Cajori registrava outra versão: a divisão da hora em minutos e segundos era atribuída aos babilônios. Ele não diz quem a atribuía [@cajori-babilonios]. Nenhuma fonte deste capítulo decide entre as duas versões.
+Em 1919, Cajori registrava outra versão. No relato de Lombardi, o nome "minuto" vem da divisão do grau [@lombardi-divisao-da-hora]. No de Cajori, a própria divisão da hora em minutos e segundos era atribuída aos babilônios, e ele não diz por quem [@cajori-babilonios]. Nenhuma fonte deste capítulo decide de onde veio a divisão da hora.
 
 ## Exemplos
 
