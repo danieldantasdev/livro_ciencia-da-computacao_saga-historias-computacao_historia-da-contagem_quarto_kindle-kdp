@@ -19,13 +19,14 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Plano das figuras | O `documentacoes/plano-das-figuras.md`: cada figura, decidida antes do desenho | roteiro de imagens |
 | Plano de lançamento | O `documentacoes/plano-de-lancamento.md`: o que fazer antes, no dia e depois da publicação | plano de marketing |
 | Algarismo | Cada sinal de 0 a 9 e as formas indianas de que eles vieram | dígito, cifra |
-| Base | O tamanho do grupo com que um sistema de numeração conta | |
+| Base | O tamanho do grupo com que se conta, na fala ou num sistema de numeração | |
 | Casa | O lugar de um sinal num sistema posicional | |
 | Conjunto | Qualquer reunião de coisas, como um rebanho ou um monte de pedras | |
 | Correspondência um a um | Ligação entre as coisas de dois conjuntos em que cada uma, de um lado e do outro, fica com uma, e só uma, do outro lado; o verbo é "combinar um a um" | bijeção, correspondência biunívoca |
 | Hipótese | Explicação proposta para um achado, quando o achado, sozinho, não basta para prová-la; leva o nome de quem a propôs | teoria (para o que ainda não está provado) |
 | Mesma quantidade | O que dois conjuntos têm quando há uma correspondência um a um entre eles | |
 | Número | A quantidade, seja qual for a escrita | |
+| Potência | O resultado da multiplicação de fatores iguais; na contagem, o tamanho do grupo em cada andar, quando se fazem grupos de grupos | |
 | Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |
 | Risco | Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. "Entalhe" fica para a marca que um relato explica, como a da faca do Estreito de Torres | sinal (para a marca que não se sabe se é número) |
 | Sinal | Cada marca usada para escrever um número, em qualquer sistema de numeração | símbolo (para a marca que escreve um número) |

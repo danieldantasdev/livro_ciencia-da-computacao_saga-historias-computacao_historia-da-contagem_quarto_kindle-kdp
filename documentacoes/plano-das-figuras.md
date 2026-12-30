@@ -12,6 +12,7 @@ Cada figura está em uma de três situações: **fazer** entra na tarefa que a d
 | --- | --- | --- | --- |
 | Contar sem números | #5 | `ovelhas-e-pedras` | nenhuma |
 | O osso de Ishango | #6 | `osso-de-ishango-riscos` | nenhuma |
+| Contar em grupos | #7 | `quarenta-e-sete-em-grupos` e `caixa-de-macos` | nenhuma |
 
 ## Capítulo 1. Contar sem números
 
@@ -36,3 +37,17 @@ A figura passa dos 12 elementos do `PADROES.md`: são 16 grupos com a quantidade
 
 - O osso com a forma dele: os desenhos e as fotos têm direitos do museu, e a forma não ajuda a contar os riscos.
 - Os acertos do teste com réplicas em barras: são poucos números, e o texto os diz.
+
+## Capítulo 3. Contar em grupos
+
+| Arquivo | Tipo | O que mostra e onde entra | Fontes e tabela |
+| --- | --- | --- | --- |
+| `quarenta-e-sete-em-grupos` | figura geométrica | os mesmos 47 pontos, nos mesmos lugares, com contornos de dez e com contornos de vinte, e o resto em pontos vazios; entra na seção "O mesmo rebanho, dois agrupamentos" e volta na do resto | nenhuma fonte: o exemplo é do livro, e a legenda diz isso; não substitui tabela |
+| `caixa-de-macos` | árvore | uma caixa com dez maços, e cada maço com dez varetas; entra na seção "Grupos de grupos" | nenhuma fonte: o exemplo é do livro, e a legenda diz isso; não substitui tabela |
+
+Contados os pontos e as varetas um a um, as duas passam dos 12 elementos do `PADROES.md`. Ficam como exceção, porque a quantidade é o que elas mostram: com menos pontos, a primeira deixaria de ser o 47 do texto, e, com menos varetas, a segunda deixaria de ser cem. Sem essa conta, a primeira tem 12 elementos: dois títulos, seis contornos, dois restos e o rótulo de cada um.
+
+**Não fazer:**
+
+- As línguas da amostra em barras: a tabela da seção "Por que dez?" já traz os números, e a figura a repetiria.
+- A mão com os dedos agrupados de quatro em quatro: pediria um desenho do corpo, que o estilo das figuras não admite.

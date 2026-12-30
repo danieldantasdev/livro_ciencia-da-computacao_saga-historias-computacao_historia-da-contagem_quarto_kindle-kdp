@@ -10,12 +10,15 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 - Capítulo "Contar sem números", o primeiro do livro: como se compara e se guarda uma quantidade com sementes, pedras, varetas, entalhes e partes do corpo, com a demonstração de que dois rebanhos que combinam com o mesmo monte de pedras têm a mesma quantidade, uma figura, exemplos e exercícios com gabarito.
 - Capítulo "O osso de Ishango": o que o osso prova, a idade das camadas do sítio, as leituras dos riscos como jogo com números, base 12 e calendário lunar, com quem propôs cada uma e o que falta para prová-la, e o teste de 2026 com réplicas, com uma figura, exemplos e exercícios com gabarito.
+- Capítulo "Contar em grupos": o que é a base, pelos grupos de dez, de vinte e de sessenta, a demonstração de que o resto é menor que o grupo e de que o resultado é um só, a potência como grupo de grupos, e o que se sabe e o que se supõe sobre a origem do dez, do vinte e do sessenta, com duas figuras, exemplos e exercícios com gabarito.
 - "Conjunto" e "Mesma quantidade" no glossário, como o capítulo "Contar sem números" os define.
 - "Hipótese" e "Risco" no glossário, como o capítulo "O osso de Ishango" os usa.
+- "Potência" no glossário, como o capítulo "Contar em grupos" a define.
 
 ### Alterado
 
 - Definição de "Correspondência um a um" no glossário: agora vale nas duas direções, de um conjunto para o outro e de volta.
+- Definição de "Base" no glossário: agora vale também para a contagem falada, e não só para a escrita.
 
 ### Removido
 
