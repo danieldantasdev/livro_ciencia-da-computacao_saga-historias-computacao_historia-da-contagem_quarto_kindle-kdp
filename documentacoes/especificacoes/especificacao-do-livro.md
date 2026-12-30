@@ -377,7 +377,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
 - **"A posição muda o valor", o que as fontes mudaram (29/12/2026):**
   - o exemplo vem de uma tabuleta real, a NBC 7344;
   - a origem é dita da Mesopotâmia, com as provas mais antigas de cerca de 2112 a 2004 a.C.; os números se chamam babilônicos porque a maioria das tabuletas é babilônica antiga; "o primeiro sistema posicional conhecido" vai como afirmação de Chrisomalis;
-  - o capítulo diz que essa escrita servia às contas, e que animais e dias de trabalho iam em sistema aditivo;
+  - o capítulo diz que essa escrita servia às contas, e que animais e trabalhadores se contavam em sistema aditivo;
   - em todo o livro, o número na base 60 se transcreve com dois-pontos (1:15), porque a vírgula se confunde com a decimal;
   - o conceito se chama "passar uma casa", e não "andar uma casa", porque "andar" já é, em "Contar em grupos", o nível de um grupo (decisão do autor, 30/12/2026).
 - **"A posição muda o valor", a linha do 75 e o destino de cada divergência do relatório de fontes (30/12/2026):**
