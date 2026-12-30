@@ -36,7 +36,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Número | A quantidade, seja qual for a escrita | |
 | Número abstrato | O número separado da coisa contada, que serve para qualquer coisa; as fontes discordam sobre quando ele surgiu | |
 | Potência | O resultado da multiplicação de fatores iguais; na contagem, o tamanho do grupo de um andar, quando todos os andares usam a mesma base | |
-| Protocuneiforme | A primeira fase da escrita cuneiforme, a das primeiras tabuletas de Uruk com sinais de coisa ao lado dos números | |
+| Protocuneiforme | A primeira fase da escrita cuneiforme, a das tabuletas de Uruk de cerca de 3350 a 3000 a.C. | |
 | Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |
 | Risco | Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. "Entalhe" fica para a marca que um relato explica, como a da faca do Estreito de Torres | sinal (para a marca que não se sabe se é número) |
 | Selo cilíndrico | Rolinho gravado que se rolava sobre a argila para deixar nela o seu desenho | |

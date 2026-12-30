@@ -27,7 +27,7 @@ Uma pedra para cada animal, sem repetir nem esquecer nenhum: é a correspondênc
 
 Há ainda a idade. O ovo de Nuzi é de cerca de 1500 a.C., segundo a pesquisadora Denise Schmandt-Besserat [@schmandt-besserat-fichas]. Um catálogo digital de textos cuneiformes, a escrita da Mesopotâmia feita de traços em forma de cunha, o põe num período que vai de cerca de 1400 a 1100 a.C.; o registro, consultado em dezembro de 2026, não tem autor, só os nomes de quem editou os dados [@cdli-ovo-de-nuzi]. Nos dois casos, a escrita já era bem conhecida em Nuzi. Objetos parecidos, mas sem texto, são uns 2 mil anos mais velhos [@woods-escrita-mesopotamica].
 
-Schmandt-Besserat dá muito valor à peça: chama-a de Pedra de Roseta, como a pedra que ajudou a decifrar os hieróglifos egípcios, porque ela teria revelado para que serviam os objetos da próxima seção [@schmandt-besserat-fichas]. Woods também não duvida de que ela tenha servido para registrar uma entrega de ovelhas [@woods-escrita-mesopotamica]. A leitura deste livro é mais cautelosa. O ovo é uma curiosidade, e não a prova de como os números começaram a ser escritos. Essa história está nos objetos mais velhos.
+Schmandt-Besserat dá muito valor à peça: chama-a de Pedra de Roseta, porque ela teria revelado para que serviam os objetos da próxima seção [@schmandt-besserat-fichas]. A Pedra de Roseta verdadeira é a que ajudou a decifrar os hieróglifos egípcios [@dalby-pedra-de-roseta]. Woods também não duvida de que ela tenha servido para registrar uma entrega de ovelhas [@woods-escrita-mesopotamica]. A leitura deste livro é mais cautelosa. O ovo é uma curiosidade, e não a prova de como os números começaram a ser escritos. Essa história está nos objetos mais velhos.
 
 ### Fichas de argila
 
@@ -65,7 +65,7 @@ Na divisão de Englund, as fichas soltas vêm antes de cerca de 3500 a.C., os en
 
 O passo que falta à figura veio, nessa divisão, por volta de 3300 a.C. Ao lado dos números, aparecem um ou dois sinais que dizem o que foi contado, como ovelhas e cabras, tecidos ou gordura de leite [@englund-proto-elamita]. Agora a tabuleta conta quantos e de quê.
 
-Repare que a figura não tem setas. Elas sugeririam uma fila, em que cada objeto aposenta o anterior, e isso não está provado. Dahl divide a história em outros três passos: as fichas fechadas em envelopes; as marcas por fora e, depois, as tabuletas numéricas; e, por fim, as tabuletas com números e sinais de coisa. Ele avisa que os passos podem ter se sobreposto, e que o mais provável é que tenham [@dahl-escrita-cuneiforme]. Para Damerow, os envelopes e as tabuletas numéricas surgiram mais ou menos na mesma época [@damerow-escrita-e-aritmetica].
+Repare que a figura não tem setas. Elas sugeririam uma fila, em que cada objeto aposenta o anterior, e isso não está provado. Dahl resume a história, seguindo Englund, em três passos que não são os da figura: as fichas fechadas em envelopes; as marcas por fora e, depois, as tabuletas numéricas; e, por fim, as tabuletas com números e sinais de coisa. Ele avisa que os passos podem ter se sobreposto, e que o mais provável é que tenham [@dahl-escrita-cuneiforme]. Para Damerow, os envelopes e as tabuletas numéricas surgiram mais ou menos na mesma época [@damerow-escrita-e-aritmetica].
 
 As datas também mudam de autor para autor. Em 1986, Schmandt-Besserat punha os envelopes entre 3400 e 3200 a.C. e as primeiras tabuletas com marcas entre 3150 e 3100 a.C. Ela mesma avisava que esses passos não podem ser datados com precisão [@schmandt-besserat-fichas].
 

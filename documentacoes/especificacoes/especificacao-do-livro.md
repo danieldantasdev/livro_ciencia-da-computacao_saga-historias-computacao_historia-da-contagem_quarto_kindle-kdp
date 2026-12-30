@@ -173,6 +173,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [Jürgen Renn, "Learning from Kushim About the Origins of Writing and Farming", 2019](https://www.mprl-series.mpg.de/media/proceedings/11/2/Proceedings11Chap02.pdf): lida em parte (pp. 12–18). A tabuleta de Kushim, com cinco sistemas, e a data de 2600 a.C. para os números abstratos.
   - [Karenleigh A. Overmann, "Updating the Abstract-Concrete Distinction in Ancient Near Eastern Numbers", 2018](https://cdli.earth/articles/cdlj/2018-1): lida em parte (resumo e trechos). O número abstrato desde o começo.
   - [Ficha do ovo de Nuzi, HSS 16, 449, na CDLI](https://cdli.earth/artifacts/409396): lida. O período de 1400 a 1100 a.C.
+  - [Andrew Dalby, "Rosetta Stone", 2019](https://en.wikiversity.org/wiki/WikiJournal_of_Humanities/Rosetta_Stone): lida em parte (os trechos sobre a decifração). O que é a Pedra de Roseta.
   - [A. Leo Oppenheim, "On an Operational Device in Mesopotamian Bureaucracy", 1959](https://urkesh.org/attach/Oppenheim1958.pdf): lida. O envelope de Nuzi, com 48 pedrinhas pela nota do achado, e a tabuleta irmã, que traz 49.
   - Tzvi Abusch, "Notes on a Pair of Matching Texts", 1981: não li (livro impresso). Decidiria entre 48 e 49 pedrinhas em Nuzi.
 - **Exemplo ou figura:** as fichas guardadas num envelope de argila, com as marcas delas por fora. O envelope de Nuzi entra como história curiosa. Figura: a sequência ficha, envelope marcado e tabuleta, com a legenda de que as datas são aproximadas e as três podem ter convivido.
