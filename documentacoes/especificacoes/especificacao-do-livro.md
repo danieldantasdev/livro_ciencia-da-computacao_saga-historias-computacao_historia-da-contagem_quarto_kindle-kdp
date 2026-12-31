@@ -61,7 +61,7 @@ As regras de como escrevê-la estão na seção "Matemática" do [PADROES.md](..
 
 ## Páginas iniciais
 
-O que vem antes do primeiro capítulo, nesta ordem. A folha de rosto e o índice saem sozinhos na geração do livro; as outras são arquivos de `codigos-fontes/`.
+O que vem antes do primeiro capítulo, nesta ordem. A folha de rosto e o índice saem sozinhos na geração do livro; as outras são arquivos de `codigos-fontes/`. O PDF abre com a capa, antes da folha de rosto, e o PDF e o EPUB terminam na contracapa; as duas ficam em `codigos-fontes/capa/volume-1/`.
 
 | Página | Arquivo | O que traz |
 | --- | --- | --- |

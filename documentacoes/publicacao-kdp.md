@@ -21,7 +21,7 @@ Confira as regras atuais da KDP, na fonte, porque elas mudam: as da capa, as de 
 - [Categorias](https://kdp.amazon.com/en_US/help/topic/G200652170)
 - [Preços](https://kdp.amazon.com/en_US/help/topic/G200634560)
 
-Com o repositório público, o EPUB e o PDF anexados às releases ficam baixáveis por qualquer pessoa: pese isso contra o KDP Select e o DRM antes de tornar o repositório público.
+Com o repositório público, os EPUBs e o PDF anexados às releases ficam baixáveis por qualquer pessoa: pese isso contra o KDP Select e o DRM antes de tornar o repositório público.
 
 ## O arquivo que vai à KDP
 

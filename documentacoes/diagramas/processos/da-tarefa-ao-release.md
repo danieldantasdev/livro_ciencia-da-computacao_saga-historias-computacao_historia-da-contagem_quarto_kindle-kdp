@@ -23,8 +23,8 @@ flowchart TD
     merge --> publicar{"Job publicar:<br/>há versão fechada sem tag?"}
     publicar -->|não| fim(["Tarefa concluída"])
     publicar -->|sim| release["Tag, release e milestone fechada"]
-    release --> construir["Job construir:<br/>gera o EPUB e o PDF"]
-    construir --> anexa["EPUB e PDF anexados ao release"]
+    release --> construir["Job construir:<br/>gera o EPUB, o EPUB com a capa e o PDF"]
+    construir --> anexa["Os dois EPUBs e o PDF anexados ao release"]
     anexa --> fim
 
     classDef humano stroke-dasharray: 5 5

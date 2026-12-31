@@ -34,8 +34,9 @@ sequenceDiagram
         loop epub e pdf
             construir->>construir: quarto render, e o post-render ajusta o EPUB
         end
+        construir->>construir: Gera o EPUB com a capa dentro
         construir->>construir: Confere os arquivos e valida o EPUB, só avisando
-        construir->>gh: Anexa o EPUB e o PDF ao release da tag
+        construir->>gh: Anexa o EPUB, o EPUB com capa e o PDF ao release da tag
     end
 ```
 
