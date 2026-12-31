@@ -44,6 +44,8 @@ crossref:
 
 bibliography: referencias.bib
 
+contracapa: capa/volume-1/contracapa.jpg
+
 format:
   epub:
     css: templates/epub.css
@@ -71,16 +73,23 @@ format:
             \regex_replace_all:nnN {\s*·\s*} {\c{entreparteenome}} \l_tmpa_tl
             \tl_use:N \l_tmpa_tl}
           \ExplSyntaxOff
-          \newcommand{\arquivocapa}{capa/volume-N/capa.jpg}
-          \definecolor{fundocapa}{HTML}{FFFFFF}
-          \definecolor{faixacolecao}{HTML}{333333}
+          \newcommand{\arquivocapa}{capa/volume-1/capa.jpg}
+          \newcommand{\arquivocontracapa}{capa/volume-1/contracapa.jpg}
+          \definecolor{fundocapa}{HTML}{17120B}
           \AtBeginDocument{\IfFileExists{\arquivocapa}{%
             \thispagestyle{empty}%
             \pagecolor{fundocapa}%
             \begin{tikzpicture}[remember picture,overlay]
-            \fill[faixacolecao] (current page.north west) rectangle ([yshift=-0.07422\paperheight]current page.north east);
             \node[inner sep=0pt] at (current page.center) {\includegraphics[height=\paperheight]{\arquivocapa}};
             \end{tikzpicture}%
             \clearpage
             \nopagecolor
             \setcounter{page}{1}}{}}
+          \AtEndDocument{\IfFileExists{\arquivocontracapa}{%
+            \clearpage
+            \thispagestyle{empty}%
+            \pagecolor{fundocapa}%
+            \begin{tikzpicture}[remember picture,overlay]
+            \node[inner sep=0pt] at (current page.center) {\includegraphics[height=\paperheight]{\arquivocontracapa}};
+            \end{tikzpicture}%
+            \clearpage}{}}

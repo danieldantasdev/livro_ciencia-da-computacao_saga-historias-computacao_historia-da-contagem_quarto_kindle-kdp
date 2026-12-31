@@ -7,8 +7,8 @@ O que falta fazer antes, no dia e depois da publicação. Na preparação do env
 | Passo | Quem | Depende de |
 | --- | --- | --- |
 | Número do volume confirmado pelo autor (livro de saga): com o sim, gravar a data na especificação e pôr o número na página da coleção, na capa e no [publicacao-kdp.md](publicacao-kdp.md) | autor | número na lista das sagas |
-| Capa feita, em volume de saga, como na seção "Capa" da lista das sagas (`documentacoes/livros/README.md` do repositório central), com as cores escolhidas pelo autor | autor | título e subtítulo decididos |
-| Leitura final do livro, também no Kindle Previewer | autor | (preencher: `#N` da tarefa de leitura final) |
+| Capa feita, em volume de saga, como na seção "Capa" da lista das sagas (`documentacoes/livros/README.md` do repositório central), com o desenho escolhido pelo autor em 31/12/2026: refazer as cinco peças do livro impresso se a leitura final mudar o número de páginas | autor | número de páginas final |
+| Leitura final do livro, também no Kindle Previewer | autor | tarefa #16 |
 | Fechar a versão da milestone no último PR dela (skill `github-mesclar-pr`), o que gera a tag e o release com o EPUB e o PDF | autor | leitura final feita |
 | Preencher o painel com os textos do [publicacao-kdp.md](publicacao-kdp.md) | autor | (preencher) |
 | Marcar no painel a declaração de IA ([regras de conteúdo](https://kdp.amazon.com/en_US/help/topic/G200672390)), o [KDP Select](https://kdp.amazon.com/en_US/help/topic/G200798990) e o DRM | autor | (preencher: a decisão e a data) |

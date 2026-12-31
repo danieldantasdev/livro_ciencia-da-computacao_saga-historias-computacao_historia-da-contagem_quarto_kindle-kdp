@@ -9,7 +9,7 @@
 ```mermaid
 flowchart TD
     subgraph repo["Repositório"]
-        gerar["Gera o EPUB sem capa dentro<br/>quarto render --to epub; o EPUB com capa não vai ao painel"]
+        gerar["Gera o EPUB sem capa dentro, com a contracapa no fim<br/>quarto render --to epub; o EPUB com capa não vai ao painel"]
     end
 
     subgraph daniel["Daniel"]

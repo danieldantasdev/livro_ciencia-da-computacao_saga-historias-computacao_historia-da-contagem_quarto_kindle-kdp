@@ -20,10 +20,10 @@ jobs:
       # Fórmula que o Quarto não converteu, ou com elemento fora da lista da KDP, também.
       formula-quebrada-reprova: true
       # O EPUB passa pelo EPUBCheck por padrão (e o -com-capa também); epubcheck-reprova: true faz o job falhar com erro dele.
-      # Capa do EPUB: descomente a linha abaixo quando a capa estiver em codigos-fontes/capa/ (o caminho é relativo à pasta do livro).
+      # Capa do EPUB (o caminho é relativo à pasta do livro).
       # Gera também um EPUB com a capa dentro, só para ler. O EPUB que vai à KDP é o outro, sem a capa: a capa vai à
       # parte, no painel da KDP. Confira na KDP se ela ainda aceita o EPUB sem a capa dentro, com a capa enviada à parte.
-      # capa-do-epub: capa/volume-N/capa.jpg
+      capa-do-epub: capa/volume-1/capa.jpg
 
   # Sem testes no livro, o job avisa e passa; os testes ficam em testes/unitarios/, testes/integracoes/
   # e testes/arquiteturas/ (a arquitetura vem do repositório central).
@@ -33,3 +33,5 @@ jobs:
     with:
       pasta: codigos-fontes
       conferencias: todas
+      # A cópia do gerar-capa.sh em codigos-fontes/capa/ tem de ser igual à do repositório central.
+      regra-capa: true

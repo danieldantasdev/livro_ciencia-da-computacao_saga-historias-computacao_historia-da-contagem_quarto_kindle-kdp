@@ -6,6 +6,11 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Capa, contracapa e lombada. A capa traz um trecho do osso de Ishango, com os riscos, sobre o 276 em algarismos da Índia. O PDF abre com a capa, e o PDF e o EPUB terminam na contracapa.
+- EPUB com a capa dentro, só para ler, ao lado do que vai à KDP.
+
 ### Alterado
 
 - Regras de escrita do `PADROES.md`, depois da retrospectiva da v0.5.0: a frase em que o livro fala de si só fica se vale em todos os casos, ou diz o limite; cada linha de tabela de apêndice se entende sozinha, com a pessoa, o lugar, a era e o dono da data; e a releitura da frase vizinha inclui a linha seguinte da tabela.

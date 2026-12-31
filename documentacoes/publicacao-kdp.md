@@ -25,23 +25,23 @@ Com o repositório público, o EPUB e o PDF anexados às releases ficam baixáve
 
 ## O arquivo que vai à KDP
 
-O EPUB de `quarto render --to epub`, em `codigos-fontes/_book/`, sem a capa dentro. A capa vai à parte, no painel. O EPUB com a capa dentro (`-com-capa` no nome, gerado quando a entrada `capa-do-epub` está ligada nos workflows) serve só para ler e nunca vai à KDP. O PDF não vai à KDP.
+O EPUB de `quarto render --to epub`, em `codigos-fontes/_book/`, sem a capa dentro e com a contracapa na última página. A capa vai à parte, no painel. O EPUB com a capa dentro (`-com-capa` no nome, gerado quando a entrada `capa-do-epub` está ligada nos workflows) serve só para ler e nunca vai à KDP. O PDF do livro não vai à KDP. O livro impresso tem painel próprio, que este arquivo ainda não descreve; a capa dele é o `impressa-aberta.pdf`, na pasta do volume em `codigos-fontes/capa/`.
 
 ## Metadados
 
 | Campo | Valor |
 | --- | --- |
-| Título | (preencher) |
-| Subtítulo | (preencher) |
-| Coleção | (preencher; aparece na capa e na página `codigos-fontes/colecao.qmd`) |
+| Título | A História da Contagem |
+| Subtítulo | Do osso de Ishango aos algarismos da Índia |
+| Coleção | A origem, a coleção 1 (aparece na capa e na página `codigos-fontes/colecao.qmd`) |
 | Série e volume | Histórias da Computação, volume 1 (número confirmado pelo autor em 31/12/2026) |
-| Autor | (preencher) |
+| Autor | Daniel Dantas |
 | Idioma | (preencher) |
 | Edição | (preencher) |
 | Descrição | (preencher) |
 | Palavras-chave | (preencher) |
 | Categorias | (preencher) |
-| Capa | `codigos-fontes/capa/` |
+| Capa | `codigos-fontes/capa/volume-1/capa.jpg` |
 | Arquivo | EPUB de `quarto render --to epub`, sem a capa dentro |
 
 ## Decisões

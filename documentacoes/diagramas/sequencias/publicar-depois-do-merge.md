@@ -4,7 +4,7 @@
 - **Tipo:** sequência
 - **Assunto:** publicação
 - **Descreve:** `.github/workflows/publicar.yml`
-- **Última conferência:** 2026-12-29
+- **Última conferência:** 2026-12-31
 
 ```mermaid
 sequenceDiagram
@@ -39,4 +39,4 @@ sequenceDiagram
     end
 ```
 
-**Legenda:** cada seta cheia é uma chamada, e a tracejada é uma resposta. Sem versão fechada sem tag no `CHANGELOG.md`, o job `publicar` termina sem fazer nada e o `construir` nem roda: é o que acontece em quase todo merge. O EPUB que o `construir` anexa é o sem capa dentro; com a entrada `capa-do-epub` ligada, o release leva também o EPUB com capa, só para leitura.
+**Legenda:** cada seta cheia é uma chamada, e a tracejada é uma resposta. Sem versão fechada sem tag no `CHANGELOG.md`, o job `publicar` termina sem fazer nada e o `construir` nem roda: é o que acontece em quase todo merge. O EPUB que vai à KDP é o sem capa dentro; com a entrada `capa-do-epub`, que está ligada, o `construir` anexa também o EPUB com capa, só para leitura.
