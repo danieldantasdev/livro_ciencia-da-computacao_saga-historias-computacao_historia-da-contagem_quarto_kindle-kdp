@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.3.0] · Parte II - 2026-12-30
+
 ### Adicionado
 
 - Capítulo "Da argila à escrita", o primeiro da parte "Escrever o número": as fichas, os envelopes e as tabuletas de argila da Mesopotâmia, o que se aceita e o que se discute sobre a passagem deles à escrita, o sinal que mudava de valor com a coisa contada e a discussão sobre o número abstrato, com uma figura, exemplos e exercícios com gabarito.

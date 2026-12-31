@@ -4,13 +4,9 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v0.3.0 · Parte II, "Escrever o número"
-
-## Próximo
-
 - v0.4.0 · Parte III, "Nove algarismos bastam"
 
-## Depois
+## Próximo
 
 - v0.5.0 · Apêndices: linha do tempo, glossário para o leitor, lista de fontes e a versão final do prefácio
 - v0.6.0 · Leitura final
