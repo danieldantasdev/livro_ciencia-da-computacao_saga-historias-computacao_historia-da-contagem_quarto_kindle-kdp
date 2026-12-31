@@ -82,7 +82,7 @@ A publicação da versão que o fechamento dispara é marcada nele, pela skill `
 
 ## Regras do texto do livro
 
-As seções "Código do livro" a "Termos e língua" e "Referências cruzadas do livro" valem para os capítulos, os apêndices e o prefácio (a de estrutura, só para os capítulos e os apêndices), e o `revisor-de-texto` confere o diff contra elas. A coluna "Como conferir" cita os `conferir-*.sh` do repositório central, que o job `conferencias` do `livro.yml` roda em cada PR. O script confere a forma; se a fonte sustenta a frase, só a leitura diz. As conferências ligadas e quando ligar as outras estão na tabela "Conferências de texto". A seção "Regras", do começo do arquivo, fica para o que é só deste livro.
+As seções "Código do livro" a "Termos e língua" e "Referências cruzadas do livro" valem para os capítulos, os apêndices e o prefácio (a de estrutura, só para os capítulos e os apêndices), e o `revisor-de-texto` confere o diff contra elas. A coluna "Como conferir" cita os `conferir-*.sh` do repositório central, que o job `conferencias` do `livro.yml` roda em cada PR. O script confere a forma; se a fonte sustenta a frase, só a leitura diz. As conferências ligadas estão na tabela "Conferências de texto". A seção "Regras", do começo do arquivo, fica para o que é só deste livro.
 
 ## Conferências de texto
 
@@ -91,10 +91,10 @@ As seções "Código do livro" a "Termos e língua" e "Referências cruzadas do 
 | `termos`, `aspas`, `siglas`, `versoes`, `fontes` e `referencias` | Ligadas desde o começo |
 | `citacoes` | Ligada, com a primeira entrada do `codigos-fontes/referencias.bib` |
 | `status` | Ligada; a versão "em andamento" é a que está em "Agora" no `ROADMAP.md` |
-| `glossario` | Ligar no PR que cria o glossário para o leitor, `codigos-fontes/apendices/c-glossario.qmd`, com um verbete em negrito por termo e a linha "- São N termos" no resumo |
-| `apendices` | Ligar no PR que traz a linha do tempo (`codigos-fontes/apendices/a-linha-do-tempo.qmd`, com a coluna "Cap." em referência cruzada) e a lista de fontes (`d-fontes.qmd`) |
+| `glossario` | Ligada, com o glossário para o leitor, `codigos-fontes/apendices/c-glossario.qmd`, que traz um verbete em negrito por termo e a linha "- São N termos" no resumo |
+| `apendices` | Ligada, com a linha do tempo (`codigos-fontes/apendices/a-linha-do-tempo.qmd`, com a coluna "Cap." em referência cruzada) e a lista de fontes (`d-fontes.qmd`) |
 
-Para ligar, acrescentar o nome à entrada `conferencias` do `.github/workflows/livro.yml`; com as dez ligadas, trocar a lista por `todas`.
+As dez estão ligadas: a entrada `conferencias` do `.github/workflows/livro.yml` é `todas`.
 
 ## Código do livro
 
