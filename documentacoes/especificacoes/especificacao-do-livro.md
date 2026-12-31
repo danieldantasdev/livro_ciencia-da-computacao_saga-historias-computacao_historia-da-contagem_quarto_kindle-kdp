@@ -414,11 +414,11 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - o número real é o 236 do Códice de Dresden, escrito 11 sobre 16. O 16, gasto na página 49, foi conferido nas fotos do original: está nítido nas páginas 46 e 50, e a figura redesenha a 50;
   - a terceira casa de 360 é mostrada com uma soma do próprio códice, 326 + 250 = 576, e não só afirmada;
   - Landa entra pela edição de Tozzer, citada por Chrisomalis, e as cartas de Rafinesque, pelo estudo de George Stuart: as edições no Internet Archive não são fonte do capítulo;
-  - os pontos e as barras não são ditos invenção maia: os zapotecas já os usavam, com datas discutidas, e os olmecas ficam fora por falta de prova. Se a escrita maia é um sistema posicional completo é contado como divergência.
+  - os pontos e as barras não são ditos invenção maia: segundo Chrisomalis, os zapotecas já os usavam, com datas discutidas, e os olmecas ficam fora por falta de prova. Se a escrita maia é um sistema posicional completo é contado como divergência.
 - **"O vinte dos maias", o destino de cada divergência do relatório de fontes (30/12/2026):**
   - vão ao capítulo, com o nome de quem defende cada versão: a data dos primeiros pontos e barras zapotecas e se a coluna maia é um sistema posicional;
   - ficam de fora as datas da estela 2 de Chiapa de Corzo (de 37 a 34 a.C., conforme o autor, ou 182 d.C., leitura que Milbrath registra) e da estela C de Tres Zapotes (32 ou 31 a.C.), e qual das duas é a mais antiga, porque o capítulo não fala delas;
-  - fica de fora se os zapotecas vieram mesmo antes: o estudo de San Bartolo, de Stuart, Hurst e outros, diz que já não se pode apontar uma região só, e Milbrath traz outra data para a estela 12 de Monte Albán. O capítulo atribui a ordem a Chrisomalis e conta a dúvida sobre a pedra mais antiga;
+  - fica de fora se os zapotecas vieram mesmo antes: o estudo de San Bartolo, de Stuart, Hurst e outros, diz que já não se pode apontar uma região só, e Milbrath traz outra data para a estela 12 de Monte Albán. O assunto do capítulo é a escrita maia, e não onde os sinais nasceram; por isso ele só atribui a ordem a Chrisomalis e conta a dúvida sobre a pedra mais antiga;
   - fica de fora como se dizia o 47 numa língua maia, de que há registro de duas formas: o capítulo só dá os exemplos dos Bolles, somados ao vinte já completo;
   - fica de fora quanto Rafinesque se adiantou a Brasseur de Bourbourg: George Stuart fala em mais de meio século, mas as datas de Thompson dão perto de 40 anos.
 - **"De uma base para outra", o que as fontes mudaram (29/12/2026):**

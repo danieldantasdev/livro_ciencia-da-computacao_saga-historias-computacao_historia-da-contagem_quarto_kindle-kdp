@@ -165,7 +165,7 @@ Por quê? Proust separa duas funções. O sistema aditivo servia para dizer quan
 
 Jens Høyrup diz algo próximo: o resultado que ia para um contrato não podia ser ambíguo e era passado para outra escrita [@hoyrup-algebra].
 
-O sistema aditivo também tinha a sua dúvida, mas menor. Os sinais de 600 e de 3600 eram próprios, mas os de 1 e de 60 acabaram com a mesma cunha, como se verá adiante. Quando era preciso, o escriba do período babilônico antigo escrevia a palavra "sessenta" [@ouyang-proust-ur].
+O sistema aditivo também tinha a sua dúvida, mas menor. Os sinais de 600 e de 3600 eram próprios, mas os de 1 e de 60 acabaram com a mesma cunha, como se verá adiante. Quando era preciso, o escriba do período babilônico antigo escrevia a palavra "sessenta", segundo um estudo de Xiaoli Ouyang e Christine Proust, de 2022 [@ouyang-proust-ur]. Este livro consultou só uma parte desse estudo.
 
 Havia ainda um terceiro sistema. Chrisomalis conta que o aditivo de sessenta começou a dar lugar, no período babilônico antigo, a um sistema comum, decimal, que somava os sinais até 100 e, daí em diante, dizia quantas centenas e quantos milhares havia. Foi este que acabou dominando a economia, os monumentos e a literatura [@chrisomalis-tese].
 
@@ -185,7 +185,7 @@ A falta de prova pode ter, então, duas explicações. Ou a conta ficava fora da
 
 Até aqui, o livro falou em números babilônicos. O nome é cômodo, mas engana um pouco. A maioria dos textos com esses números é babilônica antiga [@chrisomalis-tese]. A ideia pode ser mais velha.
 
-As provas mais antigas de uso regular também são da Mesopotâmia. Estão em textos matemáticos da época chamada Ur III, de cerca de 2112 a 2004 a.C., segundo um estudo de Xiaoli Ouyang e Christine Proust, de 2022 [@ouyang-proust-ur].
+As provas mais antigas de uso regular também são da Mesopotâmia. Estão em textos matemáticos da época chamada Ur III, de cerca de 2112 a 2004 a.C., segundo Ouyang e Proust [@ouyang-proust-ur].
 
 Ur III é também o nome de um reino, com centro na cidade de Ur. A língua oficial dele ainda era o sumério, e só uns dois séculos depois de 2000 a.C. faz sentido chamar a região de Babilônia [@hoyrup-algebra].
 

@@ -15,7 +15,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
-- Frases dos capítulos 2 a 8 que diziam mais do que a fonte: agora com o "por volta de", o "talvez", o autor ou o limite de época que ela traz.
+- Frases dos capítulos 2 a 8 que diziam mais do que a fonte: agora com o "cerca de", o "talvez", o autor ou o limite de época que ela traz.
 - Definição da escrita regular maia, em "O vinte dos maias" e no glossário: agora vale também para o 0, escrito com uma concha sozinha.
 
 ## [0.3.0] · Parte II - 2026-12-30
