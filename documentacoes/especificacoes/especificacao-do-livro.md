@@ -332,8 +332,8 @@ O que vem depois do último capítulo, na entrega dos apêndices. Os arquivos fi
 | Apêndice | Arquivo | O que traz |
 | --- | --- | --- |
 | Linha do tempo | `a-linha-do-tempo.qmd` | as principais datas do livro, cada uma com o capítulo que a conta |
-| Glossário | `c-glossario.qmd` | os termos do livro, com a definição para o leitor |
-| Fontes | `d-fontes.qmd` | os tipos de fonte, as mais citadas em cada capítulo, como conferir uma data e as perguntas abertas; a lista completa está em "Referências" |
+| Glossário | `c-glossario.qmd` | os principais termos do livro, com a definição para o leitor |
+| Fontes | `d-fontes.qmd` | os tipos de fonte, as mais citadas em cada capítulo, como conferir uma data e as principais perguntas abertas; a lista completa está em "Referências" |
 
 ## Decisões
 
