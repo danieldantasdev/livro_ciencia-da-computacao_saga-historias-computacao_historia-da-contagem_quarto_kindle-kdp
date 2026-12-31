@@ -143,7 +143,7 @@ Soutif, em 2009, também dá 604 para as duas, mas diz que o ano geralmente acei
 
 Então a escrita em casas nasceu no Camboja ou em Sumatra? Ninguém precisa concluir isso. Soutif avisa, a respeito do sinal da casa vazia, que seria imprudente deduzir dessas pedras uma invenção no Sudeste Asiático [@soutif-tese]. A pedra mais antiga que chegou até nós não é, por força, a primeira que se gravou. O argumento da frase anterior é deste livro.
 
-Também não há acordo sobre a primeira data dentro da Índia. Chrisomalis dá a de Siddhantam, de 693 [@chrisomalis-tese]. O editor das placas de Mankani, que fala do norte, dá a de Shergadh. O ano dela é 791 ou 792 numa página da edição, e 790 ou 791 na seguinte [@corpus-mankani].
+Também não há acordo sobre a primeira data dentro da Índia. Chrisomalis dá a de Siddhantam, de 693 [@chrisomalis-tese]. O editor das placas de Mankani, que fala do norte, dá a de Shergadh. O ano dela é 791 ou 792 na segunda página da cópia consultada, e 790 ou 791 na terceira [@corpus-mankani].
 
 Para G. F. Hill, do Museu Britânico, a de Gwalior, de 876, era a primeira ocorrência segura do sinal da casa vazia na Índia. Smith e Karpinski citam a carta em que ele o diz [@smith-karpinski]. Este livro não consultou a carta. Chrisomalis diz que é errado tomar a inscrição de Gwalior como a primeira do sul da Ásia com esse sinal [@chrisomalis-tese]. Datta e Singh trazem uma lista bem mais longa, com outras datas do século VIII [@datta-singh]. Nenhuma fonte do capítulo põe todas de acordo.
 
@@ -205,7 +205,7 @@ O 191 do primeiro exemplo está em Smith e Karpinski, e os anos do terceiro, na 
 - Na passagem para a escrita em casas, ficaram os sinais de 1 a 9, saíram os das dezenas, das centenas e os outros, e entrou um sinal para a casa vazia. Sem ele, 206 e 26 ficariam iguais.
 - O 2 e o 3 vieram de dois e de três riscos deitados, que, ao que parece, se curvaram e se ligaram do lado direito. Do 4 ao 9, nenhuma fonte do capítulo descreve os passos, e a origem é desconhecida ou discutida.
 - As datas seguras mais antigas em casas de base 10 são de 682 ou 683 d.C., no Camboja e em Sumatra, o que não prova que a escrita nasceu ali. A de Mankani seria do fim do século VI, mas há quem a julgue falsa. Dentro da Índia, as fontes dão primeiras datas diferentes.
-- Não se sabe quem inventou a escrita em casas de base 10, nem onde, nem quando. A origem dos números brami e a influência da Mesopotâmia ou da China são hipóteses em discussão. Os nossos algarismos descendem dos indianos.
+- Não se sabe quem inventou a escrita em casas de base 10, nem onde, nem quando. A origem dos números brami e a influência da Mesopotâmia ou da China na escrita em casas da Índia são hipóteses em discussão. Os nossos algarismos descendem dos indianos.
 
 ## Exercícios
 

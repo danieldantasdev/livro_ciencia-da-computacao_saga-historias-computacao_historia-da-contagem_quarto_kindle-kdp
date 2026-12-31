@@ -51,6 +51,9 @@ Cada verbete traz a definição do termo e, no fim, o capítulo, ou os capítulo
 **Divisões sucessivas**
 :   O método que passa um número para uma base: divide-se por ela, divide-se cada quociente, até um deles ser 0, e leem-se os restos do último para o primeiro. Capítulo\ [-@sec-de-uma-base-para-outra].
 
+**Entalhe**
+:   Marca cortada que um relato explica, como a da faca do Estreito de Torres. É também o nome dos cortes em vara de contagem de que, numa das hipóteses, teriam vindo os sinais etruscos e, deles, os romanos. Capítulos [-@sec-introducao] e [-@sec-os-sinais-que-se-somam].
+
 **Envelope**
 :   A bola oca de argila com fichas dentro, às vezes com marcas por fora. Capítulo\ [-@sec-da-argila-a-escrita].
 
@@ -136,7 +139,7 @@ Cada verbete traz a definição do termo e, no fim, o capítulo, ou os capítulo
 :   O que não completa um grupo. Capítulo\ [-@sec-contar-em-grupos].
 
 **Risco**
-:   Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. A marca cortada que um relato explica, como a da faca do Estreito de Torres, o livro chama de entalhe; é também o nome dos cortes em vara de contagem de que, numa das hipóteses, vieram os sinais romanos. Nos algarismos da Índia, risco é outra coisa: o traço deitado com que se escreviam o 1, o 2 e o 3. Capítulos [-@sec-osso-de-ishango], [-@sec-os-sinais-que-se-somam] e [-@sec-os-algarismos-da-india].
+:   Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. A marca cortada que um relato explica, como a da faca do Estreito de Torres, o livro chama de entalhe. Nos algarismos da Índia, risco é outra coisa: o traço, em pé ou deitado, com que se escreviam o 1, o 2 e o 3, e o que se juntava ao sinal de 100 para escrever 200 e 300. Capítulos [-@sec-osso-de-ishango] e [-@sec-os-algarismos-da-india].
 
 **Selo cilíndrico**
 :   Rolinho gravado que se rolava sobre a argila para deixar nela o seu desenho. Capítulo\ [-@sec-da-argila-a-escrita].
@@ -167,5 +170,5 @@ Cada verbete traz a definição do termo e, no fim, o capítulo, ou os capítulo
 
 ## Resumo
 
-- São 52 termos, em ordem alfabética.
+- São 53 termos, em ordem alfabética.
 - No fim de cada verbete está o número do capítulo, ou dos capítulos, em que procurar o termo.

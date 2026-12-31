@@ -20,11 +20,11 @@ A lista completa está na seção "Referências", antes dos apêndices. Cada ent
 
 ### Os tipos de fonte
 
-São 128 entradas. A @tbl-apx-d1 as separa em seis famílias. Na primeira também contam quatro textos de eventos, consultados em páginas da internet: dois de congressos e dois de palestras.
+São 129 entradas. A @tbl-apx-d1 as separa em seis famílias. Na primeira também contam quatro textos de eventos, consultados em páginas da internet: dois de congressos e dois de palestras.
 
 | Família | Entradas | Exemplo |
 | --- | --- | --- |
-| Páginas e textos publicados na internet | 53 | a ficha da tabuleta babilônica NBC 7344 num catálogo digital [@cdli-nbc-7344] |
+| Páginas e textos publicados na internet | 54 | a ficha da tabuleta babilônica NBC 7344 num catálogo digital [@cdli-nbc-7344] |
 | Artigos de revista | 29 | o estudo de Oppenheim sobre as pedrinhas de Nuzi, na Mesopotâmia [@oppenheim-nuzi] |
 | Livros | 25 | o manual de Morley sobre os hieróglifos maias [@morley-hieroglifos] |
 | Capítulos de livro | 15 | o de Woods sobre o começo da escrita na Mesopotâmia [@woods-escrita-mesopotamica] |
@@ -49,7 +49,7 @@ A @tbl-apx-d2 traz, para cada capítulo, as fontes citadas mais vezes e o assunt
 | [-@sec-a-posicao-muda-o-valor] | [@chrisomalis-tese; @schlimm-skosnik-nada; @proust-calculo-flutuante] | os números babilônicos e a casa vazia |
 | [-@sec-quantos-de-cada] | [@chrisomalis-tese; @academia-sinica-casco; @anicotte-numeros-chineses] | os números chineses e o casco de tartaruga com a caçada do rei Wu Ding, da China |
 | [-@sec-o-vinte-dos-maias] | [@chrisomalis-tese; @morley-hieroglifos; @codice-dresden] | os números maias e o Códice de Dresden, livro maia |
-| [-@sec-de-uma-base-para-outra] | [@chambon-mari; @pascal-multiplos; @caramuel-mathesis] | a tabuleta de Mari, na Mesopotâmia, e o dez como escolha |
+| [-@sec-de-uma-base-para-outra] | [@chambon-mari; @pascal-multiplos; @caramuel-mathesis] | as tabuletas de Mari, na Mesopotâmia, e o dez como escolha |
 | [-@sec-os-algarismos-da-india] | [@chrisomalis-tese; @datta-singh; @smith-karpinski] | os números da Índia e as datas em pedra |
 
 : As fontes mais citadas de cada capítulo {#tbl-apx-d2 tbl-colwidths="[8,46,46]"}

@@ -56,9 +56,8 @@ format:
     include-in-header:
       - text: |
           \usepackage{tikz}
-          % Título sem número não cria âncora: sem isto, o sumário e os marcadores abrem a página do título anterior.
           \usepackage{etoolbox}
-          \AddToHook{begindocument/end}{\pretocmd{\addcontentsline}{\phantomsection}{}{}}
+          \AddToHook{begindocument/end}{\pretocmd{\addcontentsline}{\phantomsection}{}{\PackageError{livro}{Os links do sumario vao abrir a pagina errada}{}}}
           \newcommand{\arquivocapa}{capa/volume-N/capa.jpg}
           \definecolor{fundocapa}{HTML}{FFFFFF}
           \definecolor{faixacolecao}{HTML}{333333}

@@ -16,8 +16,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - "O osso de Ishango", "Quantos de cada" e "O vinte dos maias": uma conclusão do autor é dita como tal, e dois avisos de obra não consultada, que faltavam, entraram.
 - "Os sinais que se somam": a origem dos sinais romanos é contada uma vez só, com as três respostas uma depois da outra; antes, o texto dizia duas vezes o que Mommsen e Chrisomalis defendem.
 - "De uma base para outra" e a linha do tempo: a tabuleta M. 7857, de Mari, ganhou a data, com a ficha de um catálogo digital como fonte.
-- "O osso de Ishango": o texto agora diz o que é o carbono 14.
-- Glossário: o verbete "Risco" diz também o que a palavra quer dizer nos algarismos da Índia e quando a marca se chama entalhe; e "Base", "Sinal" e "Sistema de numeração" remetem também ao capítulo em que aparecem primeiro.
+- "O osso de Ishango": o texto agora diz o que é o carbono 14 e como ele dá uma idade, com uma fonte nova.
+- Glossário: entra o termo "Entalhe"; "Risco" diz também o que a palavra quer dizer nos algarismos da Índia; e "Base", "Sinal" e "Sistema de numeração" remetem também ao capítulo em que aparecem primeiro.
 - Regra das obras não consultadas, no `PADROES.md`: tabuletas, inscrições, leis e outros textos antigos sem autor conhecido não contam como obra, como o apêndice "Fontes" já dizia.
 
 ### Corrigido
