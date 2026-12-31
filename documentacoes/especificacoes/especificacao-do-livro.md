@@ -430,7 +430,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - o exemplo dos ossos é o 164, e não o 276, porque nenhuma fonte aberta mostra o sinal de 70 deles;
   - o livro não diz que cada grupo maior pede um sinal novo: há sinais para 10, 100, 1 000 e 10 000, e dali para cima se contam os dez mil;
   - o grupo que falta não era escrito (206 era "dois, cem, seis"); o sinal chinês de zero e a data dele ficam para o volume do zero;
-  - as varetas entram em três parágrafos curtos, como números montados em casas na hora da conta, com o uso garantido só a partir do século III ou do começo do II a.C.; o cálculo com elas fica fora do livro;
+  - as varetas entram em quatro parágrafos curtos, como números montados em casas na hora da conta, com o uso garantido só a partir do século III ou do começo do II a.C.; o cálculo com elas fica fora do livro;
   - cinco divergências são contadas no texto: se a palavra no vão é preferida (Chrisomalis) ou obrigatória (Anicotte) no chinês moderno, se o sinal de 1 ia antes do grupo (Chrisomalis e Anicotte), se os sinais escrevem números ou palavras (Chrisomalis e Djamouri, este só por meio dele), desde quando há varetas (Chrisomalis e Volkov) e se elas foram também uma escrita (Chrisomalis) ou só entraram nas páginas a partir do século X (Chemla). Ficam de fora a da data dos ossos, e o capítulo diz "por volta de 1200 a.C.", e a de desde quando se usa o 零 nos números (Anicotte e Chrisomalis), que é assunto do volume do zero.
 - **"Os algarismos da Índia", o que as fontes mudaram (29/12/2026):**
   - o 276 com posição é o da inscrição de Pehowa; a forma exata dos sinais na pedra não foi vista, e a figura que a mostrar diz que é reconstruída;

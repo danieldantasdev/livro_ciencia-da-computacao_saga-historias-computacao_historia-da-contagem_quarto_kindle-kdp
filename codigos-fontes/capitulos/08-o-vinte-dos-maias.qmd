@@ -14,7 +14,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### Quatro colunas vermelhas
 
-Em 1739, a biblioteca da corte de Dresden, na Alemanha, comprou em Viena um "livro mexicano". Era uma tira de cerca de três metros e meio, de um material parecido com papel, feito com fibra de figueira, dobrada como uma sanfona. Em 1853, o livro foi identificado como maia. É o que conta a descrição, sem autor, que acompanha as fotos dele no Wikimedia Commons, consultada em dezembro de 2026 [@codice-dresden]. George Stuart, num estudo de 1989, mostra que James McCulloh já o dizia em 1829 [@stuart-rafinesque].
+Em 1739, a biblioteca da corte de Dresden, na Alemanha, comprou em Viena um "livro mexicano". Era uma tira de cerca de três metros e meio, de um material parecido com papel, feito com fibra de figueira, dobrada como uma sanfona. Em 1853, o livro foi identificado como maia. É o que conta a descrição, sem autor, que acompanha as fotos dele no Wikimedia Commons, consultada em dezembro de 2026 [@codice-dresden]. George Stuart, num estudo de 1989, mostra que James McCulloh já o dizia em 1829 [@stuart-rafinesque]. Este livro não consultou McCulloh.
 
 Os maias viviam no sul do México, onde fica a península de Yucatán, e no norte da América Central, segundo Sylvanus Morley, num manual de 1915, consultado numa cópia do Project Gutenberg [@morley-hieroglifos]. Um livro assim, escrito à mão, se chama códice, e este é o Códice de Dresden.
 
@@ -36,7 +36,7 @@ Uma parte disso você já viu. É a ideia dos sinais que se somam, do capítulo 
 
 Nos livros, como o de Dresden, as barras vão deitadas, com os pontos em cima. Nas pedras, o mais comum é a barra em pé, com os pontos à esquerda. Também nas pedras, enfeites em forma de meia-lua preenchiam os vazios, e é fácil confundi-los com pontos [@chrisomalis-tese].
 
-Como se descobriu o valor da barra? Um dos caminhos foi olhar com atenção. Em 1827, o naturalista Constantine Rafinesque já via números naqueles sinais, mas dava 10 à barra. Em 1832, numa carta sobre as escritas da América, comentou uma prancha em que Alexander von Humboldt tinha publicado cinco páginas do códice, entre elas a 50. Dessa vez acertou, e o motivo cabe numa linha: "strokes meaning 5 and dots meaning unities, as the dots never exceed 4" [@stuart-rafinesque]. Para ele, as barras valem 5, e os pontos, 1, porque nunca há mais de quatro pontos. Quem transcreve a carta é George Stuart.
+Como se descobriu o valor da barra? Um dos caminhos foi olhar com atenção. Em 1827, o naturalista Constantine Rafinesque já via números naqueles sinais, mas dava 10 à barra. Em 1832, numa carta sobre as escritas da América, comentou uma prancha em que Alexander von Humboldt tinha publicado cinco páginas do códice, entre elas a 50. Dessa vez acertou, e o motivo cabe numa linha: "strokes meaning 5 and dots meaning unities, as the dots never exceed 4" [@stuart-rafinesque]. Para ele, as barras valem 5, e os pontos, 1, porque nunca há mais de quatro pontos. Quem transcreve a carta é George Stuart. Este livro consultou só trechos dos textos de 1827 e de 1832 e não consultou Humboldt.
 
 Outro caminho foi ouvir quem sabia. Um autor maia do século XVIII deixou a explicação por escrito: um ponto para um ano, dois pontos para dois, uma linha para cinco anos, um ponto sobre uma linha para seis, e assim até treze. Quem o traz é Morley [@morley-hieroglifos].
 
