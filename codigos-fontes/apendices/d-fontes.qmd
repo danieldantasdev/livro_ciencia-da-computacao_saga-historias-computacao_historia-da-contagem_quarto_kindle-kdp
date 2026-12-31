@@ -54,7 +54,7 @@ A @tbl-apx-d2 traz, para cada capítulo, as fontes citadas mais vezes e o assunt
 
 : As fontes mais citadas de cada capítulo {#tbl-apx-d2 tbl-colwidths="[8,46,46]"}
 
-A tabela mostra um limite deste livro. A tese de Stephen Chrisomalis, de 2003, é a fonte mais citada em cinco dos dez capítulos. Ela compara as escritas dos números de muitos povos, e por isso serve de fio. Mas é a voz de um só estudioso, e em vários pontos outras fontes discordam dele. O capítulo conta os dois lados das principais discordâncias; outras, menores, ficaram de fora.
+A tabela mostra um limite deste livro. A tese de Stephen Chrisomalis, de 2003, é a fonte mais citada em cinco dos dez capítulos. Ela compara as escritas dos números de muitos povos, e por isso serve de fio. Mas é a voz de um só estudioso, e em vários pontos outras fontes discordam dele. O capítulo conta os dois lados das principais discordâncias; as outras ficaram de fora, pelos motivos da regra 4, no começo deste apêndice.
 
 ### Como conferir uma data ou um número
 
