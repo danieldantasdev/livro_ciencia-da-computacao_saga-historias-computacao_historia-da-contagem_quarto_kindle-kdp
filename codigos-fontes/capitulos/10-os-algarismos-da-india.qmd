@@ -103,7 +103,7 @@ O caminho até nós não termina na Índia. Os nossos algarismos descendem dos i
 
 ### De onde vieram os números brami?
 
-Os números brami já aparecem nos editos de Ashoka. Quem os criou, e a partir de quê? Chrisomalis conta pelo menos nove teorias principais. Para ele, várias se podem descartar, e nenhuma se pode aceitar em definitivo [@chrisomalis-tese]. Três respostas bastam para ver o tamanho da discussão.
+Os números brami já aparecem nos editos de Ashoka. Quem os criou, e a partir de quê? Chrisomalis conta pelo menos nove hipóteses principais. Para ele, várias se podem descartar, e nenhuma se pode aceitar em definitivo [@chrisomalis-tese]. Três respostas bastam para ver o tamanho da discussão.
 
 **Do Egito.** Bühler defendia que os sinais vinham da escrita hierática. Ele mesmo avisava que os detalhes traziam dificuldades e que a origem não podia ser dada como certa [@buhler-paleografia]. Chrisomalis prefere outra escrita egípcia, a demótica, que veio depois da hierática, e só como hipótese de trabalho [@chrisomalis-tese].
 
@@ -123,7 +123,7 @@ A pedra de Pehowa não é das primeiras. Desde quando se escreviam números em c
 | Trapeang Prei, Camboja | 604 | 682 ou 683 | [@chhom-k127; @soutif-tese] |
 | Palembang, Sumatra | 604 | 682 ou 683 | [@griffiths-palembang; @soutif-tese] |
 | Siddhantam, Índia | 195 | 693 | [@chrisomalis-tese] |
-| Shergadh, norte da Índia | 847 | 791 ou 792 | [@corpus-mankani] |
+| Shergadh, norte da Índia | 847 | entre 790 e 792 | [@corpus-mankani] |
 | Gwalior, Índia | 933 | 876 | [@smith-karpinski] |
 | Pehowa, norte da Índia | 276 | 882 ou 883 | [@buhler-pehowa; @datta-singh] |
 
@@ -143,7 +143,7 @@ Soutif, em 2009, também dá 604 para as duas, mas diz que o ano geralmente acei
 
 Então a escrita em casas nasceu no Camboja ou em Sumatra? Ninguém precisa concluir isso. Soutif avisa, a respeito do sinal da casa vazia, que seria imprudente deduzir dessas pedras uma invenção no Sudeste Asiático [@soutif-tese]. A pedra mais antiga que chegou até nós não é, por força, a primeira que se gravou. O argumento da frase anterior é deste livro.
 
-Também não há acordo sobre a primeira data dentro da Índia. Chrisomalis dá a de Siddhantam, de 693 [@chrisomalis-tese]. O editor das placas de Mankani, que fala do norte, dá a de Shergadh, de 791 ou 792 [@corpus-mankani].
+Também não há acordo sobre a primeira data dentro da Índia. Chrisomalis dá a de Siddhantam, de 693 [@chrisomalis-tese]. O editor das placas de Mankani, que fala do norte, dá a de Shergadh. O ano dela é 791 ou 792 na terceira página da cópia consultada, e 790 ou 791 na quarta [@corpus-mankani].
 
 Para G. F. Hill, do Museu Britânico, a de Gwalior, de 876, era a primeira ocorrência segura do sinal da casa vazia na Índia. Smith e Karpinski citam a carta em que ele o diz [@smith-karpinski]. Este livro não consultou a carta. Chrisomalis diz que é errado tomar a inscrição de Gwalior como a primeira do sul da Ásia com esse sinal [@chrisomalis-tese]. Datta e Singh trazem uma lista bem mais longa, com outras datas do século VIII [@datta-singh]. Nenhuma fonte do capítulo põe todas de acordo.
 
@@ -205,7 +205,7 @@ O 191 do primeiro exemplo está em Smith e Karpinski, e os anos do terceiro, na 
 - Na passagem para a escrita em casas, ficaram os sinais de 1 a 9, saíram os das dezenas, das centenas e os outros, e entrou um sinal para a casa vazia. Sem ele, 206 e 26 ficariam iguais.
 - O 2 e o 3 vieram de dois e de três riscos deitados, que, ao que parece, se curvaram e se ligaram do lado direito. Do 4 ao 9, nenhuma fonte do capítulo descreve os passos, e a origem é desconhecida ou discutida.
 - As datas seguras mais antigas em casas de base 10 são de 682 ou 683 d.C., no Camboja e em Sumatra, o que não prova que a escrita nasceu ali. A de Mankani seria do fim do século VI, mas há quem a julgue falsa. Dentro da Índia, as fontes dão primeiras datas diferentes.
-- Não se sabe quem inventou a escrita em casas da Índia, nem onde, nem quando. A origem dos números brami e a influência da Mesopotâmia ou da China são hipóteses em discussão. Os nossos algarismos descendem dos indianos.
+- Não se sabe quem inventou a escrita em casas de base 10, nem onde, nem quando. A origem dos números brami e a influência da Mesopotâmia ou da China na escrita em casas da Índia são hipóteses em discussão. Os nossos algarismos descendem dos indianos.
 
 ## Exercícios
 

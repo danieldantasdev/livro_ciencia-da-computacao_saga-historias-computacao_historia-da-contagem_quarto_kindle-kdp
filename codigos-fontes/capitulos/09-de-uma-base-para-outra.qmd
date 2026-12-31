@@ -98,7 +98,7 @@ Lado a lado, as duas escritas do 4000 são estas. Nos números babilônicos, em 
 
 ### O caminho de volta, numa tabuleta
 
-Outra tabuleta de Mari, a M. 7857, traz os mesmos números escritos de mais de um modo. Na frente dela, as cinco primeiras linhas têm à esquerda um número em casas de base 60. À direita, depois de um traço duplo, vem o número na contagem da língua local, quase sempre com as palavras para cem, mil e dez mil. No verso, há números em casas de base 100. Parte dos sinais foi reconstituída por quem os transcreveu [@chambon-mari].
+Outra tabuleta de Mari, a M. 7857, traz os mesmos números escritos de mais de um modo. Um catálogo digital de textos cuneiformes a põe no período babilônico antigo, de cerca de 1900 a 1600 a.C. [@cdli-m-7857]. A ficha não tem autor e foi consultada em dezembro de 2026. Na frente da tabuleta, as cinco primeiras linhas têm à esquerda um número em casas de base 60. À direita, depois de um traço duplo, vem o número na contagem da língua local, quase sempre com as palavras para cem, mil e dez mil. No verso, há números em casas de base 100. Parte dos sinais foi reconstituída por quem os transcreveu [@chambon-mari].
 
 Na segunda linha, a transcrição da esquerda é 14:51. O nosso caminho de volta diz quanto é: $14 \times 60 + 51 = 840 + 51 = 891$. À direita há 8 centos e mais 91. Mas o 91 não está escrito com nove dezenas e 1: o escriba pôs um sinal de 60 e mais 31, como na base 60 [@proust-mari]. Os dois lados dão o mesmo número: $8 \times 100 + 60 + 31 = 891$.
 

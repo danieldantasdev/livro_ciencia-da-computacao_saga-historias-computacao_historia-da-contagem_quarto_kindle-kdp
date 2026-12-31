@@ -14,6 +14,18 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Apêndices "Glossário" e "Fontes": as frases sobre o que eles trazem agora dizem o limite: os principais termos, e não todos; o nome de quem defende cada lado, quando a fonte o traz; e que tabuletas e inscrições não contam como obra não consultada.
 - "Da argila à escrita" e "Os algarismos da Índia": duas frases que afirmavam um fato sem fonte agora dizem só o que as datas e a carta de Severo Sebokht mostram, e o elogio da carta volta a ser às contas, e não aos sinais.
 - "O osso de Ishango", "Quantos de cada" e "O vinte dos maias": uma conclusão do autor é dita como tal, e dois avisos de obra não consultada, que faltavam, entraram.
+- "Os sinais que se somam": a origem dos sinais romanos é contada uma vez só, com as três respostas uma depois da outra; antes, o texto dizia duas vezes o que Mommsen e Chrisomalis defendem.
+- "De uma base para outra" e a linha do tempo: a tabuleta M. 7857, de Mari, ganhou a data, com a ficha de um catálogo digital como fonte.
+- "O osso de Ishango": o texto agora diz o que é o carbono 14 e como ele dá uma idade, com uma fonte nova.
+- Glossário: entra o termo "Entalhe"; "Risco" diz também o que a palavra quer dizer nos algarismos da Índia; e "Base", "Sinal" e "Sistema de numeração" remetem também ao capítulo em que aparecem primeiro.
+- Regra das obras não consultadas, no `PADROES.md`: tabuletas, inscrições, leis e outros textos antigos sem autor conhecido não contam como obra, como o apêndice "Fontes" já dizia.
+
+### Corrigido
+
+- PDF: no sumário e nos marcadores, o Prefácio, "A coleção deste livro", os Agradecimentos, "Sobre o autor" e as Referências abriam a página errada.
+- "A posição muda o valor": a ideia de deixar o lugar dizer o valor volta nas varetas da China, com os maias, em Mari e na Índia, e não só duas vezes.
+- "Os algarismos da Índia" e a linha do tempo: a inscrição de Shergadh é de entre 790 e 792, porque a mesma edição a converte de dois modos; as respostas sobre a origem dos números brami são chamadas de hipóteses; e o resumo fala em casas de base 10, como o apêndice "Fontes".
+- "Contar em grupos": a região do sumério é o Oriente Médio, o nome usado no resto do livro.
 
 ## [0.5.0] · Apêndices - 2026-12-31
 

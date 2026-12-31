@@ -206,15 +206,13 @@ O que dá para dizer é que a subtração já existia no século II a.C., se est
 
 O que Chrisomalis dá como quase certo é que os sinais menores que mil vieram dos etruscos, povo vizinho que dominou Roma nos primeiros tempos. Os sinais dos dois são muito parecidos [@chrisomalis-tese].
 
-E de onde os etruscos os tiraram? A tese discute mais de uma resposta e aceita, por enquanto, a dos entalhes, isto é, cortes numa vara de contagem [@chrisomalis-tese].
+E antes disso, de onde vieram os sinais? Três respostas bastam para mostrar a discussão. A dos entalhes trata dos sinais etruscos, e é a que Chrisomalis aceita por enquanto [@chrisomalis-tese]. As outras duas são as que Theodor Mommsen defendia: a das letras gregas, sobretudo para sinais romanos, e a das mãos, para sinais comuns aos dois povos. Ele discordava também do caminho: foram os etruscos, para ele, que tomaram dos romanos ao menos o sinal de 50 [@mommsen-roma]. O livro de Mommsen foi consultado em dezembro de 2026, numa tradução inglesa do Wikisource, em página sem data.
 
-Theodor Mommsen contava outra história. Os sinais de 1, 5 e 10, comuns a romanos, etruscos e outros povos da Itália, viriam das mãos. Os romanos de 50, 100 e 1000 viriam de letras gregas, e o 100 etrusco também, ao que lhe parecia. E, para ele, foram os etruscos que tomaram dos romanos ao menos o sinal de 50 [@mommsen-roma]. O livro dele foi consultado em dezembro de 2026, numa tradução inglesa do Wikisource, em página sem data.
+**De entalhes.** Os sinais etruscos de 1, 5 e 10 nasceriam de entalhes, isto é, cortes numa vara de contagem, e deles, com novos traços e círculos, viria a maior parte dos sinais. Paul Keyser defende a origem nos entalhes num artigo de 1988, segundo Chrisomalis [@chrisomalis-tese]. Este livro não consultou Keyser. A própria tese aponta a fraqueza da explicação: varas costumam ser de madeira, e não chegou até nós nenhuma prova de que os etruscos contassem assim [@chrisomalis-tese].
 
-**De entalhes.** Os sinais etruscos de 1, 5 e 10 nasceriam de cortes numa vara de contagem, e deles, com novos riscos e círculos, viria a maior parte dos sinais. Paul Keyser defende a origem nos entalhes num artigo de 1988, segundo Chrisomalis, que a aceita por enquanto [@chrisomalis-tese]. Este livro não consultou Keyser. A própria tese aponta a fraqueza da explicação: varas costumam ser de madeira, e não chegou até nós nenhuma prova de que os etruscos contassem assim [@chrisomalis-tese].
+**De letras gregas.** Mommsen achava provável que os sinais romanos de 50, 100 e 1000 viessem de três letras gregas que o latim não usava, e o 100 etrusco também, ao que lhe parecia [@mommsen-roma]. Egbert o seguia [@egbert-inscricoes]. Chrisomalis diz que a explicação, de meados do século XIX, ainda estava na maioria dos manuais em 2003, mas a considera ultrapassada: o sinal de 100, por exemplo, não se parece com a letra de que teria vindo [@chrisomalis-tese].
 
-**De letras gregas.** Mommsen achava provável que os sinais romanos de 50, 100 e 1000 viessem de três letras gregas que o latim não usava [@mommsen-roma]. Egbert o seguia [@egbert-inscricoes]. Chrisomalis diz que a explicação, de meados do século XIX, ainda estava na maioria dos manuais em 2003, mas a considera ultrapassada: o sinal de 100, por exemplo, não se parece com a letra de que teria vindo [@chrisomalis-tese].
-
-**Das mãos.** O I seria um dedo, o V, a mão aberta, e o X, as duas mãos. Mommsen dava isso como evidente [@mommsen-roma]. Para Chrisomalis, falta prova [@chrisomalis-tese].
+**Das mãos.** O I seria um dedo, o V, a mão aberta, e o X, as duas mãos. Mommsen dava isso como evidente, e dizia que os sinais de 1, 5 e 10 eram comuns a romanos, etruscos e outros povos da Itália [@mommsen-roma]. Para Chrisomalis, falta prova [@chrisomalis-tese].
 
 O livro não escolhe. Cajori já dizia, em 1928, que pouco se sabe ao certo sobre essa origem [@cajori-notacoes].
 

@@ -32,6 +32,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Cunha de canto | O sinal de 10 dos números babilônicos, parecido com uma ponta de seta virada para a esquerda | |
 | Cunha vertical | O sinal de 1 dos números babilônicos | |
 | Divisões sucessivas | O método que passa um número para uma base: divide-se por ela, divide-se cada quociente, até um deles ser 0, e leem-se os restos do último para o primeiro | divisões repetidas |
+| Entalhe | Marca cortada que um relato explica, como a da faca do Estreito de Torres. É também o nome dos cortes em vara de contagem de que, numa das hipóteses, teriam vindo os sinais etruscos e, deles, os romanos | risco (para a marca que um relato explica) |
 | Envelope | A bola oca de argila com fichas dentro, às vezes com marcas por fora | bula, bola de argila (depois da definição) |
 | Era | A conta dos anos a partir de um marco, como a de Harsha, numa pedra da Índia, e a Saka, em inscrições do Camboja e de Sumatra; o mesmo ano escrito vale datas diferentes em eras diferentes | |
 | Escrita chinesa clássica | A escrita chinesa dos números com um sinal para cada quantidade, de 1 a 9, e um para cada grupo: 10, 100, 1000 e 10 000; os sinais são quase os mesmos desde a dinastia Qin (221 a 206 a.C.) | |
@@ -60,7 +61,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Protocuneiforme | A primeira fase da escrita cuneiforme, como se chama a escrita da Mesopotâmia feita de traços em forma de cunha; é a das tabuletas de Uruk de cerca de 3350 a 3000 a.C. | |
 | Quociente | Na divisão com resto, a quantidade de grupos que se completam | |
 | Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |
-| Risco | Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. "Entalhe" fica para a marca que um relato explica, como a da faca do Estreito de Torres | sinal (para a marca que não se sabe se é número) |
+| Risco | Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. A marca que um relato explica é um entalhe. Nos algarismos da Índia, risco é outra coisa: o traço, em pé ou deitado, com que se escreviam o 1, o 2 e o 3, e o que se juntava ao sinal de 100 para escrever 200 e 300 | sinal (para a marca que não se sabe se é número) |
 | Selo cilíndrico | Rolinho gravado que se rolava sobre a argila para deixar nela o seu desenho | |
 | Sinal | Cada marca usada para escrever um número, em qualquer sistema de numeração | símbolo (para a marca que escreve um número) |
 | Sistema aditivo | Sistema de numeração em que o valor do número escrito é a soma dos valores dos seus sinais, e cada sinal vale sempre o mesmo, esteja onde estiver | |
