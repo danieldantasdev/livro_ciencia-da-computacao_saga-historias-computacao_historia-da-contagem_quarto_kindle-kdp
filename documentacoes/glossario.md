@@ -65,5 +65,5 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Sistema multiplicativo | Sistema de numeração que diz quantos há de cada tamanho de grupo e soma tudo, como o chinês | sistema híbrido |
 | Sistema posicional | Sistema de numeração em que o número se escreve em casas, cada casa tem um valor, e o valor de um sinal depende da casa em que ele está | notação posicional |
 | Tabuleta numérica | Pedaço achatado de argila só com impressões de selo e números, sem sinal que diga o que foi contado | tabuleta impressa |
-| Transcrição | O número antigo passado para os nossos algarismos, sem mudar de base; num sistema posicional de uma base só, leva dois-pontos entre as casas, como 1:15 na base 60 | |
+| Transcrição | O número antigo passado para os nossos algarismos, sem mudar de base; num sistema posicional de uma base só, salvo a base 10, leva dois-pontos entre as casas, como 1:15 na base 60 | |
 | Valor da posição | Quanto vale um sinal na casa em que está: o que ele vale sozinho multiplicado pelo valor da casa | valor posicional, valor relativo |
