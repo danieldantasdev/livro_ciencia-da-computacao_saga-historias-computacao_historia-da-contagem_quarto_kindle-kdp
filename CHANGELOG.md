@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.5.0] · Apêndices - 2026-12-31
+
 ### Adicionado
 
 - Apêndice "Linha do tempo": as principais datas da história, da época do osso de Ishango à compra do Códice de Dresden, e as dos achados e estudos, cada uma com o capítulo que a conta, a fonte e, quando as fontes discordam, de quem é a data e as principais discordâncias.
