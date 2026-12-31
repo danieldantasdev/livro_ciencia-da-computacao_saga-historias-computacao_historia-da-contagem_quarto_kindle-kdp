@@ -148,7 +148,7 @@ As dez estão ligadas: a entrada `conferencias` do `.github/workflows/livro.yml`
 | O que | Como é |
 | --- | --- |
 | Forma | Diagrama ou fluxo geométrico, sem personagem nem enfeite |
-| Cores | Fundo branco; `#5B3BB0` nos traços, nas datas e nos rótulos de destaque; `#B794F6` só como apoio, em formas e nunca em texto; texto em `#1F1535` |
+| Cores | Fundo da figura branco e tons da família da cor da coleção, a da capa, em vez de uma cor fixa: `#17120B` no texto; `#5C4010` nos números e nos rótulos de destaque, que incluem as datas; `#946A24` no desenho (sinais, riscos, pontos e contornos); `#CDB37C` só como apoio, em linhas e formas e nunca em texto; `#FBF5E6` no fundo dos quadros |
 | Escala de cinza | Nada depende só da cor: o destaque usa tamanho, preenchimento e negrito |
 | Letra | Inter (licença OFL 1.1), em 34 px numa figura de 1000 px de largura; o `InterVariable.ttf` do pacote de https://rsms.me/inter/ fica em `codigos-fontes/capa/fontes/` com o nome `Inter.ttf` e a licença ao lado (`OFL-Inter.txt`), e é de lá que o `gerar-figura.sh` o lê |
 | Arquivos | O SVG em `codigos-fontes/figuras/` é a fonte, e o PNG gerado dele, com a mesma largura, é o que o livro usa, porque o SVG isolado não leva a letra; largura e altura pares |

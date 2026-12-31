@@ -5,26 +5,26 @@ text{font-family:"Inter",sans-serif}
 </style></defs>
 <title>O 276 em duas escritas da Índia</title><desc>Em cima, três sinais próprios, de 200, 70 e 6; embaixo, os sinais de 2, 7 e 6 em três casas.</desc>
 <rect width="1000" height="850" fill="#FFFFFF"/>
-<text x="500" y="52" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">um sinal para cada parte</text>
-<g transform="translate(210 170) scale(0.5) translate(-220 -170)" fill="none" stroke="#5B3BB0" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"><path d="M70 45 Q92 14 118 16 Q148 20 154 78 Q165 32 212 26 Q250 28 264 70 L370 55"/><path d="M264 70 Q250 110 215 180 L142 325"/></g>
-<text x="210" y="310" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">200</text>
-<g transform="translate(500 170) scale(0.5) translate(-210 -164)" fill="none" stroke="#5B3BB0" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"><path d="M130 20 L228 20"/><path d="M268 20 L344 20"/><path d="M174 22 Q165 60 190 86 Q210 110 235 110 L296 108"/><path d="M306 22 L298 120 Q298 190 262 226 Q205 308 150 306 L70 290"/><path d="M264 226 Q292 268 350 292"/></g>
-<text x="500" y="310" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">70</text>
-<g transform="translate(790 170) scale(0.5) translate(-200 -142)" fill="none" stroke="#5B3BB0" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"><path d="M108 8 L212 4"/><path d="M150 8 L112 75 Q135 120 180 146 Q200 82 254 74 Q296 82 290 114 Q272 144 180 146 Q160 200 125 280"/></g>
-<text x="790" y="310" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">6</text>
-<path d="M60 358 H940" stroke="#B794F6" stroke-width="4"/>
-<text x="500" y="420" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">um algarismo em cada casa</text>
-<rect x="85" y="500" width="250" height="200" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<text x="210" y="482" font-size="34" font-weight="400" fill="#1F1535" text-anchor="middle">casa de 100</text>
-<g transform="translate(210 600) scale(0.5) translate(-200 -205)" fill="none" stroke="#5B3BB0" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"><path d="M105 95 Q130 72 168 75 Q232 78 245 108 Q262 132 252 165 Q240 195 200 215 L130 215"/><path d="M200 215 Q240 245 256 290 Q270 338 296 314"/></g>
-<text x="210" y="750" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">2 × 100</text>
-<rect x="375" y="500" width="250" height="200" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<text x="500" y="482" font-size="34" font-weight="400" fill="#1F1535" text-anchor="middle">casa de 10</text>
-<g transform="translate(500 600) scale(0.5) translate(-145 -210)" fill="none" stroke="#5B3BB0" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"><path d="M88 140 Q84 70 130 68 Q182 64 192 112 Q196 140 172 185 Q158 260 208 352"/></g>
-<text x="500" y="750" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">7 × 10</text>
-<rect x="665" y="500" width="250" height="200" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<text x="790" y="482" font-size="34" font-weight="400" fill="#1F1535" text-anchor="middle">casa de 1</text>
-<g transform="translate(790 600) scale(0.5) translate(-156 -206)" fill="none" stroke="#5B3BB0" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"><path d="M108 62 Q190 72 190 122 Q182 156 140 158 Q64 160 62 186 Q64 208 112 222 L206 262 Q222 275 250 350"/></g>
-<text x="790" y="750" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">6 × 1</text>
-<text x="500" y="820" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">200 + 70 + 6 = 276</text>
+<text x="500" y="52" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">um sinal para cada parte</text>
+<g transform="translate(210 170) scale(0.5) translate(-220 -170)" fill="none" stroke="#946A24" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"><path d="M70 45 Q92 14 118 16 Q148 20 154 78 Q165 32 212 26 Q250 28 264 70 L370 55"/><path d="M264 70 Q250 110 215 180 L142 325"/></g>
+<text x="210" y="310" font-size="34" font-weight="700" fill="#5C4010" text-anchor="middle">200</text>
+<g transform="translate(500 170) scale(0.5) translate(-210 -164)" fill="none" stroke="#946A24" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"><path d="M130 20 L228 20"/><path d="M268 20 L344 20"/><path d="M174 22 Q165 60 190 86 Q210 110 235 110 L296 108"/><path d="M306 22 L298 120 Q298 190 262 226 Q205 308 150 306 L70 290"/><path d="M264 226 Q292 268 350 292"/></g>
+<text x="500" y="310" font-size="34" font-weight="700" fill="#5C4010" text-anchor="middle">70</text>
+<g transform="translate(790 170) scale(0.5) translate(-200 -142)" fill="none" stroke="#946A24" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"><path d="M108 8 L212 4"/><path d="M150 8 L112 75 Q135 120 180 146 Q200 82 254 74 Q296 82 290 114 Q272 144 180 146 Q160 200 125 280"/></g>
+<text x="790" y="310" font-size="34" font-weight="700" fill="#5C4010" text-anchor="middle">6</text>
+<path d="M60 358 H940" stroke="#CDB37C" stroke-width="4"/>
+<text x="500" y="420" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">um algarismo em cada casa</text>
+<rect x="85" y="500" width="250" height="200" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<text x="210" y="482" font-size="34" font-weight="400" fill="#17120B" text-anchor="middle">casa de 100</text>
+<g transform="translate(210 600) scale(0.5) translate(-200 -205)" fill="none" stroke="#946A24" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"><path d="M105 95 Q130 72 168 75 Q232 78 245 108 Q262 132 252 165 Q240 195 200 215 L130 215"/><path d="M200 215 Q240 245 256 290 Q270 338 296 314"/></g>
+<text x="210" y="750" font-size="34" font-weight="700" fill="#5C4010" text-anchor="middle">2 × 100</text>
+<rect x="375" y="500" width="250" height="200" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<text x="500" y="482" font-size="34" font-weight="400" fill="#17120B" text-anchor="middle">casa de 10</text>
+<g transform="translate(500 600) scale(0.5) translate(-145 -210)" fill="none" stroke="#946A24" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"><path d="M88 140 Q84 70 130 68 Q182 64 192 112 Q196 140 172 185 Q158 260 208 352"/></g>
+<text x="500" y="750" font-size="34" font-weight="700" fill="#5C4010" text-anchor="middle">7 × 10</text>
+<rect x="665" y="500" width="250" height="200" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<text x="790" y="482" font-size="34" font-weight="400" fill="#17120B" text-anchor="middle">casa de 1</text>
+<g transform="translate(790 600) scale(0.5) translate(-156 -206)" fill="none" stroke="#946A24" stroke-width="30.0" stroke-linecap="round" stroke-linejoin="round"><path d="M108 62 Q190 72 190 122 Q182 156 140 158 Q64 160 62 186 Q64 208 112 222 L206 262 Q222 275 250 350"/></g>
+<text x="790" y="750" font-size="34" font-weight="700" fill="#5C4010" text-anchor="middle">6 × 1</text>
+<text x="500" y="820" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">200 + 70 + 6 = 276</text>
 </svg>

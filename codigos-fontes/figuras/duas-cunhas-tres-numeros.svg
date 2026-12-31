@@ -8,15 +8,15 @@ text{font-family:"Inter",sans-serif}
 <title>Três números escritos com duas cunhas verticais</title>
 <desc>Duas cunhas juntas, 2; um pouco separadas, 61; bem separadas, 3601.</desc>
 <rect width="1000" height="500" fill="#FFFFFF"/>
-<path d="M81.2 40 H138.8 L115.3 74.6 L113.2 136 H106.8 L104.7 74.6 Z" fill="#5B3BB0"/>
-<path d="M149.2 40 H206.8 L183.3 74.6 L181.2 136 H174.8 L172.7 74.6 Z" fill="#5B3BB0"/>
-<text x="600" y="100" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="start">2</text>
-<path d="M81.2 200 H138.8 L115.3 234.6 L113.2 296 H106.8 L104.7 234.6 Z" fill="#5B3BB0"/>
-<path d="M211.2 200 H268.8 L245.3 234.6 L243.2 296 H236.8 L234.7 234.6 Z" fill="#5B3BB0"/>
-<text x="600" y="260" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="start">1:1 = 61</text>
-<line x1="40" y1="168" x2="960" y2="168" stroke="#B794F6" stroke-width="3"/>
-<path d="M81.2 360 H138.8 L115.3 394.6 L113.2 456 H106.8 L104.7 394.6 Z" fill="#5B3BB0"/>
-<path d="M411.2 360 H468.8 L445.3 394.6 L443.2 456 H436.8 L434.7 394.6 Z" fill="#5B3BB0"/>
-<text x="600" y="420" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="start">1:0:1 = 3601</text>
-<line x1="40" y1="328" x2="960" y2="328" stroke="#B794F6" stroke-width="3"/>
+<path d="M81.2 40 H138.8 L115.3 74.6 L113.2 136 H106.8 L104.7 74.6 Z" fill="#946A24"/>
+<path d="M149.2 40 H206.8 L183.3 74.6 L181.2 136 H174.8 L172.7 74.6 Z" fill="#946A24"/>
+<text x="600" y="100" font-size="34" font-weight="700" fill="#5C4010" text-anchor="start">2</text>
+<path d="M81.2 200 H138.8 L115.3 234.6 L113.2 296 H106.8 L104.7 234.6 Z" fill="#946A24"/>
+<path d="M211.2 200 H268.8 L245.3 234.6 L243.2 296 H236.8 L234.7 234.6 Z" fill="#946A24"/>
+<text x="600" y="260" font-size="34" font-weight="700" fill="#5C4010" text-anchor="start">1:1 = 61</text>
+<line x1="40" y1="168" x2="960" y2="168" stroke="#CDB37C" stroke-width="3"/>
+<path d="M81.2 360 H138.8 L115.3 394.6 L113.2 456 H106.8 L104.7 394.6 Z" fill="#946A24"/>
+<path d="M411.2 360 H468.8 L445.3 394.6 L443.2 456 H436.8 L434.7 394.6 Z" fill="#946A24"/>
+<text x="600" y="420" font-size="34" font-weight="700" fill="#5C4010" text-anchor="start">1:0:1 = 3601</text>
+<line x1="40" y1="328" x2="960" y2="328" stroke="#CDB37C" stroke-width="3"/>
 </svg>

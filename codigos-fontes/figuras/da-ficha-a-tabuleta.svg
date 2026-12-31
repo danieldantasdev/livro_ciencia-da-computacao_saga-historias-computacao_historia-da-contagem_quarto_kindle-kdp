@@ -8,23 +8,23 @@ text{font-family:"Inter",sans-serif}
 <title>Fichas soltas, envelope com marcas e tabuleta numérica</title>
 <desc>Três faixas, de cima para baixo, com as mesmas três formas: dois círculos e um triângulo. Primeiro como fichas soltas, depois como marcas num envelope redondo e, por fim, como marcas numa tabuleta retangular.</desc>
 <rect width="1000" height="1040" fill="#FFFFFF"/>
-<text x="40" y="128" font-size="34" font-weight="700" fill="#1F1535">Fichas soltas</text>
-<text x="40" y="180" font-size="34" font-weight="700" fill="#5B3BB0">antes de 3500 a.C.</text>
-<circle cx="620" cy="140" r="40" fill="#B794F6" stroke="#5B3BB0" stroke-width="6"/>
-<circle cx="735" cy="140" r="40" fill="#B794F6" stroke="#5B3BB0" stroke-width="6"/>
-<path d="M850 98 L894 178 L806 178 Z" fill="#B794F6" stroke="#5B3BB0" stroke-width="6" stroke-linejoin="round"/>
-<line x1="40" y1="256" x2="960" y2="256" stroke="#B794F6" stroke-width="3"/>
-<text x="40" y="460" font-size="34" font-weight="700" fill="#1F1535">Envelope com marcas</text>
-<text x="40" y="512" font-size="34" font-weight="700" fill="#5B3BB0">3500 a 3400 a.C.</text>
-<circle cx="735" cy="472" r="184" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="10"/>
-<circle cx="630" cy="472" r="34" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
-<circle cx="735" cy="472" r="34" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
-<path d="M840 436 L878 504 L802 504 Z" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6" stroke-linejoin="round"/>
-<line x1="40" y1="688" x2="960" y2="688" stroke="#B794F6" stroke-width="3"/>
-<text x="40" y="846" font-size="34" font-weight="700" fill="#1F1535">Tabuleta numérica</text>
-<text x="40" y="898" font-size="34" font-weight="700" fill="#5B3BB0">3400 a 3300 a.C.</text>
-<rect x="551" y="748" width="368" height="220" rx="36" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="10"/>
-<circle cx="630" cy="858" r="34" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
-<circle cx="735" cy="858" r="34" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6"/>
-<path d="M840 822 L878 890 L802 890 Z" fill="#FFFFFF" stroke="#5B3BB0" stroke-width="6" stroke-linejoin="round"/>
+<text x="40" y="128" font-size="34" font-weight="700" fill="#17120B">Fichas soltas</text>
+<text x="40" y="180" font-size="34" font-weight="700" fill="#5C4010">antes de 3500 a.C.</text>
+<circle cx="620" cy="140" r="40" fill="#CDB37C" stroke="#946A24" stroke-width="6"/>
+<circle cx="735" cy="140" r="40" fill="#CDB37C" stroke="#946A24" stroke-width="6"/>
+<path d="M850 98 L894 178 L806 178 Z" fill="#CDB37C" stroke="#946A24" stroke-width="6" stroke-linejoin="round"/>
+<line x1="40" y1="256" x2="960" y2="256" stroke="#CDB37C" stroke-width="3"/>
+<text x="40" y="460" font-size="34" font-weight="700" fill="#17120B">Envelope com marcas</text>
+<text x="40" y="512" font-size="34" font-weight="700" fill="#5C4010">3500 a 3400 a.C.</text>
+<circle cx="735" cy="472" r="184" fill="#FFFFFF" stroke="#946A24" stroke-width="10"/>
+<circle cx="630" cy="472" r="34" fill="#FFFFFF" stroke="#946A24" stroke-width="6"/>
+<circle cx="735" cy="472" r="34" fill="#FFFFFF" stroke="#946A24" stroke-width="6"/>
+<path d="M840 436 L878 504 L802 504 Z" fill="#FFFFFF" stroke="#946A24" stroke-width="6" stroke-linejoin="round"/>
+<line x1="40" y1="688" x2="960" y2="688" stroke="#CDB37C" stroke-width="3"/>
+<text x="40" y="846" font-size="34" font-weight="700" fill="#17120B">Tabuleta numérica</text>
+<text x="40" y="898" font-size="34" font-weight="700" fill="#5C4010">3400 a 3300 a.C.</text>
+<rect x="551" y="748" width="368" height="220" rx="36" fill="#FFFFFF" stroke="#946A24" stroke-width="10"/>
+<circle cx="630" cy="858" r="34" fill="#FFFFFF" stroke="#946A24" stroke-width="6"/>
+<circle cx="735" cy="858" r="34" fill="#FFFFFF" stroke="#946A24" stroke-width="6"/>
+<path d="M840 822 L878 890 L802 890 Z" fill="#FFFFFF" stroke="#946A24" stroke-width="6" stroke-linejoin="round"/>
 </svg>
