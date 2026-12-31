@@ -435,11 +435,14 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - o grupo que falta não era escrito (206 era "dois, cem, seis"); o sinal chinês de zero e a data dele ficam para o volume do zero;
   - as varetas entram em quatro parágrafos curtos, como números montados em casas na hora da conta, com o uso garantido só a partir do século III ou do começo do II a.C.; o cálculo com elas fica fora do livro;
   - cinco divergências são contadas no texto: se a palavra no vão é preferida (Chrisomalis) ou obrigatória (Anicotte) no chinês moderno, se o sinal de 1 ia antes do grupo (Chrisomalis e Anicotte), se os sinais escrevem números ou palavras (Chrisomalis e Djamouri, este só por meio dele), desde quando há varetas (Chrisomalis e Volkov) e se elas foram também uma escrita (Chrisomalis) ou só entraram nas páginas a partir do século X (Chemla). Ficam de fora a da data dos ossos, e o capítulo diz "por volta de 1200 a.C.", e a de desde quando se usa o 零 nos números (Anicotte e Chrisomalis), que é assunto do volume do zero.
-- **"Os algarismos da Índia", o que as fontes mudaram (29/12/2026):**
-  - o 276 com posição é o da inscrição de Pehowa; a forma exata dos sinais na pedra não foi vista, e a figura que a mostrar diz que é reconstruída;
+- **"Os algarismos da Índia", o que as fontes mudaram (29/12/2026, revisto em 31/12/2026):**
+  - o 276 com posição é o da inscrição de Pehowa; a forma exata dos sinais na pedra não foi vista, e a figura, com as formas da coluna de 870 da tabela de Datta e Singh, diz que é reconstruída;
   - o capítulo não diz quando nem quem inventou a escrita por posição; as pedras mais antigas sem disputa são do Camboja e de Sumatra, do ano 604 da era Saka (682 ou 683 d.C.), o que não prova que ela nasceu ali. A placa de 346 (cerca de 595 d.C.) é contada como contestada, e o manuscrito de Bakhshali não entra como prova antiga;
   - a origem dos sinais brami e a influência da Babilônia ou da China são contadas como discussão aberta;
-  - a figura mostra só o 2 e o 3; do 4 ao 9 há tabelas de formas, e o livro não descreve os passos.
+  - a figura das mudanças de forma mostra só o 2 e o 3; do 4 ao 9 há tabelas de formas, e o livro não descreve os passos;
+  - sete divergências são contadas no texto: a placa de Mankani (autêntica para Bühler e Datta e Singh, falsa para o editor do *Corpus* IV), a primeira data dentro da Índia (693, 791 ou 792 e 876), quando a escrita em casas surgiu (Chrisomalis, Plofker e outros, Datta e Singh), se Aryabhata escrevia assim (Clark e Chrisomalis), a influência da Mesopotâmia ou da China (Filliozat e Lam, por meio de quem os cita, e Chrisomalis), a origem dos números brami (Bühler, Chrisomalis, Datta e Singh, Smith e Karpinski) e a data de Nana Ghat (século II ou I a.C.);
+  - uma oitava, menor, também é contada: se os riscos de Nana Ghat eram em pé ou deitados (o texto de Smith e Karpinski, a tabela deles e Datta e Singh);
+  - ficam de fora três: a data de Nasik (séculos I ou II d.C. no texto de Smith e Karpinski, cerca de 100 a.C. numa nota deles), porque o capítulo a usa só para a forma dos sinais; a de Gwalior (876 ou 870, em Folkerts), porque o ano 933 da pedra é certo e só Folkerts dá 870; e a do comentário de Bhaskara I, que o capítulo não cita.
 
 ## Perguntas abertas
 

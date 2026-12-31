@@ -9,7 +9,9 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Adicionado
 
 - Capítulo "De uma base para outra", o primeiro da parte "Nove algarismos bastam": passar um número de base por divisões sucessivas e voltar, a partir do engano de um escriba de Mari, a demonstração de que as divisões terminam e dão a escrita certa, a de que em cada base essa escrita é única, quantos sinais uma base pede e o dez como escolha em Pascal e em Caramuel, com uma figura, exemplos e exercícios com gabarito.
+- Capítulo "Os algarismos da Índia", que fecha a parte "Nove algarismos bastam" e o livro: o 276 da pedra de Pehowa, ler números brami e escrita em casas, que sinais ficaram e quais saíram, os riscos que viraram o 2 e o 3, as datas mais antigas e a placa contestada de Mankani, e o que se discute sobre a origem, com duas figuras, exemplos e exercícios com gabarito.
 - "Divisões sucessivas", "Escrita numa base", "Escrita única" e "Quociente" no glossário, como o capítulo "De uma base para outra" os usa.
+- "Era" e "Números brami" no glossário, como o capítulo "Os algarismos da Índia" os usa.
 
 ### Alterado
 

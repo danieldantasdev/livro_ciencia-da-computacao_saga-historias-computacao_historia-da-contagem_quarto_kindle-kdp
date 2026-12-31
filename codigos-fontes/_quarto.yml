@@ -31,6 +31,7 @@ book:
     - part: "Nove algarismos bastam"
       chapters:
         - capitulos/09-de-uma-base-para-outra.qmd
+        - capitulos/10-os-algarismos-da-india.qmd
     - referencias.qmd
 
 bibliography: referencias.bib
