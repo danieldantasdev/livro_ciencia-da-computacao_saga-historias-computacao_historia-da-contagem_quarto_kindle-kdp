@@ -13,6 +13,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Apêndice "Linha do tempo": as linhas que dependiam de outra, ou que não diziam a pessoa, o lugar ou o objeto, foram completadas; e o ano 346 das placas de Mankani aparece ao lado da data convertida, que a linha dava como a escrita nelas.
 - Apêndices "Glossário" e "Fontes": as frases sobre o que eles trazem agora dizem o limite, como nos principais termos, e não todos, e no nome de quem defende cada lado, quando a fonte o traz.
 - "Da argila à escrita" e "Os algarismos da Índia": duas frases que afirmavam um fato sem fonte agora dizem só o que as datas e a carta de Severo Sebokht mostram.
+- "O osso de Ishango", "Quantos de cada" e "O vinte dos maias": uma conclusão do autor é dita como tal, e dois avisos de obra não consultada, que faltavam, entraram.
 
 ## [0.5.0] · Apêndices - 2026-12-31
 
