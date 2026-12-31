@@ -148,7 +148,7 @@ As dez estão ligadas: a entrada `conferencias` do `.github/workflows/livro.yml`
 | O que | Como é |
 | --- | --- |
 | Forma | Diagrama ou fluxo geométrico, sem personagem nem enfeite |
-| Cores | Fundo da figura branco e tons da família da cor da coleção, a da capa, em vez de uma cor fixa: `#17120B` no texto; `#5C4010` nos números e nos rótulos de destaque, que incluem as datas; `#946A24` no desenho (sinais, riscos, pontos e contornos); `#CDB37C` só como apoio, em linhas e formas e nunca em texto; `#FBF5E6` no fundo dos quadros |
+| Cores | Fundo da figura branco e tons da família da cor da coleção, a da capa, em vez de uma cor fixa: `#17120B` no texto e nos números comuns; `#5C4010` nos números e rótulos de destaque, que incluem as datas; `#946A24` no desenho (sinais, riscos, pontos e os contornos que fazem parte dele); `#CDB37C` só como apoio, em linhas, preenchimentos e no contorno dos quadros de apoio, e nunca em texto; `#FBF5E6` no fundo desses quadros de apoio |
 | Escala de cinza | Nada depende só da cor: o destaque usa tamanho, preenchimento e negrito |
 | Letra | Inter (licença OFL 1.1), em 34 px numa figura de 1000 px de largura; o `InterVariable.ttf` do pacote de https://rsms.me/inter/ fica em `codigos-fontes/capa/fontes/` com o nome `Inter.ttf` e a licença ao lado (`OFL-Inter.txt`), e é de lá que o `gerar-figura.sh` o lê |
 | Arquivos | O SVG em `codigos-fontes/figuras/` é a fonte, e o PNG gerado dele, com a mesma largura, é o que o livro usa, porque o SVG isolado não leva a letra; largura e altura pares |
@@ -157,6 +157,8 @@ As dez estão ligadas: a entrada `conferencias` do `.github/workflows/livro.yml`
 | No EPUB | O `codigos-fontes/templates/epub.css` centraliza a figura e a legenda e usa a largura toda da tela, para a letra ser legível no celular; o `width` escrito no capítulo vale só no PDF |
 
 Mudar o estilo depois de publicar um volume obriga a refazer as figuras publicadas.
+
+Fora das figuras, a mesma família de tons vale para o texto do livro: títulos (partes, capítulos e seções), índice e links em `#5C4010`, e linhas de tabela do EPUB em `#CDB37C`, com a do cabeçalho em `#946A24`. O texto corrido fica preto. A cor do PDF fica no `codigos-fontes/_quarto.yml`, e a do EPUB, no `codigos-fontes/templates/epub.css`.
 
 ## Estrutura do capítulo
 

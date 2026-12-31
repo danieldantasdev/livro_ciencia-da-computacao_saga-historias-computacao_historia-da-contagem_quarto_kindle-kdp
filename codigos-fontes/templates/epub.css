@@ -6,5 +6,8 @@ figure img { width: 100% !important; max-width: 100%; height: auto; }
 figure.quarto-float-fig { text-align: center; margin-left: 0; margin-right: 0; }
 figure.quarto-float-tbl { margin-left: 0; margin-right: 0; }
 table { border-collapse: collapse; }
-th, td { border: 1px solid #999; padding: 0.2em 0.4em; }
+th, td { border: 1px solid #CDB37C; padding: 0.2em 0.4em; }
 a { overflow-wrap: break-word; word-wrap: break-word; }
+th { border-bottom: 2px solid #946A24; }
+h1, h2, h3, h4 { color: #5C4010; }
+a { color: #5C4010; }
