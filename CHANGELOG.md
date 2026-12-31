@@ -23,7 +23,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Corrigido
 
-- Em "A posição muda o valor", a data da tabuleta NBC 7344 agora é dita como a de um período; em "Os algarismos da Índia", o texto avisa que a cópia da inscrição de Gwalior foi reconhecida por máquina e conta que 605 era a data geralmente aceita para a pedra do Camboja, e não só a de Chrisomalis.
+- Em "A posição muda o valor", a data da tabuleta NBC 7344 agora é dita como a de um período; em "Os algarismos da Índia", o texto avisa que a cópia da inscrição de Gwalior foi reconhecida por máquina e conta que 605 era, em 2009, o ano geralmente aceito para a pedra do Camboja, e não só o de Chrisomalis.
 - Data da consulta que faltava em quatro fontes: o livro de Barrus e Clark, em "Contar em grupos"; a ficha da tabuada do Metropolitan Museum, em "A posição muda o valor"; a gramática de Bolles, em "O vinte dos maias"; e a edição da pedra de Kota Kapur, em "Os algarismos da Índia".
 
 ## [0.4.0] · Parte III - 2026-12-31
