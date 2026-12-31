@@ -8,18 +8,18 @@ text{font-family:"Inter",sans-serif}
 <title>O número 75 em duas casas</title>
 <desc>Na casa de 60, uma cunha vertical; na casa de 1, uma cunha de canto e cinco cunhas verticais.</desc>
 <rect width="1000" height="500" fill="#FFFFFF"/>
-<rect x="60" y="90" width="400" height="300" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<rect x="540" y="90" width="400" height="300" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<text x="260" y="58" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">casa de 60</text>
-<text x="740" y="58" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">casa de 1</text>
-<path d="M231.6 157.7 H288.4 L265.2 191.8 L263.1 252.3 H256.9 L254.8 191.8 Z" fill="#5B3BB0"/>
-<path d="M597.3 205 L665.5 150 Q612.3 205 665.5 260 Z" fill="#5B3BB0"/>
-<path d="M689.7 107.6 H746.5 L723.3 141.6 L721.2 202.2 H715 L712.9 141.6 Z" fill="#5B3BB0"/>
-<path d="M757.8 107.6 H814.6 L791.4 141.6 L789.3 202.2 H783.1 L781 141.6 Z" fill="#5B3BB0"/>
-<path d="M825.9 107.6 H882.7 L859.5 141.6 L857.4 202.2 H851.2 L849.1 141.6 Z" fill="#5B3BB0"/>
-<path d="M723.8 207.8 H780.5 L757.3 241.9 L755.3 302.4 H749 L746.9 241.9 Z" fill="#5B3BB0"/>
-<path d="M791.9 207.8 H848.6 L825.5 241.9 L823.4 302.4 H817.1 L815.1 241.9 Z" fill="#5B3BB0"/>
-<text x="260" y="360" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">1 × 60 = 60</text>
-<text x="740" y="360" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">15 × 1 = 15</text>
-<text x="500" y="458" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">60 + 15 = 75</text>
+<rect x="60" y="90" width="400" height="300" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<rect x="540" y="90" width="400" height="300" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<text x="260" y="58" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">casa de 60</text>
+<text x="740" y="58" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">casa de 1</text>
+<path d="M231.6 157.7 H288.4 L265.2 191.8 L263.1 252.3 H256.9 L254.8 191.8 Z" fill="#946A24"/>
+<path d="M597.3 205 L665.5 150 Q612.3 205 665.5 260 Z" fill="#946A24"/>
+<path d="M689.7 107.6 H746.5 L723.3 141.6 L721.2 202.2 H715 L712.9 141.6 Z" fill="#946A24"/>
+<path d="M757.8 107.6 H814.6 L791.4 141.6 L789.3 202.2 H783.1 L781 141.6 Z" fill="#946A24"/>
+<path d="M825.9 107.6 H882.7 L859.5 141.6 L857.4 202.2 H851.2 L849.1 141.6 Z" fill="#946A24"/>
+<path d="M723.8 207.8 H780.5 L757.3 241.9 L755.3 302.4 H749 L746.9 241.9 Z" fill="#946A24"/>
+<path d="M791.9 207.8 H848.6 L825.5 241.9 L823.4 302.4 H817.1 L815.1 241.9 Z" fill="#946A24"/>
+<text x="260" y="360" font-size="34" font-weight="700" fill="#5C4010" text-anchor="middle">1 × 60 = 60</text>
+<text x="740" y="360" font-size="34" font-weight="700" fill="#5C4010" text-anchor="middle">15 × 1 = 15</text>
+<text x="500" y="458" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">60 + 15 = 75</text>
 </svg>

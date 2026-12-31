@@ -5,28 +5,28 @@ text{font-family:"Inter",sans-serif}
 </style></defs>
 <title>47 e 276 em pontos e barras</title><desc>Duas pilhas de duas casas: 2 sobre 7 e 13 sobre 16.</desc>
 <rect width="1000" height="530" fill="#FFFFFF"/>
-<text x="225" y="185" font-size="34" font-weight="400" fill="#1F1535" text-anchor="end">casa de 20</text>
-<text x="225" y="365" font-size="34" font-weight="400" fill="#1F1535" text-anchor="end">casa de 1</text>
-<rect x="265" y="90" width="270" height="170" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<circle cx="383" cy="175" r="13" fill="#5B3BB0"/>
-<circle cx="417" cy="175" r="13" fill="#5B3BB0"/>
-<rect x="265" y="270" width="270" height="170" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<circle cx="383" cy="338.5" r="13" fill="#5B3BB0"/>
-<circle cx="417" cy="338.5" r="13" fill="#5B3BB0"/>
-<rect x="335" y="362.5" width="130" height="22" rx="5" fill="#5B3BB0"/>
-<text x="400" y="500" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">40 + 7 = 47</text>
-<rect x="625" y="90" width="270" height="170" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<circle cx="726" cy="142" r="13" fill="#5B3BB0"/>
-<circle cx="760" cy="142" r="13" fill="#5B3BB0"/>
-<circle cx="794" cy="142" r="13" fill="#5B3BB0"/>
-<rect x="695" y="166" width="130" height="22" rx="5" fill="#5B3BB0"/>
-<rect x="695" y="199" width="130" height="22" rx="5" fill="#5B3BB0"/>
-<rect x="625" y="270" width="270" height="170" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<circle cx="760" cy="305.5" r="13" fill="#5B3BB0"/>
-<rect x="695" y="329.5" width="130" height="22" rx="5" fill="#5B3BB0"/>
-<rect x="695" y="362.5" width="130" height="22" rx="5" fill="#5B3BB0"/>
-<rect x="695" y="395.5" width="130" height="22" rx="5" fill="#5B3BB0"/>
-<text x="760" y="500" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">260 + 16 = 276</text>
-<text x="400" y="58" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">47 dias</text>
-<text x="760" y="58" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">276 dias</text>
+<text x="225" y="185" font-size="34" font-weight="400" fill="#17120B" text-anchor="end">casa de 20</text>
+<text x="225" y="365" font-size="34" font-weight="400" fill="#17120B" text-anchor="end">casa de 1</text>
+<rect x="265" y="90" width="270" height="170" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<circle cx="383" cy="175" r="13" fill="#946A24"/>
+<circle cx="417" cy="175" r="13" fill="#946A24"/>
+<rect x="265" y="270" width="270" height="170" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<circle cx="383" cy="338.5" r="13" fill="#946A24"/>
+<circle cx="417" cy="338.5" r="13" fill="#946A24"/>
+<rect x="335" y="362.5" width="130" height="22" rx="5" fill="#946A24"/>
+<text x="400" y="500" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">40 + 7 = 47</text>
+<rect x="625" y="90" width="270" height="170" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<circle cx="726" cy="142" r="13" fill="#946A24"/>
+<circle cx="760" cy="142" r="13" fill="#946A24"/>
+<circle cx="794" cy="142" r="13" fill="#946A24"/>
+<rect x="695" y="166" width="130" height="22" rx="5" fill="#946A24"/>
+<rect x="695" y="199" width="130" height="22" rx="5" fill="#946A24"/>
+<rect x="625" y="270" width="270" height="170" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<circle cx="760" cy="305.5" r="13" fill="#946A24"/>
+<rect x="695" y="329.5" width="130" height="22" rx="5" fill="#946A24"/>
+<rect x="695" y="362.5" width="130" height="22" rx="5" fill="#946A24"/>
+<rect x="695" y="395.5" width="130" height="22" rx="5" fill="#946A24"/>
+<text x="760" y="500" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">260 + 16 = 276</text>
+<text x="400" y="58" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">47 dias</text>
+<text x="760" y="58" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">276 dias</text>
 </svg>

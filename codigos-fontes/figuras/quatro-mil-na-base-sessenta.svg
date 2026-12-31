@@ -8,28 +8,28 @@ text{font-family:"Inter",sans-serif}
 <title>4000 na base 60, por divisões sucessivas</title>
 <desc>4000 dividido por 60 dá 66 e resto 40; 66 dividido por 60 dá 1 e resto 6; 1 dividido por 60 dá 0 e resto 1. Os restos, de baixo para cima, dão 1:6:40.</desc>
 <rect width="1000" height="560" fill="#FFFFFF"/>
-<text x="40" y="52" font-size="34" font-weight="700" fill="#1F1535" text-anchor="start">divisão</text>
-<text x="370" y="52" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">quociente</text>
-<text x="570" y="52" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">resto</text>
-<text x="40" y="142" font-size="34" font-weight="500" fill="#1F1535" text-anchor="start">4000 ÷ 60</text>
-<text x="370" y="142" font-size="34" font-weight="500" fill="#1F1535" text-anchor="middle">66</text>
-<rect x="515" y="92" width="110" height="76" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<text x="570" y="142" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">40</text>
-<text x="655" y="142" font-size="34" font-weight="500" fill="#1F1535" text-anchor="start">casa de 1</text>
-<path d="M345 158 L118 216" fill="none" stroke="#5B3BB0" stroke-width="4"/>
-<path d="M100 220.6 L121.4 204.9 L126.6 225.3 Z" fill="#5B3BB0"/>
-<text x="40" y="272" font-size="34" font-weight="500" fill="#1F1535" text-anchor="start">66 ÷ 60</text>
-<text x="370" y="272" font-size="34" font-weight="500" fill="#1F1535" text-anchor="middle">1</text>
-<rect x="515" y="222" width="110" height="76" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<text x="570" y="272" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">6</text>
-<text x="655" y="272" font-size="34" font-weight="500" fill="#1F1535" text-anchor="start">casa de 60</text>
-<path d="M345 288 L118 346" fill="none" stroke="#5B3BB0" stroke-width="4"/>
-<path d="M100 350.6 L121.4 334.9 L126.6 355.3 Z" fill="#5B3BB0"/>
-<text x="40" y="402" font-size="34" font-weight="500" fill="#1F1535" text-anchor="start">1 ÷ 60</text>
-<text x="370" y="402" font-size="34" font-weight="500" fill="#1F1535" text-anchor="middle">0</text>
-<rect x="515" y="352" width="110" height="76" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<text x="570" y="402" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">1</text>
-<text x="655" y="402" font-size="34" font-weight="500" fill="#1F1535" text-anchor="start">casa de 3600</text>
-<path d="M930 428 V118" fill="none" stroke="#5B3BB0" stroke-width="6"/><path d="M930 92 L914 122 H946 Z" fill="#5B3BB0"/>
-<text x="500" y="522" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="middle">4000 = 1:6:40 na base 60</text>
+<text x="40" y="52" font-size="34" font-weight="700" fill="#17120B" text-anchor="start">divisão</text>
+<text x="370" y="52" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">quociente</text>
+<text x="570" y="52" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">resto</text>
+<text x="40" y="142" font-size="34" font-weight="500" fill="#17120B" text-anchor="start">4000 ÷ 60</text>
+<text x="370" y="142" font-size="34" font-weight="500" fill="#17120B" text-anchor="middle">66</text>
+<rect x="515" y="92" width="110" height="76" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<text x="570" y="142" font-size="34" font-weight="700" fill="#5C4010" text-anchor="middle">40</text>
+<text x="655" y="142" font-size="34" font-weight="500" fill="#17120B" text-anchor="start">casa de 1</text>
+<path d="M345 158 L118 216" fill="none" stroke="#946A24" stroke-width="4"/>
+<path d="M100 220.6 L121.4 204.9 L126.6 225.3 Z" fill="#946A24"/>
+<text x="40" y="272" font-size="34" font-weight="500" fill="#17120B" text-anchor="start">66 ÷ 60</text>
+<text x="370" y="272" font-size="34" font-weight="500" fill="#17120B" text-anchor="middle">1</text>
+<rect x="515" y="222" width="110" height="76" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<text x="570" y="272" font-size="34" font-weight="700" fill="#5C4010" text-anchor="middle">6</text>
+<text x="655" y="272" font-size="34" font-weight="500" fill="#17120B" text-anchor="start">casa de 60</text>
+<path d="M345 288 L118 346" fill="none" stroke="#946A24" stroke-width="4"/>
+<path d="M100 350.6 L121.4 334.9 L126.6 355.3 Z" fill="#946A24"/>
+<text x="40" y="402" font-size="34" font-weight="500" fill="#17120B" text-anchor="start">1 ÷ 60</text>
+<text x="370" y="402" font-size="34" font-weight="500" fill="#17120B" text-anchor="middle">0</text>
+<rect x="515" y="352" width="110" height="76" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<text x="570" y="402" font-size="34" font-weight="700" fill="#5C4010" text-anchor="middle">1</text>
+<text x="655" y="402" font-size="34" font-weight="500" fill="#17120B" text-anchor="start">casa de 3600</text>
+<path d="M930 428 V118" fill="none" stroke="#946A24" stroke-width="6"/><path d="M930 92 L914 122 H946 Z" fill="#946A24"/>
+<text x="500" y="522" font-size="34" font-weight="700" fill="#5C4010" text-anchor="middle">4000 = 1:6:40 na base 60</text>
 </svg>

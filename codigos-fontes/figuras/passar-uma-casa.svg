@@ -8,31 +8,31 @@ text{font-family:"Inter",sans-serif}
 <title>O 75 antes e depois de passar uma casa para a esquerda</title>
 <desc>Duas linhas de três casas, de 3600, de 60 e de 1. Em cima, a cunha está na casa de 60 e o 15, na de 1. Embaixo, a cunha está na de 3600 e o 15, na de 60.</desc>
 <rect width="1000" height="520" fill="#FFFFFF"/>
-<text x="295" y="58" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">3600</text>
-<text x="525" y="58" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">60</text>
-<text x="755" y="58" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">1</text>
-<rect x="190" y="90" width="210" height="170" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<rect x="420" y="90" width="210" height="170" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<rect x="650" y="90" width="210" height="170" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<text x="30" y="187" font-size="34" font-weight="700" fill="#1F1535" text-anchor="start">antes</text>
-<text x="970" y="187" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="end">75</text>
-<path d="M508.5 147.5 H541.5 L528 167.3 L526.8 202.5 H523.2 L522 167.3 Z" fill="#5B3BB0"/>
-<path d="M672 175 L711.7 143 Q680.7 175 711.7 207 Z" fill="#5B3BB0"/>
-<path d="M725.7 118.3 H758.8 L745.3 138.1 L744.1 173.3 H740.4 L739.2 138.1 Z" fill="#5B3BB0"/>
-<path d="M765.4 118.3 H798.4 L784.9 138.1 L783.7 173.3 H780.1 L778.9 138.1 Z" fill="#5B3BB0"/>
-<path d="M805 118.3 H838 L824.5 138.1 L823.3 173.3 H819.7 L818.5 138.1 Z" fill="#5B3BB0"/>
-<path d="M745.6 176.7 H778.6 L765.1 196.5 L763.9 231.7 H760.2 L759 196.5 Z" fill="#5B3BB0"/>
-<path d="M785.2 176.7 H818.2 L804.7 196.5 L803.5 231.7 H799.9 L798.7 196.5 Z" fill="#5B3BB0"/>
-<rect x="190" y="310" width="210" height="170" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<rect x="420" y="310" width="210" height="170" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<rect x="650" y="310" width="210" height="170" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
-<text x="30" y="407" font-size="34" font-weight="700" fill="#1F1535" text-anchor="start">depois</text>
-<text x="970" y="407" font-size="34" font-weight="700" fill="#5B3BB0" text-anchor="end">4500</text>
-<path d="M278.5 367.5 H311.5 L298 387.3 L296.8 422.5 H293.2 L292 387.3 Z" fill="#5B3BB0"/>
-<path d="M442 395 L481.7 363 Q450.7 395 481.7 427 Z" fill="#5B3BB0"/>
-<path d="M495.7 338.3 H528.8 L515.3 358.1 L514.1 393.3 H510.4 L509.2 358.1 Z" fill="#5B3BB0"/>
-<path d="M535.4 338.3 H568.4 L554.9 358.1 L553.7 393.3 H550.1 L548.9 358.1 Z" fill="#5B3BB0"/>
-<path d="M575 338.3 H608 L594.5 358.1 L593.3 393.3 H589.7 L588.5 358.1 Z" fill="#5B3BB0"/>
-<path d="M515.6 396.7 H548.6 L535.1 416.5 L533.9 451.7 H530.2 L529 416.5 Z" fill="#5B3BB0"/>
-<path d="M555.2 396.7 H588.2 L574.7 416.5 L573.5 451.7 H569.9 L568.7 416.5 Z" fill="#5B3BB0"/>
+<text x="295" y="58" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">3600</text>
+<text x="525" y="58" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">60</text>
+<text x="755" y="58" font-size="34" font-weight="700" fill="#17120B" text-anchor="middle">1</text>
+<rect x="190" y="90" width="210" height="170" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<rect x="420" y="90" width="210" height="170" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<rect x="650" y="90" width="210" height="170" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<text x="30" y="187" font-size="34" font-weight="700" fill="#17120B" text-anchor="start">antes</text>
+<text x="970" y="187" font-size="34" font-weight="700" fill="#5C4010" text-anchor="end">75</text>
+<path d="M508.5 147.5 H541.5 L528 167.3 L526.8 202.5 H523.2 L522 167.3 Z" fill="#946A24"/>
+<path d="M672 175 L711.7 143 Q680.7 175 711.7 207 Z" fill="#946A24"/>
+<path d="M725.7 118.3 H758.8 L745.3 138.1 L744.1 173.3 H740.4 L739.2 138.1 Z" fill="#946A24"/>
+<path d="M765.4 118.3 H798.4 L784.9 138.1 L783.7 173.3 H780.1 L778.9 138.1 Z" fill="#946A24"/>
+<path d="M805 118.3 H838 L824.5 138.1 L823.3 173.3 H819.7 L818.5 138.1 Z" fill="#946A24"/>
+<path d="M745.6 176.7 H778.6 L765.1 196.5 L763.9 231.7 H760.2 L759 196.5 Z" fill="#946A24"/>
+<path d="M785.2 176.7 H818.2 L804.7 196.5 L803.5 231.7 H799.9 L798.7 196.5 Z" fill="#946A24"/>
+<rect x="190" y="310" width="210" height="170" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<rect x="420" y="310" width="210" height="170" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<rect x="650" y="310" width="210" height="170" rx="12" fill="#FBF5E6" stroke="#CDB37C" stroke-width="4"/>
+<text x="30" y="407" font-size="34" font-weight="700" fill="#17120B" text-anchor="start">depois</text>
+<text x="970" y="407" font-size="34" font-weight="700" fill="#5C4010" text-anchor="end">4500</text>
+<path d="M278.5 367.5 H311.5 L298 387.3 L296.8 422.5 H293.2 L292 387.3 Z" fill="#946A24"/>
+<path d="M442 395 L481.7 363 Q450.7 395 481.7 427 Z" fill="#946A24"/>
+<path d="M495.7 338.3 H528.8 L515.3 358.1 L514.1 393.3 H510.4 L509.2 358.1 Z" fill="#946A24"/>
+<path d="M535.4 338.3 H568.4 L554.9 358.1 L553.7 393.3 H550.1 L548.9 358.1 Z" fill="#946A24"/>
+<path d="M575 338.3 H608 L594.5 358.1 L593.3 393.3 H589.7 L588.5 358.1 Z" fill="#946A24"/>
+<path d="M515.6 396.7 H548.6 L535.1 416.5 L533.9 451.7 H530.2 L529 416.5 Z" fill="#946A24"/>
+<path d="M555.2 396.7 H588.2 L574.7 416.5 L573.5 451.7 H569.9 L568.7 416.5 Z" fill="#946A24"/>
 </svg>
