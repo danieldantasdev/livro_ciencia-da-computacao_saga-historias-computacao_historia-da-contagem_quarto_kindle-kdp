@@ -209,7 +209,7 @@ O 191 do primeiro exemplo está em Smith e Karpinski, e os anos do terceiro, na 
 
 ## Exercícios
 
-Os números dos exercícios 1 e 2, o ano do 4 e a frase do 5 foram escolhidos pelo livro. O 608 do exercício 3 está numa pedra de verdade, e a edição digital dela foi consultada em dezembro de 2026.
+Os números dos exercícios 1 e 2, o ano do 4 e a frase do 5 foram escolhidos pelo livro. O 608 do exercício 3 está numa pedra de verdade, a de Kota Kapur. A edição digital da pedra foi consultada em dezembro de 2026 [@griffiths-kota-kapur].
 
 1. Diga que sinais pedem o 340 e o 304, primeiro com números brami e depois em casas. O que acontece com cada escrita se o sinal da casa vazia não existir?
 2. Troque de lugar, de todos os modos possíveis, os três sinais da parte de cima da @fig-duas-escritas-do-276. Depois faça o mesmo com os três algarismos da parte de baixo. Quantos valores diferentes saem em cada caso?
