@@ -32,7 +32,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Cunha de canto | O sinal de 10 dos números babilônicos, parecido com uma ponta de seta virada para a esquerda | |
 | Cunha vertical | O sinal de 1 dos números babilônicos | |
 | Divisões sucessivas | O método que passa um número para uma base: divide-se por ela, divide-se cada quociente, até um deles ser 0, e leem-se os restos do último para o primeiro | divisões repetidas |
-| Entalhe | Marca cortada que um relato explica, como a da faca do Estreito de Torres. É também o nome dos cortes em vara de contagem de que, numa das hipóteses, teriam vindo os sinais etruscos e, deles, os romanos | risco (sem relato de quem fez a marca) |
+| Entalhe | Marca cortada que um relato explica, como a da faca do Estreito de Torres. É também o nome dos cortes em vara de contagem de que, numa das hipóteses, teriam vindo os sinais etruscos e, deles, os romanos | risco (para a marca que um relato explica) |
 | Envelope | A bola oca de argila com fichas dentro, às vezes com marcas por fora | bula, bola de argila (depois da definição) |
 | Era | A conta dos anos a partir de um marco, como a de Harsha, numa pedra da Índia, e a Saka, em inscrições do Camboja e de Sumatra; o mesmo ano escrito vale datas diferentes em eras diferentes | |
 | Escrita chinesa clássica | A escrita chinesa dos números com um sinal para cada quantidade, de 1 a 9, e um para cada grupo: 10, 100, 1000 e 10 000; os sinais são quase os mesmos desde a dinastia Qin (221 a 206 a.C.) | |
