@@ -35,8 +35,8 @@ sh <clone-do-central>/codigos-fontes/testes-de-livro/executar-conferencias.sh . 
 | v0.1.0 | Estrutura inicial | lançada |
 | v0.2.0 | Parte I | lançada |
 | v0.3.0 | Parte II | lançada |
-| v0.4.0 | Parte III | em andamento |
-| v0.5.0 | Apêndices | a fazer |
+| v0.4.0 | Parte III | lançada |
+| v0.5.0 | Apêndices | em andamento |
 | v0.6.0 | Leitura final | a fazer |
 
 ## Fluxo de trabalho
