@@ -213,7 +213,7 @@ Os números dos exercícios 1 e 2, o ano do 4 e a frase do 5 foram escolhidos pe
 
 1. Diga que sinais pedem o 340 e o 304, primeiro com números brami e depois em casas. O que acontece com cada escrita se o sinal da casa vazia não existir?
 2. Troque de lugar, de todos os modos possíveis, os três sinais da parte de cima da @fig-duas-escritas-do-276. Depois faça o mesmo com os três algarismos da parte de baixo. Quantos valores diferentes saem em cada caso?
-3. Uma pedra de Kota Kapur, na ilha de Banka [@chrisomalis-tese], traz o ano 608 da era Saka [@griffiths-kota-kapur], a mesma das duas pedras de 604 da @tbl-datas-em-casas. A que ano d.C. ele pode corresponder? E se o 346 de Mankani fosse contado nessa era?
+3. A pedra de Kota Kapur, na ilha de Banka [@chrisomalis-tese], traz o ano 608 da era Saka [@griffiths-kota-kapur], a mesma das duas pedras de 604 da @tbl-datas-em-casas. A que ano d.C. ele pode corresponder? E se o 346 de Mankani fosse contado nessa era?
 4. Um museu anuncia uma placa de cobre com o ano 320, só em algarismos e escrito em casas, e diz que ela é a prova mais antiga dessa escrita. Pelo que aconteceu com as placas de Mankani, que três coisas você perguntaria antes de acreditar?
 5. Corrija a frase com o que o capítulo mostrou: "Os algarismos foram inventados em 876, em Gwalior, por Aryabhata, que copiou as varetas dos chineses; antes disso, os indianos não sabiam escrever números".
 

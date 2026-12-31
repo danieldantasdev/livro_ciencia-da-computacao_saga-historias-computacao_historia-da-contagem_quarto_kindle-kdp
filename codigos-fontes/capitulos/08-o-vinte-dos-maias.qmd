@@ -116,7 +116,7 @@ Como se escrevia, então, o que não era tempo? Números grandes parecem ter sid
 
 ### Quinze vintes
 
-David Stuart não conhece nenhuma coluna com uma casa de 400, mas o 400 existia na fala. David e Alejandra Bolles dão os nomes dos grupos numa gramática do maia de Yucatán: *kal* para 20, *bak* para 400 e *pic* para 8000 [@bolles-gramatica]. A página não traz data e foi consultada em dezembro de 2026. Os três números são as potências de vinte do capítulo [-@sec-contar-em-grupos]: 20, $20^2$ e $20^3$.
+David Stuart não conhece nenhuma coluna com uma casa de 400, mas o 400 existia na fala. David e Alejandra Bolles dão os nomes dos grupos numa gramática do maia de Yucatán: *kal* para 20, *bak* para 400 e *pic* para 8000 [@bolles-gramatica]. A página da gramática não traz data e foi consultada em dezembro de 2026. Os três números são as potências de vinte do capítulo [-@sec-contar-em-grupos]: 20, $20^2$ e $20^3$.
 
 Os Bolles tiram os exemplos de textos da época colonial, escritos por maias. Ali, 28 anos se dizem *um vinte, e oito*. E 384 anos, *quinze vintes, e quatro vintes, e quatro*: $15 \times 20 + 4 \times 20 + 4 = 300 + 80 + 4 = 384$ [@bolles-gramatica].
 
