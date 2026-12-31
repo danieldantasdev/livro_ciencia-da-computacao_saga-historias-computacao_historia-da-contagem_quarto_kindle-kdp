@@ -174,7 +174,7 @@ As situações dos exercícios foram montadas pelo livro.
 1. Há quatro pedras no monte, uma para cada ovelha que saiu de manhã. Na volta do rebanho, duas ovelhas passam juntas pela porteira, e o pastor tira uma pedra só para as duas. Para cada uma das outras três, ele tira uma pedra. O monte acaba, e ele conclui: "Não ficou nada sem par; então voltaram tantas quantas saíram". O que está errado?
 2. Ana combinou o rebanho dela, um a um, com um monte de pedras. Depois trocou o monte por um feixe de varetas, pondo uma vareta para cada pedra. Mais tarde, Bento combinou o rebanho dele, um a um, com o feixe. Os dois rebanhos têm a mesma quantidade? Use duas vezes o @thm-mesmo-monte, o do mesmo monte.
 3. No vale do Sibil, na Nova Guiné, a volta tem 27 posições: os dedos de uma mão vão de 1 a 5, e depois vêm punho (6), antebraço (7), cotovelo (8), braço (9), ombro (10), pescoço (11), orelha (12), olho (13) e nariz (14). Dali a contagem desce pelo outro lado, na ordem inversa [@craig-contagem-pelo-corpo]. Que posição é o cotovelo do segundo lado? E quantas coisas há se a contagem deu uma volta inteira, recomeçou na primeira mão e parou no punho dela?
-4. Uma equipe quer repetir, noutra aldeia dos pirahãs, o teste da fila de carretéis. Que duas coisas ela precisa verificar antes, para que o resultado não receba as objeções que os dois lados já trocaram? E o que ele deixaria de mostrar, se faltasse cada uma?
+4. Uma equipe quer repetir, noutra aldeia dos pirahãs, o teste da fila de carretéis. Que duas coisas ela precisa verificar antes, para que o resultado não receba as objeções que os dois lados já trocaram? E, sem cada uma dessas verificações, o que o resultado deixaria de mostrar?
 
 ## Gabarito dos exercícios {.unnumbered}
 

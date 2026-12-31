@@ -79,7 +79,7 @@ As fichas ficaram famosas por causa de uma explicação de Schmandt-Besserat, qu
 
 Quase todas as fontes deste capítulo aceitam a primeira parte, ao menos em linhas gerais. Woods, que vê problemas na explicação, diz que só uma coisa se pode afirmar com alguma certeza: as marcas dos envelopes têm relação com os sinais dos números [@woods-escrita-mesopotamica]. Englund escreve que as fichas simples são precursoras desses sinais [@englund-uruk-tardio].
 
-A segunda parte é outra história. Um dos exemplos mais convincentes da autora é um disco com uma cruz, muito parecido com o sinal que mais tarde queria dizer "ovelha". Se a ficha também valia uma ovelha, deveria aparecer aos montes, numa região que criava tantos rebanhos. O arqueólogo Paul Zimansky foi contar no catálogo dela, de mais de 7 mil fichas, e achou 15. As que ela lia como "prego" eram 60. Ele não acha crível que se registrassem mais pregos que rebanhos. A resenha dele, de 1993, foi consultada numa cópia no site do projeto arqueológico de Urkesh [@zimansky-resenha]. Este livro não consultou o catálogo.
+A segunda parte é outra história. Um dos exemplos mais convincentes da autora é um disco com uma cruz, muito parecido com o sinal que mais tarde queria dizer "ovelha". Se a ficha também valia uma ovelha, deveria aparecer aos montes, numa região que criava tantos rebanhos. O arqueólogo Paul Zimansky foi contar no catálogo dela, de mais de 7 mil fichas, e achou 15. As que ela lia como "prego" eram 60. Ele não acha crível que se registrassem mais pregos que rebanhos. A resenha dele, de 1993, foi consultada numa cópia no site do projeto arqueológico de Urkesh [@zimansky-resenha]. Este livro não consultou o catálogo de Schmandt-Besserat.
 
 Há mais objeções. Schmandt-Besserat dizia que havia fichas complexas dentro de envelopes [@schmandt-besserat-fichas]. Englund responde que, no fim do período de Uruk, elas não aparecem dentro dos envelopes, talvez sem nenhuma exceção, e que não fizeram parte do caminho até a escrita [@englund-uruk-tardio].
 
@@ -120,7 +120,7 @@ A @tbl-marca-redonda mostra um caso. O sinal é um só, uma marca redonda pequen
 
 : Três valores do mesmo sinal em tabuletas de Uruk e em outras da mesma época [@englund-contas-de-uruk]. {#tbl-marca-redonda}
 
-Não mudava só a unidade, mas o tamanho do grupo. Para os potes, a marca redonda vale 10 vezes o sinal de 1. Para a cevada, vale 6 vezes. Antes se pensava que fosse 10 também nos cereais. Quando Jöran Friberg percebeu que era 6, conta Englund, muitos registros puderam ser lidos, ao menos em parte [@englund-contas-de-uruk]. Este livro não consultou esse trabalho de Friberg.
+Não mudava só a unidade, mas o tamanho do grupo. Para os potes, a marca redonda vale 10 vezes o sinal de 1. Para a cevada, vale 6 vezes. Antes se pensava que fosse 10 também nos cereais. Quando Jöran Friberg percebeu que era 6, conta Englund, muitos registros puderam ser lidos, ao menos em parte [@englund-contas-de-uruk]. Este livro não consultou o trabalho em que Friberg mostrou isso.
 
 Havia ao menos cinco sistemas de numeração. Um era o de sessenta, com os grupos do capítulo [-@sec-contar-em-grupos]: 1, 10, 60, 600 e 3600. Outro ia igual até 60 e depois mudava: 120, 1200 e 7200. No primeiro se contavam animais, pessoas, ferramentas e potes. No segundo, produtos de cereal, queijos e, ao que parece, peixe fresco [@woods-escrita-mesopotamica]. O grão medido, como a cevada da tabela, seguia outro, o do grupo de 6 [@englund-contas-de-uruk]. Uma única tabuleta, a de Kushim, usa cinco sistemas [@renn-kushim].
 

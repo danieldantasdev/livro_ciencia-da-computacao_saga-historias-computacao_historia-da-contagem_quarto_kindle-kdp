@@ -363,7 +363,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - ninguém sabe ao certo por que 60: o capítulo traz os divisores e, como palpite antigo, a junção de dois sistemas; a explicação de Neugebauer pelos pesos e medidas entra como hipótese que Powell recusa e que, segundo Høyrup, Thureau-Dangin já tinha afastado em 1932 (acrescentada em 30/12/2026); a contagem nas falanges sai, porque nenhuma fonte aberta a mostra entre os sumérios;
   - o "quatre-vingts" entra como vestígio da contagem por vinte, com a origem discutida, sem a herança gaulesa;
   - segundo Lombardi, o minuto nasceu na divisão do grau, com técnicas vindas dos babilônios, e só séculos depois entrou no uso diário; o capítulo não diz que os babilônios dividiram a hora, mas conta que Cajori, em 1919, registrava essa versão, porque as duas fontes contam origens diferentes (acrescentado em 30/12/2026).
-- **"Contar em grupos", o destino de cada divergência do relatório de fontes (30/12/2026):**
+- **"Contar em grupos", o destino de cada divergência do relatório de fontes (30/12/2026, revisto em 31/12/2026):**
   - vão ao capítulo, com o nome de quem defende cada versão: o que é uma base (Chrisomalis e Comrie), como o 60 chegou à hora (Cajori e Lombardi), as hipóteses sobre a escolha do 60 e a contagem pelos dedos que leva ao quatro ou ao oito (Dixon e Kroeber, Bender e Beller, e Comrie);
   - a origem do vinte no francês vai como discutida, com a avaliação de Price; quem o teria levado à França (celtas ou normandos, como a Academia Francesa acha possível, ou povos de língua parente do basco, que Garczyński lembra) fica de fora, porque Avanzi e Thibault recusam a origem gaulesa e nenhuma fonte decide;
   - ficam de fora quem fundou e quem deu nome aos Quinze-Vingts (a Academia Francesa diz que São Luís fundou a casa; Avanzi e Thibault, que Luís XI lhe deu o nome) e a data exata: o exercício só usa o século XIII, da prefeitura de Paris, e o número de membros;
@@ -408,14 +408,14 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - fica de fora a data que a CDLI dá à tabuada HS 217a, de cerca de 1400 a 1100 a.C., que destoa do intervalo de mais de mil anos sem o sistema: o capítulo dá o intervalo como afirmação de Chrisomalis, com o "ao que parece" dele;
   - ficam de fora o que traz o prisma AO 8865 do Louvre (quadrados e cubos, segundo o museu; raízes, segundo Proust e a CDLI) e o ano do artigo de Rawlinson (1854 ou 1855), porque o capítulo não usa nenhum dos dois;
   - sai a seção 2.5 de Michelle Manes: o capítulo não precisou dela, e a afirmação do primeiro sistema posicional vai só com o nome de Chrisomalis.
-- **"O vinte dos maias", o que as fontes mudaram (29/12/2026, revisto em 30/12/2026):**
+- **"O vinte dos maias", o que as fontes mudaram (29/12/2026, revisto em 31/12/2026):**
   - os números maias em casas que sobraram contam só tempo; por isso 47 e 276 são dias, e com duas casas a conta é a da base vinte;
   - a terceira casa vale 360; o livro não diz que havia escrita em casas na base vinte pura, porque David Stuart e Chrisomalis não conhecem documento que a mostre. O 400 aparece na fala e no relato de Diego de Landa sobre o cacau;
   - o número real é o 236 do Códice de Dresden, escrito 11 sobre 16. O 16, gasto na página 49, foi conferido nas fotos do original: está nítido nas páginas 46 e 50, e a figura redesenha a 50;
   - a terceira casa de 360 é mostrada com uma soma do próprio códice, 326 + 250 = 576, e não só afirmada;
   - Landa entra pela edição de Tozzer, citada por Chrisomalis, e as cartas de Rafinesque, pelo estudo de George Stuart: as edições no Internet Archive não são fonte do capítulo;
   - os pontos e as barras não são ditos invenção maia: segundo Chrisomalis, os zapotecas já os usavam, com datas discutidas, e os olmecas ficam fora por falta de prova. Se a escrita maia é um sistema posicional completo é contado como divergência.
-- **"O vinte dos maias", o destino de cada divergência do relatório de fontes (30/12/2026):**
+- **"O vinte dos maias", o destino de cada divergência do relatório de fontes (30/12/2026, revisto em 31/12/2026):**
   - vão ao capítulo, com o nome de quem defende cada versão: a data dos primeiros pontos e barras zapotecas e se a coluna maia é um sistema posicional;
   - ficam de fora as datas da estela 2 de Chiapa de Corzo (de 37 a 34 a.C., conforme o autor, ou 182 d.C., leitura que Milbrath registra) e da estela C de Tres Zapotes (32 ou 31 a.C.), e qual das duas é a mais antiga, porque o capítulo não fala delas;
   - fica de fora se os zapotecas vieram mesmo antes: o estudo de San Bartolo, de Stuart, Hurst e outros, diz que já não se pode apontar uma região só, e Milbrath traz outra data para a estela 12 de Monte Albán. O assunto do capítulo é a escrita maia, e não onde os sinais nasceram; por isso ele só atribui a ordem a Chrisomalis e conta a dúvida sobre a pedra mais antiga;
@@ -426,7 +426,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - o enunciado vale de 1 em diante, com o primeiro algarismo diferente de 0; o zero entra por convenção, numa frase;
   - o exemplo real é o engano de base da tabuleta M. 8613, de Mari, contado por Chambon. A passagem da contagem comum da Mesopotâmia para a escrita em casas não serve de exemplo, porque as duas são de base sessenta;
   - o capítulo não diz quem provou primeiro, porque nenhuma fonte aberta o diz; cita Pascal, por volta de 1654, e Caramuel, em 1670, por tratarem de outras bases. Cauchy não entra, e Harriot, ligado só ao binário nas fontes abertas, fica para o volume do binário.
-- **"Quantos de cada", o que as fontes mudaram (29/12/2026, revisto em 30/12/2026):**
+- **"Quantos de cada", o que as fontes mudaram (29/12/2026, revisto em 31/12/2026):**
   - o exemplo dos ossos é o 164, e não o 276, porque nenhuma fonte aberta mostra o sinal de 70 deles;
   - o livro não diz que cada grupo maior pede um sinal novo: há sinais para 10, 100, 1 000 e 10 000, e dali para cima se contam os dez mil;
   - o grupo que falta não era escrito (206 era "dois, cem, seis"); o sinal chinês de zero e a data dele ficam para o volume do zero;
