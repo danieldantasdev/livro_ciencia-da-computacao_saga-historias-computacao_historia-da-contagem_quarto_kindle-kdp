@@ -160,7 +160,7 @@ A ideia também apareceu longe dali. A escrita tradicional dos números em tâmi
 
 ### Na mesa, varetas
 
-Os sinais serviam para escrever. Para calcular, a China tinha varetas, em geral de bambu, arrumadas sobre uma superfície. Elas formavam números em casas de base dez, como os nossos, e a casa sem nada ficava vazia. Chrisomalis recua esse uso até cerca de 400 a.C., por causa de moedas com números na forma das varetas [@chrisomalis-tese].
+Os sinais serviam para escrever. Para calcular, a China tinha varetas, em geral de bambu, arrumadas sobre uma superfície. Elas formavam números em casas de base 10, como os nossos, e a casa sem nada ficava vazia. Chrisomalis recua esse uso até cerca de 400 a.C., por causa de moedas com números na forma das varetas [@chrisomalis-tese].
 
 Alexei Volkov desconfia da prova. Com varetas, o 6 se faz com uma deitada e outra em pé. Ele cita uma tabela de Chen Liangzuo com números tirados de moedas. Nela, 31 números têm algum sinal de 5 a 9. Só um, o 657, traz esses sinais na forma das varetas; os outros 30 usam os sinais comuns da escrita [@volkov-varetas]. Este livro não consultou Chen. Para Volkov, o uso só é seguro a partir do século III ou do começo do II a.C. [@volkov-varetas].
 
@@ -186,7 +186,7 @@ Os três exemplos foram montados pelo livro.
 - Num sistema multiplicativo, cada quantidade forma um par com o sinal do seu grupo, menos as unidades, que ficam sozinhas; multiplica-se cada par e soma-se tudo. Num aditivo, o sinal do grupo se repete. Num posicional, o lugar diz o grupo.
 - O grupo que falta não se escreve: 206 é *dois, cem, seis*. Não há dúvida, porque o sinal do grupo está escrito ao lado da quantidade. No chinês moderno, a prosa comum e a fala costumam pôr uma palavra no vão.
 - No casco da caçada de Wu Ding, de cerca de 1200 a.C., 164 cabe em três sinais, e o 60 é um 10 com um 6 embaixo. O 20, o 30 e o 40 fugiam à regra: repetiam o traço do 10.
-- A fala faz quase o mesmo: em "quatro mil", o "quatro" diz quantos, e o "mil", de quê. As varetas, usadas para calcular, formavam números em casas, na base dez. Volkov só garante esse uso a partir do século III ou do começo do II a.C.; Chrisomalis o recua até cerca de 400 a.C.
+- A fala faz quase o mesmo: em "quatro mil", o "quatro" diz quantos, e o "mil", de quê. As varetas, usadas para calcular, formavam números em casas, na base 10. Volkov só garante esse uso a partir do século III ou do começo do II a.C.; Chrisomalis o recua até cerca de 400 a.C.
 
 ## Exercícios
 

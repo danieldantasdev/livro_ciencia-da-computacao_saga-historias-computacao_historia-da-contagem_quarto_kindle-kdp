@@ -129,10 +129,10 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 - **Objetivo:** explicar a ideia de base pelos grupos de dez, de vinte e de sessenta, com o binário só citado.
 - **Fontes:**
   - [Bernard Comrie, "Numeral Bases", World Atlas of Language Structures, 2013](https://wals.info/chapter/131): lida. Numa amostra de 196 línguas, 125 contam por dez, 22 misturam vinte e cem e 20 contam só por vinte.
-  - [Stephen Chrisomalis, *Numerical Notation: A Comparative History*](https://assets.cambridge.org/97805218/78180/excerpt/9780521878180_excerpt.pdf): lida em parte (pp. 1–10). A definição de base pelas potências e a base dez como comum, mas não universal.
-  - [Roland B. Dixon e A. L. Kroeber, "Numeral Systems of the Languages of California", 1907](https://archive.org/stream/jstor-659483/659483_djvu.txt): lida em parte (pp. 663, 665–669 e 684–685). Um dialeto do yuki, com palavras tiradas dos dedos, contava de quatro em quatro: ter dez dedos não obriga à base dez.
+  - [Stephen Chrisomalis, *Numerical Notation: A Comparative History*](https://assets.cambridge.org/97805218/78180/excerpt/9780521878180_excerpt.pdf): lida em parte (pp. 1–10). A definição de base pelas potências e a base 10 como comum, mas não universal.
+  - [Roland B. Dixon e A. L. Kroeber, "Numeral Systems of the Languages of California", 1907](https://archive.org/stream/jstor-659483/659483_djvu.txt): lida em parte (pp. 663, 665–669 e 684–685). Um dialeto do yuki, com palavras tiradas dos dedos, contava de quatro em quatro: ter dez dedos não obriga à base 10.
   - [Mathieu Avanzi e André Thibault, sobre o sistema vigesimal em francês, 2019](https://hal.sorbonne-universite.fr/hal-02531919v1/document): lida em parte (resumo, pp. 1–4 e 14–16). O "quatre-vingts" como vestígio da contagem por vinte, de origem sem conclusão firme.
-  - [Michael A. Lombardi, sobre a divisão da hora em 60 minutos, 2007](https://www.scientificamerican.com/article/experts-time-division-days-hours-minutes/): lida. O 60 no ângulo e na hora, os seis primeiros divisores e o fato de não se saber por que 60 foi escolhido. A data que dá para a base sessenta não se usa.
+  - [Michael A. Lombardi, sobre a divisão da hora em 60 minutos, 2007](https://www.scientificamerican.com/article/experts-time-division-days-hours-minutes/): lida. O 60 no ângulo e na hora, os seis primeiros divisores e o fato de não se saber por que 60 foi escolhido. A data que dá para a base 60 não se usa.
   - [Jöran Friberg, "Three thousand years of sexagesimal numbers in Mesopotamian mathematical texts", 2019](https://link.springer.com/article/10.1007/s00407-019-00221-3): lida em parte (resumo e começo da conclusão). A contagem por sessenta já no fim do quarto milênio a.C., alternando grupos de 10 e de 6.
   - [Jens Høyrup, "As the Outsider Walked In", 2010](https://rucforsk.ruc.dk/ws/files/31560363/Hoyrup_2010_c_As_the_Outside_Walked_In_preprint.pdf): lida em parte (resumo, pp. 2, 12 e 19–22). Segundo ele, Thureau-Dangin mostrou em 1932 que o 60 não partiu dos pesos e medidas.
   - [Mike Barrus e W. Edwin Clark, *Elementary Number Theory*, seção 1.5](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Elementary_Number_Theory_(Barrus_and_Clark)/01%3A_Chapters/1.05%3A_The_Division_Algorithm): lida em parte (enunciado e prova). A divisão com resto, só para comparar: a licença proíbe o uso comercial.
@@ -207,7 +207,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 
 | Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
 | --- | --- | --- |
-| Sistema aditivo | figura geométrica: os sinais de 276 separados por valor | adição e a base dez |
+| Sistema aditivo | figura geométrica: os sinais de 276 separados por valor | adição e a base 10 |
 | Quantidade de sinais de um número | figura geométrica: a mesma do conceito anterior, com a contagem de cada grupo | sistema aditivo |
 
 #### Capítulo: A posição muda o valor
@@ -252,7 +252,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 
 | Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
 | --- | --- | --- |
-| Sistema multiplicativo | árvore: 276 aberto em 2 centenas, 7 dezenas e 6 unidades | multiplicação e a base dez |
+| Sistema multiplicativo | árvore: 276 aberto em 2 centenas, 7 dezenas e 6 unidades | multiplicação e a base 10 |
 
 #### Capítulo: O vinte dos maias
 
@@ -261,7 +261,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (pp. 52, 298 e 419–453). Os sinais, quem os usava antes dos maias, as colunas que só contam tempo, a leitura que nega a posição, a invenção independente na Mesoamérica e o trecho de Diego de Landa sobre o cacau, em inglês, na edição de Tozzer, de 1941.
   - [Fotos do Códice de Dresden, no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Dresden_Codex_WDL11621.pdf): lidas em parte (pp. 46, 49, 50, 72 e 73 do códice). Os números das figuras e do texto, vistos no original: 236, 90, 250 e 8; 326, 576 e 584; 390, escrito 19 e 10; 130, 260 e 455.
   - [Ernst Förstemann, comentário do Códice de Dresden, 1906](https://www.gutenberg.org/ebooks/43519): lida em parte (pp. 24, 46–58 e 71–73 do códice). Os dias de Vênus, os totais e a série de 65 em 65.
-  - [David Stuart, "The Misunderstanding of Maya Math", 2012](https://mayadecipherment.com/2012/05/02/the-misunderstanding-of-maya-math/): lida, com os comentários. A base vinte pura por posição, que ele não conhece em nenhum documento, e a ressalva de Nick Hopkins.
+  - [David Stuart, "The Misunderstanding of Maya Math", 2012](https://mayadecipherment.com/2012/05/02/the-misunderstanding-of-maya-math/): lida, com os comentários. A base 20 pura por posição, que ele não conhece em nenhum documento, e a ressalva de Nick Hopkins.
   - [Sylvanus Griswold Morley, *An Introduction to the Study of the Maya Hieroglyphs*, 1915](https://www.gutenberg.org/ebooks/43491): lida em parte (pp. 37–134, por trechos). A comparação com a nossa escrita, a terceira casa, o autor maia do século XVIII e o 390 escrito 19 e 10, notado por Bowditch em 1910 (nota 78).
   - [George E. Stuart, "The Beginning of Maya Hieroglyphic Study", 1989](https://www.mesoweb.com/bearc/cmr/RRAMW29.pdf): lida em parte (pp. 15, 16, 18 e 21). As cartas de Rafinesque sobre os pontos e as barras e McCulloh, que já dizia maia o códice em 1829.
   - [Robert Cahn e Marcus Winter, "The San José Mogote Danzante", 1993](https://journals.iai.spk-berlin.de/index.php/indiana/article/download/1813/1451): lida em parte. A data contestada da pedra que seria a mais antiga.
@@ -283,11 +283,11 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [Wissam Raji, *Elementary Number Theory*, seção 1.4](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Elementary_Number_Theory_(Raji)/01%3A_Introduction/1.04%3A_Representations_of_Integers_in_Different_Bases): lida (a seção). A prova para comparar, com licença que permite uso comercial. Três descuidos dela não entram no livro: excluir os números de uma casa só; não dizer, na unicidade, que a casa comparada é a primeira diferente a contar da direita; e chamar de positivos quocientes que terminam em 0.
   - [Charles Staats III, "Positional Notation for Natural Numbers in an Arbitrary Base", 2023](https://www.isa-afp.org/entries/DigitsInBase.html): lida em parte (os enunciados). As hipóteses completas do enunciado.
   - [Donald E. Knuth, *The Art of Computer Programming*, v. 2, seção 4.1](https://www.informit.com/articles/article.aspx?p=2221791): lida (o trecho aberto). A história das bases em geral, com Pascal e Caramuel.
-  - [Blaise Pascal, "De numeris multiplicibus", na edição de 1923](https://archive.org/details/uvresdeblaisepas03pasc): lida em parte (pp. 311–322 e 329–338, com a introdução dos editores). A base dez como escolha, e não necessidade, e a data do escrito.
+  - [Blaise Pascal, "De numeris multiplicibus", na edição de 1923](https://archive.org/details/uvresdeblaisepas03pasc): lida em parte (pp. 311–322 e 329–338, com a introdução dos editores). A base 10 como escolha, e não necessidade, e a data do escrito.
   - [Juan Caramuel, *Mathesis biceps*, 1670](https://archive.org/details/bub_gb_kXI6KqucqyoC): lida em parte (o índice da "Arithmetica", as pp. XLIV–XLV, 93 e 94 e trechos). As contas em outras bases.
   - [Georg Cantor, "Ueber die einfachen Zahlensysteme", 1869](https://archive.org/details/zeitschriftfurma1418unse): lida em parte (§§ 1 a 3 e a última página). Um resultado mais geral, que inclui o do capítulo.
   - [Grégory Chambon, "Notations de nombres et pratiques de calcul en Mésopotamie", 2012](https://www.numdam.org/item/10.24033/rhm.166.pdf): lida em parte (pp. 5–32). O engano de base na tabuleta M. 8613, de Mari.
-  - [Christine Proust, "Numération centésimale de position à Mari", 2002](https://sepoa.fr/wp/wp-content/uploads/2021/06/fm-6-entier.pdf): lida (o artigo). A tabuleta M. 7857, que põe a base sessenta ao lado da escrita decimal.
+  - [Christine Proust, "Numération centésimale de position à Mari", 2002](https://sepoa.fr/wp/wp-content/uploads/2021/06/fm-6-entier.pdf): lida (o artigo). A tabuleta M. 7857, que põe a base 60 ao lado da escrita decimal.
   - Anton Glaser, *History of Binary and Other Nondecimal Numeration*, 1981: não li (livro impresso). Poderia dizer quem primeiro provou o resultado.
 - **Exemplo ou figura:** 4 000 na base 60 vira 1:6:40, porque 1 × 3 600 + 6 × 60 + 40 = 4 000; o texto faz também o caminho de volta. O caso real é o da tabuleta M. 8613, de Mari: o escriba leu 13:48, que são 828, como 1348. Figura: a conta passo a passo, dividindo por 60 até o quociente ser 0 (66 e resto 40; 1 e resto 6; 0 e resto 1), com os restos lidos do último para o primeiro.
 - **Matemática:** demonstra que as divisões sucessivas acabam e que os restos formam a escrita do número; e que, em cada base a partir de 2, todo número de 1 em diante tem uma escrita com o primeiro algarismo diferente de 0, e só uma; o zero se escreve 0 por convenção. Apoia-se na demonstração do capítulo "Contar em grupos".
@@ -314,7 +314,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [E. Hultzsch, edição das duas inscrições de Gwalior](https://jainqq.org/pagetext/Epigraphia_Indica_Vol_01/032555/177): lida em parte (pp. 160–162), em cópia de terceiros. O 270, o 187 e o 50, por extenso e em algarismos.
   - [Arlo Griffiths, edição da pedra de Palembang, N. 159](https://dharmalekha.info/texts/INSIDENK00159): lida. O ano 604 da era Saka.
   - [Arlo Griffiths, edição da pedra de Kota Kapur, N. 50](https://dharmalekha.info/texts/INSIDENK00050): lida. O ano 608 da era Saka, do exercício 3.
-  - [Kim Plofker e outros quatro autores, resposta sobre o manuscrito de Bakhshali, 2017](https://journals.library.ualberta.ca/hssa/index.php/hssa/article/view/22): lida em parte (pp. 134–138, 142–143 e 145). Os textos indianos dos primeiros séculos d.C. que descrevem casas de base dez.
+  - [Kim Plofker e outros quatro autores, resposta sobre o manuscrito de Bakhshali, 2017](https://journals.library.ualberta.ca/hssa/index.php/hssa/article/view/22): lida em parte (pp. 134–138, 142–143 e 145). Os textos indianos dos primeiros séculos d.C. que descrevem casas de base 10.
   - [Walter Eugene Clark, tradução do *Aryabhatiya*, 1930](https://en.wikisource.org/wiki/%C4%80ryabha%E1%B9%AD%C4%ABya_of_%C4%80ryabha%E1%B9%ADa): lida em parte (prefácio e a nota sobre a escrita de números com letras). A data de 499 e se Aryabhata escrevia em casas.
   - [Agathe Keller, comunicação sobre a escrita dos números na Índia, 2006](https://shs.hal.science/halshs-00150726): lida quase inteira. A regra das casas em Aryabhata e a hipótese de Filliozat.
   - Richard Salomon, *Indian Epigraphy*, 1998: não li (livro impresso). Decidiria sobre a placa de 346 e a primeira data com posição na Índia.
@@ -366,7 +366,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - ficam de fora os harpões achados na camada, porque o capítulo não fala deles;
   - Marshack é chamado de jornalista, como em Huylebrouck e em Rosenberg; o "arqueólogo de Harvard" do folheto do museu fica de fora, porque Huylebrouck conta que o posto em Harvard veio depois.
 - **"Contar em grupos", o que as fontes mudaram (29/12/2026):**
-  - a ligação da base dez com os dez dedos é hipótese; o que se afirma é que em muitas línguas os nomes de alguns números vêm de mãos e pés, com um dialeto do yuki, da Califórnia, que contava de quatro em quatro, como contraexemplo (redação acertada em 30/12/2026);
+  - a ligação da base 10 com os dez dedos é hipótese; o que se afirma é que em muitas línguas os nomes de alguns números vêm de mãos e pés, com um dialeto do yuki, da Califórnia, que contava de quatro em quatro, como contraexemplo (redação acertada em 30/12/2026);
   - ninguém sabe ao certo por que 60: o capítulo traz os divisores e, como palpite antigo, a junção de dois sistemas; a explicação de Neugebauer pelos pesos e medidas entra como hipótese que Powell recusa e que, segundo Høyrup, Thureau-Dangin já tinha afastado em 1932 (acrescentada em 30/12/2026); a contagem nas falanges sai, porque nenhuma fonte aberta a mostra entre os sumérios;
   - o "quatre-vingts" entra como vestígio da contagem por vinte, com a origem discutida, sem a herança gaulesa;
   - segundo Lombardi, o minuto nasceu na divisão do grau, com técnicas vindas dos babilônios, e só séculos depois entrou no uso diário; o capítulo não diz que os babilônios dividiram a hora, mas conta que Cajori, em 1919, registrava essa versão, porque as duas fontes contam origens diferentes (acrescentado em 30/12/2026).
@@ -374,7 +374,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - vão ao capítulo, com o nome de quem defende cada versão: o que é uma base (Chrisomalis e Comrie), como o 60 chegou à hora (Cajori e Lombardi), as hipóteses sobre a escolha do 60 e a contagem pelos dedos que leva ao quatro ou ao oito (Dixon e Kroeber, Bender e Beller, e Comrie);
   - a origem do vinte no francês vai como discutida, com a avaliação de Price; quem o teria levado à França (celtas ou normandos, como a Academia Francesa acha possível, ou povos de língua parente do basco, que Garczyński lembra) fica de fora, porque Avanzi e Thibault recusam a origem gaulesa e nenhuma fonte decide;
   - ficam de fora quem fundou e quem deu nome aos Quinze-Vingts (a Academia Francesa diz que São Luís fundou a casa; Avanzi e Thibault, que Luís XI lhe deu o nome) e a data exata: o exercício só usa o século XIII, da prefeitura de Paris, e o número de membros;
-  - fica de fora a data de cerca de 2000 a.C. que Lombardi dá à base sessenta: Friberg e Høyrup a põem no quarto milênio a.C., e Powell dá 2050 a.C. à escrita por posição, e não à contagem;
+  - fica de fora a data de cerca de 2000 a.C. que Lombardi dá à base 60: Friberg e Høyrup a põem no quarto milênio a.C., e Powell dá 2050 a.C. à escrita por posição, e não à contagem;
   - fica de fora a frase do MacTutor de que a junção de 12 e 5 talvez seja a explicação mais aceita, porque a mesma página diz que nenhuma convenceu.
 - **"Os sinais que se somam", o que as fontes mudaram (29/12/2026):**
   - a demonstração vale só para a hieroglífica comum e até 999 999; a hierática entra em um parágrafo, como a saída egípcia para escrever menos;
@@ -416,8 +416,8 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - ficam de fora o que traz o prisma AO 8865 do Louvre (quadrados e cubos, segundo o museu; raízes, segundo Proust e a CDLI) e o ano do artigo de Rawlinson (1854 ou 1855), porque o capítulo não usa nenhum dos dois;
   - sai a seção 2.5 de Michelle Manes: o capítulo não precisou dela, e a afirmação do primeiro sistema posicional vai só com o nome de Chrisomalis.
 - **"O vinte dos maias", o que as fontes mudaram (29/12/2026, revisto em 31/12/2026):**
-  - os números maias em casas que sobraram contam só tempo; por isso 47 e 276 são dias, e com duas casas a conta é a da base vinte;
-  - a terceira casa vale 360; o livro não diz que havia escrita em casas na base vinte pura, porque David Stuart e Chrisomalis não conhecem documento que a mostre. O 400 aparece na fala e no relato de Diego de Landa sobre o cacau;
+  - os números maias em casas que sobraram contam só tempo; por isso 47 e 276 são dias, e com duas casas a conta é a da base 20;
+  - a terceira casa vale 360; o livro não diz que havia escrita em casas na base 20 pura, porque David Stuart e Chrisomalis não conhecem documento que a mostre. O 400 aparece na fala e no relato de Diego de Landa sobre o cacau;
   - o número real é o 236 do Códice de Dresden, escrito 11 sobre 16. O 16, gasto na página 49, foi conferido nas fotos do original: está nítido nas páginas 46 e 50, e a figura redesenha a 50;
   - a terceira casa de 360 é mostrada com uma soma do próprio códice, 326 + 250 = 576, e não só afirmada;
   - Landa entra pela edição de Tozzer, citada por Chrisomalis, e as cartas de Rafinesque, pelo estudo de George Stuart: as edições no Internet Archive não são fonte do capítulo;
@@ -431,7 +431,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
 - **"De uma base para outra", o que as fontes mudaram (29/12/2026, revisto em 31/12/2026):**
   - a conta para quando o quociente é 0, e não quando "não sobra nada": o último resto de 4 000 é 1;
   - o enunciado vale de 1 em diante, com o primeiro algarismo diferente de 0; o zero entra por convenção, numa frase;
-  - o exemplo real é o engano de base da tabuleta M. 8613, de Mari, contado por Chambon. A passagem da contagem comum da Mesopotâmia para a escrita em casas não serve de exemplo, porque as duas são de base sessenta;
+  - o exemplo real é o engano de base da tabuleta M. 8613, de Mari, contado por Chambon. A passagem da contagem comum da Mesopotâmia para a escrita em casas não serve de exemplo, porque as duas são de base 60;
   - os dois-pontos entre as casas, até aqui só da base 60, passam a valer neste capítulo para qualquer base, porque a mesma fila de casas é lida em várias; as colunas maias, que não têm uma base só, continuam como no capítulo "O vinte dos maias", com as quantidades separadas por vírgulas;
   - o capítulo não diz quem provou primeiro, porque nenhuma fonte aberta o diz; cita Pascal, em 1654 segundo os editores dele, e Caramuel, em 1670, por tratarem de outras bases. Cauchy não entra, e Harriot, ligado só ao binário nas fontes abertas, fica para o volume do binário;
   - quatro divergências são contadas no texto: a escrita do 0 (Staats o deixa sem casa nenhuma, e o livro escreve 0), a data do texto de Pascal (1654 para os editores, por volta de 1658 para Knuth), quem tratou primeiro das bases em geral (Pascal, para Knuth; Caramuel, na exposição sistemática, para os editores de Pascal) e para que servia a tabuleta M. 7857 (Proust e Chambon);

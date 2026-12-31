@@ -91,7 +91,7 @@ O mesmo raciocínio, com os dois pares trocados, mostra que $h$ não é maior qu
 
 Em outras palavras: não, Caio e Dora não podem chegar a resultados diferentes, se os dois forem até o fim. Um grupo a mais pediria mais ovelhas do que há, e um grupo a menos deixaria soltas ovelhas que ainda formam um grupo. Isso não depende de quais ovelhas cada um escolheu.
 
-É a mesma conta da divisão com resto: 47 dividido por 10 dá 4, e o resto é 7. A fala diz isso com palavras, quatro dezenas e sete; a conta que corresponde a elas é $4 \times 10 + 7$. O resultado aparece, com outra demonstração, no livro didático de Mike Barrus e W. Edwin Clark, consultado numa página que não traz a data do original [@barrus-clark-divisao]. Nenhuma fonte deste capítulo, na parte consultada, diz quem o provou primeiro.
+É a mesma conta da divisão com resto: 47 dividido por 10 dá 4, e o resto é 7. A fala diz isso com palavras, quatro dezenas e sete; a conta que corresponde a elas é $4 \times 10 + 7$. O resultado aparece, com outra demonstração, no livro didático de Mike Barrus e W. Edwin Clark, consultado em dezembro de 2026 numa página que não traz a data do original [@barrus-clark-divisao]. Nenhuma fonte deste capítulo, na parte consultada, diz quem o provou primeiro.
 
 ### Grupos de grupos
 
