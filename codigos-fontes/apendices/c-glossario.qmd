@@ -19,7 +19,7 @@ Cada verbete traz a definição do termo e, no fim, o capítulo, ou os capítulo
 :   Cada nível, quando se fazem grupos de grupos; no primeiro andar juntam-se as próprias coisas, e em cada um dos seguintes, os grupos do andar de baixo. Capítulo\ [-@sec-contar-em-grupos].
 
 **Base**
-:   O tamanho do grupo com que se conta, seja com as próprias coisas, na fala ou na escrita; é um número inteiro de 2 em diante. Capítulo\ [-@sec-contar-em-grupos].
+:   O tamanho do grupo com que se conta, seja com as próprias coisas, na fala ou na escrita; é um número inteiro de 2 em diante. Capítulos [-@sec-osso-de-ishango] e [-@sec-contar-em-grupos].
 
 **Casa**
 :   Cada lugar em que se escreve uma quantidade, num sistema posicional ou numa coluna maia; o valor da casa é quanto ali vale uma unidade, como 60 na segunda casa dos números babilônicos. Capítulos [-@sec-a-posicao-muda-o-valor] e [-@sec-o-vinte-dos-maias].
@@ -136,19 +136,19 @@ Cada verbete traz a definição do termo e, no fim, o capítulo, ou os capítulo
 :   O que não completa um grupo. Capítulo\ [-@sec-contar-em-grupos].
 
 **Risco**
-:   Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. A marca cortada que um relato explica, como a da faca do Estreito de Torres, o livro chama de entalhe. Capítulo\ [-@sec-osso-de-ishango].
+:   Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. A marca cortada que um relato explica, como a da faca do Estreito de Torres, o livro chama de entalhe; é também o nome dos cortes em vara de contagem de que, numa das hipóteses, vieram os sinais romanos. Nos algarismos da Índia, risco é outra coisa: o traço deitado com que se escreviam o 1, o 2 e o 3. Capítulos [-@sec-osso-de-ishango], [-@sec-os-sinais-que-se-somam] e [-@sec-os-algarismos-da-india].
 
 **Selo cilíndrico**
 :   Rolinho gravado que se rolava sobre a argila para deixar nela o seu desenho. Capítulo\ [-@sec-da-argila-a-escrita].
 
 **Sinal**
-:   Cada marca usada para escrever um número, em qualquer sistema de numeração. Capítulo\ [-@sec-os-sinais-que-se-somam].
+:   Cada marca usada para escrever um número, em qualquer sistema de numeração. Capítulos [-@sec-da-argila-a-escrita] e [-@sec-os-sinais-que-se-somam].
 
 **Sistema aditivo**
 :   Sistema de numeração em que o valor do número escrito é a soma dos valores dos seus sinais, e cada sinal vale sempre o mesmo, esteja onde estiver. Capítulo\ [-@sec-os-sinais-que-se-somam].
 
 **Sistema de numeração**
-:   As regras para escrever os números. Capítulo\ [-@sec-os-sinais-que-se-somam].
+:   As regras para escrever os números. Capítulos [-@sec-da-argila-a-escrita] e [-@sec-os-sinais-que-se-somam].
 
 **Sistema multiplicativo**
 :   Sistema de numeração em que se escreve quantos há de cada grupo ao lado do sinal do grupo, com as unidades sozinhas, e se somam os valores das partes, como no chinês. O grupo de que não há nenhum não precisa ser escrito, e a quantidade 1 pode faltar ao lado do sinal do grupo. Capítulo\ [-@sec-quantos-de-cada].

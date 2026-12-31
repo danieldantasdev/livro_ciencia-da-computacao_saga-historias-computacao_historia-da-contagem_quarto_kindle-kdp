@@ -20,11 +20,11 @@ A lista completa está na seção "Referências", antes dos apêndices. Cada ent
 
 ### Os tipos de fonte
 
-São 127 entradas. A @tbl-apx-d1 as separa em seis famílias. Na primeira também contam quatro textos de eventos, consultados em páginas da internet: dois de congressos e dois de palestras.
+São 128 entradas. A @tbl-apx-d1 as separa em seis famílias. Na primeira também contam quatro textos de eventos, consultados em páginas da internet: dois de congressos e dois de palestras.
 
 | Família | Entradas | Exemplo |
 | --- | --- | --- |
-| Páginas e textos publicados na internet | 52 | a ficha da tabuleta babilônica NBC 7344 num catálogo digital [@cdli-nbc-7344] |
+| Páginas e textos publicados na internet | 53 | a ficha da tabuleta babilônica NBC 7344 num catálogo digital [@cdli-nbc-7344] |
 | Artigos de revista | 29 | o estudo de Oppenheim sobre as pedrinhas de Nuzi, na Mesopotâmia [@oppenheim-nuzi] |
 | Livros | 25 | o manual de Morley sobre os hieróglifos maias [@morley-hieroglifos] |
 | Capítulos de livro | 15 | o de Woods sobre o começo da escrita na Mesopotâmia [@woods-escrita-mesopotamica] |

@@ -164,7 +164,7 @@ A origem do costume é discutida. Mathieu Avanzi e André Thibault, num estudo d
 
 A base 60 também continua entre nós, nos relógios. Se um filme dura 75 minutos, dizemos que ele tem uma hora e quinze: $1 \times 60 + 15 = 75$. A hora é um grupo de sessenta minutos, e o minuto, um grupo de sessenta segundos. Uma hora tem, então, $60 \times 60 = 3600$ segundos, ou $60^2$.
 
-Na amostra de Comrie, o ekari, da Papua indonésia, conta por sessenta. O sumério, uma língua antiga do Oriente Próximo, também usava a base 60 [@comrie-bases]. Dos sumérios a herdaram os babilônios, que viviam na Mesopotâmia [@lombardi-divisao-da-hora].
+Na amostra de Comrie, o ekari, da Papua indonésia, conta por sessenta. O sumério, uma língua antiga do Oriente Médio, também usava a base 60 [@comrie-bases]. Dos sumérios a herdaram os babilônios, que viviam na Mesopotâmia [@lombardi-divisao-da-hora].
 
 Segundo Jöran Friberg, a contagem por sessenta da Mesopotâmia continuou em uso depois de inventada a escrita, por volta de 3300 a.C., e pode ser ainda mais antiga. Contava-se por unidades e por grupos de 10, de 60, de 600 e assim por diante [@friberg-sessenta]. Para formar cada grupo, juntavam-se ora dez, ora seis: dez unidades, seis dezenas, dez sessentas.
 

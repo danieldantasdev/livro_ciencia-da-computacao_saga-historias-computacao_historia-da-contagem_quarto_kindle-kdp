@@ -60,7 +60,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Protocuneiforme | A primeira fase da escrita cuneiforme, como se chama a escrita da Mesopotâmia feita de traços em forma de cunha; é a das tabuletas de Uruk de cerca de 3350 a 3000 a.C. | |
 | Quociente | Na divisão com resto, a quantidade de grupos que se completam | |
 | Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |
-| Risco | Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. "Entalhe" fica para a marca que um relato explica, como a da faca do Estreito de Torres | sinal (para a marca que não se sabe se é número) |
+| Risco | Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. "Entalhe" fica para a marca que um relato explica, como a da faca do Estreito de Torres, e para os cortes em vara de contagem de que, numa das hipóteses, vieram os sinais romanos. Nos algarismos da Índia, risco é outra coisa: o traço deitado com que se escreviam o 1, o 2 e o 3 | sinal (para a marca que não se sabe se é número) |
 | Selo cilíndrico | Rolinho gravado que se rolava sobre a argila para deixar nela o seu desenho | |
 | Sinal | Cada marca usada para escrever um número, em qualquer sistema de numeração | símbolo (para a marca que escreve um número) |
 | Sistema aditivo | Sistema de numeração em que o valor do número escrito é a soma dos valores dos seus sinais, e cada sinal vale sempre o mesmo, esteja onde estiver | |
