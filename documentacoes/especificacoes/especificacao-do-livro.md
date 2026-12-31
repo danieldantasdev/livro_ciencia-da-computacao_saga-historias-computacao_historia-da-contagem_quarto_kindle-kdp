@@ -340,6 +340,11 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - o objetivo dizia "sem nome nem sinal"; passou a "sem palavra própria nem sinal", porque quem conta pelo corpo usa o nome da parte do corpo;
   - o exemplo principal é o dos mundurucus, que usam a correspondência um a um por conta própria; os pirahãs entram como debate em aberto, porque os estudos discordam;
   - a cena do pastor continua inventada e ganha ao lado o caso real de Nuzi, dito como lembrança contada cerca de 30 anos depois; a peça antiga de argila de Nuzi fica para "Da argila à escrita".
+- **"Contar sem números", o destino de cada divergência do relatório de fontes (30/12/2026):**
+  - vão ao capítulo, com o nome de quem defende cada versão: se os pirahãs fazem a correspondência um a um com mais de três coisas, e por quê, e quantas posições tem a contagem pelo corpo no Estreito de Torres (o capítulo dá a série de 19 e avisa que outras ilhas e outros informantes davam séries diferentes);
+  - o artigo de Oppenheim leva o ano de 1959, que está na capa da revista guardada pelo JSTOR; o 1958 do resumo no site de Urkesh fica de fora, porque nada mais o confirma;
+  - fica de fora onde acaba a volta dos oksapmins, no dedo mínimo (Saxe) ou no mínimo ou no polegar (Craig): as duas fontes dão 27 posições, e o capítulo só usa o total e o meio, no nariz;
+  - a dúvida entre 48 e 49 na peça de Nuzi vai para "Da argila à escrita", onde a peça é o assunto.
 - **"O osso de Ishango", o que as fontes mudaram (29/12/2026):**
   - a idade é "entre 25 mil e 20 mil anos atrás, pela idade das camadas do sítio", com a ressalva de que nenhuma fonte traz uma datação do próprio osso; de Heinzelin o julgava bem mais novo;
   - o livro não o chama de o mais antigo: o de Border Cave, que é o mesmo osso de Lebombo, tem mais de 40 mil anos;
@@ -347,11 +352,23 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - a figura usa as quantidades de 1957 e marca os grupos duvidosos;
   - os 90 mil anos citados por Pletser (2012) e por Pletser e Huylebrouck (2016) ficam de fora: os dois textos os dão como possibilidade, e não como medida do osso;
   - o estudo de 2026, com réplicas do osso, entra como o teste da leitura numérica (30/12/2026): os participantes erraram demais para um uso exato, mas os próprios autores dizem que eles não tinham prática com riscos e que a função do osso continua em aberto. O capítulo não diz que o teste derrubou a contagem.
+- **"O osso de Ishango", o destino de cada divergência do relatório de fontes (30/12/2026):**
+  - vão ao capítulo, com o nome de quem defende cada versão: quantos riscos há e em que grupos, a idade e a camada do osso, e se os riscos são uma contagem;
+  - a data que de Heinzelin adotou é a do relatório dele; as de Huylebrouck e da linha de apoio da *Scientific American* ficam de fora, porque são resumos de terceiros;
+  - fica de fora se o espaço regular entre os riscos indica enfeite ou registro: textos com a participação de d'Errico dizem as duas coisas, e o capítulo só usa como pista a troca de instrumento;
+  - ficam de fora os harpões achados na camada, porque o capítulo não fala deles;
+  - Marshack é chamado de jornalista, como em Huylebrouck e em Rosenberg; o "arqueólogo de Harvard" do folheto do museu fica de fora, porque Huylebrouck conta que o posto em Harvard veio depois.
 - **"Contar em grupos", o que as fontes mudaram (29/12/2026):**
   - a ligação da base dez com os dez dedos é hipótese; o que se afirma é que em muitas línguas os nomes de alguns números vêm de mãos e pés, com um dialeto do yuki, da Califórnia, que contava de quatro em quatro, como contraexemplo (redação acertada em 30/12/2026);
   - ninguém sabe ao certo por que 60: o capítulo traz os divisores e, como palpite antigo, a junção de dois sistemas; a explicação de Neugebauer pelos pesos e medidas entra como hipótese que Powell recusa e que, segundo Høyrup, Thureau-Dangin já tinha afastado em 1932 (acrescentada em 30/12/2026); a contagem nas falanges sai, porque nenhuma fonte aberta a mostra entre os sumérios;
   - o "quatre-vingts" entra como vestígio da contagem por vinte, com a origem discutida, sem a herança gaulesa;
   - segundo Lombardi, o minuto nasceu na divisão do grau, com técnicas vindas dos babilônios, e só séculos depois entrou no uso diário; o capítulo não diz que os babilônios dividiram a hora, mas conta que Cajori, em 1919, registrava essa versão, porque as duas fontes contam origens diferentes (acrescentado em 30/12/2026).
+- **"Contar em grupos", o destino de cada divergência do relatório de fontes (30/12/2026):**
+  - vão ao capítulo, com o nome de quem defende cada versão: o que é uma base (Chrisomalis e Comrie), como o 60 chegou à hora (Cajori e Lombardi), as hipóteses sobre a escolha do 60 e a contagem pelos dedos que leva ao quatro ou ao oito (Dixon e Kroeber, Bender e Beller, e Comrie);
+  - a origem do vinte no francês vai como discutida, com a avaliação de Price; quem o teria levado à França (celtas ou normandos, como a Academia Francesa acha possível, ou povos de língua parente do basco, que Garczyński lembra) fica de fora, porque Avanzi e Thibault recusam a origem gaulesa e nenhuma fonte decide;
+  - ficam de fora o fundador e a data exata dos Quinze-Vingts, em que as fontes divergem (São Luís na Academia Francesa, Luís XI em Avanzi e Thibault): o exercício só usa o século XIII, da prefeitura de Paris, e o número de membros;
+  - fica de fora a data de cerca de 2000 a.C. que Lombardi dá à base sessenta: Friberg e Høyrup a põem no quarto milênio a.C., e Powell dá 2050 a.C. à escrita por posição, e não à contagem;
+  - fica de fora a frase do MacTutor de que a junção de 12 e 5 talvez seja a explicação mais aceita, porque a mesma página diz que nenhuma convenceu.
 - **"Os sinais que se somam", o que as fontes mudaram (29/12/2026):**
   - a demonstração vale só para a hieroglífica comum e até 999 999; a hierática entra em um parágrafo, como a saída egípcia para escrever menos;
   - o objetivo dizia "os números grandes ficam longos"; o que alonga é a soma dos algarismos, e 1000 é um sinal só;
@@ -374,7 +391,8 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - vão ao capítulo, com o nome de quem defende cada versão: o começo e o uso das fichas, as fichas complexas dentro dos envelopes, quantos envelopes há e quantos foram abertos, as datas dos envelopes, das tabuletas e da escrita, a quantidade, o uso, o valor como prova e a data do ovo de Nuzi, e quando o número se tornou abstrato;
   - ficam de fora as contagens de envelopes tomografados em Chicago (15, 18 e "mais de 20"), porque só reportagens e um anúncio as dão, e nenhuma fonte aberta traz o resultado;
   - fica de fora o que a página do projeto CDLI diz do sistema de sessenta (só coisas inanimadas): o capítulo segue Woods, que conta também animais e pessoas, porque a página é uma wiki sem autor;
-  - as críticas de Friberg e de Michalowski à explicação das fichas não entram: nenhuma das duas resenhas foi consultada.
+  - as críticas de Friberg e de Michalowski à explicação das fichas não entram: nenhuma das duas resenhas foi consultada;
+  - ficam de fora as datas de páginas e reportagens que mudam as dos estudos do capítulo: a de cerca de 7500 a.C. para o começo das fichas e a de cerca de 3200 a.C. para as tabuletas, em páginas da própria Schmandt-Besserat, e os 150 envelopes intactos e a idade do ovo de Nuzi numa reportagem de 2013. O capítulo usa o artigo de 1986 e os estudos de Englund e de Woods.
 - **"A posição muda o valor", o que as fontes mudaram (29/12/2026):**
   - o exemplo vem de uma tabuleta real, a NBC 7344;
   - a origem é dita da Mesopotâmia, com as provas mais antigas de cerca de 2112 a 2004 a.C.; os números se chamam babilônicos porque a maioria das tabuletas é babilônica antiga; "o primeiro sistema posicional conhecido" vai como afirmação de Chrisomalis;
@@ -388,6 +406,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - ficam de fora a data de cerca de 400 a.C. que o MacTutor dá ao sinal da casa vazia e os casos discutidos por Fincke, Horowitz e Ratzon: a história desse sinal é do volume sobre o zero;
   - ficam de fora o ano e o rei da tabuleta YBC 1793, em que as fontes divergem: o capítulo só dá o período de Ur III;
   - fica de fora a data que a CDLI dá à tabuada HS 217a, de cerca de 1400 a 1100 a.C., que destoa do intervalo de mais de mil anos sem o sistema: o capítulo dá o intervalo como afirmação de Chrisomalis, com o "ao que parece" dele;
+  - ficam de fora o que traz o prisma AO 8865 do Louvre (quadrados e cubos, segundo o museu; raízes, segundo Proust e a CDLI) e o ano do artigo de Rawlinson (1854 ou 1855), porque o capítulo não usa nenhum dos dois;
   - sai a seção 2.5 de Michelle Manes: o capítulo não precisou dela, e a afirmação do primeiro sistema posicional vai só com o nome de Chrisomalis.
 - **"O vinte dos maias", o que as fontes mudaram (29/12/2026, revisto em 30/12/2026):**
   - os números maias em casas que sobraram contam só tempo; por isso 47 e 276 são dias, e com duas casas a conta é a da base vinte;
@@ -396,6 +415,11 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - a terceira casa de 360 é mostrada com uma soma do próprio códice, 326 + 250 = 576, e não só afirmada;
   - Landa entra pela edição de Tozzer, citada por Chrisomalis, e as cartas de Rafinesque, pelo estudo de George Stuart: as edições no Internet Archive não foram abertas para o capítulo;
   - os pontos e as barras não são ditos invenção maia: os zapotecas já os usavam, com datas discutidas, e os olmecas ficam fora por falta de prova. Se a escrita maia é um sistema posicional completo é contado como divergência.
+- **"O vinte dos maias", o destino de cada divergência do relatório de fontes (30/12/2026):**
+  - vão ao capítulo, com o nome de quem defende cada versão: a data dos primeiros pontos e barras zapotecas e se a coluna maia é um sistema posicional;
+  - ficam de fora as datas da estela 2 de Chiapa de Corzo (de 37 a 34 a.C., conforme o autor) e da estela C de Tres Zapotes (32 ou 31 a.C.), e qual das duas é a mais antiga, porque o capítulo não fala delas;
+  - fica de fora como se dizia o 47 numa língua maia, de que há registro de duas formas: o capítulo só dá os exemplos dos Bolles, somados ao vinte já completo;
+  - fica de fora quanto Rafinesque se adiantou a Brasseur de Bourbourg: George Stuart fala em mais de meio século, mas as datas de Thompson dão perto de 40 anos.
 - **"De uma base para outra", o que as fontes mudaram (29/12/2026):**
   - a conta para quando o quociente é 0, e não quando "não sobra nada": o último resto de 4 000 é 1;
   - o enunciado vale de 1 em diante, com o primeiro algarismo diferente de 0; o zero entra por convenção, numa frase;
@@ -406,7 +430,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - o livro não diz que cada grupo maior pede um sinal novo: há sinais para 10, 100, 1 000 e 10 000, e dali para cima se contam os dez mil;
   - o grupo que falta não era escrito (206 era "dois, cem, seis"); o sinal chinês de zero e a data dele ficam para o volume do zero;
   - as varetas entram em três parágrafos curtos, como números montados em casas na hora da conta, com o uso garantido só a partir do século III ou do começo do II a.C.; o cálculo com elas fica fora do livro;
-  - quatro divergências são contadas no texto: se a palavra no vão é preferida (Chrisomalis) ou obrigatória (Anicotte) no chinês moderno, se o sinal de 1 ia antes do grupo (Chrisomalis e Anicotte), se os sinais escrevem números ou palavras (Chrisomalis e Djamouri, este só por meio dele) e desde quando há varetas (Chrisomalis e Volkov). A de quando as varetas foram para as páginas (Chrisomalis e Chemla) fica de fora, porque o livro não trata do cálculo com elas; a da data dos ossos também, e o capítulo diz "por volta de 1200 a.C.".
+  - cinco divergências são contadas no texto: se a palavra no vão é preferida (Chrisomalis) ou obrigatória (Anicotte) no chinês moderno, se o sinal de 1 ia antes do grupo (Chrisomalis e Anicotte), se os sinais escrevem números ou palavras (Chrisomalis e Djamouri, este só por meio dele), desde quando há varetas (Chrisomalis e Volkov) e se elas foram também uma escrita (Chrisomalis) ou só entraram nas páginas a partir do século X (Chemla). Ficam de fora a da data dos ossos, e o capítulo diz "por volta de 1200 a.C.", e a de desde quando se usa o 零 nos números (Anicotte e Chrisomalis), que é assunto do volume do zero.
 - **"Os algarismos da Índia", o que as fontes mudaram (29/12/2026):**
   - o 276 com posição é o da inscrição de Pehowa; a forma exata dos sinais na pedra não foi vista, e a figura que a mostrar diz que é reconstruída;
   - o capítulo não diz quando nem quem inventou a escrita por posição; as pedras mais antigas sem disputa são do Camboja e de Sumatra, do ano 604 da era Saka (682 ou 683 d.C.), o que não prova que ela nasceu ali. A placa de 346 (cerca de 595 d.C.) é contada como contestada, e o manuscrito de Bakhshali não entra como prova antiga;
