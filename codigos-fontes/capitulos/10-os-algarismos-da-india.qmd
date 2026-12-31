@@ -7,7 +7,7 @@ Ao terminar este capítulo, você será capaz de:
 - Ler o 276 em duas escritas da Índia: uma com um sinal para cada parte do número, outra com um algarismo em cada casa.
 - Explicar que sinais ficaram, quais saíram e qual entrou quando os números passaram a ser escritos em casas.
 - Contar como riscos deitados viraram o nosso 2 e o nosso 3, e o que não se sabe dos outros algarismos.
-- Dizer quais são as datas mais antigas escritas em casas de base dez e por que uma delas é contestada.
+- Dizer quais são as datas mais antigas escritas em casas de base 10 e por que uma delas é contestada.
 - Separar, na origem dos algarismos e da escrita em casas, o que se sabe do que se discute.
 
 ## Conteúdo
@@ -54,7 +54,7 @@ Quantos sinais é preciso conhecer para escrever qualquer número? A pergunta é
 
 Com os números brami, eram os vinte sinais e as combinações deles. O maior número que Bühler encontrou escrito assim é $70\,000$, feito com o sinal de 1000 e o de 70 [@buhler-paleografia]. Nenhuma fonte do capítulo diz como se escreveria um número muito maior.
 
-Agora olhe para a parte de baixo da @fig-duas-escritas-do-276. O 2 do quadro da esquerda é o algarismo de duas unidades. Ele está na casa de 100, e por isso vale $2 \times 100 = 200$; o símbolo $\times$ se lê "vezes". O 7 está na casa de 10 e vale $7 \times 10 = 70$. O 6 está na casa de 1 e vale 6. A soma é a mesma de cima: $200 + 70 + 6 = 276$. Quanto cada algarismo vale na sua casa é o valor da posição, do capítulo [-@sec-a-posicao-muda-o-valor]. A escrita de Pehowa é, portanto, um sistema posicional de base dez.
+Agora olhe para a parte de baixo da @fig-duas-escritas-do-276. O 2 do quadro da esquerda é o algarismo de duas unidades. Ele está na casa de 100, e por isso vale $2 \times 100 = 200$; o símbolo $\times$ se lê "vezes". O 7 está na casa de 10 e vale $7 \times 10 = 70$. O 6 está na casa de 1 e vale 6. A soma é a mesma de cima: $200 + 70 + 6 = 276$. Quanto cada algarismo vale na sua casa é o valor da posição, do capítulo [-@sec-a-posicao-muda-o-valor]. A escrita de Pehowa é, portanto, um sistema posicional de base 10.
 
 O 6 das duas partes da figura é o mesmo sinal, embora não pareça. Entre a forma de cima e a de baixo passaram uns sete ou oito séculos, e o desenho mudou aos poucos, como nos outros sinais de 1 a 9, que continuaram em uso [@datta-singh].
 
@@ -115,7 +115,7 @@ Este livro fica com a dúvida. A semelhança com o Egito que o leitor viu, a de 
 
 ### A data mais antiga
 
-A pedra de Pehowa não é das primeiras. Desde quando se escreviam números em casas de base dez? A prova mais direta é um documento que traga a própria data escrita assim. A @tbl-datas-em-casas reúne as mais discutidas. O ano escrito não é o nosso, porque cada data segue uma era, e as eras têm marcos diferentes. As duas pedras de 604, a do Camboja e a de Sumatra, seguem a mesma, a era Saka.
+A pedra de Pehowa não é das primeiras. Desde quando se escreviam números em casas de base 10? A prova mais direta é um documento que traga a própria data escrita assim. A @tbl-datas-em-casas reúne as mais discutidas. O ano escrito não é o nosso, porque cada data segue uma era, e as eras têm marcos diferentes. As duas pedras de 604, a do Camboja e a de Sumatra, seguem a mesma, a era Saka.
 
 | Onde | Ano escrito | Ano d.C. | Fonte |
 | --- | --- | --- | --- |
@@ -127,7 +127,7 @@ A pedra de Pehowa não é das primeiras. Desde quando se escreviam números em c
 | Gwalior, Índia | 933 | 876 | [@smith-karpinski] |
 | Pehowa, norte da Índia | 276 | 882 ou 883 | [@buhler-pehowa; @datta-singh] |
 
-: Sete datas escritas em casas de base dez. Onde há duas fontes, a primeira é a edição da pedra. A segunda dá o ano d.C. nas duas pedras de 604 e, na de Pehowa, diz que a data está em casas. {#tbl-datas-em-casas tbl-colwidths="[27,14,22,37]"}
+: Sete datas escritas em casas de base 10. Onde há duas fontes, a primeira é a edição da pedra. A segunda dá o ano d.C. nas duas pedras de 604 e, na de Pehowa, diz que a data está em casas. {#tbl-datas-em-casas tbl-colwidths="[27,14,22,37]"}
 
 A primeira linha seria a mais antiga, e é a que divide os estudiosos. São placas de cobre [@chrisomalis-tese], que registram a doação de um campo de arroz. A data está por extenso e em algarismos [@corpus-mankani]. Este livro consultou a edição das placas em dezembro de 2026, numa cópia de terceiros, sem autor nem data.
 
@@ -155,13 +155,13 @@ Sobre o século, há três respostas.
 
 **No fim do século VI ou no começo do VII.** É quando, para Chrisomalis, a escrita em casas começou. Qualquer afirmação de uso anterior a meados do século VI lhe parece falsa [@chrisomalis-tese].
 
-**Séculos antes disso.** Kim Plofker e outros quatro autores, num artigo de 2017, lembram que há textos indianos dos primeiros séculos d.C. que descrevem casas de base dez com varetas ou outras peças de contar. Daí concluem que essa escrita provavelmente já se usava séculos antes [@plofker-bakhshali].
+**Séculos antes disso.** Kim Plofker e outros quatro autores, num artigo de 2017, lembram que há textos indianos dos primeiros séculos d.C. que descrevem casas de base 10 com varetas ou outras peças de contar. Daí concluem que essa escrita provavelmente já se usava séculos antes [@plofker-bakhshali].
 
 **No século I a.C.** É o que Datta e Singh acham muito provável. Eles veem a escrita em casas já comum no século VIII, supõem que uma novidade dessas leva uns oito séculos até se tornar comum e fazem a conta para trás [@datta-singh].
 
 A leitura deste livro é que os três discordam sobretudo do que vale como prova. Um quer algarismos gravados e com data. Outros aceitam um texto que descreve a ideia. Os últimos partem do tempo que ela levaria para se espalhar.
 
-O caso do astrônomo Aryabhata mostra bem a diferença. A obra dele é de 499, se a data que ela traz for a da composição [@clark-aryabhatiya]. Agathe Keller a considera o primeiro texto erudito que define a escrita em casas de base dez: de casa em casa, o valor é dez vezes maior [@keller-nombres]. A regra está lá.
+O caso do astrônomo Aryabhata mostra bem a diferença. A obra dele é de 499, se a data que ela traz for a da composição [@clark-aryabhatiya]. Agathe Keller a considera o primeiro texto erudito que define a escrita em casas de base 10: de casa em casa, o valor é dez vezes maior [@keller-nombres]. A regra está lá.
 
 Ele escrevia números assim? Walter Eugene Clark, que o traduziu em 1930, diz que lhe parece certo que Aryabhata sabia fazê-lo, embora não haja prova de como fazia as contas [@clark-aryabhatiya]. Para Chrisomalis, não: Aryabhata criou um modo de escrever números com letras, e isso indica que não conhecia bem a escrita em casas [@chrisomalis-tese].
 
@@ -171,11 +171,11 @@ Fora da Índia, a notícia chegou cedo. Numa carta de 661 ou 662, o sírio Sever
 
 O livro já mostrou outros modos de pôr números em casas. Dois deles são mais antigos que as pedras da @tbl-datas-em-casas e interessam aqui: o da Mesopotâmia e o das varetas chinesas. Um deles terá chegado à Índia? No capítulo [-@sec-quantos-de-cada], a pergunta sobre as varetas ficou para o fim.
 
-**Da Mesopotâmia.** Keller conta a hipótese de Jean Filliozat: os indianos teriam adaptado à base dez a escrita babilônica de base 60 [@keller-nombres]. Este livro não consultou Filliozat. Chrisomalis diz que não há relação histórica entre as duas [@chrisomalis-tese].
+**Da Mesopotâmia.** Keller conta a hipótese de Jean Filliozat: os indianos teriam adaptado à base 10 a escrita babilônica de base 60 [@keller-nombres]. Este livro não consultou Filliozat. Chrisomalis diz que não há relação histórica entre as duas [@chrisomalis-tese].
 
 **Da China.** Lam Lay Yong defende que a ideia veio das varetas de calcular. Quem o conta é Chrisomalis, que acha a hipótese possível, mas duvida muito dela: nenhum texto indiano da época menciona os números das varetas nem outra escrita chinesa de números [@chrisomalis-tese]. Este livro não consultou Lam.
 
-A resposta à pergunta do capítulo [-@sec-quantos-de-cada] é, portanto, que as fontes do capítulo não trazem prova. As varetas formavam números em casas de base dez, e isso as torna uma candidata. Mas a mesma ideia pode surgir mais de uma vez: Chrisomalis diz que nem a escrita babilônica nem a maia, a do capítulo [-@sec-o-vinte-dos-maias], têm relação histórica com a da Índia [@chrisomalis-tese].
+A resposta à pergunta do capítulo [-@sec-quantos-de-cada] é, portanto, que as fontes do capítulo não trazem prova. As varetas formavam números em casas de base 10, e isso as torna uma candidata. Mas a mesma ideia pode surgir mais de uma vez: Chrisomalis diz que nem a escrita babilônica nem a maia, a do capítulo [-@sec-o-vinte-dos-maias], têm relação histórica com a da Índia [@chrisomalis-tese].
 
 O que se pode dizer da Índia é pouco, mas é firme. Ali, os sinais de 1 a 9 já existiam, cada um diferente dos outros. Ali se escreveram em casas esses mesmos sinais, com mais um para a casa vazia. E é deles que descendem os nossos [@chrisomalis-tese].
 
@@ -204,16 +204,16 @@ O 191 do primeiro exemplo está em Smith e Karpinski, e os anos do terceiro, na 
 - Nos números brami, o 276 pede três sinais próprios, de 200, 70 e 6. A pedra de Pehowa, de 882 ou 883 d.C., o escreve em casas, com o 2, o 7 e o 6.
 - Na passagem para a escrita em casas, ficaram os sinais de 1 a 9, saíram os das dezenas, das centenas e os outros, e entrou um sinal para a casa vazia. Sem ele, 206 e 26 ficariam iguais.
 - O 2 e o 3 vieram de dois e de três riscos deitados, que, ao que parece, se curvaram e se ligaram do lado direito. Do 4 ao 9, nenhuma fonte do capítulo descreve os passos, e a origem é desconhecida ou discutida.
-- As datas seguras mais antigas em casas de base dez são de 682 ou 683 d.C., no Camboja e em Sumatra, o que não prova que a escrita nasceu ali. A de Mankani seria do fim do século VI, mas há quem a julgue falsa. Dentro da Índia, as fontes dão primeiras datas diferentes.
+- As datas seguras mais antigas em casas de base 10 são de 682 ou 683 d.C., no Camboja e em Sumatra, o que não prova que a escrita nasceu ali. A de Mankani seria do fim do século VI, mas há quem a julgue falsa. Dentro da Índia, as fontes dão primeiras datas diferentes.
 - Não se sabe quem inventou a escrita em casas da Índia, nem onde, nem quando. A origem dos números brami e a influência da Mesopotâmia ou da China são hipóteses em discussão. Os nossos algarismos descendem dos indianos.
 
 ## Exercícios
 
-Os números dos exercícios 1 e 2, o ano do 4 e a frase do 5 foram escolhidos pelo livro. O 608 do exercício 3 está numa pedra de verdade.
+Os números dos exercícios 1 e 2, o ano do 4 e a frase do 5 foram escolhidos pelo livro. O 608 do exercício 3 está numa pedra de verdade, a de Kota Kapur. A edição digital da pedra foi consultada em dezembro de 2026 [@griffiths-kota-kapur].
 
 1. Diga que sinais pedem o 340 e o 304, primeiro com números brami e depois em casas. O que acontece com cada escrita se o sinal da casa vazia não existir?
 2. Troque de lugar, de todos os modos possíveis, os três sinais da parte de cima da @fig-duas-escritas-do-276. Depois faça o mesmo com os três algarismos da parte de baixo. Quantos valores diferentes saem em cada caso?
-3. Uma pedra de Kota Kapur, na ilha de Banka [@chrisomalis-tese], traz o ano 608 da era Saka [@griffiths-kota-kapur], a mesma das duas pedras de 604 da @tbl-datas-em-casas. A que ano d.C. ele pode corresponder? E se o 346 de Mankani fosse contado nessa era?
+3. A pedra de Kota Kapur, na ilha de Banka [@chrisomalis-tese], traz o ano 608 da era Saka [@griffiths-kota-kapur], a mesma das duas pedras de 604 da @tbl-datas-em-casas. A que ano d.C. ele pode corresponder? E se o 346 de Mankani fosse contado nessa era?
 4. Um museu anuncia uma placa de cobre com o ano 320, só em algarismos e escrito em casas, e diz que ela é a prova mais antiga dessa escrita. Pelo que aconteceu com as placas de Mankani, que três coisas você perguntaria antes de acreditar?
 5. Corrija a frase com o que o capítulo mostrou: "Os algarismos foram inventados em 876, em Gwalior, por Aryabhata, que copiou as varetas dos chineses; antes disso, os indianos não sabiam escrever números".
 

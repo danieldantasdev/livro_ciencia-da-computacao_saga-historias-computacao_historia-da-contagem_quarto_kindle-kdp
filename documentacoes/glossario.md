@@ -21,7 +21,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Agrupamento | O trabalho de juntar coisas em grupos do mesmo tamanho, até não dar para completar mais nenhum | |
 | Algarismo | Cada sinal de 0 a 9 e as formas indianas de que eles vieram | dígito, cifra |
 | Andar | Cada nível, quando se fazem grupos de grupos; no primeiro andar juntam-se as próprias coisas, e em cada um dos seguintes, os grupos do andar de baixo | |
-| Base | O tamanho do grupo com que se conta, seja com as próprias coisas, na fala ou na escrita | |
+| Base | O tamanho do grupo com que se conta, seja com as próprias coisas, na fala ou na escrita | base dez |
 | Casa | Cada lugar em que se escreve uma quantidade, num sistema posicional ou numa coluna maia; o valor da casa é quanto ali vale uma unidade, como 60 na segunda casa dos números babilônicos | |
 | Casa vazia | A casa em que a quantidade é 0; nos números babilônicos fica, em geral, sem nenhum sinal, cria dúvida no fim ou no meio do número e, na transcrição, leva 0; nas colunas maias, leva a concha; nos números indianos em casas e nos nossos, leva um sinal próprio; acima da última casa usada, pode ficar sem sinal | |
 | Códice | Livro escrito à mão; neste livro, os quatro que sobraram dos maias, como o de Dresden | manuscrito (para o de Dresden) |
