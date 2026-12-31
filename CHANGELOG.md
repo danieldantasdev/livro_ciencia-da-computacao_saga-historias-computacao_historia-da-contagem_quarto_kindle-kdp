@@ -6,8 +6,14 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Adicionado
+
+- Capítulo "De uma base para outra", o primeiro da parte "Nove algarismos bastam": passar um número de base por divisões sucessivas e voltar, a partir do engano de um escriba de Mari, a demonstração de que as divisões terminam e dão a escrita certa, a de que em cada base essa escrita é única, quantos sinais uma base pede e o dez como escolha em Pascal e em Caramuel, com uma figura, exemplos e exercícios com gabarito.
+- "Divisões sucessivas", "Escrita numa base", "Escrita única" e "Quociente" no glossário, como o capítulo "De uma base para outra" os usa.
+
 ### Alterado
 
+- Definição de "Transcrição" no glossário: os dois-pontos separam as casas em qualquer base, e não só na 60.
 - Regras de escrita do `PADROES.md`, depois da retrospectiva da v0.2.0 e da v0.3.0: manter a ressalva da fonte na paráfrase, provar cada "sempre", "nunca", "nenhum" e "só", não pedir no exercício uma resposta que o capítulo já traz pronta, avisar do mesmo jeito que uma obra não foi consultada, dar destino a cada divergência entre as fontes, contar por grupo os sinais repetidos de uma figura e testar definição, teorema e gabarito nos casos extremos.
 - Contas dos elementos das figuras de "Contar em grupos", "Os sinais que se somam" e "A posição muda o valor" no plano das figuras, agora por grupo de sinais, e o motivo de uma exceção de "Quantos de cada".
 - Avisos de obra não consultada, ou consultada só em parte, nos capítulos 1 a 8: agora com a mesma frase, logo depois do fato, na primeira vez que o capítulo usa a obra.

@@ -18,6 +18,7 @@ Cada figura está em uma de três situações: **fazer** entra na tarefa que a d
 | A posição muda o valor | #10 | `cunhas-de-um-a-cinquenta`, `setenta-e-cinco-em-casas`, `passar-uma-casa` e `duas-cunhas-tres-numeros` | nenhuma |
 | Quantos de cada | #11 | `cento-e-sessenta-e-quatro`, `treze-sinais-chineses`, `cinco-sinais-do-276` e `tres-numeros-para-ler` | nenhuma |
 | O vinte dos maias | #12 | `quatro-colunas-de-venus`, `duas-casas-maias`, `terceira-casa-maia` e `tres-colunas-para-ler` | nenhuma |
+| De uma base para outra | #13 | `quatro-mil-na-base-sessenta` | nenhuma |
 
 ## Capítulo 1. Contar sem números
 
@@ -139,3 +140,17 @@ Os pontos, as barras e a concha são redesenhados com formas simples, sem copiar
 - A foto da página do códice: o leitor não acharia as quatro colunas entre as figuras e os outros sinais.
 - Um número com a terceira casa valendo 400: nenhuma fonte consultada mostra um, e o desenho ensinaria o engano que o capítulo corrige.
 - As barras em pé das pedras: o capítulo só as descreve, e nenhum exercício as usa.
+
+## Capítulo 9. De uma base para outra
+
+| Arquivo | Tipo | O que mostra e onde entra | Fontes e tabela |
+| --- | --- | --- | --- |
+| `quatro-mil-na-base-sessenta` | algoritmo passo a passo | as três divisões de 4000 por 60, com o quociente, o resto e a casa de cada resto, e a leitura de baixo para cima; entra na seção "Dividir até o quociente ser zero" | nenhuma fonte: o exemplo é do livro, e a legenda diz isso; não substitui tabela |
+
+São três passos, um por linha, com quatro itens cada um: a divisão, o quociente, o resto e a casa. Os títulos das colunas, a seta da leitura e o resultado valem para os três.
+
+**Não fazer:**
+
+- A escrita única em cada base: a figura mostraria um número só, e a afirmação vale para todos.
+- As filas que somam 4000 e não são escritas dele: o texto as mostra em uma linha cada uma.
+- As tabuletas M. 8613 e M. 7857: os desenhos publicados são de outros autores, e o capítulo só usa os números.

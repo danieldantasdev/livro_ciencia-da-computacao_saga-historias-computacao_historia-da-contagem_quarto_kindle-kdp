@@ -31,12 +31,15 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Correspondência um a um | Ligação entre as coisas de dois conjuntos em que cada uma, de um lado e do outro, fica com uma, e só uma, do outro lado; o verbo é "combinar um a um" | bijeção, correspondência biunívoca |
 | Cunha de canto | O sinal de 10 dos números babilônicos, parecido com uma ponta de seta virada para a esquerda | |
 | Cunha vertical | O sinal de 1 dos números babilônicos | |
+| Divisões sucessivas | O método que passa um número para uma base: divide-se por ela, divide-se cada quociente, até um deles ser 0, e leem-se os restos do último para o primeiro | divisões repetidas |
 | Envelope | A bola oca de argila com fichas dentro, às vezes com marcas por fora | bula, bola de argila (depois da definição) |
 | Escrita chinesa clássica | A escrita chinesa dos números com um sinal para cada quantidade, de 1 a 9, e um para cada grupo, de 10 a 10 000; os sinais são quase os mesmos desde a dinastia Qin (221 a 206 a.C.) | |
 | Escrita hieroglífica comum | O modo mais usual de escrever os números nos monumentos egípcios: só os sinais do 1 e das potências de dez, cada um até nove vezes, sem multiplicação nem sinais especiais | |
+| Escrita numa base | A fila de casas que dá um número numa base, com quantidades de 0 até a base menos 1 e a primeira diferente de 0; o 0 se escreve com um 0 sozinho | |
 | Escrita por soma | Nos números romanos, a que só soma os valores dos sinais, como IIII e VIIII | notação aditiva |
 | Escrita por subtração | Nos números romanos, a que põe um ou mais sinais menores antes de um maior, para tirá-los dele, como IV, IX e IIX | notação subtrativa, princípio subtrativo |
 | Escrita regular | Nas colunas maias, a que leva a segunda casa só até 17, porque 18 vintes já passam para a casa de 360, e não tem concha no alto, salvo a do 0, que é uma concha sozinha | |
+| Escrita única | O resultado de que, em cada base, todo número de 1 em diante tem uma escrita, e só uma | unicidade da representação |
 | Estilete | A haste de escrever na argila | |
 | Ficha | Pecinha, quase sempre de argila, de 1 a 3 centímetros, achada em sítios arqueológicos do Oriente Médio; na segunda metade do quarto milênio a.C., servia para contar | token (salvo na definição, em itálico) |
 | Ficha complexa | Ficha com linhas, furos ou outros enfeites | |
@@ -52,6 +55,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Passar uma casa | Levar a quantidade de cada casa para a casa vizinha, à esquerda, o que multiplica o número pela base | andar uma casa ("andar" é o nível de um grupo) |
 | Potência | O resultado da multiplicação de fatores iguais; na contagem, o tamanho do grupo de um andar, quando todos os andares usam a mesma base | |
 | Protocuneiforme | A primeira fase da escrita cuneiforme, a das tabuletas de Uruk de cerca de 3350 a 3000 a.C. | |
+| Quociente | Na divisão com resto, a quantidade de grupos que se completam | |
 | Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |
 | Risco | Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. "Entalhe" fica para a marca que um relato explica, como a da faca do Estreito de Torres | sinal (para a marca que não se sabe se é número) |
 | Selo cilíndrico | Rolinho gravado que se rolava sobre a argila para deixar nela o seu desenho | |
@@ -61,5 +65,5 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Sistema multiplicativo | Sistema de numeração que diz quantos há de cada tamanho de grupo e soma tudo, como o chinês | sistema híbrido |
 | Sistema posicional | Sistema de numeração em que o número se escreve em casas, cada casa tem um valor, e o valor de um sinal depende da casa em que ele está | notação posicional |
 | Tabuleta numérica | Pedaço achatado de argila só com impressões de selo e números, sem sinal que diga o que foi contado | tabuleta impressa |
-| Transcrição | O número antigo passado para os nossos algarismos, sem mudar de base; na base 60, com dois-pontos entre as casas, como 1:15 | |
+| Transcrição | O número antigo passado para os nossos algarismos, sem mudar de base, com dois-pontos entre as casas, como 1:15 na base 60; o capítulo "De uma base para outra" usa os dois-pontos em qualquer base | |
 | Valor da posição | Quanto vale um sinal na casa em que está: o que ele vale sozinho multiplicado pelo valor da casa | valor posicional, valor relativo |

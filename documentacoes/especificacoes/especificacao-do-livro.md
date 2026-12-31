@@ -421,11 +421,13 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - fica de fora se os zapotecas vieram mesmo antes: o estudo de San Bartolo, de Stuart, Hurst e outros, diz que já não se pode apontar uma região só, e Milbrath traz outra data para a estela 12 de Monte Albán. O assunto do capítulo é a escrita maia, e não onde os sinais nasceram; por isso ele só atribui a ordem a Chrisomalis e conta a dúvida sobre a pedra mais antiga;
   - fica de fora como se dizia o 47 numa língua maia, de que há registro de duas formas: o capítulo só dá os exemplos dos Bolles, somados ao vinte já completo;
   - fica de fora quanto Rafinesque se adiantou a Brasseur de Bourbourg: George Stuart fala em mais de meio século, mas as datas de Thompson dão perto de 40 anos.
-- **"De uma base para outra", o que as fontes mudaram (29/12/2026):**
+- **"De uma base para outra", o que as fontes mudaram (29/12/2026, revisto em 31/12/2026):**
   - a conta para quando o quociente é 0, e não quando "não sobra nada": o último resto de 4 000 é 1;
   - o enunciado vale de 1 em diante, com o primeiro algarismo diferente de 0; o zero entra por convenção, numa frase;
   - o exemplo real é o engano de base da tabuleta M. 8613, de Mari, contado por Chambon. A passagem da contagem comum da Mesopotâmia para a escrita em casas não serve de exemplo, porque as duas são de base sessenta;
-  - o capítulo não diz quem provou primeiro, porque nenhuma fonte aberta o diz; cita Pascal, por volta de 1654, e Caramuel, em 1670, por tratarem de outras bases. Cauchy não entra, e Harriot, ligado só ao binário nas fontes abertas, fica para o volume do binário.
+  - o capítulo não diz quem provou primeiro, porque nenhuma fonte aberta o diz; cita Pascal, por volta de 1654, e Caramuel, em 1670, por tratarem de outras bases. Cauchy não entra, e Harriot, ligado só ao binário nas fontes abertas, fica para o volume do binário;
+  - quatro divergências são contadas no texto: a escrita do 0 (Staats o deixa sem casa nenhuma, e o livro escreve 0), a data do texto de Pascal (1654 para os editores, por volta de 1658 para Knuth), quem tratou primeiro das bases em geral (Pascal, para Knuth; Caramuel, na exposição sistemática, para os editores de Pascal) e para que servia a tabuleta M. 7857 (Proust e Chambon);
+  - ficam de fora três: Harriot como talvez o primeiro a ter a ideia de base (Strickland), que vai com ele para o volume do binário; a afirmação de Knuth de que Caramuel não traz contas em outras bases, que o original desmente na base 12, porque o capítulo não fala dessas contas; e a de que os babilônios agrupavam por dezenas e centenas no dia a dia (Knuth) ou por sessenta (Ouyang e Proust), porque elas falam de épocas diferentes e o capítulo não trata dessa contagem.
 - **"Quantos de cada", o que as fontes mudaram (29/12/2026, revisto em 31/12/2026):**
   - o exemplo dos ossos é o 164, e não o 276, porque nenhuma fonte aberta mostra o sinal de 70 deles;
   - o livro não diz que cada grupo maior pede um sinal novo: há sinais para 10, 100, 1 000 e 10 000, e dali para cima se contam os dez mil;
