@@ -57,7 +57,12 @@ format:
       - text: |
           \usepackage{tikz}
           \usepackage{etoolbox}
-          \AddToHook{begindocument/end}{\pretocmd{\addcontentsline}{\phantomsection}{}{\PackageError{livro}{Os links do sumario vao abrir a pagina errada}{}}}
+          \AddToHook{begindocument/end}{%
+            \let\addcontentslineoriginal\addcontentsline
+            \renewcommand{\addcontentsline}[3]{%
+              \ifstrequal{#1:#2}{toc:chapter}{%
+                \nobreak\kern-6\baselineskip\phantomsection\nobreak\kern6\baselineskip\nobreak}{}%
+              \addcontentslineoriginal{#1}{#2}{#3}}}
           \newcommand{\arquivocapa}{capa/volume-N/capa.jpg}
           \definecolor{fundocapa}{HTML}{FFFFFF}
           \definecolor{faixacolecao}{HTML}{333333}
