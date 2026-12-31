@@ -16,7 +16,7 @@ Ao terminar este capítulo, você será capaz de:
 
 Um grão no começo e o dobro a cada dia, durante trinta dias. Com quanto se termina? O exercício está numa tabuleta de argila de Mari, uma cidade antiga do médio Eufrates, na Mesopotâmia. Ela é conhecida pelo número M. 8613, e quem a apresenta é Grégory Chambon, num artigo de 2012. O grão, ali, é a menor unidade de peso. Com 180 grãos se faz um siclo; com 60 siclos, uma mina; com 60 minas, um talento [@chambon-mari].
 
-O primeiro dia termina com 2 grãos, e os seguintes, com 4, 8, 16. O penúltimo, o 29.º, já se conta em talentos. O certo seriam 828 talentos, 30 minas e mais um pouco. Na transcrição que Chambon traz, a tabuleta tem as minas certas, em parte reconstituídas, mas os talentos, não: ela diz 1348 [@chambon-mari]. O 30.º dia fica para um exercício.
+O primeiro dia termina com 2 grãos, e os seguintes, com 4, 8, 16. O penúltimo, o 29.º, já se conta em talentos. O certo seriam 828 talentos, 30 minas e mais um pouco. Na transcrição que Chambon traz, as minas estão certas, mas os talentos, não: a tabuleta diz 1348 [@chambon-mari]. Parte do número das minas foi reconstituída por quem a transcreveu. O 30.º dia fica para um exercício.
 
 De onde saiu esse número? A explicação é de Denis Soubeyran, de 1984, e quem a conta é Chambon [@chambon-mari]. Este livro não consultou Soubeyran. A explicação parte da base 60. Em casas de 60 e de 1, como as do capítulo [-@sec-a-posicao-muda-o-valor], o 828 é 13:48, porque $13 \times 60 + 48 = 780 + 48 = 828$, em que o símbolo $\times$ se lê "vezes". O escriba teria olhado para o 13 e o 48 e lido 13 centos e 48: $13 \times 100 + 48 = 1348$. O 13:48 não está no que se lê da tabuleta. É o resultado que a explicação supõe que ele tinha diante de si, antes de escrever a resposta com as palavras para mil e para cem.
 
@@ -36,7 +36,7 @@ A @fig-quatro-mil-na-base-sessenta mostra a conta inteira. Nela, o símbolo ÷ s
 
 ![As três divisões que levam 4000 à base 60. Os dois primeiros quocientes descem para a linha seguinte, e o terceiro, 0, encerra a conta. Os restos, lidos de baixo para cima, dão 1:6:40. Exemplo montado pelo livro, desenho do autor.](../figuras/quatro-mil-na-base-sessenta.png){#fig-quatro-mil-na-base-sessenta width=85% fig-alt="Três linhas de contas, com os títulos divisão, quociente e resto no alto. Na primeira, 4000 ÷ 60, quociente 66 e resto 40, com o rótulo casa de 1. Na segunda, 66 ÷ 60, quociente 1 e resto 6, com o rótulo casa de 60. Na terceira, 1 ÷ 60, quociente 0 e resto 1, com o rótulo casa de 3600. Cada resto está dentro de um retângulo. Uma seta sai de cada um dos dois primeiros quocientes e chega ao começo da linha seguinte. À direita, uma seta vertical aponta para cima. Embaixo está escrito 4000 = 1:6:40 na base 60."}
 
-Dividir pela base, e de novo cada quociente, é o método das **divisões sucessivas**. A conta para quando o quociente é 0, e não quando o resto é 0. O último resto, 1, faz parte da resposta: é a hora.
+Dividir o número pela base, e depois dividir por ela cada quociente, é o método das **divisões sucessivas**. A conta para quando o quociente é 0, e não quando o resto é 0. O último resto, 1, faz parte da resposta: é a hora.
 
 Os restos saíram na ordem 40, 6 e 1. O primeiro são os segundos soltos, que vão na casa de 1. O segundo são os minutos, na casa de 60. O último são as horas, na casa de 3600, que é $60 \times 60$. Como a casa de maior valor se escreve à esquerda, os restos se leem do último para o primeiro: 1:6:40. É o que a seta da direita indica na figura. Os dois-pontos entre as casas são os da transcrição, do capítulo [-@sec-a-posicao-muda-o-valor]. Neste capítulo, eles valem para qualquer base.
 
@@ -58,9 +58,9 @@ Sejam $n$ um número inteiro, de 1 em diante, e $b$ um número inteiro, de 2 em 
 O número 0 fica à parte: por convenção, ele se escreve com uma casa só, com a quantidade 0.
 :::
 
-A fila 1:6:40 cabe na definição. A fila 66:40 também soma 4000, porque $66 \times 60 + 40 = 4000$, mas não cabe: 66 passa de 59. A fila 0:1:6:40 soma 4000 e não cabe, porque começa por 0. As duas primeiras condições existem para deixar de fora filas assim. Sem elas, cada número teria muitas escritas, como 7, 07 e 007 na nossa.
+Em outras palavras: numa escrita certa, as casas, somadas, dão o número, nenhuma passa da base menos 1, que é 59 na base 60, e a primeira não é 0.
 
-Em outras palavras: uma escrita certa soma o número, nenhuma casa dela passa da base menos 1, que é 59 na base 60, e a primeira não é 0. As filas 66:40 e 0:1:6:40 também somam 4000, mas não valem: numa, o 66 passa de 59; a outra começa por 0.
+A fila de casas 1:6:40 cumpre tudo isso. A fila 66:40 também soma 4000, porque $66 \times 60 + 40 = 4000$, mas não vale: 66 passa de 59. A fila 0:1:6:40 soma 4000 e não vale, porque começa por 0. Sem esses dois limites, cada número teria muitas escritas, como 7, 07 e 007 na nossa.
 
 E o próprio 0? Neste livro, ele se escreve com um 0 sozinho, como no dia a dia. É uma convenção, e há outra. Num trabalho de Charles Staats, de 2023, o 0 fica com a fila vazia, sem casa nenhuma [@staats-bases].
 
@@ -90,7 +90,7 @@ Volte assim, divisão por divisão, até a primeira. O número dividido nela é 
 
 No exemplo, a fila se monta assim: 1 é a escrita de 1; com o resto 6 à direita, 1:6 é a de 66; com o resto 40, 1:6:40 é a de 4000.
 
-Em outras palavras: a primeira divisão pela base separa o que fica na casa da direita do que vai para as outras, e cada divisão seguinte faz o mesmo com o que foi para as outras. Assim, os restos enchem as casas, da direita para a esquerda. A conta acaba porque o que falta dividir é um número inteiro, menor a cada vez, e não dá para diminuir para sempre sem chegar a 0.
+Em outras palavras: cada divisão pela base separa o que fica numa casa do que segue para as casas à esquerda, e assim os restos enchem as casas, da direita para a esquerda. A conta acaba porque o que falta dividir é um número inteiro, menor a cada vez, e não dá para diminuir para sempre sem chegar a 0.
 
 A menor base é 2, como no capítulo [-@sec-contar-em-grupos], e aqui se vê mais um motivo. Com grupos de uma coisa só, 5 dividido por 1 dá quociente 5 e resto 0. A conta não sai do lugar.
 
@@ -100,7 +100,7 @@ Lado a lado, as duas escritas do 4000 são estas. Nos números babilônicos, em 
 
 Outra tabuleta de Mari, a M. 7857, traz os mesmos números escritos de mais de um modo. Na frente dela, as cinco primeiras linhas têm à esquerda um número em casas de base 60. À direita, depois de um traço duplo, vem o número na contagem da língua local, quase sempre com as palavras para cem, mil e dez mil. No verso, há números em casas de base 100. Parte dos sinais foi reconstituída por quem os transcreveu [@chambon-mari].
 
-Na segunda linha, a transcrição da esquerda é 14:51. O nosso caminho de volta diz quanto é: $14 \times 60 + 51 = 840 + 51 = 891$. À direita há 8 centos e mais 91. Mas o 91 não está em nove dezenas e 1: o escriba pôs um sinal de 60 e mais 31, como na base 60 [@proust-mari]. Os dois lados combinam: $8 \times 100 + 60 + 31 = 891$.
+Na segunda linha, a transcrição da esquerda é 14:51. O nosso caminho de volta diz quanto é: $14 \times 60 + 51 = 840 + 51 = 891$. À direita há 8 centos e mais 91. Mas o 91 não está escrito com nove dezenas e 1: o escriba pôs um sinal de 60 e mais 31, como na base 60 [@proust-mari]. Os dois lados dão o mesmo número: $8 \times 100 + 60 + 31 = 891$.
 
 Para que servia a tabuleta? Christine Proust, num artigo de 2002, vê nela um trabalho sobre os próprios sistemas de numeração. O que parece ocupar o escriba, diz ela, é como adaptar a ideia das casas à base 100 [@proust-mari]. Chambon não concorda. Para ele, era um exercício. Primeiro, interpretavam-se os números da base 60 com as palavras da língua local; depois, calculava-se a soma deles [@chambon-mari].
 
@@ -146,7 +146,7 @@ Em 1869, Georg Cantor, o mesmo do capítulo [-@sec-introducao], publicou um arti
 
 A resposta tem três partes. O menor tamanho é 1. Cada tamanho divide o seguinte sem deixar resto. E há um limite para usar cada tamanho: uma vez a menos do que o número de vezes que ele cabe no seguinte. Se cabe 20 vezes, usa-se até 19. O sistema decimal e os das outras bases são, diz ele, casos muito particulares [@cantor-sistemas]. A demonstração dele usa somas e multiplicações sem fim, que este livro não ensina, e por isso fica de fora.
 
-Os números maias do capítulo [-@sec-o-vinte-dos-maias] são outro caso. A aplicação é deste livro. As casas valem 1, 20, 360 e 7200 dias. O 1 cabe 20 vezes no 20; o 20, 18 vezes no 360; o 360, 20 vezes no 7200. Pela regra de Cantor, as três primeiras casas vão até 19, até 17 e até 19. Dali para cima, cada casa cabe 20 vezes na seguinte e vai até 19. São os limites da escrita regular. Com eles, e sem concha no alto, cada quantidade de dias, de 1 em diante, tem uma coluna só, embora a base não seja a mesma em todos os andares.
+Os números maias do capítulo [-@sec-o-vinte-dos-maias] são outro caso. A aplicação é deste livro. As casas valem 1, 20, 360 e 7200 dias. O 1 cabe 20 vezes no 20; o 20, 18 vezes no 360; o 360, 20 vezes no 7200. Pela regra de Cantor, as três primeiras casas vão até 19, até 17 e até 19. Dali para cima, cada casa cabe 20 vezes na seguinte e vai até 19. São os limites da escrita regular. Com eles, e sem a concha da casa vazia no alto, cada quantidade de dias, de 1 em diante, tem uma coluna só, embora a base não seja a mesma em todos os andares.
 
 ### Quantos sinais uma base pede
 
@@ -154,7 +154,7 @@ Falta uma pergunta prática: quantos sinais é preciso inventar?
 
 Na base 10, cabe numa casa uma quantidade de 0 a 9. São dez quantidades. Em qualquer base é assim: há tantas quantidades quantas a base diz. Se cada uma tiver um sinal próprio, a base 10 pede dez sinais: um para cada quantidade de 1 a 9 e um para a casa vazia. Com esses dez se escreve qualquer número inteiro, de 0 em diante. Quando o número cresce, não falta sinal: acrescentam-se casas.
 
-A base 60 pediria 59 sinais e mais um. Os babilônios não precisaram de tantos porque, dentro da casa, somavam cunhas de 1 e de 10. Já quem quer um sinal só para cada quantidade, numa base maior que 10, tem de inventar outros além dos nossos. Este livro evita isso com os dois-pontos entre as casas. No século XVII, Pascal e Caramuel pensaram em outra saída, a de sinais novos, como se vê a seguir.
+A base 60 pediria 59 sinais e mais um. Os babilônios não precisaram de tantos porque, dentro da casa, somavam cunhas de 1 e de 10. Já quem quer um sinal só para cada quantidade, numa base maior que 10, tem de inventar outros além dos nossos. Este livro evita isso com os dois-pontos entre as casas. No século XVII, dois autores pensaram em outra saída, a de sinais novos, como se vê a seguir.
 
 ### O dez como escolha
 
@@ -195,7 +195,7 @@ Os três exemplos foram montados pelo livro.
 
 ## Resumo
 
-- Para passar um número para outra base, usam-se divisões sucessivas: divide-se por ela, depois se divide cada quociente, até um deles ser 0. Os restos, do último para o primeiro, são a escrita: 4000 na base 60 é 1:6:40. A volta multiplica cada quantidade pelo valor da casa e soma.
+- Para passar um número para outra base, usam-se divisões sucessivas: divide-se o número pela base nova, depois se divide cada quociente, até um deles ser 0. Os restos, do último para o primeiro, são a escrita: 4000 na base 60 é 1:6:40. A volta multiplica cada quantidade pelo valor da casa e soma.
 - As divisões sempre acabam, porque, com a base de 2 em diante, cada quociente é menor que o número dividido. O primeiro resto fica na casa da direita, e o último, na da esquerda.
 - Em cada base, todo número de 1 em diante tem uma escrita, e só uma, desde que nenhuma casa passe do limite e a primeira não seja 0. O 0 se escreve com um 0, por convenção. Sem saber a base, a mesma fila vale números diferentes: o 13:48 que um escriba de Mari teria lido como 1348 era 828.
 - Com um sinal para cada quantidade, a base 10 pede nove algarismos e um sinal para a casa vazia, e com eles se escreve qualquer número inteiro, de 0 em diante.
@@ -203,7 +203,7 @@ Os três exemplos foram montados pelo livro.
 
 ## Exercícios
 
-Os números dos exercícios 1, 3 e 4 e a frase do 5 foram escolhidos pelo livro. No 2, o 1348 e o 2737 são da tabuleta M. 8613, na transcrição que Chambon traz [@chambon-mari]; os valores certos do 28.º e do 30.º dia são contas do livro.
+Os números dos exercícios 1, 3 e 4 e a frase do 5 foram escolhidos pelo livro. No 2, o 1348 e o 2737 são da tabuleta M. 8613, na tradução que Chambon traz [@chambon-mari]; os valores certos do 28.º e do 30.º dia são contas do livro.
 
 1. Escreva 1000 na base 60, na base 20 e na base 7. Confira cada resposta pelo caminho de volta.
 2. No exercício da tabuleta M. 8613, o certo seriam 414 talentos e uma fração no 28.º dia, e 1657 e uma fração no 30.º. Se o escriba repetiu no 28.º dia o engano do 29.º, que número de talentos escreveu? No 30.º dia, a tabuleta traz 2737 talentos: é o mesmo engano? E, para chegar a esse número, ele dobrou os 1348 talentos e 30 minas do dia anterior?
@@ -217,4 +217,4 @@ Os números dos exercícios 1, 3 e 4 e a frase do 5 foram escolhidos pelo livro.
 2. No 28.º dia, 414 dividido por 60 dá quociente 6 e resto 54, ou 6:54. Lido em centos, seria $6 \times 100 + 54 = 654$. É o que Chambon traz, com o número reconstituído, porque a argila está quebrada ali [@chambon-mari]. No 30.º, 1657 dividido por 60 dá quociente 27 e resto 37, ou 27:37, e $27 \times 100 + 37 = 2737$: é o mesmo engano. Ele não dobrou o número errado, porque duas vezes 1348 talentos e 30 minas são 2697 talentos. A conclusão deste livro é que ele continuou a dobrar na base 60, com os números certos, e só errou ao passar cada resultado para as palavras.
 3. As três somam 200: $144 + 4 \times 12 + 8 = 200$, $16 \times 12 + 8 = 200$ e $144 + 3 \times 12 + 20 = 200$. Só 1:4:8 é uma escrita. Em 16:8, o 16 passa de 11, a maior quantidade que cabe numa casa da base 12; em 1:3:20, o 20 também passa. Pelo @thm-escrita-unica, não podia haver duas.
 4. A maior quantidade da fila é 3, e por isso a base é 4 ou mais. Na base 4, as casas valem 16, 4 e 1, e a fila vale $1 \times 16 + 2 \times 4 + 3 = 27$. Quanto maior a base, mais valem as casas da esquerda, e basta experimentar as seguintes. Na base 5, $25 + 10 + 3 = 38$; na 6, $36 + 12 + 3 = 51$; na 7, $49 + 14 + 3 = 66$. É a base 7.
-5. Uma resposta possível: "Dá para escrever na base 12 com os nossos algarismos, se dois-pontos separarem as casas: 1:11 é $12 + 11 = 23$. Quem quer um sinal só para cada quantidade precisa de mais dois, como o p e o n de Caramuel. Nem todos os povos contaram de dez em dez: um dialeto do yuki, do capítulo [-@sec-contar-em-grupos], ia de quatro em quatro [@dixon-kroeber-california], e os maias, do capítulo [-@sec-o-vinte-dos-maias], agrupavam os dias de vinte em vinte, menos num passo, de dezoito [@chrisomalis-tese]. Caramuel não provou que o dez é a única base possível: em 1670, tratou de onze, com a 12 entre elas, e explicou a escolha do dez pelos dedos [@caramuel-mathesis]".
+5. Uma resposta possível: "Dá para escrever na base 12 com os nossos algarismos, se dois-pontos separarem as casas: 1:11 é $12 + 11 = 23$. Quem quer um sinal só para cada quantidade precisa de mais dois, como o p e o n de Caramuel. Nem todos os povos contaram de dez em dez: um dialeto do yuki, do capítulo [-@sec-contar-em-grupos], ia de quatro em quatro [@dixon-kroeber-california], e os maias, do capítulo [-@sec-o-vinte-dos-maias], agrupavam os dias de vinte em vinte, menos num passo, de dezoito [@chrisomalis-tese]. Caramuel não provou que o dez é a única base possível: em 1670, tratou de onze bases, com a 12 entre elas, e explicou a escolha do dez pelos dedos [@caramuel-mathesis]".
