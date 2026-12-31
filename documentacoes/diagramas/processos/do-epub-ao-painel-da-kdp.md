@@ -9,7 +9,7 @@
 ```mermaid
 flowchart TD
     subgraph repo["Repositório"]
-        gerar["Gera o EPUB sem capa dentro<br/>quarto render --to epub; o EPUB com capa não vai ao painel"]
+        gerar["Gera o EPUB sem capa dentro, com a contracapa no fim<br/>quarto render --to epub; o EPUB com capa não vai ao painel"]
     end
 
     subgraph daniel["Daniel"]
@@ -43,4 +43,4 @@ flowchart TD
     revisao --> noar
 ```
 
-**Legenda:** losango é decisão. Todo passo das raias "Daniel" e "Painel da KDP" é manual: nada no repositório envia o livro à KDP, e é o `publicar.yml` que gera o EPUB e o PDF do release. O painel muda, e nem a ordem dos campos nem os passos do painel foram verificados: confira cada um na fonte. As decisões (preço, KDP Select, DRM, declaração de IA) ficam em `documentacoes/publicacao-kdp.md`, com a data; o que o painel mostra, o ASIN e os valores de royalties nunca entram no repositório.
+**Legenda:** losango é decisão. Todo passo das raias "Daniel" e "Painel da KDP" é manual: nada no repositório envia o livro à KDP, e é o `publicar.yml` que gera os dois EPUBs e o PDF do release. O painel muda, e nem a ordem dos campos nem os passos do painel foram verificados: confira cada um na fonte. As decisões (preço, KDP Select, DRM, declaração de IA) ficam em `documentacoes/publicacao-kdp.md`, com a data; o que o painel mostra, o ASIN e os valores de royalties nunca entram no repositório.

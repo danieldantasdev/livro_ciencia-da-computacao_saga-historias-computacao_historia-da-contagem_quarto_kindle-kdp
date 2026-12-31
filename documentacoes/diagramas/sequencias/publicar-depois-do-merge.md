@@ -4,7 +4,7 @@
 - **Tipo:** sequência
 - **Assunto:** publicação
 - **Descreve:** `.github/workflows/publicar.yml`
-- **Última conferência:** 2026-12-29
+- **Última conferência:** 2026-12-31
 
 ```mermaid
 sequenceDiagram
@@ -34,9 +34,10 @@ sequenceDiagram
         loop epub e pdf
             construir->>construir: quarto render, e o post-render ajusta o EPUB
         end
+        construir->>construir: Gera o EPUB com a capa dentro
         construir->>construir: Confere os arquivos e valida o EPUB, só avisando
-        construir->>gh: Anexa o EPUB e o PDF ao release da tag
+        construir->>gh: Anexa o EPUB, o EPUB com capa e o PDF ao release da tag
     end
 ```
 
-**Legenda:** cada seta cheia é uma chamada, e a tracejada é uma resposta. Sem versão fechada sem tag no `CHANGELOG.md`, o job `publicar` termina sem fazer nada e o `construir` nem roda: é o que acontece em quase todo merge. O EPUB que o `construir` anexa é o sem capa dentro; com a entrada `capa-do-epub` ligada, o release leva também o EPUB com capa, só para leitura.
+**Legenda:** cada seta cheia é uma chamada, e a tracejada é uma resposta. Sem versão fechada sem tag no `CHANGELOG.md`, o job `publicar` termina sem fazer nada e o `construir` nem roda: é o que acontece em quase todo merge. O EPUB que vai à KDP é o sem capa dentro; com a entrada `capa-do-epub`, que está ligada, o `construir` anexa também o EPUB com capa, só para leitura.

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 2560" width="1600" height="2560">
+<defs>
+<style>
+@font-face{font-family:"Source Serif 4";src:url(../fontes/SourceSerif4.ttf);font-weight:200 900}
+text{font-family:"Source Serif 4",serif;fill:#f1e3bd;text-anchor:middle}
+.colecao{font-size:48px;letter-spacing:5px}
+.titulo{font-size:200px;font-weight:800}
+.saga{font-size:42px;font-weight:700;letter-spacing:7px}
+.autor{font-size:70px;font-weight:700;letter-spacing:8px}
+.volume{fill:#f6e3b4;font-weight:700}
+</style>
+<radialGradient id="luz"><stop offset="0" stop-color="#fff3d0" stop-opacity=".07"/><stop offset="1" stop-color="#fff3d0" stop-opacity="0"/></radialGradient>
+<g id="selo"><polygon points="128,0 135,24 120,44 119,68 98,82 88,105 64,111 47,129 22,126 0,137 -22,126 -47,129 -64,111 -88,105 -98,82 -119,69 -120,44 -135,24 -128,0 -135,-24 -120,-44 -119,-69 -98,-82 -88,-105 -64,-111 -47,-129 -22,-126 -0,-137 22,-126 47,-129 64,-111 88,-105 98,-82 119,-68 120,-44 135,-24" fill="#8e1b12" stroke="#4d0c07" stroke-width="10" stroke-linejoin="round"/><circle r="96" fill="none" stroke="#e8c87a" stroke-width="4"/></g>
+</defs>
+<title>A História da Contagem</title>
+<rect width="1600" height="2560" fill="#17120b"/>
+<ellipse cx="800" cy="1280" rx="780" ry="1240" fill="url(#luz)"/>
+<text x="800" y="180" class="colecao">COLEÇÃO 1: A ORIGEM</text>
+<line x1="560" y1="255" x2="1040" y2="255" stroke="#f1e3bd" stroke-width="3"/>
+<text x="800" y="650" dy="-.35em" class="titulo">A História</text>
+<text x="800" y="650" dy=".7em" class="titulo">da Contagem</text>
+<text x="800" y="985" style="font-size:76px">Do osso de Ishango</text>
+<text x="800" y="1085" style="font-size:76px">aos algarismos da Índia</text>
+<g transform="translate(320 1400) scale(.96)" stroke-linecap="round" stroke-linejoin="round">
+<path d="M71 229 L45 233 L36 252 L43 270 L34 286 L51 297 L75 288 Z" fill="#cdb37c"/>
+<path d="M62 214 C68 208 77 205 87 203 C98 200 108 203 127 201 C147 198 179 193 207 188 C235 183 266 177 296 173 C326 169 356 169 386 166 C415 163 445 157 475 154 C505 152 535 152 565 150 C595 148 626 144 655 143 C683 141 710 140 735 138 C759 137 783 135 804 132 C826 129 846 125 864 122 C882 119 899 115 911 113 C923 111 929 107 935 111 C941 115 944 126 946 135 C947 144 944 155 945 165 C946 176 951 186 952 196 C953 206 950 217 950 227 C951 236 955 245 955 253 C955 261 954 270 953 276 C951 282 951 287 946 290 C940 293 930 295 918 294 C905 293 889 287 870 283 C851 280 827 275 804 272 C781 270 759 270 734 269 C709 268 682 266 653 266 C625 267 593 271 563 272 C533 273 503 271 473 273 C443 275 414 281 384 283 C354 286 324 285 294 288 C264 291 231 298 205 301 C178 304 153 305 135 308 C116 311 105 318 94 320 C83 321 75 320 69 317 C63 313 60 304 58 296 C56 288 60 277 59 267 C58 258 52 248 53 240 C53 231 56 220 62 214 Z" fill="#f1e3bd"/>
+<path d="M106 218 L120 283 M122 217 L132 288 M135 219 L147 279
+M167 208 L176 276 M182 213 L191 280 M195 204 L205 274 M210 207 L219 277 M223 199 L233 273 M236 201 L248 266
+M265 209 L282 274 M281 207 L295 273 M293 205 L310 270 M307 201 L325 269
+M341 190 L351 261 M355 191 L366 265 M368 191 L381 269 M384 190 L393 260 M398 187 L407 260 M413 186 L421 260 M425 182 L437 253 M439 188 L451 258
+M471 173 L479 242 M486 177 L494 251 M498 177 L509 240 M513 176 L523 248 M528 175 L536 246 M541 167 L551 241 M556 165 L564 242 M568 166 L580 237 M583 163 L594 245 M599 164 L606 237
+M629 159 L638 235 M643 165 L653 236 M660 162 L664 237 M673 157 L679 240 M686 160 L695 245
+M714 157 L729 242 M730 166 L742 247 M742 156 L757 240 M758 157 L769 240 M773 155 L783 238
+M808 165 L812 259 M822 169 L827 259 M837 158 L839 253 M850 168 L856 265 M865 164 L869 265 M879 165 L883 264 M894 162 L896 262" fill="none" stroke="#2a2013" stroke-width="7"/>
+<rect x="60" y="490" width="260" height="270" rx="16" fill="none" stroke="#cdb37c" stroke-width="14"/>
+<rect x="370" y="490" width="260" height="270" rx="16" fill="none" stroke="#cdb37c" stroke-width="14"/>
+<rect x="680" y="490" width="260" height="270" rx="16" fill="none" stroke="#cdb37c" stroke-width="14"/>
+<g transform="translate(190 625) scale(0.68) translate(-200 -205)" fill="none" stroke="#f1e3bd" stroke-width="44.1"><path d="M105 95 Q130 72 168 75 Q232 78 245 108 Q262 132 252 165 Q240 195 200 215 L130 215"/><path d="M200 215 Q240 245 256 290 Q270 338 296 314"/></g>
+<g transform="translate(500 625) scale(0.68) translate(-145 -210)" fill="none" stroke="#f1e3bd" stroke-width="44.1"><path d="M88 140 Q84 70 130 68 Q182 64 192 112 Q196 140 172 185 Q158 260 208 352"/></g>
+<g transform="translate(810 625) scale(0.68) translate(-156 -206)" fill="none" stroke="#f1e3bd" stroke-width="44.1"><path d="M108 62 Q190 72 190 122 Q182 156 140 158 Q64 160 62 186 Q64 208 112 222 L206 262 Q222 275 250 350"/></g>
+</g>
+<g transform="translate(1372 1252)" display="inline">
+<use href="#selo"/>
+<text y="-20" class="volume" style="font-size:38px;letter-spacing:6px">VOL.</text>
+<text y="62" class="volume" style="font-size:88px">1</text>
+</g>
+<text x="800" y="2400" class="saga">SAGA 1: HISTÓRIAS DA COMPUTAÇÃO</text>
+<text x="800" y="2500" class="autor">DANIEL DANTAS</text>
+</svg>
