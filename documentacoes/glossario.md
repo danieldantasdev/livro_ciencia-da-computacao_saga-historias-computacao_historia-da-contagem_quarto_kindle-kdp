@@ -23,7 +23,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Andar | Cada nível, quando se fazem grupos de grupos; no primeiro andar juntam-se as próprias coisas, e em cada um dos seguintes, os grupos do andar de baixo | |
 | Base | O tamanho do grupo com que se conta, seja com as próprias coisas, na fala ou na escrita | |
 | Casa | Cada lugar em que se escreve uma quantidade, num sistema posicional ou numa coluna maia; o valor da casa é quanto ali vale uma unidade, como 60 na segunda casa dos números babilônicos | |
-| Casa vazia | A casa em que a quantidade é 0; nos números babilônicos fica, em geral, sem nenhum sinal, cria dúvida no fim ou no meio do número e, na transcrição, leva 0; nas colunas maias, leva a concha; acima da última casa usada, pode ficar sem sinal | |
+| Casa vazia | A casa em que a quantidade é 0; nos números babilônicos fica, em geral, sem nenhum sinal, cria dúvida no fim ou no meio do número e, na transcrição, leva 0; nas colunas maias, leva a concha; nos números indianos em casas e nos nossos, leva um sinal próprio; acima da última casa usada, pode ficar sem sinal | |
 | Códice | Livro escrito à mão; neste livro, os quatro que sobraram dos maias, como o de Dresden | manuscrito (para o de Dresden) |
 | Coluna maia | Pilha de casas, lida de baixo para cima, em que os livros maias escreviam quantidades de dias com pontos, barras e a concha; as casas valem 1, 20, 360, 7200 e assim por diante | número maia de base 20 |
 | Concha | O sinal da casa vazia nas colunas maias | zero maia |
@@ -33,6 +33,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Cunha vertical | O sinal de 1 dos números babilônicos | |
 | Divisões sucessivas | O método que passa um número para uma base: divide-se por ela, divide-se cada quociente, até um deles ser 0, e leem-se os restos do último para o primeiro | divisões repetidas |
 | Envelope | A bola oca de argila com fichas dentro, às vezes com marcas por fora | bula, bola de argila (depois da definição) |
+| Era | A conta dos anos a partir de um marco, como a de Harsha e a Saka, na Índia; o mesmo ano escrito vale datas diferentes em eras diferentes | |
 | Escrita chinesa clássica | A escrita chinesa dos números com um sinal para cada quantidade, de 1 a 9, e um para cada grupo, de 10 a 10 000; os sinais são quase os mesmos desde a dinastia Qin (221 a 206 a.C.) | |
 | Escrita hieroglífica comum | O modo mais usual de escrever os números nos monumentos egípcios: só os sinais do 1 e das potências de dez, cada um até nove vezes, sem multiplicação nem sinais especiais | |
 | Escrita numa base | A fila de casas que dá um número numa base, com quantidades de 0 até a base menos 1 e a primeira diferente de 0; o 0 se escreve com um 0 sozinho | |
@@ -51,6 +52,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Mesma quantidade | O que dois conjuntos têm quando há uma correspondência um a um entre eles | |
 | Número | A quantidade, seja qual for a escrita | |
 | Número abstrato | O número separado da coisa contada, que serve para qualquer coisa; as fontes discordam sobre quando ele surgiu | |
+| Números brami | Os números da escrita brami, a dos editos de Ashoka: um sinal para cada unidade, um para cada dezena, o de 100 e o de 1000, sem casas | algarismos brami |
 | Números babilônicos | Os números de base 60 escritos em casas, com a cunha vertical e a cunha de canto; o nome vem do período da maioria das tabuletas, e não do lugar em que nasceram | |
 | Passar uma casa | Levar a quantidade de cada casa para a casa vizinha, à esquerda, o que multiplica o número pela base | andar uma casa ("andar" é o nível de um grupo) |
 | Potência | O resultado da multiplicação de fatores iguais; na contagem, o tamanho do grupo de um andar, quando todos os andares usam a mesma base | |

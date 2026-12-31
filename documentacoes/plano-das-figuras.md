@@ -19,6 +19,7 @@ Cada figura está em uma de três situações: **fazer** entra na tarefa que a d
 | Quantos de cada | #11 | `cento-e-sessenta-e-quatro`, `treze-sinais-chineses`, `cinco-sinais-do-276` e `tres-numeros-para-ler` | nenhuma |
 | O vinte dos maias | #12 | `quatro-colunas-de-venus`, `duas-casas-maias`, `terceira-casa-maia` e `tres-colunas-para-ler` | nenhuma |
 | De uma base para outra | #13 | `quatro-mil-na-base-sessenta` | nenhuma |
+| Os algarismos da Índia | #14 | `duas-escritas-do-276` e `dos-riscos-ao-2-e-ao-3` | nenhuma |
 
 ## Capítulo 1. Contar sem números
 
@@ -154,3 +155,19 @@ São três passos, um por linha, com quatro itens cada um: a divisão, o quocien
 - A escrita única em cada base: a figura mostraria um número só, e a afirmação vale para todos.
 - As filas que somam 4000 e não são escritas dele: o texto as mostra em uma linha cada uma.
 - As tabuletas M. 8613 e M. 7857: os desenhos publicados são de outros autores, e o capítulo só usa os números.
+
+## Capítulo 10. Os algarismos da Índia
+
+| Arquivo | Tipo | O que mostra e onde entra | Fontes e tabela |
+| --- | --- | --- | --- |
+| `duas-escritas-do-276` | figura geométrica | em cima, os números brami de 200, 70 e 6; embaixo, o 2, o 7 e o 6 nas casas de 100, 10 e 1, com a conta de cada casa; entra na seção "Um sinal para cada parte" e volta em "O 7 que passou a valer setenta" | Smith e Karpinski, 1911, p. 24 (grutas de Nasik), para os três sinais de cima; Datta e Singh, 1935, tabela XII, p. 118 (coluna de 870), para os algarismos de baixo; a composição de cima é do livro, e a de baixo é reconstruída, porque o livro não viu a pedra de Pehowa: a legenda diz as duas coisas; não substitui tabela |
+| `dos-riscos-ao-2-e-ao-3` | algoritmo passo a passo | os riscos deitados do 2 e do 3, curvos, depois ligados à direita, e os nossos algarismos; entra na seção "Os riscos que viraram 2 e 3" | Datta e Singh, 1935, tabela XIV, p. 120, três das cinco formas de cada um; Soutif, 2009, pp. 20 e 21, para o processo; a tabela não diz de que inscrição vem cada forma, e a legenda avisa; não substitui tabela |
+
+Os sinais são redesenhados com traço de espessura única, sem copiar a pena nem o cinzel. A `duas-escritas-do-276` passa dos 12 elementos do `PADROES.md`: são seis sinais, cada um com o valor ou a conta, e mais dois títulos, os três nomes das casas e a soma. Fica como exceção, porque dividi-la separaria as duas escritas que o capítulo compara. A `dos-riscos-ao-2-e-ao-3` tem 12, sem contar as setas: oito formas e quatro títulos.
+
+**Não fazer:**
+
+- As formas do 4 ao 9, passo a passo: há tabelas com as formas de cada época, mas nenhuma fonte consultada descreve as passagens.
+- O 276 como está na pedra de Pehowa: nenhuma foto nem estampagem foi achada, e a figura diz que é reconstruída.
+- Uma linha do tempo das datas: a tabela da seção "A data mais antiga" já as põe em ordem, e a de Mankani é contestada.
+- Um desenho com os lugares: o capítulo não depende da distância entre os lugares.

@@ -1,0 +1,226 @@
+# Os algarismos da Índia {#sec-os-algarismos-da-india}
+
+## Objetivos
+
+Ao terminar este capítulo, você será capaz de:
+
+- Ler o 276 em duas escritas da Índia: uma com um sinal para cada parte do número, outra com um algarismo em cada casa.
+- Explicar que sinais ficaram, quais saíram e qual entrou quando os números passaram a ser escritos em casas.
+- Contar como riscos deitados viraram o nosso 2 e o nosso 3, e o que não se sabe dos outros algarismos.
+- Dizer quais são as datas mais antigas escritas em casas de base dez e por que uma delas é contestada.
+- Separar, na origem dos algarismos e da escrita em casas, o que se sabe do que se discute.
+
+## Conteúdo
+
+### A feira de cavalos de Pehowa
+
+Trinta e três ou trinta e quatro negociantes de cavalos se reuniram numa feira, em Pehowa, no norte da Índia, e combinaram pagar uma taxa. A cada animal vendido ali, o vendedor daria duas contribuições, e o comprador, uma. O dinheiro iria para templos, sacerdotes e santuários. O acordo foi gravado numa pedra. É o que conta Georg Bühler, que a editou e traduziu [@buhler-pehowa]. Este livro consultou a edição em dezembro de 2026, numa cópia de terceiros, reconhecida por máquina, que não traz a data da publicação.
+
+A pedra diz quando foi isso. Primeiro, por extenso: no ano duzentos, excedido de setenta e seis. Depois, em algarismos: 276. O ano é contado numa **era**, isto é, a partir de um marco. A desta pedra é a era de Harsha, e o ano 276 dela corresponde a 882 ou 883 d.C. [@buhler-pehowa].
+
+É o mesmo número do gado de Karnak, que acompanha este livro desde o capítulo [-@sec-os-sinais-que-se-somam]. Só que desta vez ninguém precisa aprender a lê-lo. São três algarismos, o 2 na casa das centenas, o 7 na das dezenas e o 6 na das unidades [@datta-singh]. A data traz também o dia, o sétimo da quinzena, outra vez por extenso e em algarismos [@buhler-pehowa]. O 7 do dia vale sete. O 7 do ano vale setenta.
+
+Uns sete ou oito séculos antes, também na Índia, o 7 e o 70 eram sinais diferentes [@smith-karpinski]. O que aconteceu entre uma escrita e outra?
+
+### Um sinal para cada parte
+
+No meio do século III a.C., o rei Ashoka mandou gravar editos em pedras de várias partes da Índia. Em alguns deles aparece um número: 256 noites. Um dos textos o traz em sinais, e são três: um de 200, um de 50 e um de 6 [@hultzsch-ashoka].
+
+O que se fez nessas noites? E. Hultzsch, que publicou os editos em 1925, traduziu primeiro que o rei as passou em viagem. Nos acréscimos do mesmo livro, mudou de ideia: seriam noites passadas em oração [@hultzsch-ashoka]. Sobre o número, ele não mostra dúvida. A obra de Hultzsch foi consultada num texto reconhecido por máquina, no Internet Archive.
+
+A escrita desses editos se chama **brami**, e os sinais de número dela são os que este livro chama de **números brami**. Nos editos de Ashoka há poucos: os de 1, 2, 4, 6, 50 e 200 [@chrisomalis-tese].
+
+Uma lista bem maior está na gruta de Nana Ghat, feita para abrigar viajantes no alto de um monte. A inscrição dali registra presentes dados em sacrifícios religiosos, e os números aparecem em cerca de trinta lugares. Quem a descreve são Bibhutibhusan Datta e Avadhesh Narayan Singh, num livro de 1935 [@datta-singh], consultado num texto reconhecido por máquina e nas imagens das tabelas, no Internet Archive.
+
+De quando é a inscrição? David Eugene Smith e Louis Charles Karpinski, num livro de 1911, a põem no século II a.C. [@smith-karpinski]; Stephen Chrisomalis, no século I a.C. [@chrisomalis-tese].
+
+Como se escrevia um número? O 1, o 2 e o 3 eram um, dois e três riscos. Do 4 ao 9, cada quantidade tinha o seu sinal, e cada dezena, de 10 a 90, também. Havia ainda um sinal de 100 e um de 1000. O 200 era o sinal de 100 com um risco a mais, e o 300, com dois. Quem descreve essas formas é Bühler, o mesmo da pedra de Pehowa, num manual publicado em inglês em 1904 [@buhler-paleografia]. O manual também foi consultado num texto reconhecido por máquina, no Internet Archive.
+
+De 400 em diante, juntava-se ao 100 o sinal que dizia quantas centenas eram: no 400, o de 4 [@buhler-paleografia]. Os sinais iam da esquerda para a direita, do maior valor para o menor [@chrisomalis-tese].
+
+Quantos sinais era preciso conhecer? Contados também os riscos do 1, do 2 e do 3, são vinte: nove para as unidades, nove para as dezenas, o de 100 e o de 1000. Os das outras centenas não entram na conta, porque se fazem a partir do de 100.
+
+O 276 leva, então, três: o de 200, o de 70 e o de 6. Nenhuma fonte deste capítulo traz esse número em brami. Quem o monta é o livro, com os sinais das grutas de Nasik, dos séculos I ou II d.C., que Smith e Karpinski reproduzem num quadro próprio [@smith-karpinski].
+
+A parte de cima da @fig-duas-escritas-do-276 mostra o resultado. Procure ali o 2 e o 7. Não estão. O sinal de 200 é o de 100 com um risco a mais, e não traz o de 2. O de 70 não traz o de 7: é outro sinal.
+
+![O 276 em duas escritas da Índia. Em cima, com números brami: a composição é do livro, e a forma dos três sinais segue o quadro das grutas de Nasik em Smith e Karpinski [@smith-karpinski]. Embaixo, em casas: é uma reconstrução, e não uma cópia da pedra de Pehowa, que o livro não viu; a forma dos algarismos segue a coluna do ano 870 da tabela de Datta e Singh [@datta-singh]. As molduras, os títulos e as contas são do livro. Desenho do autor.](../figuras/duas-escritas-do-276.png){#fig-duas-escritas-do-276 width=80% fig-alt="Duas partes, separadas por uma linha. Em cima, com o título um sinal para cada parte, três sinais: uma onda com um traço à direita e uma haste inclinada, com 200 embaixo; uma forma de u sobre duas pernas abertas, com 70 embaixo; e uma haste com um laço à direita, com 6 embaixo. Na parte de baixo, com o título um algarismo em cada casa, três quadros. No da casa de 100, um sinal parecido com o 2, com a conta 2 × 100. No da casa de 10, uma haste com um gancho no alto, com a conta 7 × 10. No da casa de 1, um traço em zigue-zague, com a conta 6 × 1. Embaixo de tudo, 200 + 70 + 6 = 276."}
+
+Você já viu essa solução no capítulo [-@sec-os-sinais-que-se-somam], na escrita egípcia à mão, a hierática. Nela, o 276 também cabe em três sinais, de 200, de 70 e de 6. O número fica curto, mas há muitos sinais para decorar. Às sete escritas do 276 que a @tbl-sete-escritas-do-276 reuniu, os números brami acrescentam mais uma.
+
+### O 7 que passou a valer setenta
+
+Quantos sinais é preciso conhecer para escrever qualquer número? A pergunta é deste livro, e nenhuma fonte do capítulo diz quem a fez primeiro.
+
+Com os números brami, eram os vinte sinais e as combinações deles. O maior número que Bühler encontrou escrito assim é $70\,000$, feito com o sinal de 1000 e o de 70 [@buhler-paleografia]. Nenhuma fonte do capítulo diz como se escreveria um número muito maior.
+
+Agora olhe para a parte de baixo da @fig-duas-escritas-do-276. O 2 do quadro da esquerda é o algarismo de duas unidades. Ele está na casa de 100, e por isso vale $2 \times 100 = 200$; o símbolo $\times$ se lê "vezes". O 7 está na casa de 10 e vale $7 \times 10 = 70$. O 6 está na casa de 1 e vale 6. A soma é a mesma de cima: $200 + 70 + 6 = 276$. Quanto cada algarismo vale na sua casa é o valor da posição, do capítulo [-@sec-a-posicao-muda-o-valor]. A escrita de Pehowa é, portanto, um sistema posicional de base dez.
+
+O 6 das duas partes da figura é o mesmo sinal, embora não pareça. Entre a forma de cima e a de baixo passaram uns sete ou oito séculos, e o desenho mudou aos poucos, como nos outros sinais de 1 a 9, que continuaram em uso [@datta-singh].
+
+Chrisomalis resume a mudança. Os sinais das unidades ficaram. Os das dezenas, das centenas e os outros foram deixados de lado. No lugar de todos eles entrou um sinal só, o da casa vazia [@chrisomalis-tese].
+
+Por que esse sinal faz falta agora, se antes não fazia? A figura mostra um número sem casa vazia e não responde. A @tbl-antes-e-depois-das-casas compara quatro números.
+
+| Número | Com números brami | Em casas |
+| --- | --- | --- |
+| 276 | 200, 70, 6 | 2, 7, 6 |
+| 270 | 200, 70 | 2, 7, casa vazia |
+| 206 | 200, 6 | 2, casa vazia, 6 |
+| 26 | 20, 6 | 2, 6 |
+
+: Que sinais pede cada número, na ordem em que se escrevem. Cada item entre vírgulas é um sinal, dito pelo seu valor. Os quatro números foram escolhidos pelo livro. {#tbl-antes-e-depois-das-casas}
+
+Compare as duas últimas linhas. Em brami, o 206 e o 26 não se confundem, porque o sinal de 200 e o de 20 são diferentes. Em casas, a única diferença é a casa vazia. Sem um sinal para ela, os dois seriam 2 e 6. É a mesma dúvida das cunhas babilônicas, do capítulo [-@sec-a-posicao-muda-o-valor].
+
+O sinal da casa vazia aparece numa inscrição de Gwalior, na Índia. A cidade deu a um templo um terreno para um jardim de flores, com 270 medidas de comprimento e 187 de largura. Os jardineiros dariam a dois templos 50 grinaldas por dia. O 270, o 187 e o 50 estão por extenso e em algarismos [@hultzsch-gwalior]. A edição, de Hultzsch, foi consultada em dezembro de 2026, numa cópia de terceiros, sem data.
+
+O 270 e o 50 terminam em casa vazia, e na tabela de Datta e Singh o sinal dela, ali, é um círculo pequeno [@datta-singh]. A inscrição traz o ano 933, que corresponde a 876 d.C. [@smith-karpinski].
+
+Em casas, então, a resposta é dez sinais. Com nove algarismos e o da casa vazia se escreve qualquer número inteiro, de 0 em diante. De 1 em diante, há um jeito só, desde que não se ponha casa vazia no começo, como em 026. O próprio 0 é, por convenção, o sinal da casa vazia sozinho. Nada disso depende de 276 nem de 270. O capítulo [-@sec-de-uma-base-para-outra] já demonstrou que essa escrita é única, no @thm-escrita-unica, e a demonstração não se repete aqui.
+
+Em outras palavras: antes, as dezenas tinham sinais só delas, e as centenas precisavam do sinal de 100. Depois, os nove das unidades passaram a servir para todas as casas, porque o lugar diz o que eles contam. Os outros puderam sair, desde que um sinal novo marcasse o lugar em que não há nada.
+
+As duas escritas do 276, lado a lado, são estas: com números brami, um sinal de 200, um de 70 e um de 6; em casas, como em Pehowa e como nós, 276, que quer dizer $2 \times 100 + 7 \times 10 + 6$. A história do sinal da casa vazia fica para o volume sobre o zero.
+
+### Os riscos que viraram 2 e 3
+
+De onde vieram os nove sinais que ficaram? Para três deles, a resposta é simples: o 1, o 2 e o 3 são riscos. Smith e Karpinski dizem que disso não há dúvida [@smith-karpinski].
+
+Na tabela em que os dois comparam as épocas, os riscos dos editos de Ashoka estão em pé, e os de Nasik, deitados. Sobre os de Nana Ghat, o livro se contradiz: a tabela os mostra deitados, e o texto os diz em pé [@smith-karpinski]. Datta e Singh corrigem o texto: são deitados [@datta-singh]. São esses, os deitados, que interessam. A @fig-dos-riscos-ao-2-e-ao-3 mostra o que parece ter acontecido com eles. Siga cada linha da esquerda para a direita.
+
+![Dos riscos deitados ao 2 e ao 3. As três primeiras colunas são um redesenho de três das cinco formas que a tabela de Datta e Singh traz para cada algarismo [@datta-singh]; a tabela não diz de que inscrição vem cada uma. Na última, os nossos algarismos, numa letra de imprensa moderna. As setas e os títulos são do livro. Desenho do autor.](../figuras/dos-riscos-ao-2-e-ao-3.png){#fig-dos-riscos-ao-2-e-ao-3 width=80% fig-alt="Duas linhas com quatro formas cada uma, ligadas por setas, sob os títulos riscos, curvos, ligados e os nossos. Na primeira linha: dois riscos deitados; dois riscos curvados para baixo, à direita; os dois riscos ligados à direita, com uma ponta que desce; e o algarismo 2. Na segunda: três riscos deitados; três riscos curvados para baixo, à direita; os três ligados à direita, com uma ponta que desce; e o algarismo 3."}
+
+Parece que, primeiro, os riscos se curvaram aos poucos e que depois, no 2 e no 3, se ligaram do lado direito. É o que diz Dominique Soutif, numa tese de 2009, com base em Vasishta [@soutif-tese]. Este livro não consultou Vasishta. Smith e Karpinski, em 1911, contavam parecido: na escrita corrida, os dois riscos se ligaram e acabaram no 2 de hoje, e do mesmo modo os três deram o 3 [@smith-karpinski].
+
+Experimente com um lápis. Faça dois riscos deitados, um embaixo do outro, da esquerda para a direita, sem tirar a ponta do papel. O traço sai da ponta direita do primeiro, volta para começar o segundo, e surge um 2. A experiência é deste livro e imita a escrita corrida; ela não prova que foi assim na Índia.
+
+Outra tabela de Datta e Singh traz formas com data. Numa coluna de 815, o 2 ainda são dois riscos curvos, separados. Na de 870, já é um traço ligado [@datta-singh]. É essa forma de 870 que a @fig-duas-escritas-do-276 usa na casa de 100. A coluna é de inscrições de Bhojadeva. O rei da pedra de Pehowa se chama Bhoja e, para Bühler, é muito provavelmente o mesmo de uma inscrição de Gwalior de 876 [@buhler-pehowa]. Este livro toma Bhoja e Bhojadeva pelo mesmo rei, e por isso escolheu essa coluna.
+
+E os outros? Do 4 ao 9, há tabelas com as formas de cada época, mas nenhuma fonte do capítulo descreve, passo a passo, como cada uma mudou. E a origem deles se discute, como mostra a próxima seção. Para Smith e Karpinski, ela provavelmente nunca será conhecida [@smith-karpinski].
+
+O caminho até nós não termina na Índia. Os nossos algarismos descendem dos indianos do norte de modo indireto [@chrisomalis-tese]. O que houve no meio fica para os volumes sobre os algarismos no mundo islâmico e na Europa.
+
+### De onde vieram os números brami?
+
+Os números brami já aparecem nos editos de Ashoka. Quem os criou, e a partir de quê? Chrisomalis conta pelo menos nove teorias principais. Para ele, várias se podem descartar, e nenhuma se pode aceitar em definitivo [@chrisomalis-tese]. Três respostas bastam para ver o tamanho da discussão.
+
+**Do Egito.** Bühler defendia que os sinais vinham da escrita hierática. Ele mesmo avisava que os detalhes traziam dificuldades e que a origem não podia ser dada como certa [@buhler-paleografia]. Chrisomalis prefere outra escrita egípcia, a demótica, que veio depois da hierática, e só como hipótese de trabalho [@chrisomalis-tese].
+
+**Da própria Índia.** Para Datta e Singh, não há dúvida de que os números brami são de origem indiana, e a hipótese egípcia não tem bom fundamento. As dezenas viriam de letras da própria escrita brami. Sobre as unidades, eles também ficam em dúvida [@datta-singh]. Chrisomalis rejeita a origem nas letras, mas diz que não se pode excluir de todo uma invenção independente [@chrisomalis-tese].
+
+**Não se sabe.** É a posição de Smith e Karpinski, para os sinais que não são riscos [@smith-karpinski].
+
+Este livro fica com a dúvida. A semelhança com o Egito que o leitor viu, a de um sinal para cada parte, mostra que os dois sistemas funcionam de modo parecido. Não prova que um tenha vindo do outro.
+
+### A data mais antiga
+
+A pedra de Pehowa não é das primeiras. Desde quando se escreviam números em casas de base dez? A prova mais direta é um documento que traga a própria data escrita assim. A @tbl-datas-em-casas reúne as mais discutidas. O ano escrito não é o nosso, porque cada data segue uma era, e as eras têm marcos diferentes. As duas pedras de 604, a do Camboja e a de Sumatra, seguem a mesma, a era Saka.
+
+| Onde | Ano escrito | Ano d.C. | Fonte |
+| --- | --- | --- | --- |
+| Mankani, oeste da Índia | 346 | entre 594 e 596, contestado | [@corpus-mankani] |
+| Trapeang Prei, Camboja | 604 | 682 ou 683 | [@chhom-k127; @soutif-tese] |
+| Palembang, Sumatra | 604 | 682 ou 683 | [@griffiths-palembang; @soutif-tese] |
+| Siddhantam, Índia | 195 | 693 | [@chrisomalis-tese] |
+| Shergadh, norte da Índia | 847 | 791 ou 792 | [@corpus-mankani] |
+| Gwalior, Índia | 933 | 876 | [@smith-karpinski] |
+| Pehowa, norte da Índia | 276 | 882 ou 883 | [@buhler-pehowa; @datta-singh] |
+
+: Sete datas escritas em casas de base dez. Onde há duas fontes, a primeira é a edição da pedra. A segunda dá o ano d.C. nas duas pedras de 604 e, na de Pehowa, diz que a data está em casas. {#tbl-datas-em-casas tbl-colwidths="[27,14,22,37]"}
+
+A primeira linha seria a mais antiga, e é a que divide os estudiosos. São placas de cobre [@chrisomalis-tese], que registram a doação de um campo de arroz. A data está por extenso e em algarismos [@corpus-mankani]. Este livro consultou a edição das placas em dezembro de 2026, numa cópia de terceiros, sem autor nem data.
+
+**É autêntica.** Bühler a tomava como o exemplo mais antigo da escrita em casas numa inscrição [@buhler-paleografia]. Datta e Singh a defendem, contra as dúvidas de G. R. Kaye [@datta-singh]. Este livro não consultou Kaye. Para Datta e Singh, as formas do 3, do 4 e do 6 bastam para pôr a escrita no século VI, e não depois [@datta-singh].
+
+**É falsa.** Quem editou as placas numa grande coleção de inscrições indianas as julga forjadas na segunda metade do século VIII. Na mesma região, documentos de 756 e 757 ainda usavam os sinais antigos. Além disso, o texto parece copiar frases de doações do século VII, posteriores à data que ele traz. E as formas das letras e dos algarismos não impedem que as placas sejam do século VIII: para esse editor, as letras provavelmente ainda se usavam na região até o fim do século VIII [@corpus-mankani].
+
+As mesmas três formas, assim, bastam para um lado e não convencem o outro. Chrisomalis, em 2003, dizia que os especialistas ainda pareciam ver a placa com muita cautela, e citava Richard Salomon [@chrisomalis-tese]. Este livro não consultou Salomon.
+
+Sem ela, os exemplos seguros mais antigos não estão na Índia. São do Sudeste Asiático, do fim do século VII [@chrisomalis-tese]. Uma pedra de Trapeang Prei, no Camboja, traz o ano 604 [@chhom-k127]. Outra, de Palembang, na ilha de Sumatra, traz o mesmo ano [@griffiths-palembang]. As duas edições são digitais e foram consultadas em dezembro de 2026.
+
+Soutif, em 2009, também dá 604 para as duas [@soutif-tese]. Chrisomalis, em 2003, dava 605 [@chrisomalis-tese]. Este livro segue as edições das pedras.
+
+Então a escrita em casas nasceu no Camboja ou em Sumatra? Ninguém precisa concluir isso. Soutif avisa, a respeito do sinal da casa vazia, que seria imprudente deduzir dessas pedras uma invenção no Sudeste Asiático [@soutif-tese]. A pedra mais antiga que chegou até nós não é, por força, a primeira que se gravou. O argumento da frase anterior é deste livro.
+
+Também não há acordo sobre a primeira data dentro da Índia. Chrisomalis dá a de Siddhantam, de 693 [@chrisomalis-tese]. O editor das placas de Mankani, que fala do norte, dá a de Shergadh, de 791 ou 792 [@corpus-mankani].
+
+Para G. F. Hill, do Museu Britânico, a de Gwalior, de 876, era a primeira ocorrência segura do sinal da casa vazia na Índia. Smith e Karpinski citam a carta em que ele o diz [@smith-karpinski]. Este livro não consultou a carta. Chrisomalis diz que é errado tomar a inscrição de Gwalior como a primeira do sul da Ásia com esse sinal [@chrisomalis-tese]. Datta e Singh trazem uma lista bem mais longa, com outras datas do século VIII [@datta-singh]. Nenhuma fonte do capítulo põe todas de acordo.
+
+### Quem, onde e quando
+
+Datas em pedra dizem até quando se pode recuar com segurança. Não dizem quem teve a ideia. Smith e Karpinski, falando do inventor do sinal da casa vazia, do lugar e do século, escreveram que isso "will probably always remain a mystery" [@smith-karpinski]. Para eles, é provável que fique sempre um mistério. Datta e Singh também não sabem quem inventou a escrita em casas, nem onde [@datta-singh]. Chrisomalis diz que o lugar exato não pode ser apontado [@chrisomalis-tese].
+
+Sobre o século, há três respostas.
+
+**No fim do século VI ou no começo do VII.** É quando, para Chrisomalis, a escrita em casas começou. Qualquer afirmação de uso anterior a meados do século VI lhe parece falsa [@chrisomalis-tese].
+
+**Séculos antes disso.** Kim Plofker e outros quatro autores, num artigo de 2017, lembram que há textos indianos dos primeiros séculos d.C. que descrevem casas de base dez com varetas ou outras peças de contar. Daí concluem que essa escrita provavelmente já se usava séculos antes [@plofker-bakhshali].
+
+**No século I a.C.** É o que Datta e Singh acham muito provável. Eles veem a escrita em casas já comum no século VIII, supõem que uma novidade dessas leva uns oito séculos até se tornar comum e fazem a conta para trás [@datta-singh].
+
+A leitura deste livro é que os três discordam sobretudo do que vale como prova. Um quer algarismos gravados e com data. Outros aceitam um texto que descreve a ideia. Os últimos partem do tempo que ela levaria para se espalhar.
+
+O caso do astrônomo Aryabhata mostra bem a diferença. A obra dele é de 499, se a data que ela traz for a da composição [@clark-aryabhatiya]. Agathe Keller a considera o primeiro texto erudito que define a escrita em casas de base dez: de casa em casa, o valor é dez vezes maior [@keller-nombres]. A regra está lá.
+
+Ele escrevia números assim? Walter Eugene Clark, que o traduziu em 1930, diz que lhe parece certo que Aryabhata sabia fazê-lo, embora não haja prova de como fazia as contas [@clark-aryabhatiya]. Para Chrisomalis, não: Aryabhata criou um modo de escrever números com letras, e isso indica que não conhecia bem a escrita em casas [@chrisomalis-tese].
+
+Fora da Índia, a notícia chegou cedo. Numa carta de 661 ou 662, o sírio Severo Sebokht reclama dos gregos, que se achavam os únicos sábios. Entre os exemplos contrários, põe os indianos e as contas que faziam com nove sinais, e diz que elas superam qualquer descrição [@sebokht-carta]. Este livro consultou a carta num rascunho de tradução para o inglês, de 2022. Ela não fala em casas nem em sinal para a casa vazia. Mesmo assim, Chrisomalis acha provável que se tratasse dos algarismos em casas [@chrisomalis-tese].
+
+### A ideia veio de fora?
+
+O livro já mostrou outros modos de pôr números em casas. Dois deles são mais antigos que as pedras da @tbl-datas-em-casas e interessam aqui: o da Mesopotâmia e o das varetas chinesas. Um deles terá chegado à Índia? No capítulo [-@sec-quantos-de-cada], a pergunta sobre as varetas ficou para o fim.
+
+**Da Mesopotâmia.** Keller conta a hipótese de Jean Filliozat: os indianos teriam adaptado à base dez a escrita babilônica de base 60 [@keller-nombres]. Este livro não consultou Filliozat. Chrisomalis diz que não há relação histórica entre as duas [@chrisomalis-tese].
+
+**Da China.** Lam Lay Yong defende que a ideia veio das varetas de calcular. Quem o conta é Chrisomalis, que acha a hipótese possível, mas duvida muito dela: nenhum texto indiano da época menciona os números das varetas nem outra escrita chinesa de números [@chrisomalis-tese]. Este livro não consultou Lam.
+
+A resposta à pergunta do capítulo [-@sec-quantos-de-cada] é, portanto, que as fontes do capítulo não trazem prova. As varetas formavam números em casas de base dez, e isso as torna uma candidata. Mas a mesma ideia pode surgir mais de uma vez: Chrisomalis diz que nem a escrita babilônica nem a maia, a do capítulo [-@sec-o-vinte-dos-maias], têm relação histórica com a da Índia [@chrisomalis-tese].
+
+O que se pode dizer da Índia é pouco, mas é firme. Ali, os sinais de 1 a 9 já existiam, cada um diferente dos outros. Ali se escreveram em casas esses mesmos sinais, com mais um para a casa vazia. E é deles que descendem os nossos [@chrisomalis-tese].
+
+### O caminho até aqui
+
+Um monte de pedras já dizia se o rebanho voltou inteiro. Não era preciso ter nome para os números. Riscos num osso podem ter guardado uma contagem, ou não: faltou quem contasse para que serviam. Depois o livro passou aos grupos, de dez, de vinte, de sessenta, que servem para não se perder no meio.
+
+Com a escrita, cada povo resolveu do seu jeito o mesmo problema. O egípcio repetia o sinal de cada grupo. O babilônio deixava o lugar dizer o grupo, e a casa vazia criava dúvida. O chinês escrevia o nome do grupo ao lado da quantidade. O maia empilhava casas para contar dias.
+
+Os algarismos da Índia juntam duas ideias que o livro mostrou separadas: um sinal só para cada quantidade, como no papiro e nos números chineses, e o lugar que diz o grupo, como na argila. Com um sinal a mais para a casa vazia, dez bastam para qualquer número inteiro, de 0 em diante. A comparação é deste livro, e não a história de como alguém chegou lá.
+
+Em 661 ou 662, um sírio já elogiava os nove sinais. Os algarismos seguiam para o oeste.
+
+## Exemplos
+
+O 191 do primeiro exemplo está em Smith e Karpinski, e os anos do terceiro, na @tbl-datas-em-casas. O segundo foi montado pelo livro.
+
+**Numa inscrição, um número brami tem três sinais: o de 100, o de 90 e um risco deitado. Que número é, e o que muda quando ele é escrito em casas?** É $100 + 90 + 1 = 191$, um dos exemplos que Smith e Karpinski trazem [@smith-karpinski]. São três sinais diferentes. Em casas, também são três, 1, 9 e 1, mas o primeiro e o último são o mesmo algarismo. Na casa de 100, ele vale 100, e na de 1, vale 1. O de 100 e o de 90 saem de cena.
+
+**O 777 pede quantos sinais diferentes em cada escrita?** Com números brami, três, se o 100 e o 7 ligados do 700 contam como um sinal só: o de 700, o de 70 e o de 7. Em casas, um só, escrito três vezes: $7 \times 100 + 7 \times 10 + 7 = 777$. A quantidade de sinais escritos é a mesma. O que diminui é a de sinais para aprender.
+
+**Quantos anos há entre a pedra do Camboja e a de Gwalior?** Não adianta fazer $933 - 604 = 329$, porque as duas contam os anos a partir de marcos diferentes. Com os anos d.C., a do Camboja é de 682 ou 683, e a de Gwalior, de 876. São $876 - 683 = 193$ ou $876 - 682 = 194$ anos.
+
+## Resumo
+
+- Nos números brami, o 276 pede três sinais próprios, de 200, 70 e 6. A pedra de Pehowa, de 882 ou 883 d.C., o escreve em casas, com o 2, o 7 e o 6.
+- Na passagem para a escrita em casas, ficaram os sinais de 1 a 9, saíram os das dezenas, das centenas e os outros, e entrou um sinal para a casa vazia. Sem ele, 206 e 26 ficariam iguais.
+- O 2 e o 3 vieram de dois e de três riscos deitados, que, ao que parece, se curvaram e se ligaram do lado direito. Do 4 ao 9, nenhuma fonte do capítulo descreve os passos, e a origem é desconhecida ou discutida.
+- As datas seguras mais antigas em casas de base dez são de 682 ou 683 d.C., no Camboja e em Sumatra, o que não prova que a escrita nasceu ali. A de Mankani seria do fim do século VI, mas há quem a julgue falsa. Dentro da Índia, as fontes dão primeiras datas diferentes.
+- Não se sabe quem inventou a escrita em casas da Índia, nem onde, nem quando. A origem dos números brami e a influência da Mesopotâmia ou da China são hipóteses em discussão. Os nossos algarismos descendem dos indianos.
+
+## Exercícios
+
+Os números dos exercícios 1 e 2, o ano do 4 e a frase do 5 foram escolhidos pelo livro. O 608 do exercício 3 está numa pedra de verdade.
+
+1. Diga que sinais pedem o 340 e o 304, primeiro com números brami e depois em casas. O que acontece com cada escrita se o sinal da casa vazia não existir?
+2. Troque de lugar, de todos os modos possíveis, os três sinais da parte de cima da @fig-duas-escritas-do-276. Depois faça o mesmo com os três algarismos da parte de baixo. Quantos valores diferentes saem em cada caso?
+3. Uma pedra de Kota Kapur, na ilha de Banka [@chrisomalis-tese], traz o ano 608 da era Saka [@griffiths-kota-kapur], a mesma das duas pedras de 604 da @tbl-datas-em-casas. A que ano d.C. ele pode corresponder? E se o 346 de Mankani fosse contado nessa era?
+4. Um museu anuncia uma placa de cobre com o ano 320, só em algarismos e escrito em casas, e diz que ela é a prova mais antiga dessa escrita. Pelo que aconteceu com as placas de Mankani, que três coisas você perguntaria antes de acreditar?
+5. Corrija a frase com o que o capítulo mostrou: "Os algarismos foram inventados em 876, em Gwalior, por Aryabhata, que copiou as varetas dos chineses; antes disso, os indianos não sabiam escrever números".
+
+## Gabarito dos exercícios {.unnumbered}
+
+1. Com números brami, o 340 pede o sinal de 300, que é o de 100 com dois riscos, e o de 40; o 304 pede o de 300 e o de 4. Em casas, o 340 é 3, 4 e casa vazia, e o 304 é 3, casa vazia e 4. Sem o sinal da casa vazia, nada muda nos números brami, que não o usam. Em casas, os dois ficariam 3 e 4, iguais entre si e iguais ao 34.
+2. São seis modos de arrumar três sinais. Em cima, o valor é um só: a soma $200 + 70 + 6$ dá 276 em qualquer ordem, embora só uma delas siga o costume de ir do maior para o menor. Embaixo, são seis valores, porque cada algarismo muda de casa: 276, 267, 726, 762, 627 e 672.
+3. O 604 corresponde a 682 ou 683. O 608 vem quatro anos depois: 686 ou 687. Chrisomalis dá 686 [@chrisomalis-tese]. O 346 vem 258 anos antes do 604, e seria 424 ou 425. A placa ficaria mais de um século e meio mais velha sem que mudasse um só algarismo. Por isso, quem data uma inscrição precisa saber de que era é o ano.
+4. Uma resposta possível tem estas três perguntas. De que era é o ano? Sem isso, 320 não diz quando foi. As formas dos algarismos e das letras são as da época? E o texto combina com outros documentos do mesmo lugar e do mesmo tempo, que usem ou não a escrita em casas? Em Mankani, foi a comparação com outras placas da região que levantou a suspeita. A mesma forma dos algarismos, porém, convenceu uns e não convenceu outros, e uma resposta sozinha pode não bastar.
+5. Uma resposta possível: "Não se sabe quem inventou os algarismos nem a escrita em casas. Os indianos já escreviam números no século III a.C., nos editos de Ashoka, com sinais próprios para as dezenas e as centenas [@chrisomalis-tese]. A pedra de Gwalior, de 876, não é a primeira em casas: há duas de 682 ou 683, no Camboja e em Sumatra [@soutif-tese]. A obra de Aryabhata é de 499, se a data que ela traz for a da composição [@clark-aryabhatiya], e nela está a regra: de casa em casa, o valor é dez vezes maior [@keller-nombres]. A influência das varetas chinesas é uma hipótese, da qual Chrisomalis duvida [@chrisomalis-tese]".

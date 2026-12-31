@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 560" width="1000" height="560">
+<defs><style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style></defs>
+<title>Dos riscos ao 2 e ao 3</title><desc>Riscos deitados, riscos curvos, riscos ligados e os nossos algarismos.</desc>
+<rect width="1000" height="560" fill="#FFFFFF"/>
+<text x="130" y="60" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">riscos</text>
+<text x="370" y="60" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">curvos</text>
+<text x="615" y="60" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">ligados</text>
+<text x="870" y="60" font-size="34" font-weight="700" fill="#1F1535" text-anchor="middle">os nossos</text>
+<g transform="translate(130 200) scale(0.6) translate(-180 -192)" fill="none" stroke="#5B3BB0" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round"><path d="M95 150 H265"/><path d="M95 235 H265"/></g>
+<g transform="translate(370 200) scale(0.6) translate(-165 -225)" fill="none" stroke="#5B3BB0" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round"><path d="M68 135 Q105 130 145 128 Q200 140 262 208"/><path d="M95 243 Q158 236 198 276 L250 320"/></g>
+<g transform="translate(615 200) scale(0.6) translate(-176 -222)" fill="none" stroke="#5B3BB0" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round"><path d="M80 135 Q105 120 128 122 Q180 130 198 180 Q198 210 180 230"/><path d="M95 220 Q130 226 180 232 Q250 262 272 322"/></g>
+<text x="870" y="258" font-size="160" font-weight="500" fill="#5B3BB0" text-anchor="middle">2</text>
+<path d="M235 200 H265 M253 188 L265 200 L253 212" fill="none" stroke="#B794F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M462 200 H492 M480 188 L492 200 L480 212" fill="none" stroke="#B794F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M728 200 H758 M746 188 L758 200 L746 212" fill="none" stroke="#B794F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<g transform="translate(130 430) scale(0.6) translate(-180 -190)" fill="none" stroke="#5B3BB0" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round"><path d="M95 105 H265"/><path d="M95 190 H265"/><path d="M95 275 H265"/></g>
+<g transform="translate(370 430) scale(0.6) translate(-164 -238)" fill="none" stroke="#5B3BB0" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round"><path d="M72 145 Q140 130 212 135 Q250 150 256 185"/><path d="M80 225 Q130 210 168 212 Q215 222 248 265"/><path d="M104 305 Q140 298 170 304 Q210 315 238 345"/></g>
+<g transform="translate(615 430) scale(0.6) translate(-206 -216)" fill="none" stroke="#5B3BB0" stroke-width="26.7" stroke-linecap="round" stroke-linejoin="round"><path d="M62 108 Q100 100 150 105 Q240 125 258 200 L262 235"/><path d="M50 198 Q110 185 180 188 Q240 200 265 235"/><path d="M112 268 Q180 258 262 264"/><path d="M262 235 Q285 272 335 325"/></g>
+<text x="870" y="488" font-size="160" font-weight="500" fill="#5B3BB0" text-anchor="middle">3</text>
+<path d="M235 430 H265 M253 418 L265 430 L253 442" fill="none" stroke="#B794F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M462 430 H492 M480 418 L492 430 L480 442" fill="none" stroke="#B794F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+<path d="M728 430 H758 M746 418 L758 430 L746 442" fill="none" stroke="#B794F6" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
+</svg>
