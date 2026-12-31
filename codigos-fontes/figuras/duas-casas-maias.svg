@@ -5,8 +5,8 @@ text{font-family:"Inter",sans-serif}
 </style></defs>
 <title>47 e 276 em pontos e barras</title><desc>Duas pilhas de duas casas: 2 sobre 7 e 13 sobre 16.</desc>
 <rect width="1000" height="530" fill="#FFFFFF"/>
-<text x="225" y="185" font-size="30" font-weight="400" fill="#1F1535" text-anchor="end">casa de 20</text>
-<text x="225" y="365" font-size="30" font-weight="400" fill="#1F1535" text-anchor="end">casa de 1</text>
+<text x="225" y="185" font-size="34" font-weight="400" fill="#1F1535" text-anchor="end">casa de 20</text>
+<text x="225" y="365" font-size="34" font-weight="400" fill="#1F1535" text-anchor="end">casa de 1</text>
 <rect x="265" y="90" width="270" height="170" rx="12" fill="none" stroke="#B794F6" stroke-width="4"/>
 <circle cx="383" cy="175" r="13" fill="#5B3BB0"/>
 <circle cx="417" cy="175" r="13" fill="#5B3BB0"/>

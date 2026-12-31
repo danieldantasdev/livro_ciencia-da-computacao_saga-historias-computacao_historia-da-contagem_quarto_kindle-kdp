@@ -17,7 +17,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - "Escrita hieroglífica comum", "Escrita por soma", "Escrita por subtração", "Hierática" e "Hieroglífica" no glossário, como o capítulo "Os sinais que se somam" os usa.
 - "Casa vazia", "Cunha de canto", "Cunha vertical", "Números babilônicos", "Passar uma casa" e "Transcrição" no glossário, como o capítulo "A posição muda o valor" os usa.
 - "Escrita chinesa clássica" no glossário, como o capítulo "Quantos de cada" a usa.
-- "Coluna maia" e "Concha" no glossário, como o capítulo "O vinte dos maias" as usa.
+- "Códice", "Coluna maia", "Concha" e "Escrita regular" no glossário, como o capítulo "O vinte dos maias" os usa.
 
 ### Alterado
 

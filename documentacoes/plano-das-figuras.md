@@ -132,7 +132,7 @@ Os sinais são desenhados traço a traço, sem fonte de letras de terceiros. A `
 | `terceira-casa-maia` | figura geométrica | 326 mais 250 igual a 576, em casas de 360, 20 e 1; entra na seção "A casa que não vale 400" | as fotos das páginas 46 e 50 do códice; Förstemann, 1906, pp. 184 e 185; a arrumação é do livro, e a legenda diz isso; não substitui tabela |
 | `tres-colunas-para-ler` | figura geométrica | 130, 260 e 455 em colunas, para o leitor ler; entra no exercício 1, sem os valores | as fotos das páginas 72 e 73 do códice; Förstemann, 1906, p. 253, para a série de 65 em 65; não substitui tabela |
 
-Os pontos, as barras e a concha são redesenhados com formas simples, sem copiar o traço de quem pintou. O vermelho e o preto do códice não aparecem: a legenda ou o texto diz a cor. Contados sinal por sinal, os desenhos passam dos 12 elementos do `PADROES.md`; contados por grupo de sinais, que é como se leem, ficam em até 12. A `terceira-casa-maia` chega a 16 com os títulos e os totais, e fica como exceção, porque a soma só se confere com as três colunas juntas.
+Os pontos, as barras e a concha são redesenhados com formas simples, sem copiar o traço de quem pintou. O vermelho e o preto do códice não aparecem: nas duas figuras da tabela de Vênus, a legenda diz a cor. Contados sinal por sinal, os desenhos passam dos 12 elementos do `PADROES.md`; contados por grupo de sinais, que é como se leem, ficam em até 12. A `terceira-casa-maia` chega a 15: sete grupos de sinais, três títulos, três totais e os sinais de mais e de igual. Ela fica como exceção, porque a soma só se confere com as três colunas juntas.
 
 **Não fazer:**
 

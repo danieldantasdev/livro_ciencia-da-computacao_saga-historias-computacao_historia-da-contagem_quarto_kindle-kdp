@@ -5,9 +5,9 @@ text{font-family:"Inter",sans-serif}
 </style></defs>
 <title>326 mais 250 dão 576</title><desc>Três colunas em casas de 360, 20 e 1: 16 e 6; 12 e 10; 1, 10 e 16.</desc>
 <rect width="1000" height="600" fill="#FFFFFF"/>
-<text x="205" y="120" font-size="30" font-weight="400" fill="#1F1535" text-anchor="end">casa de 360</text>
-<text x="205" y="275" font-size="30" font-weight="400" fill="#1F1535" text-anchor="end">casa de 20</text>
-<text x="205" y="440" font-size="30" font-weight="400" fill="#1F1535" text-anchor="end">casa de 1</text>
+<text x="205" y="120" font-size="34" font-weight="400" fill="#1F1535" text-anchor="end">casa de 360</text>
+<text x="205" y="275" font-size="34" font-weight="400" fill="#1F1535" text-anchor="end">casa de 20</text>
+<text x="205" y="440" font-size="34" font-weight="400" fill="#1F1535" text-anchor="end">casa de 1</text>
 <path d="M40 190 L970 190" stroke="#B794F6" stroke-width="3"/>
 <path d="M40 355 L970 355" stroke="#B794F6" stroke-width="3"/>
 <path d="M40 520 L970 520" stroke="#B794F6" stroke-width="3"/>

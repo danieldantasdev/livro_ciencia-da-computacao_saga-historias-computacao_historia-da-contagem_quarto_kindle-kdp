@@ -55,7 +55,7 @@ As regras de como escrevê-la estão na seção "Matemática" do [PADROES.md](..
 | Os sinais que se somam | na escrita hieroglífica comum e até 999 999, um número gasta tantos sinais quanto a soma dos nossos algarismos | a escrita romana |
 | A posição muda o valor | passar uma casa para a esquerda multiplica o número por 60 | a dúvida criada pela casa vazia |
 | Quantos de cada | nada | o número como soma de quantidades multiplicadas por cem, dez e um |
-| O vinte dos maias | nada | a escrita na base vinte, com pontos e barras |
+| O vinte dos maias | nada | a coluna maia, com casas de 1, 20 e 360 |
 | De uma base para outra | em cada base, todo número de 1 em diante tem uma escrita, e só uma | a conta de ida e a de volta entre as bases 10 e 60 |
 | Os algarismos da Índia | nada | nove algarismos e um sinal para a casa vazia bastam para qualquer número |
 
@@ -258,12 +258,12 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 
 - **Objetivo:** ler e escrever quantidades de dias como os maias, com pontos, barras e casas, e dizer o que se discute sobre a posição.
 - **Fontes:**
-  - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (pp. 52, 298 e 419–453). Os sinais, quem os usava antes dos maias, as colunas que só contam tempo, a leitura que nega a posição, a invenção independente na Mesoamérica e o trecho de Diego de Landa sobre o cacau, na tradução de Alfred Tozzer.
-  - [Fotos do Códice de Dresden, no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Dresden_Codex_WDL11621.pdf): lidas em parte (pp. 46, 49, 50, 72 e 73 do códice). Os números das figuras, vistos no original: 236, 90, 250 e 8; 326, 576 e 584; 390, escrito 19 e 10; 130, 260 e 455.
+  - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (pp. 52, 298 e 419–453). Os sinais, quem os usava antes dos maias, as colunas que só contam tempo, a leitura que nega a posição, a invenção independente na Mesoamérica e o trecho de Diego de Landa sobre o cacau, em inglês, na edição de Tozzer, de 1941.
+  - [Fotos do Códice de Dresden, no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Dresden_Codex_WDL11621.pdf): lidas em parte (pp. 46, 49, 50, 72 e 73 do códice). Os números das figuras e do texto, vistos no original: 236, 90, 250 e 8; 326, 576 e 584; 390, escrito 19 e 10; 130, 260 e 455.
   - [Ernst Förstemann, comentário do Códice de Dresden, 1906](https://www.gutenberg.org/ebooks/43519): lida em parte (pp. 24, 46–58 e 71–73 do códice). Os dias de Vênus, os totais e a série de 65 em 65.
   - [David Stuart, "The Misunderstanding of Maya Math", 2012](https://mayadecipherment.com/2012/05/02/the-misunderstanding-of-maya-math/): lida, com os comentários. A base vinte pura por posição, que ele não conhece em nenhum documento, e a ressalva de Nick Hopkins.
-  - [Sylvanus Griswold Morley, *An Introduction to the Study of the Maya Hieroglyphs*, 1915](https://www.gutenberg.org/ebooks/43491): lida em parte (pp. 37–134, por trechos). A comparação com a nossa escrita, a terceira casa e o autor maia do século XVIII.
-  - [George E. Stuart, "The Beginning of Maya Hieroglyphic Study", 1989](https://www.mesoweb.com/bearc/cmr/RRAMW29.pdf): lida em parte (pp. 16 e 21). As cartas de Rafinesque sobre os pontos e as barras.
+  - [Sylvanus Griswold Morley, *An Introduction to the Study of the Maya Hieroglyphs*, 1915](https://www.gutenberg.org/ebooks/43491): lida em parte (pp. 37–134, por trechos). A comparação com a nossa escrita, a terceira casa, o autor maia do século XVIII e o 390 escrito 19 e 10, notado por Bowditch em 1910 (nota 78).
+  - [George E. Stuart, "The Beginning of Maya Hieroglyphic Study", 1989](https://www.mesoweb.com/bearc/cmr/RRAMW29.pdf): lida em parte (pp. 15, 16, 18 e 21). As cartas de Rafinesque sobre os pontos e as barras e McCulloh, que já dizia maia o códice em 1829.
   - [Robert Cahn e Marcus Winter, "The San José Mogote Danzante", 1993](https://journals.iai.spk-berlin.de/index.php/indiana/article/download/1813/1451): lida em parte. A data contestada da pedra que seria a mais antiga.
   - [David e Alejandra Bolles, gramática do iucateque, seção dos números](https://www.famsi.org/research/bolles/grammar/section11.htm): lida (a seção). Os nomes de 20, 400 e 8 000 e os exemplos do 28 e do 384.
   - [Gerardo Aldana, "Maya Calendar and Mesoamerican Astronomy"](https://ethos.lps.library.cmu.edu/article/id/520): lida em parte (introdução e a seção sobre o códice). A licença proíbe uso comercial: só para conferir, e não entra no capítulo.
@@ -391,10 +391,10 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - sai a seção 2.5 de Michelle Manes: o capítulo não precisou dela, e a afirmação do primeiro sistema posicional vai só com o nome de Chrisomalis.
 - **"O vinte dos maias", o que as fontes mudaram (29/12/2026, revisto em 30/12/2026):**
   - os números maias em casas que sobraram contam só tempo; por isso 47 e 276 são dias, e com duas casas a conta é a da base vinte;
-  - a terceira casa vale 360; o livro não diz que havia escrita em casas na base vinte pura, porque nenhum documento conhecido a mostra. O 400 aparece na fala e no relato de Diego de Landa sobre o cacau;
+  - a terceira casa vale 360; o livro não diz que havia escrita em casas na base vinte pura, porque David Stuart e Chrisomalis não conhecem documento que a mostre. O 400 aparece na fala e no relato de Diego de Landa sobre o cacau;
   - o número real é o 236 do Códice de Dresden, escrito 11 sobre 16. O 16, gasto na página 49, foi conferido nas fotos do original: está nítido nas páginas 46 e 50, e a figura redesenha a 50;
   - a terceira casa de 360 é mostrada com uma soma do próprio códice, 326 + 250 = 576, e não só afirmada;
-  - Landa entra pela tradução citada por Chrisomalis, e as cartas de Rafinesque, pelo estudo de George Stuart: as edições no Internet Archive não foram abertas para o capítulo;
+  - Landa entra pela edição de Tozzer, citada por Chrisomalis, e as cartas de Rafinesque, pelo estudo de George Stuart: as edições no Internet Archive não foram abertas para o capítulo;
   - os pontos e as barras não são ditos invenção maia: os zapotecas já os usavam, com datas discutidas, e os olmecas ficam fora por falta de prova. Se a escrita maia é um sistema posicional completo é contado como divergência.
 - **"De uma base para outra", o que as fontes mudaram (29/12/2026):**
   - a conta para quando o quociente é 0, e não quando "não sobra nada": o último resto de 4 000 é 1;
