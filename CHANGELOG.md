@@ -6,13 +6,26 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.5.0] · Apêndices - 2026-12-31
+
+### Adicionado
+
+- Apêndice "Linha do tempo": as principais datas da história, da época do osso de Ishango à compra do Códice de Dresden, e as dos achados e estudos, cada uma com o capítulo que a conta, a fonte e, quando as fontes discordam, de quem é a data e as principais discordâncias.
+- Apêndice "Glossário": os 52 termos do livro, em ordem alfabética, com o capítulo que explica cada um.
+- Apêndice "Fontes": os tipos de fonte, as mais citadas em cada capítulo, como conferir uma data e as perguntas que as fontes não responderam.
+- Conferências de texto `glossario` e `apendices` em cada PR: as dez agora estão ligadas.
+
 ### Alterado
 
+- Prefácio, na versão final: diz que os nossos algarismos descendem dos da Índia, sem afirmar que a escrita em casas nasceu ali; que a hipótese leva o nome de quem a propôs quando uma fonte o diz; que o texto conta as principais discordâncias entre os estudiosos, e não todas; que as fontes discordam sobre como o sessenta chegou à hora; e que o 276 reaparece em várias escritas.
+- Regra da hipótese, no `PADROES.md`: ela leva o nome de quem a propôs quando uma fonte o diz, como já fazia o capítulo "Contar em grupos". O capítulo "O osso de Ishango" agora diz o mesmo.
+- Glossário do projeto: definições mais exatas nos casos extremos, como as de base, potência e sistema multiplicativo, e o termo "Número primo".
 - Regras de escrita do `PADROES.md`, depois da retrospectiva da v0.4.0: reler a frase vizinha da que foi inserida, movida ou cortada, para nenhum pronome perder a referência; testar nos casos extremos também a frase do texto que vale para todo número, toda base ou todo sistema; e levar o fato corrigido também à especificação, ao glossário, ao plano das figuras, ao CHANGELOG e às notas da bibliografia.
 - O tamanho de toda base agora se escreve com algarismos, como em "base 10", também na especificação: "Quantos de cada" e "Os algarismos da Índia" traziam "base dez". A grafia por extenso entrou em "Evitar" no glossário.
 
 ### Corrigido
 
+- Em "A posição muda o valor", a data da tabuleta NBC 7344 agora é dita como a de um período; em "Os algarismos da Índia", o texto avisa que a cópia da inscrição de Gwalior foi reconhecida por máquina e conta que 605 era, em 2009, o ano geralmente aceito para a pedra do Camboja, e não só o de Chrisomalis.
 - Data da consulta que faltava em quatro fontes: o livro de Barrus e Clark, em "Contar em grupos"; a ficha da tabuada do Metropolitan Museum, em "A posição muda o valor"; a gramática de Bolles, em "O vinte dos maias"; e a edição da pedra de Kota Kapur, em "Os algarismos da Índia".
 
 ## [0.4.0] · Parte III - 2026-12-31

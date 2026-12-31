@@ -4,11 +4,11 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v0.5.0 · Apêndices: linha do tempo, glossário para o leitor, lista de fontes e a versão final do prefácio
+- v0.6.0 · Leitura final: o livro inteiro lido e corrigido, com o índice conferido e a aprovação do autor
 
 ## Próximo
 
-- v0.6.0 · Leitura final
+- Publicação na KDP, como diz o [plano de lançamento](documentacoes/plano-de-lancamento.md)
 
 ## Fora do escopo
 

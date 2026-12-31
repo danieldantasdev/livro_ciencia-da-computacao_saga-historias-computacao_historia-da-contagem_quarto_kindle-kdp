@@ -53,7 +53,7 @@ Diante de um achado antigo, três perguntas ajudam a não misturar as coisas:
 - **O que se mediu?** O comprimento do objeto e a idade das camadas. Quem repete a medida pode confirmar ou corrigir o resultado.
 - **O que se supõe?** Por que alguém fez os riscos. Isso não está no osso.
 
-A resposta à terceira pergunta é uma **hipótese**: uma explicação proposta para um achado, quando o achado, sozinho, não basta para prová-la. Hipótese não é palpite sem valor. É ela que diz o que procurar em seguida. Só não pode ser contada como fato, e deve levar o nome de quem a propôs.
+A resposta à terceira pergunta é uma **hipótese**: uma explicação proposta para um achado, quando o achado, sozinho, não basta para prová-la. Hipótese não é palpite sem valor. É ela que diz o que procurar em seguida. Só não pode ser contada como fato, e deve levar o nome de quem a propôs, quando uma fonte o diz.
 
 A função do objeto é um exemplo. De Heinzelin propôs que ele servia para tatuar ou gravar [@heinzelin-ishango]. O quartzo na ponta se vê; o uso para tatuar se supõe.
 
@@ -136,7 +136,7 @@ As frases entre aspas dos dois primeiros exemplos e a cena do terceiro foram mon
 ## Resumo
 
 - O osso de Ishango é um cabo de osso com quartzo na ponta, de 102 milímetros ao todo, e tem 167 ou 168 riscos, em grupos, em três colunas. A idade, entre 25 mil e 20 mil anos, é a das camadas do sítio; nenhuma fonte do capítulo diz que ela foi medida no próprio osso.
-- O que se vê e o que se mede num achado podem ser conferidos. Para que ele servia é hipótese, que leva o nome de quem a propôs.
+- O que se vê e o que se mede num achado podem ser conferidos. Para que ele servia é hipótese, que leva o nome de quem a propôs, quando uma fonte o diz.
 - O jogo com números, de Jean de Heinzelin, a base 12, de Vladimir Pletser, e o calendário lunar, de Alexander Marshack, partem dos mesmos riscos. Falta à primeira afastar o acaso; à segunda, resolver os riscos duvidosos; à terceira, justificar os riscos acrescentados.
 - No teste de 2026, estudantes com réplicas do osso erraram muito: nas três tarefas que pediam exatidão, acertaram de 30% a 63% das vezes. Isso pesa contra um uso que exigisse exatidão, mas os participantes não tinham prática com riscos, e a função do osso continua em aberto.
 

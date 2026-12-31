@@ -13,7 +13,7 @@ flowchart TD
         figuras["Figuras<br/>figuras/, SVG como fonte"]
         refs["Referências<br/>referencias.bib, citadas com [@chave]"]
         exemplos["Exemplos de código<br/>codigo/; o texto os cita"]
-        quarto["Quarto<br/>_quarto.yml: ordem dos capítulos e formatos EPUB e PDF"]
+        quarto["Quarto<br/>_quarto.yml: ordem dos capítulos e dos apêndices e formatos EPUB e PDF"]
         css["Estilo do EPUB<br/>templates/epub.css"]
         ajuste["Ajuste do EPUB<br/>templates/ajustar-epub.sh, ligado por post-render"]
         capa["Capa<br/>capa/, no PDF quando o arquivo existe e no EPUB só com a entrada capa-do-epub"]

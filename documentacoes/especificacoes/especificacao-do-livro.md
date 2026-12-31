@@ -216,7 +216,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 - **Fontes:**
   - [Xiaoli Ouyang e Christine Proust, "Place-Value Notations in the Ur III Period", 2022](https://link.springer.com/10.1007/978-3-030-98361-1_5): lida em parte (entre elas, a seção 5.1). As provas mais antigas, de Ur III (cerca de 2112 a 2004 a.C.), a data em debate e o sistema aditivo para animais e dias de trabalho.
   - [Christine Proust, "Floating calculation in Mesopotamia", 2016](https://cdli.mpiwg-berlin.mpg.de/articles/cdlp/5.0.pdf): lida em parte (pp. 1–8, 10 e 22–24). Os dois sinais, a soma dentro da casa e a casa que vale 60 vezes a da direita.
-  - [Ficha e foto da tabuleta NBC 7344, na CDLI](https://cdli.earth/artifacts/254767): lida. A tabuada do 5, da Coleção Babilônica de Yale, de cerca de 1900 a 1600 a.C., com foto de licença livre.
+  - [Ficha e foto da tabuleta NBC 7344, na CDLI](https://cdli.earth/artifacts/254767): lida. A tabuada do 5, da Coleção Babilônica de Yale, de um período que vai de cerca de 1900 a 1600 a.C., com foto de licença livre.
   - [Ficha e fotos da NBC 7344 no Museu Peabody de Yale](https://peabody.collections.yale.edu/view/object/e0a3c5d7-989e-4e14-94a6-53338343c5cf): lida. As fotos em que a linha do 15 se lê como 1 e 15, e o lugar do resultado do 12, quebrado.
   - [Tabuadas e recíprocos babilônicos, página da Universidade de Stony Brook, sem autor nem data](https://www.math.stonybrook.edu/~tony/whatsnew/may12/tablets/bab-mult2.html): lida. A transcrição de parte da NBC 7344, com 1 na linha do 12 e o 19 como 20 menos 1.
   - [Ficha e transcrição da tabuleta MMA 57.16.02, na CDLI](https://cdli.earth/artifacts/273569): lida. Outra tabuada do 5, do Metropolitan Museum, com 1 e 15 na linha do 15.
@@ -331,9 +331,9 @@ O que vem depois do último capítulo, na entrega dos apêndices. Os arquivos fi
 
 | Apêndice | Arquivo | O que traz |
 | --- | --- | --- |
-| Linha do tempo | `a-linha-do-tempo.qmd` | as datas do livro, cada uma com o capítulo que a conta |
+| Linha do tempo | `a-linha-do-tempo.qmd` | as principais datas do livro, cada uma com o capítulo que a conta |
 | Glossário | `c-glossario.qmd` | os termos do livro, com a definição para o leitor |
-| Fontes | `d-fontes.qmd` | as fontes citadas nos capítulos |
+| Fontes | `d-fontes.qmd` | os tipos de fonte, as mais citadas em cada capítulo, como conferir uma data e as perguntas abertas; a lista completa está em "Referências" |
 
 ## Decisões
 
@@ -402,7 +402,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - ficam de fora as datas de páginas e reportagens que mudam as dos estudos do capítulo: a de cerca de 7500 a.C. para o começo das fichas e a de cerca de 3200 a.C. para as tabuletas, em páginas da própria Schmandt-Besserat, e os 150 envelopes intactos e a idade do ovo de Nuzi numa reportagem de 2013. O capítulo usa o artigo de 1986 e os estudos de Englund e de Woods.
 - **"A posição muda o valor", o que as fontes mudaram (29/12/2026):**
   - o exemplo vem de uma tabuleta real, a NBC 7344;
-  - a origem é dita da Mesopotâmia, com as provas mais antigas de cerca de 2112 a 2004 a.C.; os números se chamam babilônicos porque a maioria das tabuletas é babilônica antiga; "o primeiro sistema posicional conhecido" vai como afirmação de Chrisomalis;
+  - a origem é dita da Mesopotâmia, com as provas mais antigas de cerca de 2112 a 2004 a.C.; o livro chama esses números de babilônicos, e a maioria dos textos com eles é babilônica antiga; "o primeiro sistema posicional conhecido" vai como afirmação de Chrisomalis;
   - o capítulo diz que essa escrita servia às contas, e que animais e trabalhadores se contavam em sistema aditivo;
   - em todo o livro, o número na base 60 se transcreve com dois-pontos (1:15), porque a vírgula se confunde com a decimal;
   - o conceito se chama "passar uma casa", e não "andar uma casa", porque "andar" já é, em "Contar em grupos", o nível de um grupo (decisão do autor, 30/12/2026).
@@ -447,7 +447,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - o capítulo não diz quando nem quem inventou a escrita por posição; as pedras mais antigas sem disputa são do Camboja e de Sumatra, do ano 604 da era Saka (682 ou 683 d.C.), o que não prova que ela nasceu ali. A placa de 346 (cerca de 595 d.C.) é contada como contestada, e o manuscrito de Bakhshali não entra como prova antiga;
   - a origem dos sinais brami e a influência da Babilônia ou da China são contadas como discussão aberta;
   - a figura das mudanças de forma mostra só o 2 e o 3; do 4 ao 9 há tabelas de formas, e o livro não descreve os passos;
-  - nove divergências são contadas no texto: a placa de Mankani (autêntica para Bühler e Datta e Singh, falsa para o editor do *Corpus* IV), a primeira data dentro da Índia (693, 791 ou 792 e 876), quando a escrita em casas surgiu (Chrisomalis, Plofker e outros, Datta e Singh), se Aryabhata escrevia assim (Clark e Chrisomalis), a influência da Mesopotâmia ou da China (Filliozat e Lam, por meio de quem os cita, e Chrisomalis), a origem dos números brami (Bühler, Chrisomalis, Datta e Singh, Smith e Karpinski), a data de Nana Ghat (século II ou I a.C.), se os riscos dali eram em pé ou deitados (o texto de Smith e Karpinski, a tabela deles e Datta e Singh) e o ano das pedras do Camboja e de Sumatra, 604 para as edições e Soutif, 605 para Chrisomalis;
+  - nove divergências são contadas no texto: a placa de Mankani (autêntica para Bühler e Datta e Singh, falsa para o editor do *Corpus* IV), a primeira data dentro da Índia (693, 791 ou 792 e 876), quando a escrita em casas surgiu (Chrisomalis, Plofker e outros, Datta e Singh), se Aryabhata escrevia assim (Clark e Chrisomalis), a influência da Mesopotâmia ou da China (Filliozat e Lam, por meio de quem os cita, e Chrisomalis), a origem dos números brami (Bühler, Chrisomalis, Datta e Singh, Smith e Karpinski), a data de Nana Ghat (século II ou I a.C.), se os riscos dali eram em pé ou deitados (o texto de Smith e Karpinski, a tabela deles e Datta e Singh) e o ano das pedras do Camboja e de Sumatra, 604 para as edições e Soutif, 605 para Chrisomalis e, na do Camboja, o ano geralmente aceito, segundo Soutif;
   - ficam de fora cinco: se a escrita em casas pode ter nascido no Sudeste Asiático (Kaye, por meio de Chrisomalis, que recusa a dedução dele, mas não exclui o lugar), porque o capítulo já diz que essas pedras não o provam e que o lugar não se conhece; a data de Shergadh, que a mesma edição dá como 791 ou 792 numa página e 790 ou 791 em outra, porque a diferença não muda a ordem das datas; a data de Nasik (séculos I ou II d.C. no texto de Smith e Karpinski, cerca de 100 a.C. numa nota deles), porque Datta e Singh também dão os séculos I ou II d.C., e só a nota destoa; a de Gwalior (876 ou 870, em Folkerts), porque o ano 933 da pedra é certo e só Folkerts dá 870; e a do comentário de Bhaskara I, que o capítulo não cita.
 
 ## Perguntas abertas

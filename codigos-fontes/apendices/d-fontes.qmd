@@ -1,0 +1,86 @@
+# Fontes {#sec-apx-fontes}
+
+## Objetivos
+
+- Saber de que tipo são as fontes citadas nos capítulos e quais pesam mais em cada um.
+- Conferir por conta própria uma data ou um número do livro.
+- Conhecer as perguntas que as fontes consultadas não responderam.
+
+## Conteúdo
+
+A lista completa está na seção "Referências", antes dos apêndices. Cada entrada traz o título e o endereço e, quando a fonte os diz, o autor e a data. Este apêndice mostra como a lista foi feita e como usá-la.
+
+### As regras
+
+1. **Só entra na lista o que foi consultado.** Quando o livro conhece uma obra só por quem a cita, o capítulo avisa que não a consultou, e a obra fica fora da lista.
+2. **O que foi consultado em parte é dito.** De algumas obras, o livro só teve o resumo ou um trecho, e o capítulo avisa.
+3. **Toda fonte foi aberta em dezembro de 2026.** Páginas da internet mudam, e por isso a época importa. O dia do acesso aparece nas entradas sem data própria, marcadas com "s. d.".
+4. **Quem discorda aparece.** O livro conta as principais discordâncias entre as fontes, com o nome de quem defende cada lado. Outras, que o autor julgou laterais ao assunto do capítulo ou mal apoiadas, ficaram fora do texto.
+5. **A leitura do livro é dita como tal.** O que é conclusão do autor deste livro, e não da fonte, vem com um aviso, como "a leitura deste livro é".
+
+### Os tipos de fonte
+
+São 127 entradas. A @tbl-apx-d1 as separa em seis famílias.
+
+| Família | Entradas | Exemplo |
+| --- | --- | --- |
+| Páginas e textos publicados na internet | 52 | a ficha da tabuleta NBC 7344 [@cdli-nbc-7344] |
+| Artigos de revista | 29 | o estudo de Oppenheim sobre as pedrinhas de Nuzi [@oppenheim-nuzi] |
+| Livros | 25 | o manual de Morley sobre os hieróglifos maias [@morley-hieroglifos] |
+| Capítulos de livro | 15 | o de Woods sobre o começo da escrita na Mesopotâmia [@woods-escrita-mesopotamica] |
+| Trabalhos de congresso | 4 | o teste com réplicas do osso de Ishango [@parkinson-coombs-replicas] |
+| Teses de doutorado | 2 | a de Chrisomalis sobre a escrita dos números [@chrisomalis-tese] |
+
+: Tipos de fonte e número de entradas na lista de referências {#tbl-apx-d1 tbl-colwidths="[36,16,48]"}
+
+Alguns livros antigos foram consultados em cópias digitais, como as do Internet Archive, do Project Gutenberg e do Wikisource. Parte delas traz o texto reconhecido por máquina, que pode ter erros de leitura. O capítulo avisa quando é o caso.
+
+### As mais citadas em cada capítulo
+
+A @tbl-apx-d2 traz, para cada capítulo, as fontes citadas mais vezes e o assunto em que elas pesam.
+
+| Cap. | Fontes mais citadas | Assunto |
+| --- | --- | --- |
+| [-@sec-introducao] | [@haddon-estreito-de-torres; @frank-interferencia-verbal; @izard-igualdade-exata] | as varetas do Estreito de Torres e os testes com pirahãs e mundurucus |
+| [-@sec-osso-de-ishango] | [@heinzelin-ishango; @parkinson-coombs-replicas; @museu-folheto-ishango] | a escavação, o osso, a idade das camadas e o teste com réplicas |
+| [-@sec-contar-em-grupos] | [@comrie-bases; @lombardi-divisao-da-hora] | as bases nas línguas do mundo e os sessenta minutos |
+| [-@sec-da-argila-a-escrita] | [@woods-escrita-mesopotamica; @schmandt-besserat-fichas; @englund-uruk-tardio; @damerow-escrita-e-aritmetica] | fichas, envelopes, tabuletas e o começo da escrita |
+| [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese; @egbert-inscricoes] | os números do Egito e de Roma |
+| [-@sec-a-posicao-muda-o-valor] | [@chrisomalis-tese; @schlimm-skosnik-nada; @proust-calculo-flutuante] | os números babilônicos e a casa vazia |
+| [-@sec-quantos-de-cada] | [@chrisomalis-tese; @academia-sinica-casco; @anicotte-numeros-chineses] | os números chineses e o casco da caçada |
+| [-@sec-o-vinte-dos-maias] | [@chrisomalis-tese; @morley-hieroglifos; @codice-dresden] | os números maias e o Códice de Dresden |
+| [-@sec-de-uma-base-para-outra] | [@chambon-mari; @pascal-multiplos; @caramuel-mathesis] | a tabuleta de Mari e o dez como escolha |
+| [-@sec-os-algarismos-da-india] | [@chrisomalis-tese; @datta-singh; @smith-karpinski] | os números da Índia e as datas em pedra |
+
+: As fontes mais citadas de cada capítulo {#tbl-apx-d2 tbl-colwidths="[8,46,46]"}
+
+A tabela mostra um limite deste livro. A tese de Stephen Chrisomalis, de 2003, é a fonte mais citada em cinco dos dez capítulos. Ela compara as escritas dos números de muitos povos, e por isso serve de fio. Mas é a voz de um só estudioso, e em vários pontos outras fontes discordam dele. O capítulo conta os dois lados das principais discordâncias; as outras ficaram de fora, pelos motivos da regra 4, no começo deste apêndice.
+
+### Como conferir uma data ou um número
+
+1. Ache a frase no capítulo e veja a fonte citada nela.
+2. Procure essa fonte em "Referências" e abra o endereço.
+3. Compare o que ela diz com o que o livro diz, inclusive as ressalvas, como "cerca de" e "provavelmente".
+4. Se a página mudou ou saiu do ar depois de dezembro de 2026, procure num arquivo da internet a cópia daquela época: foi essa versão que o livro consultou.
+
+### O que as fontes não responderam
+
+Estas são as principais perguntas que ficaram abertas. Em cada uma, o capítulo diz o que se sabe e até onde as fontes chegam.
+
+- Se os pirahãs combinam um a um quantidades exatas (capítulo\ [-@sec-introducao]).
+- Para que servia o osso de Ishango e qual é a idade do próprio osso (capítulo\ [-@sec-osso-de-ishango]).
+- Por que a Mesopotâmia contava por sessenta e de onde veio a divisão da hora (capítulo\ [-@sec-contar-em-grupos]).
+- Quando o número passou a servir para qualquer coisa (capítulo\ [-@sec-da-argila-a-escrita]).
+- De onde vieram os sinais romanos (capítulo\ [-@sec-os-sinais-que-se-somam]).
+- Quando nasceram os números de base 60 escritos em casas (capítulo\ [-@sec-a-posicao-muda-o-valor]).
+- Desde quando se calcula com varetas na China (capítulo\ [-@sec-quantos-de-cada]).
+- Quais são os exemplos mais antigos dos pontos e das barras (capítulo\ [-@sec-o-vinte-dos-maias]).
+- Quem provou primeiro que em cada base a escrita é única (capítulo\ [-@sec-de-uma-base-para-outra]).
+- Quem inventou a escrita em casas de base 10, onde e quando (capítulo\ [-@sec-os-algarismos-da-india]).
+
+## Resumo
+
+- A lista de referências tem seis famílias de fontes, e só entrou nela o que foi consultado. As páginas e os textos da internet são o maior grupo.
+- A tese de Chrisomalis é a fonte mais citada em cinco capítulos. Outras fontes discordam dele em vários pontos, e os capítulos contam as principais discordâncias.
+- Para conferir uma data ou um número, o caminho é a fonte citada na frase, a lista de referências e o endereço que está nela.
+- Dez perguntas principais ficaram sem resposta, ou com mais de uma, e cada capítulo diz isso.

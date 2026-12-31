@@ -1,0 +1,142 @@
+# Linha do tempo {#sec-apx-linha-do-tempo}
+
+## Objetivos
+
+- Achar, na ordem do tempo, as principais datas da história que os capítulos contam.
+- Saber em que capítulo está cada uma, para ler ali o contexto e as ressalvas.
+
+## Conteúdo
+
+### Como ler
+
+As tabelas trazem as principais datas do livro, e não todas. As quatro primeiras seguem a ordem do tempo da história. A última reúne achados e estudos de 1829 em diante, que mostram como se chegou a parte do que os capítulos contam. A coluna "Cap." diz o número do capítulo.
+
+Quase todas as datas antigas são aproximadas, e muitas são discutidas. Quando as fontes discordam, a primeira coluna traz uma das datas, e a segunda diz de quem ela é e traz as principais discordâncias. A ordem das linhas segue o começo da data ou do período da primeira coluna; as duas linhas da Idade Média, para as quais o capítulo não dá o século, ficam antes do século XIII por escolha do livro.
+
+Nas tabelas, os nomes que acompanham uma data ou uma opinião são de estudiosos. O capítulo apresenta cada um, e a coluna "Fonte" traz a obra consultada. Quando o livro só conhece uma obra por quem a cita, a coluna traz quem cita.
+
+### Antes da escrita
+
+A @tbl-apx-a1 vai dos ossos com riscos às tabuletas com números, mas sem sinal do que foi contado. Os quatro últimos marcos são do Oriente Médio, em boa parte da Mesopotâmia e das regiões vizinhas.
+
+| Data | Marco | Cap. | Fonte |
+| --- | --- | --- | --- |
+| de 44 a 42 mil anos atrás | Osso com riscos de Border Cave, na África do Sul | [-@sec-osso-de-ishango] | [@derrico-sinais-de-numero] |
+| entre 25 mil e 20 mil anos atrás | Osso de Ishango, às margens do lago Eduardo, na África. O intervalo junta as duas idades dadas pelo museu de Bruxelas que guarda o osso. É o das camadas do sítio: nenhuma fonte do capítulo diz que foi medido no próprio osso. Em 1957, Jean de Heinzelin dava ao sítio uma data bem mais nova, entre 9000 e 5000 a.C. | [-@sec-osso-de-ishango] | [@museu-folheto-ishango; @museu-exposicao-ishango; @heinzelin-ishango] |
+| cerca de 8000 a 7500 a.C. | Fichas de argila mais antigas do Oriente Médio, para Schmandt-Besserat. Englund fala no sétimo milênio a.C. (de 7000 a 6001 a.C.), com um ponto de interrogação, e Bennison-Chapman recua até o décimo (de 10000 a 9001 a.C.) | [-@sec-da-argila-a-escrita] | [@schmandt-besserat-fichas; @englund-uruk-tardio; @bennison-chapman-fichas] |
+| de 3500 a 3001 a.C. | Fichas usadas para contar coisas ou medidas. Segundo Damerow, há consenso de que, ao menos nessa época, serviam para isso | [-@sec-da-argila-a-escrita] | [@damerow-escrita-e-aritmetica] |
+| cerca de 3500 a 3400 a.C. | Envelopes de argila com fichas dentro, nas datas de Englund, que as chama de provisórias. Schmandt-Besserat os punha entre 3400 e 3200 a.C. | [-@sec-da-argila-a-escrita] | [@englund-proto-elamita; @schmandt-besserat-fichas] |
+| cerca de 3400 a 3300 a.C. | Tabuletas numéricas, também nas datas provisórias de Englund. Schmandt-Besserat punha as primeiras tabuletas com marcas entre 3150 e 3100 a.C. | [-@sec-da-argila-a-escrita] | [@englund-proto-elamita; @schmandt-besserat-fichas] |
+
+: Antes da escrita {#tbl-apx-a1 tbl-colwidths="[20,46,8,26]"}
+
+### Da invenção da escrita a 1000 a.C.
+
+A @tbl-apx-a2 acompanha os números escritos da Mesopotâmia e do Egito e termina com os primeiros da China.
+
+| Data | Marco | Cap. | Fonte |
+| --- | --- | --- | --- |
+| cerca de 3350 a 3000 a.C. | Tabuletas de Uruk, do começo da escrita na Mesopotâmia. A data é a de Kelley e dois colegas | [-@sec-da-argila-a-escrita] | [@kelley-selos] |
+| por volta de 3300 a.C. | Nas datas provisórias de Englund, aparecem ao lado dos números sinais que dizem o que foi contado. É também a data de Friberg para a invenção da escrita na Mesopotâmia. A que se costuma dar, 3200 a.C., é mais ou menos uma convenção, segundo Woods | [-@sec-da-argila-a-escrita] | [@englund-proto-elamita; @friberg-sessenta; @woods-escrita-mesopotamica] |
+| depois de cerca de 3300 a.C. | A contagem por sessenta continua em uso na Mesopotâmia depois de inventada a escrita. Pode ser mais antiga que isso | [-@sec-contar-em-grupos] | [@friberg-sessenta] |
+| cerca de 3250 a.C. | Números egípcios mais antigos que se conhecem, os da tumba U-j, em Abidos | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese] |
+| por volta de 3100 a.C. | Cabeça de maça (bastão usado como arma) do rei Narmer, a prova mais antiga dos sinais egípcios de 1000 a 1 milhão. A data é a de Chrisomalis; Imhausen a põe por volta de 3000 a.C. | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese; @imhausen-calculo; @imhausen-usos-da-matematica; @memphis-macas] |
+| cerca de 3000 a.C. | Tabuleta do escritório de um administrador que os estudiosos chamam de Kushim, com contas de cereal e de cerveja | [-@sec-da-argila-a-escrita] | [@renn-kushim] |
+| por volta de 2600 a.C. | Para Renn, é o prazo máximo para já se poder escrever o número abstrato, o que serve para qualquer coisa. Schmandt-Besserat fala em cerca de 3100 a.C.; para Høyrup, a ideia é provavelmente mais antiga que a escrita | [-@sec-da-argila-a-escrita] | [@renn-kushim; @schmandt-besserat-fichas; @hoyrup-numero] |
+| cerca de 2112 a 2004 a.C. | Época Ur III, a das provas mais antigas de uso regular dos números de base 60 escritos em casas. Powell punha a origem ainda antes; Damerow e Englund, em 1993, duvidavam até dessa época, que Damerow aceita num texto publicado em 2016, embora com provas muito escassas | [-@sec-a-posicao-muda-o-valor] | [@ouyang-proust-ur; @damerow-notacoes] |
+| de 2000 a 1901 a.C. | Para Chrisomalis, é o prazo máximo para o surgimento dos números de base 60 em casas: nesse século, eles já estavam em uso | [-@sec-a-posicao-muda-o-valor] | [@chrisomalis-tese] |
+| de 2000 a 1600 a.C. | Período babilônico antigo, nas datas de Chrisomalis, o da maioria dos textos com números babilônicos. Depois dele, o sistema parece ter ficado sem uso por mais de mil anos | [-@sec-a-posicao-muda-o-valor] | [@chrisomalis-tese] |
+| cerca de 1900 a 1600 a.C. | Tabuleta NBC 7344, com a tabuada do 5. Um catálogo digital a põe no período babilônico antigo, que ele data de cerca de 1900 a 1600 a.C. | [-@sec-a-posicao-muda-o-valor] | [@cdli-nbc-7344] |
+| cerca de 1500 a.C. | Pedra de Karnak, no Egito, com os números 276 e 4622 em hieróglifos | [-@sec-os-sinais-que-se-somam] | [@mactutor-numeros-egipcios] |
+| cerca de 1500 a.C. | Ovo de Nuzi, a bola de argila que guardava pedrinhas. A data é a de Schmandt-Besserat; um catálogo digital o põe num período de cerca de 1400 a 1100 a.C. | [-@sec-da-argila-a-escrita] | [@schmandt-besserat-fichas; @cdli-ovo-de-nuzi] |
+| por volta de 1200 a.C. | Reinado de Wu Ding, na China. É dessa época que vêm os textos mais antigos que se conhecem em chinês, e neles há números | [-@sec-quantos-de-cada] | [@schwartz-animais-shang; @boltz-escrita-chinesa; @chrisomalis-tese] |
+
+: Da invenção da escrita a 1000 a.C. {#tbl-apx-a2 tbl-colwidths="[20,46,8,26]"}
+
+### De 1000 a.C. ao começo da nossa era
+
+Na @tbl-apx-a3 aparecem os números de Roma, da Índia e do México, e a China passa a calcular com varetas.
+
+| Data | Marco | Cap. | Fonte |
+| --- | --- | --- | --- |
+| cerca de 500 a 400 a.C. | Pontos e barras nas inscrições zapotecas, no México, os exemplos mais antigos para Chrisomalis. A data do que seria o primeiro deles é discutida: Flannery e Marcus o punham ainda antes, e Cahn e Winter defendem que ele é bem mais novo | [-@sec-o-vinte-dos-maias] | [@chrisomalis-tese; @cahn-winter-danzante] |
+| cerca de 400 a.C. | Varetas de calcular na China, para Chrisomalis. Volkov só tem o uso como seguro a partir do século III ou do começo do II a.C. | [-@sec-quantos-de-cada] | [@chrisomalis-tese; @volkov-varetas] |
+| 332 a.C. | Começo da época selêucida, na Mesopotâmia, para Chrisomalis; Schlimm e Skosnik o põem em 300 a.C. Nela já se usava um sinal para a casa vazia no meio de um número babilônico | [-@sec-a-posicao-muda-o-valor] | [@chrisomalis-tese; @schlimm-skosnik-nada] |
+| entre 332 e 30 a.C. | Num texto egípcio da época dos Ptolomeus, o girino, sinal de cem mil, posto sobre o número 270, diz 270 vezes cem mil, ou 27 milhões | [-@sec-os-sinais-que-se-somam] | [@sethe-numeros; @chrisomalis-tese] |
+| 260 a.C. | Coluna de Roma que repete o sinal de cem mil ao menos 22 vezes. O texto que existe foi regravado no século I d.C. | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese] |
+| no meio do século III a.C. | Editos do rei Ashoka, na Índia; num deles, o 256 está em três sinais | [-@sec-os-algarismos-da-india] | [@hultzsch-ashoka] |
+| de 221 a 206 a.C. | Dinastia Qin, na China, com sinais de número praticamente iguais aos da literatura chinesa moderna | [-@sec-quantos-de-cada] | [@chrisomalis-tese] |
+| começo do século II a.C. | *Suan shu shu*, manuscrito chinês em tiras de bambu, em que o 1089 aparece como *mil, oito, dez, nove*. A data é provável | [-@sec-quantos-de-cada] | [@anicotte-numeros-chineses] |
+| século II a.C. | Inscrição de Nana Ghat, na Índia, com números brami. A data é a de Smith e Karpinski; Chrisomalis a põe no século I a.C. | [-@sec-os-algarismos-da-india] | [@smith-karpinski; @chrisomalis-tese] |
+| 187 a.C. | Marco de estrada romano com o 268 escrito CCLXIIX. A data é a de Laing; Mommsen duvidava dela | [-@sec-os-sinais-que-se-somam] | [@laing-marcos] |
+| 132 a.C. | Pedra de Polla, na Itália, com o 84 escrito XXCIIII, na atribuição mais comum. Canali De Rossi propõe outra, que a deixaria mais nova que 59 a.C. | [-@sec-os-sinais-que-se-somam] | [@canali-de-rossi-polla] |
+| entre 49 e 42 a.C. | Lei romana, a primeira prova do traço em cima do número, que o multiplica por mil | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese] |
+
+: De 1000 a.C. ao começo da nossa era {#tbl-apx-a3 tbl-colwidths="[20,46,8,26]"}
+
+### Do século I ao século XVIII
+
+A @tbl-apx-a4 traz, entre outras, as datas da escrita em casas na Índia e no Sudeste Asiático e as dos autores que, no século XVII, trataram o dez como uma escolha.
+
+| Data | Marco | Cap. | Fonte |
+| --- | --- | --- | --- |
+| séculos I ou II | Inscrições das grutas de Nasik, na Índia, com números brami | [-@sec-os-algarismos-da-india] | [@smith-karpinski] |
+| 107 ou 108 | Inscrição do imperador Trajano em York, com o 9 escrito VIIII | [-@sec-os-sinais-que-se-somam] | [@rib-665] |
+| cerca de 150 | No *Almagesto*, Cláudio Ptolomeu divide o grau em 60 partes, e cada parte em outras 60 | [-@sec-contar-em-grupos] | [@lombardi-divisao-da-hora] |
+| século IV | Téon de Alexandria explica a escolha do 60 pela facilidade de dividi-lo | [-@sec-contar-em-grupos] | [@powell-sessenta] |
+| 499 | Obra do astrônomo indiano Aryabhata, se a data que ela traz for a da composição. Para Keller, é o primeiro texto erudito que define a escrita em casas de base 10 | [-@sec-os-algarismos-da-india] | [@clark-aryabhatiya; @keller-nombres] |
+| fim do século VI ou começo do VII | Começo da escrita em casas com os algarismos da Índia, para Chrisomalis. Plofker e outros quatro autores a acham provavelmente séculos mais antiga; para Datta e Singh, é muito provável que ela seja do século I a.C. | [-@sec-os-algarismos-da-india] | [@chrisomalis-tese; @plofker-bakhshali; @datta-singh] |
+| entre 594 e 596 | Data escrita nas placas de Mankani, na Índia. Bühler, Datta e Singh as tinham por autênticas; quem as editou numa coleção de inscrições as julga forjadas na segunda metade do século VIII | [-@sec-os-algarismos-da-india] | [@corpus-mankani; @buhler-paleografia; @datta-singh] |
+| 661 ou 662 | Carta do sírio Severo Sebokht, que elogia as contas feitas pelos indianos com nove sinais | [-@sec-os-algarismos-da-india] | [@sebokht-carta] |
+| 682 ou 683 | Pedras de Trapeang Prei, no Camboja, e de Palembang, em Sumatra, com a data escrita em casas de base 10. O ano escrito, nas edições das pedras, é o 604 da era Saka, contada a partir de outro marco. Segundo Soutif, em 2009, o ano geralmente aceito para a do Camboja era 605, o mesmo que Chrisomalis dava para as duas em 2003. Para Chrisomalis, são do fim do século VII os exemplos seguros mais antigos | [-@sec-os-algarismos-da-india] | [@chhom-k127; @griffiths-palembang; @soutif-tese; @chrisomalis-tese] |
+| 693 | Inscrição de Siddhantam, a primeira data em casas dentro da Índia para Chrisomalis | [-@sec-os-algarismos-da-india] | [@chrisomalis-tese] |
+| 791 ou 792 | Inscrição de Shergadh, a primeira data em casas no norte da Índia para o editor das placas de Mankani | [-@sec-os-algarismos-da-india] | [@corpus-mankani] |
+| 876 | Inscrição de Gwalior, na Índia, com um círculo pequeno na casa vazia do 270 e do 50 | [-@sec-os-algarismos-da-india] | [@smith-karpinski; @datta-singh] |
+| 882 ou 883 | Pedra de Pehowa, na Índia, com o ano 276 de uma era indiana, escrito em casas, segundo Datta e Singh. A conversão para 882 ou 883 é de Bühler | [-@sec-os-algarismos-da-india] | [@buhler-pehowa; @datta-singh] |
+| a partir do século X | Os números das varetas entram nas páginas dos textos chineses de matemática, segundo Chemla. Já Chrisomalis, que recua as varetas até cerca de 400 a.C., diz que os matemáticos logo fizeram delas também uma escrita | [-@sec-quantos-de-cada] | [@chemla-numeros; @chrisomalis-tese] |
+| Idade Média | Na França, conta-se de vinte em vinte | [-@sec-contar-em-grupos] | [@academia-francesa-setenta] |
+| Idade Média | O M passa a valer 1000, para Chrisomalis. Cajori o punha entre os sinais que os romanos já tinham para mil | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese; @cajori-notacoes] |
+| começo do século XIII | Códice de Dresden, livro maia. A data é provável, e ele pode ser cópia de um documento bem mais antigo | [-@sec-o-vinte-dos-maias] | [@chrisomalis-tese] |
+| 1565 | Diego de Landa descreve a contagem por vintes no Yucatán | [-@sec-o-vinte-dos-maias] | [@morley-hieroglifos; @chrisomalis-tese] |
+| perto do fim do século XVI | Primeiros relógios mecânicos que mostravam os minutos | [-@sec-contar-em-grupos] | [@lombardi-divisao-da-hora] |
+| 1654 | Escrito de Pascal que trata a contagem de dez em dez como uma escolha, publicado em 1665. A data é a dos editores; Knuth o põe por volta de 1658 | [-@sec-de-uma-base-para-outra] | [@pascal-multiplos; @knuth-posicional] |
+| 1670 | Obra de Caramuel que trata, uma a uma, de onze bases | [-@sec-de-uma-base-para-outra] | [@caramuel-mathesis] |
+| século XVIII | Um autor maia explica por escrito o valor dos pontos e das barras | [-@sec-o-vinte-dos-maias] | [@morley-hieroglifos] |
+| 1739 | A biblioteca da corte de Dresden, na Alemanha, compra em Viena o livro maia conhecido como Códice de Dresden | [-@sec-o-vinte-dos-maias] | [@codice-dresden] |
+
+: Do século I ao século XVIII {#tbl-apx-a4 tbl-colwidths="[20,46,8,26]"}
+
+### Achados e estudos, do século XIX em diante
+
+A @tbl-apx-a5 conta a outra história, a de quem achou, leu e discutiu esses números.
+
+| Data | Marco | Cap. | Fonte |
+| --- | --- | --- | --- |
+| 1829 | James McCulloh já diz que o Códice de Dresden é maia. A descrição que acompanha as fotos do códice põe a identificação em 1853 | [-@sec-o-vinte-dos-maias] | [@stuart-rafinesque; @codice-dresden] |
+| 1832 | Constantine Rafinesque acerta o valor da barra, 5, e o do ponto, 1. Em 1827, dava 10 à barra | [-@sec-o-vinte-dos-maias] | [@stuart-rafinesque] |
+| 1869 | Georg Cantor pergunta que tamanhos de grupo permitem escrever cada número de um jeito só | [-@sec-de-uma-base-para-outra] | [@cantor-sistemas] |
+| 1895 | Cantor liga a mesma quantidade à correspondência um a um | [-@sec-introducao] | [@cantor-transfinitos] |
+| 1912 | Relatório da expedição de Cambridge ao Estreito de Torres, com o feixe de varetas e a contagem pelo corpo | [-@sec-introducao] | [@haddon-estreito-de-torres] |
+| 1927 | Neugebauer explica o 60 por um sistema decimal em contato com a pesagem e a medição, segundo Powell, que considera falsa a explicação | [-@sec-contar-em-grupos] | [@powell-sessenta] |
+| 1928 e 1929 | Na expedição a Nuzi, na Mesopotâmia, um empregado mostra uma pedrinha para cada galinha que comprou, segundo uma lembrança publicada em 1959 | [-@sec-introducao] | [@oppenheim-nuzi] |
+| 1932 | Thureau-Dangin mostra que os sistemas de pesos e medidas não podem ser o ponto de partida da contagem por sessenta, segundo Høyrup | [-@sec-contar-em-grupos] | [@hoyrup-historiografia] |
+| 1950 | Jean de Heinzelin recolhe o osso de Ishango numa escavação | [-@sec-osso-de-ishango] | [@museu-exposicao-ishango; @heinzelin-ishango] |
+| 1957 | Relatório de Jean de Heinzelin, com as quantidades de riscos de cada grupo do osso | [-@sec-osso-de-ishango] | [@heinzelin-ishango] |
+| década de 1960 | Pierre Amiet estuda envelopes de Susa, no Irã, e propõe que o hábito de marcar quantidades neles pode ter levado à escrita | [-@sec-da-argila-a-escrita] | [@woods-escrita-mesopotamica] |
+| 1972 | Alexander Marshack defende que o osso de Ishango era um calendário da Lua | [-@sec-osso-de-ishango] | [@huylebrouck-entalhes] |
+| 1999 | Vladimir Pletser propõe a base 12 para os riscos do osso. A data é a que ele mesmo dá | [-@sec-osso-de-ishango] | [@pletser-base-12] |
+| 2004 | Um artigo mostra que os mundurucus, na Amazônia, comparam bem quantidades grandes de modo aproximado, mas falham na conta exata acima de 4 ou 5 | [-@sec-introducao] | [@pica-mundurucus] |
+| 2004 | Peter Gordon relata que os pirahãs, também da Amazônia, erram ao igualar grupos de mais de três coisas | [-@sec-introducao] | [@pearson-tribo-sem-numeros] |
+| 2008 | Noutro estudo, os mundurucus têm de separar tantas sementes quantos são os pontos que veem, e as respostas exatas são muito mais frequentes que as aproximadas | [-@sec-introducao] | [@izard-igualdade-exata] |
+| 2008 | Uma equipe que discorda de Gordon publica que os pirahãs acertam a correspondência um a um simples, mesmo com quantidades grandes | [-@sec-introducao] | [@frank-interferencia-verbal] |
+| 2012 | Caleb Everett e Keren Madora repetem os testes, e os pirahãs não conseguem igualar filas de mais de dois ou três objetos | [-@sec-introducao] | [@miami-pirahas] |
+| abril de 2024 | Pesquisadores examinam o osso de Ishango ao microscópio, em Bruxelas | [-@sec-osso-de-ishango] | [@courtenay-ishango] |
+| 2026 | Uma equipe publica um teste com réplicas do osso, para ver se alguém consegue ler nele quantidades exatas. Os acertos ficam longe do que ela esperava de um bom instrumento de contar, e a função do osso continua em estudo | [-@sec-osso-de-ishango] | [@parkinson-coombs-replicas] |
+
+: Achados e estudos, do século XIX em diante {#tbl-apx-a5 tbl-colwidths="[20,46,8,26]"}
+
+## Resumo
+
+- As datas estão na ordem do tempo, em quatro tabelas da história e uma dos achados e estudos.
+- Cada linha leva ao capítulo que conta o marco e à fonte usada nele.
+- Quando as fontes discordam, a linha diz de quem é a data e traz as principais discordâncias.
