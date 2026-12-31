@@ -78,7 +78,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 
 #### Capítulo: Contar sem números
 
-- **Objetivo:** explicar como se compara e se registra uma quantidade com pedras, riscos e dedos, sem palavra própria nem sinal para o número.
+- **Objetivo:** explicar como se compara e se registra uma quantidade com pedras, riscos e dedos, quando não há palavra própria nem sinal para ela.
 - **Fontes:**
   - [A. C. Haddon (org.), relatório da expedição de Cambridge ao Estreito de Torres, v. IV, 1912](https://archive.org/details/reportsofcambrid04hadd): lida em parte (prefácio, carta geográfica do estreito e pp. 199 e 232–235). Duas palavras para números, a contagem pelo corpo e o feixe de varetas, um deles com 92.
   - [Barry Craig, "Tally Systems of the Upper Sepik and Central New Guinea", 2010](https://uscngp.com/s/17-02-TallySystems.pdf): lida. A contagem pelo corpo, com voltas de 18 a 68 posições na Austrália e na Nova Guiné, segundo a tese de Lean, e a de 27 dos oksapmins.

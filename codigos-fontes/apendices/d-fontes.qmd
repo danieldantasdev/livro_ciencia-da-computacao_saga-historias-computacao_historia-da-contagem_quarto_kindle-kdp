@@ -12,7 +12,7 @@ A lista completa está na seção "Referências", antes dos apêndices. Cada ent
 
 ### As regras
 
-1. **Só entra na lista o que foi consultado.** Quando o livro conhece uma obra só por quem a cita, o capítulo avisa que não a consultou, e a obra fica fora da lista.
+1. **Só entra na lista o que foi consultado.** Quando o livro conhece uma obra só por quem a cita, o capítulo avisa que não a consultou, e a obra fica fora da lista. Tabuletas, inscrições, leis e outros textos antigos sem autor conhecido não contam aqui como obra: a fonte deles é o estudioso ou o catálogo que os traz.
 2. **O que foi consultado em parte é dito.** De algumas obras, o livro só teve o resumo ou um trecho, e o capítulo avisa.
 3. **Toda fonte foi aberta em dezembro de 2026.** Páginas da internet mudam, e por isso a época importa. O dia do acesso aparece nas entradas sem data própria, marcadas com "s. d.".
 4. **Quem discorda aparece.** O livro conta as principais discordâncias entre as fontes, com o nome de quem defende cada lado, quando a fonte o traz. Outras ficaram fora do texto, quase sempre porque o autor as julgou laterais ao assunto do capítulo ou mal apoiadas, e às vezes porque dependiam de uma obra que ele não consultou.
@@ -20,7 +20,7 @@ A lista completa está na seção "Referências", antes dos apêndices. Cada ent
 
 ### Os tipos de fonte
 
-São 127 entradas. A @tbl-apx-d1 as separa em seis famílias. Alguns trabalhos de congresso, consultados em páginas da internet, contam na primeira.
+São 127 entradas. A @tbl-apx-d1 as separa em seis famílias. Na primeira também contam quatro textos de eventos, consultados em páginas da internet: um de congresso, um de colóquio e dois de palestras.
 
 | Família | Entradas | Exemplo |
 | --- | --- | --- |
@@ -83,4 +83,4 @@ Estas são as principais perguntas que ficaram abertas. Em cada uma, o capítulo
 - A lista de referências tem seis famílias de fontes, e só entrou nela o que foi consultado. As páginas e os textos da internet são o maior grupo.
 - A tese de Chrisomalis é a fonte mais citada em cinco capítulos. Outras fontes discordam dele em vários pontos, e os capítulos contam as principais discordâncias.
 - Para conferir uma data ou um número, o caminho é a fonte citada na frase ou logo depois, a lista de referências e o endereço que está nela.
-- As principais perguntas ficaram sem resposta, ou com mais de uma, e cada capítulo diz até onde as fontes chegam na sua.
+- As principais perguntas que ficaram abertas estão numa lista, e o capítulo de cada uma diz até onde as fontes chegam.

@@ -13,7 +13,7 @@ As tabelas trazem as principais datas do livro, e não todas. As quatro primeira
 
 Quase todas as datas antigas são aproximadas, e muitas são discutidas. O ano ou o século sem "a.C." é depois de Cristo, salvo quando a linha diz que ele é de outra era; num intervalo, o "a.C." do fim vale para as duas pontas. Quando o capítulo conta uma discordância sobre a data, a primeira coluna traz uma das datas, e a segunda diz de onde ela vem e traz as principais discordâncias. A ordem das linhas segue o começo da data ou do período da primeira coluna; as duas linhas da Idade Média, para as quais os capítulos não dão o século, ficam antes do século XIII por escolha do livro.
 
-Nas tabelas, os nomes que acompanham uma data, uma opinião ou um estudo são de estudiosos e de coautores deles. O capítulo traz o nome completo de cada um, e a coluna "Fonte" traz a obra consultada. Quando o livro só conhece uma obra por quem a cita, a coluna traz quem cita.
+Nas tabelas, os nomes que acompanham uma data, uma opinião ou um estudo são de estudiosos, salvo quando a linha diz outra coisa. O capítulo traz o nome completo de cada um, e a coluna "Fonte" traz a obra consultada. Quando o livro só conhece uma obra por quem a cita, a coluna traz quem cita.
 
 ### Antes da escrita
 
@@ -36,7 +36,7 @@ A @tbl-apx-a2 acompanha os números escritos da Mesopotâmia e do Egito e termin
 
 | Data | Marco | Cap. | Fonte |
 | --- | --- | --- | --- |
-| cerca de 3350 a 3000 a.C. | Tabuletas de Uruk, do começo da escrita na Mesopotâmia. A data é a de Kelley e dois colegas | [-@sec-da-argila-a-escrita] | [@kelley-selos] |
+| cerca de 3350 a 3000 a.C. | Tabuletas de Uruk, do começo da escrita na Mesopotâmia. A data das tabuletas é a de Kelley e dois colegas | [-@sec-da-argila-a-escrita] | [@kelley-selos] |
 | por volta de 3300 a.C. | Na Mesopotâmia, aparecem, ao lado dos números, sinais que dizem o que foi contado, nas datas de Englund, que as chama de provisórias. É também a data de Friberg para a invenção da escrita ali. A que se costuma dar, 3200 a.C., é mais ou menos uma convenção, segundo Woods | [-@sec-da-argila-a-escrita] | [@englund-proto-elamita; @friberg-sessenta; @woods-escrita-mesopotamica] |
 | depois de cerca de 3300 a.C. | A contagem por sessenta continua em uso na Mesopotâmia depois de inventada a escrita. Pode ser mais antiga que isso | [-@sec-contar-em-grupos] | [@friberg-sessenta] |
 | cerca de 3250 a.C. | Números egípcios mais antigos que se conhecem, os da tumba U-j, em Abidos | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese] |
@@ -46,7 +46,7 @@ A @tbl-apx-a2 acompanha os números escritos da Mesopotâmia e do Egito e termin
 | cerca de 2112 a 2004 a.C. | Época Ur III, na Mesopotâmia, nas datas de Ouyang e Proust. É a época das provas mais antigas de uso regular dos números de base 60 escritos em casas. Powell punha a origem ainda antes; Damerow e Englund, em 1993, duvidavam até dessa época, que Damerow aceita num texto publicado em 2016, embora com provas muito escassas | [-@sec-a-posicao-muda-o-valor] | [@ouyang-proust-ur; @damerow-notacoes] |
 | de 2000 a 1901 a.C. | Para Chrisomalis, é o prazo máximo para o surgimento, na Mesopotâmia, dos números de base 60 em casas: nesse século, eles já estavam em uso | [-@sec-a-posicao-muda-o-valor] | [@chrisomalis-tese] |
 | de 2000 a 1600 a.C. | Período babilônico antigo, na Mesopotâmia, nas datas de Chrisomalis. É o da maioria dos textos com números babilônicos. Depois dele, o sistema parece ter ficado sem uso por mais de mil anos | [-@sec-a-posicao-muda-o-valor] | [@chrisomalis-tese] |
-| cerca de 1900 a 1600 a.C. | Tabuleta NBC 7344, de argila, com a tabuada do 5 nos números babilônicos, os da Mesopotâmia. Está na coleção de Yale, nos Estados Unidos. Um catálogo digital põe a tabuleta no período babilônico antigo, que ele data de cerca de 1900 a 1600 a.C. | [-@sec-a-posicao-muda-o-valor] | [@cdli-nbc-7344; @ouyang-proust-ur] |
+| cerca de 1900 a 1600 a.C. | Tabuleta NBC 7344, de argila, com a tabuada do 5 nos números babilônicos, os da Mesopotâmia. Está na coleção de Yale, nos Estados Unidos. Um catálogo digital põe a tabuleta no período babilônico antigo, que ele data de cerca de 1900 a 1600 a.C. | [-@sec-a-posicao-muda-o-valor] | [@cdli-nbc-7344; @hoyrup-algebra] |
 | cerca de 1500 a.C. | Pedra de Karnak, no Egito, com os números 276 e 4622 em hieróglifos | [-@sec-os-sinais-que-se-somam] | [@mactutor-numeros-egipcios] |
 | cerca de 1500 a.C. | Ovo de Nuzi, bola oca de argila da Mesopotâmia. Um papel preso à peça dizia que, quando ela foi achada, havia 48 pedrinhas lá dentro. A data é a de Schmandt-Besserat; um catálogo digital põe o ovo num período de cerca de 1400 a 1100 a.C. | [-@sec-da-argila-a-escrita] | [@schmandt-besserat-fichas; @cdli-ovo-de-nuzi; @oppenheim-nuzi] |
 | por volta de 1200 a.C. | Reinado de Wu Ding, na China. É dessa época que vêm os textos mais antigos que se conhecem em chinês, e neles há números | [-@sec-quantos-de-cada] | [@schwartz-animais-shang; @boltz-escrita-chinesa; @chrisomalis-tese] |
@@ -60,7 +60,7 @@ Na @tbl-apx-a3 aparecem os números de Roma, da Índia e do México, e a China p
 | Data | Marco | Cap. | Fonte |
 | --- | --- | --- | --- |
 | cerca de 500 a 400 a.C. | Pontos e barras nas inscrições zapotecas, no México, os exemplos mais antigos para Chrisomalis. A data do que seria o primeiro deles é discutida: Flannery e Marcus o punham ainda antes, e Cahn e Winter defendem que ele é bem mais novo | [-@sec-o-vinte-dos-maias] | [@chrisomalis-tese; @cahn-winter-danzante] |
-| cerca de 400 a.C. | Varetas de calcular na China, para Chrisomalis. Volkov só tem o uso como seguro a partir do século III ou do começo do II a.C. | [-@sec-quantos-de-cada] | [@chrisomalis-tese; @volkov-varetas] |
+| cerca de 400 a.C. | Varetas de calcular na China, para Chrisomalis. Volkov só tem o uso como seguro a partir do século III a.C. ou do começo do II a.C. | [-@sec-quantos-de-cada] | [@chrisomalis-tese; @volkov-varetas] |
 | 332 a.C. | Começo da época selêucida, na Mesopotâmia, para Chrisomalis; Schlimm e Skosnik o põem em 300 a.C. Nela já se usava um sinal para a casa vazia no meio de um número babilônico | [-@sec-a-posicao-muda-o-valor] | [@chrisomalis-tese; @schlimm-skosnik-nada] |
 | entre 332 e 30 a.C. | Num texto egípcio da época dos Ptolomeus, o girino, sinal de cem mil, posto sobre o número 270, diz 270 vezes cem mil, ou 27 milhões. As datas são de Sethe | [-@sec-os-sinais-que-se-somam] | [@sethe-numeros; @chrisomalis-tese] |
 | 260 a.C. | Coluna de Roma que repete o sinal de cem mil ao menos 22 vezes. O texto que existe foi regravado no século I d.C. | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese] |
@@ -83,7 +83,7 @@ A @tbl-apx-a4 traz, entre outras, as datas da escrita em casas na Índia e no Su
 | séculos I ou II | Inscrições das grutas de Nasik, na Índia, com números brami | [-@sec-os-algarismos-da-india] | [@smith-karpinski] |
 | 107 ou 108 | Inscrição do imperador romano Trajano em York, na Grã-Bretanha, com o 9 escrito VIIII | [-@sec-os-sinais-que-se-somam] | [@rib-665] |
 | cerca de 150 | No tratado *Almagesto*, Cláudio Ptolomeu divide cada grau de latitude e de longitude em 60 partes, e cada parte em outras 60 | [-@sec-contar-em-grupos] | [@lombardi-divisao-da-hora] |
-| século IV | Téon de Alexandria explica a escolha do 60 como base, na Mesopotâmia, pela facilidade de dividi-lo, segundo Powell | [-@sec-contar-em-grupos] | [@powell-sessenta] |
+| século IV | Téon de Alexandria, estudioso da Antiguidade, defende que a Mesopotâmia adotou o 60 como base pela facilidade de dividi-lo, segundo Powell | [-@sec-contar-em-grupos] | [@powell-sessenta] |
 | 499 | Obra do astrônomo indiano Aryabhata, se a data que ela traz for a da composição. Para Keller, é o primeiro texto erudito que define a escrita em casas de base 10 | [-@sec-os-algarismos-da-india] | [@clark-aryabhatiya; @keller-nombres] |
 | fim do século VI ou começo do VII | Começo da escrita em casas com os algarismos da Índia, para Chrisomalis. Plofker e outros quatro autores a acham provavelmente séculos mais antiga; para Datta e Singh, é muito provável que ela seja do século I a.C. | [-@sec-os-algarismos-da-india] | [@chrisomalis-tese; @plofker-bakhshali; @datta-singh] |
 | entre 594 e 596 | Placas de cobre de Mankani, na Índia, com o ano 346 de outra era, escrito em casas; a primeira coluna traz a data convertida. Bühler, Datta e Singh as tinham por autênticas; quem as editou numa coleção de inscrições as julga forjadas na segunda metade do século VIII | [-@sec-os-algarismos-da-india] | [@corpus-mankani; @buhler-paleografia; @datta-singh; @chrisomalis-tese] |
