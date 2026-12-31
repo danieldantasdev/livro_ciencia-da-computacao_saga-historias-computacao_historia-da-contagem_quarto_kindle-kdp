@@ -17,6 +17,7 @@ Cada figura está em uma de três situações: **fazer** entra na tarefa que a d
 | Os sinais que se somam | #9 | `sete-sinais-egipcios` e `duzentos-e-setenta-e-seis` | nenhuma |
 | A posição muda o valor | #10 | `cunhas-de-um-a-cinquenta`, `setenta-e-cinco-em-casas`, `passar-uma-casa` e `duas-cunhas-tres-numeros` | nenhuma |
 | Quantos de cada | #11 | `cento-e-sessenta-e-quatro`, `treze-sinais-chineses`, `cinco-sinais-do-276` e `tres-numeros-para-ler` | nenhuma |
+| O vinte dos maias | #12 | `quatro-colunas-de-venus`, `duas-casas-maias`, `terceira-casa-maia` e `tres-colunas-para-ler` | nenhuma |
 
 ## Capítulo 1. Contar sem números
 
@@ -121,3 +122,20 @@ Os sinais são desenhados traço a traço, sem fonte de letras de terceiros. A `
 - O 276 nos sinais do tempo do casco: nenhuma fonte consultada mostra o sinal de 70, e desenhá-lo seria invenção.
 - As varetas arrumadas em casas: o cálculo com elas fica fora do livro.
 - O sinal chinês que hoje ocupa o lugar do grupo que falta: a história dele é do volume sobre o zero.
+
+## Capítulo 8. O vinte dos maias
+
+| Arquivo | Tipo | O que mostra e onde entra | Fontes e tabela |
+| --- | --- | --- | --- |
+| `quatro-colunas-de-venus` | figura geométrica | as quatro colunas do pé da página 50 do Códice de Dresden (11 e 16, 4 e 10, 12 e 10, concha e 8), sem os valores; entra na abertura | as fotos do códice no Wikimedia Commons; Förstemann, 1906, pp. 184 e 185, para os valores; não substitui tabela |
+| `duas-casas-maias` | figura geométrica | 47 e 276 dias, com as duas casas empilhadas, o valor de cada casa e a soma; entra na seção "De baixo para cima" | Chrisomalis, 2003, p. 420, para a forma dos sinais; os números são do livro, e a legenda diz isso; não substitui tabela |
+| `terceira-casa-maia` | figura geométrica | 326 mais 250 igual a 576, em casas de 360, 20 e 1; entra na seção "A casa que não vale 400" | as fotos das páginas 46 e 50 do códice; Förstemann, 1906, pp. 184 e 185; a arrumação é do livro, e a legenda diz isso; não substitui tabela |
+| `tres-colunas-para-ler` | figura geométrica | 130, 260 e 455 em colunas, para o leitor ler; entra no exercício 1, sem os valores | as fotos das páginas 72 e 73 do códice; Förstemann, 1906, p. 253, para a série de 65 em 65; não substitui tabela |
+
+Os pontos, as barras e a concha são redesenhados com formas simples, sem copiar o traço de quem pintou. O vermelho e o preto do códice não aparecem: nas duas figuras da tabela de Vênus, a legenda diz a cor. Contados sinal por sinal, os desenhos passam dos 12 elementos do `PADROES.md`; contados por grupo de sinais, que é como se leem, ficam em até 12. A `terceira-casa-maia` chega a 15: sete grupos de sinais, três títulos, três totais e os sinais de mais e de igual. Ela fica como exceção, porque a soma só se confere com as três colunas juntas.
+
+**Não fazer:**
+
+- A foto da página do códice: o leitor não acharia as quatro colunas entre as figuras e os outros sinais.
+- Um número com a terceira casa valendo 400: nenhuma fonte consultada mostra um, e o desenho ensinaria o engano que o capítulo corrige.
+- As barras em pé das pedras: o capítulo só as descreve, e nenhum exercício as usa.
