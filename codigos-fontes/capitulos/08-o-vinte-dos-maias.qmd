@@ -14,7 +14,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### Quatro colunas vermelhas
 
-Em 1739, a biblioteca da corte de Dresden, na Alemanha, comprou em Viena um "livro mexicano". Era uma tira de cerca de três metros e meio, de papel feito com fibra de figueira, dobrada como uma sanfona. Em 1853, o livro foi identificado como maia. É o que conta a descrição, sem autor, que acompanha as fotos dele no Wikimedia Commons, consultada em dezembro de 2026 [@codice-dresden]. George Stuart, num estudo de 1989, mostra que James McCulloh já o dizia em 1829 [@stuart-rafinesque].
+Em 1739, a biblioteca da corte de Dresden, na Alemanha, comprou em Viena um "livro mexicano". Era uma tira de cerca de três metros e meio, de um material parecido com papel, feito com fibra de figueira, dobrada como uma sanfona. Em 1853, o livro foi identificado como maia. É o que conta a descrição, sem autor, que acompanha as fotos dele no Wikimedia Commons, consultada em dezembro de 2026 [@codice-dresden]. George Stuart, num estudo de 1989, mostra que James McCulloh já o dizia em 1829 [@stuart-rafinesque].
 
 Os maias viviam no sul do México, onde fica a península de Yucatán, e no norte da América Central, segundo Sylvanus Morley, num manual de 1915, consultado numa cópia do Project Gutenberg [@morley-hieroglifos]. Um livro assim, escrito à mão, se chama códice, e este é o Códice de Dresden.
 
@@ -36,13 +36,13 @@ Uma parte disso você já viu. É a ideia dos sinais que se somam, do capítulo 
 
 Nos livros, como o de Dresden, as barras vão deitadas, com os pontos em cima. Nas pedras, o mais comum é a barra em pé, com os pontos à esquerda. Também nas pedras, enfeites em forma de meia-lua preenchiam os vazios, e é fácil confundi-los com pontos [@chrisomalis-tese].
 
-Como se descobriu o valor da barra? Um dos caminhos foi olhar com atenção. Em 1827, o naturalista Constantine Rafinesque já via números naqueles sinais, mas dava 10 à barra. Em 1832, numa carta sobre as escritas da América, comentou as páginas do códice que Alexander von Humboldt tinha publicado, entre elas a 50. Dessa vez acertou, e o motivo cabe numa linha: "strokes meaning 5 and dots meaning unities, as the dots never exceed 4" [@stuart-rafinesque]. Para ele, as barras valem 5, e os pontos, 1, porque nunca há mais de quatro pontos. Quem transcreve a carta é George Stuart.
+Como se descobriu o valor da barra? Um dos caminhos foi olhar com atenção. Em 1827, o naturalista Constantine Rafinesque já via números naqueles sinais, mas dava 10 à barra. Em 1832, numa carta sobre as escritas da América, comentou uma prancha em que Alexander von Humboldt tinha publicado cinco páginas do códice, entre elas a 50. Dessa vez acertou, e o motivo cabe numa linha: "strokes meaning 5 and dots meaning unities, as the dots never exceed 4" [@stuart-rafinesque]. Para ele, as barras valem 5, e os pontos, 1, porque nunca há mais de quatro pontos. Quem transcreve a carta é George Stuart.
 
 Outro caminho foi ouvir quem sabia. Um autor maia do século XVIII deixou a explicação por escrito: um ponto para um ano, dois pontos para dois, uma linha para cinco anos, um ponto sobre uma linha para seis, e assim até treze. Quem o traz é Morley [@morley-hieroglifos].
 
 Os sinais não nasceram com os maias. Chrisomalis põe os exemplos mais antigos nas inscrições dos zapotecas, no vale de Oaxaca, no México, entre cerca de 500 e 400 a.C. [@chrisomalis-tese]. A data do que seria o primeiro deles, uma pedra de San José Mogote, é discutida. Kent Flannery e Joyce Marcus, que a publicaram, a punham ainda antes. Robert Cahn e Marcus Winter, em 1993, defenderam que ela é bem mais nova [@cahn-winter-danzante]. Este livro só conhece a posição dos dois primeiros pelo artigo de Cahn e Winter.
 
-Num ponto, Chrisomalis é firme: os pontos e as barras são uma invenção independente da Mesoamérica, a região dos maias e dos seus vizinhos. Ele a põe entre os casos sem relação histórica em que se inventou uma escrita de números, ao lado da Mesopotâmia, do Egito e da China [@chrisomalis-tese].
+De uma coisa Chrisomalis não duvida: os pontos e as barras são uma invenção independente da Mesoamérica, a região dos maias e dos seus vizinhos. Ele a põe entre os casos sem relação histórica em que se inventou uma escrita de números, ao lado da Mesopotâmia, do Egito e da China [@chrisomalis-tese].
 
 ### De baixo para cima
 
@@ -62,9 +62,9 @@ Agora, a coluna de Vênus. Em cima, um ponto e duas barras: 11. Embaixo, um pont
 
 As duas colunas do meio se leem do mesmo modo. A segunda tem 4 sobre 10, ou $4 \times 20 + 10 = 90$. A terceira, 12 sobre 10, ou $12 \times 20 + 10 = 250$.
 
-Falta a da concha. A concha dos códices é o sinal da casa vazia [@chrisomalis-tese]. Embaixo dela há três pontos e uma barra. São $0 \times 20 + 8 = 8$ dias.
+Falta a da concha. A concha dos códices é o sinal da casa vazia, aquela em que a quantidade é 0 [@chrisomalis-tese]. Embaixo dela há três pontos e uma barra. São $0 \times 20 + 8 = 8$ dias.
 
-Ali, a concha nem parece fazer falta, porque o 8 de baixo se leria igual sem ela. Nós também escrevemos 00:08 no relógio, para manter a fila completa; a comparação é deste livro. Já no número de cem dias, que são cinco vintes e nenhum dia solto, a concha é indispensável. Sem ela, a barra ficaria sozinha e se leria 5. A história desse sinal fica para o volume sobre o zero.
+Ali, a concha nem parece fazer falta, porque o 8 de baixo se leria igual sem ela. A explicação deste livro é que as quatro colunas vão lado a lado, cada uma com duas casas, como nós escrevemos 00:08 no relógio para manter a fila completa. Já no número de cem dias, que são cinco vintes e nenhum dia solto, a concha é indispensável. Sem ela, a barra ficaria sozinha e se leria 5. A história desse sinal fica para o volume sobre o zero.
 
 ### A casa que não vale 400
 
@@ -72,19 +72,17 @@ Vinte grupos de vinte são 400. É a potência $20^2$, ou $20 \times 20$, do cap
 
 As colunas da página 50 fazem parte de uma tabela que ocupa cinco páginas, da 46 à 50. Os quatro números vermelhos se repetem no pé de cada uma. Na 46 há também uma linha em preto: 236, 326, 576 e 584. Segundo Förstemann, os números dessa linha dizem a que dia se chegou, contando desde o começo [@forstemann-comentario]. São os totais: $236 + 90 = 326$, depois $326 + 250 = 576$ e, por fim, $576 + 8 = 584$. Para Förstemann, são os 584 dias que Vênus leva para recomeçar a mesma sequência de aparecer e sumir.
 
-A soma que interessa é a segunda, $326 + 250 = 576$, porque nela aparece uma terceira casa. A @fig-terceira-casa-maia a mostra. O 326 é 16 sobre 6, e o 250, 12 sobre 10. Comece pela casa de baixo: $6 + 10 = 16$, e a casa de baixo do resultado traz mesmo 16. Suba para a segunda: $16 + 12 = 28$ grupos de vinte. Mas o resultado traz ali só 10, e aparece um ponto na casa de cima.
+A soma que interessa é a segunda, $326 + 250 = 576$, porque nela aparece uma terceira casa. A @fig-terceira-casa-maia a mostra. O 326 é 16 sobre 6, e o 250, 12 sobre 10. Comece pela casa de baixo: $6 + 10 = 16$, e a casa de baixo do resultado traz mesmo 16. Suba para a segunda: $16 + 12 = 28$ grupos de vinte. Mas o resultado traz ali só 10, e aparece um ponto na casa de cima. O 326 e o 250 não têm nada nessa casa, nem concha: ali, a coluna para na última casa usada.
 
 ![A soma de 326 e 250 dias, com os números em casas. As três colunas de sinais são redesenho das fotos do Códice de Dresden: a primeira e a última estão na página 46, em preto, e a do meio, em vermelho, é a da página 50 [@codice-dresden]. As linhas, os títulos, os sinais de mais e de igual e a arrumação são do livro. Desenho do autor.](../figuras/terceira-casa-maia.png){#fig-terceira-casa-maia width=85% fig-alt="Três colunas de sinais, separadas em três fileiras por linhas. À esquerda, os títulos das três fileiras, de cima para baixo: casa de 360, casa de 20 e casa de 1. A primeira coluna tem a casa de cima em branco, um ponto sobre três barras e um ponto sobre uma barra; embaixo, 326. A segunda tem a casa de cima em branco, dois pontos sobre duas barras e duas barras; embaixo, 250. A terceira tem um ponto, duas barras e um ponto sobre três barras; embaixo, 576. Entre os números de baixo há um sinal de mais e um de igual."}
 
 Eram 28 grupos de vinte, e ficaram 10. Os outros 18 foram trocados por aquele ponto, como se trocam moedas por uma nota. O ponto vale, então, 18 grupos de vinte dias: $18 \times 20 = 360$. Se ele valesse vinte grupos, teriam ficado 8, e não 10. A conta fecha: $1 \times 360 + 10 \times 20 + 16 = 360 + 200 + 16 = 576$. Com 400 na terceira casa, a coluna diria 616, e a soma não fecharia.
 
-Repare que o 326 e o 250 não têm concha no alto: a coluna para na última casa usada. Já o 8 da página 50 leva a concha em cima. A explicação deste livro é que as quatro colunas vão lado a lado, cada uma com duas casas.
-
 Por que 360? Morley acha provável que seja para chegar perto do ano, porque 360 dias estão muito mais perto de 365 do que 400 [@morley-hieroglifos]. Dali para cima, a regra do vinte volta: a quarta casa vale $20 \times 360 = 7200$ dias, e a quinta, $20 \times 7200 = 144\,000$ [@chrisomalis-tese].
 
-A troca de 18 em 18 muda também o limite da segunda casa. Se 18 vintes já passam para cima, ela vai, em regra, até 17. O maior número de duas casas é $17 \times 20 + 19 = 359$; do 360 em diante, entra a terceira. Este livro chama de **escrita regular** a que respeita esse limite.
+A troca de 18 em 18 muda também o limite da segunda casa. Se 18 vintes já passam para cima, ela vai, em regra, até 17. O maior número de duas casas é $17 \times 20 + 19 = 359$; do 360 em diante, entra a terceira. Este livro chama de **escrita regular** a que respeita esse limite e não leva concha no alto.
 
-Há exceção. No mesmo códice, uma coluna traz 19 sobre 10, ou seja, $19 \times 20 + 10 = 390$, onde se esperariam três casas. Quem a notou, segundo Morley, foi Bowditch, em 1910 [@morley-hieroglifos], e nas fotos ela está na página 72 [@codice-dresden]. O valor está certo. A coluna faz parte de uma série que avança sempre pelo mesmo número de dias [@forstemann-comentario], e o 390 cai no lugar esperado. Só a forma foge ao costume. O exercício 1 pede que você descubra esse passo.
+Há exceção. No mesmo códice, uma coluna traz 19 sobre 10, ou seja, $19 \times 20 + 10 = 390$, onde se esperariam três casas. Quem a notou, segundo Morley, foi Bowditch, em 1910 [@morley-hieroglifos], e nas fotos ela está na página 72 [@codice-dresden]. O valor está certo. A coluna faz parte de uma série que, naquele trecho, avança de coluna em coluna pelo mesmo número de dias [@forstemann-comentario], e o 390 cai no lugar esperado. Só a forma foge ao costume. O exercício 1 pede que você descubra esse número.
 
 A definição a seguir junta tudo. Quem quiser pode saltá-la e ir para o parágrafo que começa com "Em outras palavras".
 
@@ -95,12 +93,12 @@ Uma coluna maia é uma pilha de casas que este livro lê como uma quantidade de 
 
 A casa de baixo vale 1 dia. A segunda vale 20 dias, e a terceira, 18 vezes a segunda, ou 360. Da quarta em diante, cada casa vale vinte vezes a que está logo abaixo.
 
-A quantidade de dias é a soma das quantidades escritas, cada uma multiplicada pelo valor da sua casa. Na escrita regular, a segunda casa vai só até 17, e as outras, até 19.
+A quantidade de dias é a soma das quantidades escritas, cada uma multiplicada pelo valor da sua casa. Na escrita regular, a segunda casa vai só até 17, as outras vão até 19, e a coluna não tem concha no alto.
 :::
 
-O 576 cabe na definição: tem 1 na casa de 360, 10 na de 20 e 16 na de 1. Quem lê um ponto sobre duas conchas como 400 sai dela. O desenho cabe na definição, mas o valor, não: numa coluna de dias, ele diz 360.
+O 576 cabe na definição: tem 1 na casa de 360, 10 na de 20 e 16 na de 1. Um ponto sobre duas conchas também cabe, e diz 360 dias, porque o ponto está na terceira casa. Lê-lo como 400, engano de que a próxima seção trata, é sair da definição.
 
-Há também um motivo para fixar o limite de 17. Uma unidade a mais na terceira casa vale o mesmo que 18 a mais na segunda. Sem o limite, 390 teria duas escritas: a do códice e outra, com três casas, que fica para os exemplos.
+Há também um motivo para fixar o limite de 17. Uma unidade a mais na terceira casa vale o mesmo que 18 a mais na segunda. Sem o limite, o 390 caberia em duas colunas diferentes: a do códice e outra, com três casas, que fica para os exemplos.
 
 Em outras palavras: cada casa conta grupos da casa de baixo, e os grupos são de vinte, menos num passo, em que são de dezoito. Por isso o mesmo ponto vale 1, 20 ou 360 dias, conforme a altura em que está.
 
@@ -108,11 +106,11 @@ Lado a lado, as duas escritas do 576 são estas. Na do códice, uma pilha: um po
 
 ### Só o tempo
 
-Até aqui, tudo o que se contou em colunas foram dias. Não é acaso. Chrisomalis diz que, em nenhum texto da Mesoamérica, essas colunas contam mercadorias, pessoas ou qualquer coisa que não seja tempo [@chrisomalis-tese]. David Stuart diz o mesmo num artigo curto de 2012, na página de estudos da escrita maia em que publica [@stuart-matematica-maia]. Não é o George Stuart da carta de Rafinesque.
+Até aqui, tudo o que se contou em colunas foram dias. Não é acaso. Chrisomalis diz que, em nenhum texto da Mesoamérica, essas colunas contam mercadorias, pessoas ou qualquer coisa que não seja tempo [@chrisomalis-tese]. David Stuart diz o mesmo num artigo curto de 2012, numa página da internet sobre a escrita maia [@stuart-matematica-maia]. Não é o George Stuart que transcreveu a carta de Rafinesque.
 
 Os dois corrigem um engano comum. Muitos livros ensinam que, fora do calendário, a terceira casa valia 400, e a quarta, 8000. David Stuart cita três, bastante lidos, e diz não conhecer nenhum exemplo antigo escrito assim [@stuart-matematica-maia]. Para Chrisomalis, a terceira casa é sempre a dos 360 dias [@chrisomalis-tese].
 
-A falta de exemplos não prova que ninguém escreveu assim. Foi o que Nick Hopkins lembrou, nos comentários daquele artigo. David Stuart respondeu que não nega a contagem por vinte entre os maias. O que falta é qualquer sinal de que ela fosse escrita em colunas assim [@stuart-matematica-maia]. E muito se perdeu: a maior parte dos livros maias foi destruída por ordem dos espanhóis [@chrisomalis-tese].
+A falta de exemplos não prova que não se contasse só por vintes fora do calendário. Foi o que Nick Hopkins lembrou, nos comentários daquele artigo. David Stuart respondeu que não nega a contagem por vinte entre os maias. O que falta é qualquer sinal de que ela fosse escrita em colunas assim [@stuart-matematica-maia]. E muito se perdeu: a maior parte dos livros maias foi destruída por ordem dos espanhóis [@chrisomalis-tese].
 
 Como se escrevia, então, o que não era tempo? Números grandes parecem ter sido raros, e para eles havia outros recursos. Existia um sinal próprio para 20, usado, por exemplo, para contar 20 e 21 prisioneiros [@chrisomalis-tese]. Num mural maia, em Bonampak, uma barra vem junto de um sinal que valeria 8000 grãos de cacau. Seriam cinco vezes 8000, ou $40\,000$ grãos. David Stuart lê assim [@stuart-matematica-maia]; Chrisomalis conta a leitura como possível [@chrisomalis-tese]. Se ela estiver certa, é uma quantidade ao lado do nome do grupo, como no capítulo [-@sec-quantos-de-cada].
 
@@ -122,11 +120,11 @@ David Stuart não conhece nenhuma coluna com uma casa de 400, mas o 400 existia 
 
 Eles tiram os exemplos de textos da época colonial, escritos por maias. Ali, 28 anos se dizem *um vinte, e oito*. E 384 anos, *quinze vintes, e quatro vintes, e quatro*: $15 \times 20 + 4 \times 20 + 4 = 300 + 80 + 4 = 384$ [@bolles-gramatica].
 
-Quinze vintes: é também o nome do hospital de Paris de um exercício do capítulo [-@sec-contar-em-grupos], o Quinze-Vingts. O francês e o maia chegaram à mesma expressão para 300, cada um do seu lado do oceano.
+Quinze vintes: é também o nome de um hospital de Paris, o Quinze-Vingts, que aparece num exercício do capítulo [-@sec-contar-em-grupos]. O francês e o maia chegaram à mesma expressão para 300, cada um do seu lado do oceano.
 
 Os Bolles avisam que as gramáticas antigas dão outras regras para os números acima de 20, que eles acham confusas e pouco parecidas com o que os maias escreviam. Contam também que, na língua do tempo deles, os números maias só vão até quatro. Acima disso, usam-se os do espanhol [@bolles-gramatica].
 
-O bispo espanhol Diego de Landa descreveu a contagem por vintes. No relato sobre Yucatán, escrito em 1565, segundo Morley [@morley-hieroglifos], ele diz que se contava de 5 em 5 até 20, de 20 em 20 até 100, de 100 em 100 até 400 e de 400 em 400 até 8000. Cem, ali, são cinco vintes. Essa contagem servia muito para o comércio do cacau e era feita no chão ou em alguma coisa lisa. Este livro consultou o trecho em inglês, na edição de Tozzer, de 1941, citada por Chrisomalis [@chrisomalis-tese].
+O bispo espanhol Diego de Landa descreveu a contagem por vintes. No relato sobre Yucatán, escrito em 1565, segundo Morley [@morley-hieroglifos], ele diz que se contava de 5 em 5 até 20, de 20 em 20 até 100, de 100 em 100 até 400 e de 400 em 400 até 8000. Cem, ali, são cinco vintes. Essa contagem servia muito para o comércio do cacau e era feita no chão ou em alguma coisa lisa. Este livro consultou só o trecho que Chrisomalis cita, em inglês, da edição de Alfred Tozzer, de 1941 [@chrisomalis-tese].
 
 Nada nesse trecho fala de pontos, de barras nem de casas. Ele descreve como se contava, e não como se escrevia.
 
@@ -144,7 +142,7 @@ O relógio ajuda a ver a diferença. Quem lê 1:15 pensa em uma hora e quinze mi
 
 E o que diz a definição deste livro? A @def-sistema-posicional pede casas com valor e um sinal que muda de valor com a casa. Lida como um número de dias, a coluna maia cumpre as duas coisas. Só não é um sistema posicional de base 20, porque uma das casas vale 18 vezes a de baixo, e não vinte. Lida como Chrisomalis a lê, ela nem chega a ser posicional.
 
-A soma da @fig-terceira-casa-maia mostra que alguém trocou 18 vintes por uma unidade da terceira casa. Para este livro, isso indica que quem fez a tabela sabia passar de um período para o outro, como nós passamos de minutos para horas. Não prova que visse ali um número só. E a tabela traz os totais, mas não o caminho até eles. Chrisomalis não vê no códice nenhuma conta por escrito, e lembra que, segundo Landa, ela se fazia no chão [@chrisomalis-tese].
+A soma da @fig-terceira-casa-maia mostra que alguém trocou 18 vintes por uma unidade da terceira casa. Para este livro, isso indica que quem fez a tabela sabia passar de um período para o outro, como nós passamos de minutos para horas. Não prova que visse ali um número só. E a tabela traz os totais, mas não o caminho até eles. Chrisomalis não vê no códice nenhuma conta por escrito, e lembra que, segundo Landa, as contas se faziam no chão [@chrisomalis-tese].
 
 ### O mesmo número, sete escritas
 
@@ -157,7 +155,7 @@ Na coluna maia, 13 são três pontos e duas barras, e 16, um ponto e três barra
 | Hieroglífica | 2 cordas, 7 arcos e 6 traços | 15 |
 | Hierática | sinais de 200, de 70 e de 6 | 3 |
 | Romana | CCLXXVI | 7 |
-| Babilônica | 4 verticais; 3 de canto e 6 verticais | 13 |
+| Babilônica | 4 cunhas verticais; 3 de canto e 6 verticais | 13 |
 | Chinesa clássica | dois, cem, sete, dez, seis | 5 |
 | Maia, em dias | 13 sobre 16 | 9 |
 | A nossa | 276 | 3 |
@@ -180,27 +178,27 @@ Os dois primeiros exemplos foram montados pelo livro. O número do terceiro est�
 
 - Nos números maias, o ponto vale 1, e a barra, 5; eles se somam, de 1 a 19. Nas colunas do Códice de Dresden, a casa de baixo conta dias, e a segunda, grupos de vinte dias: 11 sobre 16 são $11 \times 20 + 16 = 236$ dias. A concha marca a casa vazia.
 - A terceira casa vale 360, e não 400. A tabela de Vênus o mostra: 326 mais 250 dão 576, escrito 1, 10 e 16. Morley acha provável que fosse para chegar perto do ano. Com isso, duas casas vão, em regra, até 359.
-- As colunas que se conhecem contam só tempo, e David Stuart não conhece nenhuma com uma terceira casa de 400. O 400 e o 8000 tinham nome na fala, e Landa conta que o cacau era contado assim. Para outras quantidades havia outros recursos, como um sinal de 20.
+- As colunas que se conhecem contam só tempo, e David Stuart não conhece nenhuma com uma terceira casa de 400. O 400 e o 8000 tinham nome na fala, e Landa relata que o cacau era contado assim. Para outras quantidades havia outros recursos, como um sinal de 20.
 - Para Morley, David Stuart e a maioria dos estudiosos dos maias, a coluna é posicional. Para Chrisomalis, ela reúne contagens separadas, de períodos diferentes, e não é um número só. Pela definição deste livro, lida em dias, ela é posicional, mas não de base 20.
 - Os pontos e as barras são mais antigos que os maias. Chrisomalis põe os primeiros entre os zapotecas, de cerca de 500 a 400 a.C.; a data da pedra que seria a mais antiga é discutida. Ele os considera uma invenção da Mesoamérica, sem influência de fora.
 
 ## Exercícios
 
-As colunas do exercício 1 e a soma do 4 estão no Códice de Dresden [@codice-dresden]. Os números do 2, o desenho do 3 e a frase do 5 foram escolhidos pelo livro.
+As colunas do exercício 1 e os números do 4 estão no Códice de Dresden [@codice-dresden]. Os números do 2, o desenho do 3 e a frase do 5 foram escolhidos pelo livro.
 
-1. A @fig-tres-colunas-para-ler traz três colunas de dias. Quantos dias diz cada uma? As três fazem parte da série do 390, que avança sempre pelo mesmo número de dias, maior que 60 e menor que 70. Esse número divide as três sem deixar resto. Qual é?
+1. A @fig-tres-colunas-para-ler traz três colunas de dias. Quantos dias diz cada uma? As três fazem parte da série do 390, que, nesse trecho, avança de coluna em coluna pelo mesmo número de dias, maior que 60 e menor que 70. Esse número divide as três sem deixar resto. Qual é?
 
 ![Três colunas do Códice de Dresden, das páginas 73 (A e B) e 72 (C). É um redesenho, feito sobre as fotos [@codice-dresden]. As letras são do livro, e no original as colunas não estão nesta ordem. Desenho do autor.](../figuras/tres-colunas-para-ler.png){#fig-tres-colunas-para-ler width=70% fig-alt="Três colunas de sinais, com as letras A, B e C no alto, separadas por linhas. A coluna A tem um ponto sobre uma barra e, embaixo, duas barras. A B tem três pontos sobre duas barras e, embaixo, uma concha. A C tem três grupos: um ponto; quatro pontos; e três barras."}
 
-2. Escreva em colunas, na escrita regular, 19, 200, 299 e 380 dias. Diga o que vai em cada casa e quantos sinais cada número gasta, contando a concha como um.
+2. Escreva em colunas, na escrita regular, 18, 200, 299 e 380 dias. Diga o que vai em cada casa e quantos sinais cada número gasta, contando a concha como um.
 3. Alguém desenha dois pontos sobre duas conchas e diz: "Assim os maias escreviam 800". O que esse desenho diz numa coluna de dias? Como ficariam 800 dias? O que o capítulo permite dizer sobre uma casa de 400?
 4. Na tabela de Vênus, depois do 576 vêm mais 8 dias. Some, casa por casa, a coluna 1, 10 e 16 com os 8 dias da casa de baixo, sem transformar antes a coluna em 576. Que coluna sai? Confira o valor.
 5. Corrija a frase com o que as fontes do capítulo sustentam: "Os maias inventaram os pontos e as barras e, com eles, escreviam em casas de 1, 20, 400 e 8000 os grãos de cacau que vendiam".
 
 ## Gabarito dos exercícios {.unnumbered}
 
-1. A coluna A tem 6 sobre 10: $6 \times 20 + 10 = 130$ dias. A B tem 13 sobre a concha: $13 \times 20 + 0 = 260$. A C tem 1, 4 e 15: $1 \times 360 + 4 \times 20 + 15 = 455$. O número é 65: $130 = 2 \times 65$, $260 = 4 \times 65$ e $455 = 7 \times 65$. São da série que Förstemann descreve [@forstemann-comentario].
-2. O 19 cabe numa casa: quatro pontos sobre três barras, 7 sinais. O 200 são dez vintes e nenhum dia: duas barras sobre uma concha, 3 sinais. O 299 são $14 \times 20 + 19$: em cima, quatro pontos e duas barras; embaixo, quatro pontos e três barras; são $6 + 7 = 13$ sinais. O 380 passa de 359: é $360 + 20$, ou 1, 1 e 0, com um ponto, um ponto e uma concha, 3 sinais.
+1. A coluna A tem 6 sobre 10: $6 \times 20 + 10 = 130$ dias. A B tem 13 sobre a concha: $13 \times 20 + 0 = 260$. A C tem 1, 4 e 15: $1 \times 360 + 4 \times 20 + 15 = 455$. O número é 65: $130 = 2 \times 65$, $260 = 4 \times 65$ e $455 = 7 \times 65$. São da série que Förstemann descreve [@forstemann-comentario]. O 390 do texto também: $390 = 6 \times 65$, e por isso ele cai no lugar esperado.
+2. O 18 cabe numa casa: três pontos sobre três barras, 6 sinais. O 200 são dez vintes e nenhum dia: duas barras sobre uma concha, 3 sinais. O 299 são $14 \times 20 + 19$: em cima, quatro pontos e duas barras; embaixo, quatro pontos e três barras; são $6 + 7 = 13$ sinais. O 380 passa de 359: é $360 + 20$, ou 1, 1 e 0, com um ponto, um ponto e uma concha, 3 sinais.
 3. Numa coluna de dias, o desenho diz $2 \times 360 + 0 \times 20 + 0 = 720$ dias. Para 800, faltam 80, que são quatro vintes: 2, 4 e 0, ou dois pontos, quatro pontos e uma concha. Sobre a casa de 400, dá para dizer que o 400 tinha nome na fala, *bak* [@bolles-gramatica], e que David Stuart não conhece nenhum exemplo antigo de casas que valessem 1, 20 e 400 [@stuart-matematica-maia]. Dizer que os maias nunca escreveram assim seria ir além, porque muitos livros se perderam.
 4. Na casa de baixo, $16 + 8 = 24$: vinte passam para cima como 1, e ficam 4. Na segunda, $10 + 1 = 11$, que não chega a 18. Na terceira, 1. Sai 1, 11 e 4: um ponto; um ponto sobre duas barras; quatro pontos. O valor é $360 + 220 + 4 = 584$, o último total da linha preta da página 46 [@forstemann-comentario].
 5. Por exemplo: "Segundo Chrisomalis, os zapotecas já usavam os pontos e as barras antes dos maias. As colunas que se conhecem contam só tempo, em casas de 1, 20, 360 e 7200 dias. Segundo Landa, contava-se o cacau até 400 e 8000, mas o trecho consultado não diz como se escrevia [@chrisomalis-tese]".
