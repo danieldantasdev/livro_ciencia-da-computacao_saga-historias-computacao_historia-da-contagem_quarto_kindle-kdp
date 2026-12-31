@@ -8,14 +8,14 @@
 
 ## Conteúdo
 
-A lista completa está na seção "Referências", antes dos apêndices. Cada entrada traz o título e o endereço e, quando a fonte os diz, o autor e a data. Este apêndice mostra como ela foi feita e como usá-la.
+A lista completa está na seção "Referências", antes dos apêndices. Cada entrada traz o título e o endereço e, quando a fonte os diz, o autor e a data. Este apêndice mostra como a lista foi feita e como usá-la.
 
 ### As regras
 
 1. **Só entra na lista o que foi consultado.** Quando o livro conhece uma obra só por quem a cita, o capítulo avisa que não a consultou, e a obra fica fora da lista.
 2. **O que foi consultado em parte é dito.** De algumas obras, o livro só teve o resumo ou um trecho, e o capítulo avisa.
 3. **Toda fonte foi aberta em dezembro de 2026.** Páginas da internet mudam, e por isso a época importa. O dia do acesso aparece nas entradas sem data própria, marcadas com "s. d.".
-4. **Quem discorda aparece.** Quando duas fontes discordam num ponto que pesa na história, o capítulo traz as duas, com o nome de quem defende cada uma. Diferenças menores, como a de uma data que outra fonte corrige, podem ter ficado fora do texto.
+4. **Quem discorda aparece.** O livro conta as principais discordâncias entre as fontes, com o nome de quem defende cada lado. Algumas, que ele julgou laterais ao assunto do capítulo, ficaram fora do texto.
 5. **A leitura do livro é dita como tal.** O que é conclusão do autor deste livro, e não da fonte, vem com um aviso, como "a leitura deste livro é".
 
 ### Os tipos de fonte
@@ -54,7 +54,7 @@ A @tbl-apx-d2 traz, para cada capítulo, as fontes citadas mais vezes e o assunt
 
 : As fontes mais citadas de cada capítulo {#tbl-apx-d2 tbl-colwidths="[8,46,46]"}
 
-A tabela mostra um limite deste livro. A tese de Stephen Chrisomalis, de 2003, é a fonte mais citada em cinco dos dez capítulos. Ela compara as escritas dos números de muitos povos, e por isso serve de fio. Mas é a voz de um só estudioso, e em vários pontos outras fontes discordam dele. Nos pontos que pesam na história, o capítulo conta os dois lados.
+A tabela mostra um limite deste livro. A tese de Stephen Chrisomalis, de 2003, é a fonte mais citada em cinco dos dez capítulos. Ela compara as escritas dos números de muitos povos, e por isso serve de fio. Mas é a voz de um só estudioso, e em vários pontos outras fontes discordam dele. Nas principais discordâncias, o capítulo conta os dois lados; algumas ficaram de fora.
 
 ### Como conferir uma data ou um número
 
@@ -81,6 +81,6 @@ Estas são as principais perguntas que ficaram abertas. Em cada uma, o capítulo
 ## Resumo
 
 - A lista de referências tem seis famílias de fontes, e só entrou nela o que foi consultado. As páginas e os textos da internet são o maior grupo.
-- A tese de Chrisomalis é a fonte mais citada em cinco capítulos. Onde outras fontes discordam dele num ponto que pesa na história, o capítulo conta os dois lados.
+- A tese de Chrisomalis é a fonte mais citada em cinco capítulos. Outras fontes discordam dele em vários pontos, e os capítulos contam as principais discordâncias.
 - Para conferir uma data ou um número, o caminho é a fonte citada na frase, a lista de referências e o endereço que está nela.
 - Dez perguntas principais ficaram sem resposta, ou com mais de uma, e cada capítulo diz isso.

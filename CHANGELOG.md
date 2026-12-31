@@ -15,7 +15,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ### Alterado
 
-- Prefácio, na versão final: diz que os nossos algarismos descendem dos da Índia, sem afirmar que a escrita em casas nasceu ali; que a hipótese leva o nome de quem a propôs quando uma fonte o diz; que as fontes discordam sobre como o sessenta chegou à hora; e que o 276 reaparece em várias escritas.
+- Prefácio, na versão final: diz que os nossos algarismos descendem dos da Índia, sem afirmar que a escrita em casas nasceu ali; que a hipótese leva o nome de quem a propôs quando uma fonte o diz; que o texto conta as principais discordâncias entre os estudiosos, e não todas; que as fontes discordam sobre como o sessenta chegou à hora; e que o 276 reaparece em várias escritas.
 - Regras de escrita do `PADROES.md`, depois da retrospectiva da v0.4.0: reler a frase vizinha da que foi inserida, movida ou cortada, para nenhum pronome perder a referência; testar nos casos extremos também a frase do texto que vale para todo número, toda base ou todo sistema; e levar o fato corrigido também à especificação, ao glossário, ao plano das figuras, ao CHANGELOG e às notas da bibliografia.
 - O tamanho de toda base agora se escreve com algarismos, como em "base 10", também na especificação: "Quantos de cada" e "Os algarismos da Índia" traziam "base dez". A grafia por extenso entrou em "Evitar" no glossário.
 

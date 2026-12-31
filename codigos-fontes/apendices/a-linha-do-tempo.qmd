@@ -11,9 +11,9 @@
 
 As quatro primeiras tabelas seguem a ordem do tempo da história. A última reúne achados e estudos de 1829 em diante, que mostram como se chegou a parte do que os capítulos contam. A coluna "Cap." diz o número do capítulo.
 
-Quase todas as datas antigas são aproximadas, e muitas são discutidas. Quando as fontes discordam, a primeira coluna traz uma das datas, e a segunda diz de quem ela é e o que os outros defendem. A ordem das linhas segue o começo da data ou do período da primeira coluna; as duas que só dizem "Idade Média", sem século no capítulo, ficam antes do século XIII por escolha do livro.
+Quase todas as datas antigas são aproximadas, e muitas são discutidas. Quando as fontes discordam, a primeira coluna traz uma das datas, e a segunda diz de quem ela é e o que os outros defendem. A ordem das linhas segue o começo da data ou do período da primeira coluna; as duas linhas da Idade Média, para as quais o capítulo não dá o século, ficam antes do século XIII por escolha do livro.
 
-Os sobrenomes da tabela são de estudiosos. O capítulo apresenta cada um, e a coluna "Fonte" traz a obra consultada. Quando o livro só conhece uma obra por quem a cita, a coluna traz quem cita.
+Nas tabelas, os nomes que acompanham uma data ou uma opinião são de estudiosos. O capítulo apresenta cada um, e a coluna "Fonte" traz a obra consultada. Quando o livro só conhece uma obra por quem a cita, a coluna traz quem cita.
 
 ### Antes da escrita
 
@@ -40,13 +40,13 @@ A @tbl-apx-a2 acompanha os números escritos da Mesopotâmia e do Egito e termin
 | por volta de 3300 a.C. | Nas datas provisórias de Englund, aparecem ao lado dos números sinais que dizem o que foi contado. É também a data de Friberg para a invenção da escrita na Mesopotâmia. A que se costuma dar, 3200 a.C., é mais ou menos uma convenção, segundo Woods | [-@sec-da-argila-a-escrita] | [@englund-proto-elamita; @friberg-sessenta; @woods-escrita-mesopotamica] |
 | depois de cerca de 3300 a.C. | A contagem por sessenta continua em uso na Mesopotâmia depois de inventada a escrita. Pode ser mais antiga que isso | [-@sec-contar-em-grupos] | [@friberg-sessenta] |
 | cerca de 3250 a.C. | Números egípcios mais antigos que se conhecem, os da tumba U-j, em Abidos | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese] |
-| por volta de 3100 a.C. | Cabeça de maça (bastão usado como arma) do rei Narmer, a prova mais antiga dos sinais egípcios de 1000 a 1 milhão. A data é a de Chrisomalis; Imhausen a põe por volta de 3000 a.C. | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese; @imhausen-calculo; @imhausen-usos-da-matematica] |
+| por volta de 3100 a.C. | Cabeça de maça (bastão usado como arma) do rei Narmer, a prova mais antiga dos sinais egípcios de 1000 a 1 milhão. A data é a de Chrisomalis; Imhausen a põe por volta de 3000 a.C. | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese; @imhausen-calculo; @imhausen-usos-da-matematica; @memphis-macas] |
 | cerca de 3000 a.C. | Tabuleta do escritório de um administrador que os estudiosos chamam de Kushim, com contas de cereal e de cerveja | [-@sec-da-argila-a-escrita] | [@renn-kushim] |
 | por volta de 2600 a.C. | Para Renn, é o prazo máximo para já se poder escrever o número abstrato, o que serve para qualquer coisa. Schmandt-Besserat fala em cerca de 3100 a.C.; para Høyrup, a ideia é provavelmente mais antiga que a escrita | [-@sec-da-argila-a-escrita] | [@renn-kushim; @schmandt-besserat-fichas; @hoyrup-numero] |
-| cerca de 2112 a 2004 a.C. | Época Ur III, a das provas mais antigas de uso regular dos números de base 60 escritos em casas. Powell os achava ainda mais antigos; Damerow e Englund, em 1993, duvidavam até de Ur III, que Damerow aceita num texto publicado em 2016 | [-@sec-a-posicao-muda-o-valor] | [@ouyang-proust-ur; @damerow-notacoes] |
-| de 2000 a 1901 a.C. | É o limite que Chrisomalis dá: nesse século, os números de base 60 em casas já estavam em uso | [-@sec-a-posicao-muda-o-valor] | [@chrisomalis-tese] |
+| cerca de 2112 a 2004 a.C. | Época Ur III, a das provas mais antigas de uso regular dos números de base 60 escritos em casas. Powell punha a origem ainda antes; Damerow e Englund, em 1993, duvidavam até dessa época, que Damerow aceita, com provas muito escassas, num texto publicado em 2016 | [-@sec-a-posicao-muda-o-valor] | [@ouyang-proust-ur; @damerow-notacoes] |
+| de 2000 a 1901 a.C. | Para Chrisomalis, é o prazo máximo para o surgimento dos números de base 60 em casas: nesse século, eles já estavam em uso | [-@sec-a-posicao-muda-o-valor] | [@chrisomalis-tese] |
 | de 2000 a 1600 a.C. | Período babilônico antigo, nas datas de Chrisomalis, o da maioria dos textos com números babilônicos. Depois dele, o sistema parece ter ficado sem uso por mais de mil anos | [-@sec-a-posicao-muda-o-valor] | [@chrisomalis-tese] |
-| cerca de 1900 a 1600 a.C. | Tabuleta NBC 7344, com a tabuada do 5. A data é a que o catálogo dela dá ao mesmo período babilônico antigo | [-@sec-a-posicao-muda-o-valor] | [@cdli-nbc-7344] |
+| cerca de 1900 a 1600 a.C. | Tabuleta NBC 7344, com a tabuada do 5. Um catálogo digital a põe no período babilônico antigo, que ele data de cerca de 1900 a 1600 a.C. | [-@sec-a-posicao-muda-o-valor] | [@cdli-nbc-7344] |
 | cerca de 1500 a.C. | Pedra de Karnak, no Egito, com os números 276 e 4622 em hieróglifos | [-@sec-os-sinais-que-se-somam] | [@mactutor-numeros-egipcios] |
 | cerca de 1500 a.C. | Ovo de Nuzi, a bola de argila que guardava pedrinhas. A data é a de Schmandt-Besserat; um catálogo digital o põe num período de cerca de 1400 a 1100 a.C. | [-@sec-da-argila-a-escrita] | [@schmandt-besserat-fichas; @cdli-ovo-de-nuzi] |
 | por volta de 1200 a.C. | Reinado de Wu Ding, na China. É dessa época que vêm os textos mais antigos que se conhecem em chinês, e neles há números | [-@sec-quantos-de-cada] | [@schwartz-animais-shang; @boltz-escrita-chinesa; @chrisomalis-tese] |
@@ -59,14 +59,14 @@ Na @tbl-apx-a3 aparecem os números de Roma, da Índia e do México, e a China p
 
 | Data | Marco | Cap. | Fonte |
 | --- | --- | --- | --- |
-| cerca de 500 a 400 a.C. | Pontos e barras nas inscrições zapotecas, no México, os exemplos mais antigos para Chrisomalis. A data do que seria o primeiro deles é discutida: Flannery e Marcus o punham ainda antes, e Cahn e Winter o defendem como bem mais novo | [-@sec-o-vinte-dos-maias] | [@chrisomalis-tese; @cahn-winter-danzante] |
+| cerca de 500 a 400 a.C. | Pontos e barras nas inscrições zapotecas, no México, os exemplos mais antigos para Chrisomalis. A data do que seria o primeiro deles é discutida: Flannery e Marcus o punham ainda antes, e Cahn e Winter defendem que ele é bem mais novo | [-@sec-o-vinte-dos-maias] | [@chrisomalis-tese; @cahn-winter-danzante] |
 | cerca de 400 a.C. | Varetas de calcular na China, para Chrisomalis. Volkov só tem o uso como seguro a partir do século III ou do começo do II a.C. | [-@sec-quantos-de-cada] | [@chrisomalis-tese; @volkov-varetas] |
 | 332 a.C. | Começo da época selêucida, na Mesopotâmia, para Chrisomalis; Schlimm e Skosnik o põem em 300 a.C. Nela já se usava um sinal para a casa vazia no meio de um número babilônico | [-@sec-a-posicao-muda-o-valor] | [@chrisomalis-tese; @schlimm-skosnik-nada] |
 | entre 332 e 30 a.C. | Num texto egípcio da época dos Ptolomeus, o girino, sinal de cem mil, posto sobre o número 270, diz 270 vezes cem mil, ou 27 milhões | [-@sec-os-sinais-que-se-somam] | [@sethe-numeros; @chrisomalis-tese] |
 | 260 a.C. | Coluna de Roma que repete o sinal de cem mil ao menos 22 vezes. O texto que existe foi regravado no século I d.C. | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese] |
 | no meio do século III a.C. | Editos do rei Ashoka, na Índia; num deles, o 256 está em três sinais | [-@sec-os-algarismos-da-india] | [@hultzsch-ashoka] |
 | de 221 a 206 a.C. | Dinastia Qin, na China, com sinais de número praticamente iguais aos da literatura chinesa moderna | [-@sec-quantos-de-cada] | [@chrisomalis-tese] |
-| começo do século II a.C. | *Suan shu shu*, manuscrito chinês em tiras de bambu, com números escritos por grupos. A data é provável | [-@sec-quantos-de-cada] | [@anicotte-numeros-chineses] |
+| começo do século II a.C. | *Suan shu shu*, manuscrito chinês em tiras de bambu, em que o 1089 aparece como *mil, oito, dez, nove*. A data é provável | [-@sec-quantos-de-cada] | [@anicotte-numeros-chineses] |
 | século II a.C. | Inscrição de Nana Ghat, na Índia, com números brami. A data é a de Smith e Karpinski; Chrisomalis a põe no século I a.C. | [-@sec-os-algarismos-da-india] | [@smith-karpinski; @chrisomalis-tese] |
 | 187 a.C. | Marco de estrada romano com o 268 escrito CCLXIIX. A data é a de Laing; Mommsen duvidava dela | [-@sec-os-sinais-que-se-somam] | [@laing-marcos] |
 | 132 a.C. | Pedra de Polla, na Itália, com o 84 escrito XXCIIII, na atribuição mais comum. Canali De Rossi propõe outra, que a deixaria mais nova que 59 a.C. | [-@sec-os-sinais-que-se-somam] | [@canali-de-rossi-polla] |
@@ -91,7 +91,7 @@ A @tbl-apx-a4 traz, entre outras, as datas da escrita em casas na Índia e no Su
 | 693 | Inscrição de Siddhantam, a primeira data em casas dentro da Índia para Chrisomalis | [-@sec-os-algarismos-da-india] | [@chrisomalis-tese] |
 | 791 ou 792 | Inscrição de Shergadh, a primeira data em casas no norte da Índia para o editor das placas de Mankani | [-@sec-os-algarismos-da-india] | [@corpus-mankani] |
 | 876 | Inscrição de Gwalior, na Índia, com um círculo pequeno na casa vazia do 270 e do 50 | [-@sec-os-algarismos-da-india] | [@smith-karpinski; @datta-singh] |
-| 882 ou 883 | Pedra de Pehowa, na Índia, com o ano 276 de uma era indiana. A data é a de Bühler; Datta e Singh dizem que o 276 está em casas | [-@sec-os-algarismos-da-india] | [@buhler-pehowa; @datta-singh] |
+| 882 ou 883 | Pedra de Pehowa, na Índia, com o ano 276 de uma era indiana, escrito em casas, segundo Datta e Singh. A conversão para 882 ou 883 é de Bühler | [-@sec-os-algarismos-da-india] | [@buhler-pehowa; @datta-singh] |
 | a partir do século X | Os números das varetas entram nas páginas dos textos chineses de matemática, segundo Chemla | [-@sec-quantos-de-cada] | [@chemla-numeros] |
 | Idade Média | Na França, conta-se de vinte em vinte | [-@sec-contar-em-grupos] | [@academia-francesa-setenta] |
 | Idade Média | O M passa a valer 1000, para Chrisomalis. Cajori o punha entre os sinais que os romanos já tinham para mil | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese; @cajori-notacoes] |
@@ -127,7 +127,7 @@ A @tbl-apx-a5 conta a outra história, a de quem achou, leu e discutiu esses nú
 | 2004 | Um artigo mostra que os mundurucus, na Amazônia, comparam bem quantidades grandes de modo aproximado, mas falham na conta exata acima de 4 ou 5 | [-@sec-introducao] | [@pica-mundurucus] |
 | 2004 | Peter Gordon relata que os pirahãs, também da Amazônia, erram ao igualar grupos de mais de três coisas | [-@sec-introducao] | [@pearson-tribo-sem-numeros] |
 | 2008 | Noutro estudo, os mundurucus têm de separar tantas sementes quantos são os pontos que veem, e as respostas exatas são muito mais frequentes que as aproximadas | [-@sec-introducao] | [@izard-igualdade-exata] |
-| 2008 | Outra equipe publica que os pirahãs acertam a correspondência um a um simples, mesmo com quantidades grandes | [-@sec-introducao] | [@frank-interferencia-verbal] |
+| 2008 | Uma equipe que discorda de Gordon publica que os pirahãs acertam a correspondência um a um simples, mesmo com quantidades grandes | [-@sec-introducao] | [@frank-interferencia-verbal] |
 | 2012 | Caleb Everett e Keren Madora repetem os testes, e os pirahãs não conseguem igualar filas de mais de dois ou três objetos | [-@sec-introducao] | [@miami-pirahas] |
 | abril de 2024 | Pesquisadores examinam o osso de Ishango ao microscópio, em Bruxelas | [-@sec-osso-de-ishango] | [@courtenay-ishango] |
 | 2026 | Uma equipe publica um teste com réplicas do osso, para ver se alguém consegue ler nele quantidades exatas. Os acertos ficam longe do que ela esperava de um bom instrumento de contar, e a função do osso continua em estudo | [-@sec-osso-de-ishango] | [@parkinson-coombs-replicas] |
