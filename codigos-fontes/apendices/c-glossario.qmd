@@ -1,0 +1,168 @@
+# Glossário {#sec-apx-glossario}
+
+## Objetivos
+
+- Achar, em ordem alfabética, o que quer dizer cada termo que o livro usa num sentido próprio.
+- Saber em que capítulo o termo é explicado.
+
+## Conteúdo
+
+Cada verbete traz a definição do termo e, no fim, o capítulo que o explica. Alguns termos são nomes escolhidos por este livro, e outras obras podem chamar a mesma coisa de outro jeito.
+
+**Agrupamento**
+:   O trabalho de juntar coisas em grupos do mesmo tamanho, até não dar para completar mais nenhum. Capítulo [-@sec-contar-em-grupos].
+
+**Algarismo**
+:   Cada sinal de 0 a 9 e as formas indianas de que eles vieram. Capítulos [-@sec-os-sinais-que-se-somam] e [-@sec-os-algarismos-da-india].
+
+**Andar**
+:   Cada nível, quando se fazem grupos de grupos; no primeiro andar juntam-se as próprias coisas, e em cada um dos seguintes, os grupos do andar de baixo. Capítulo [-@sec-contar-em-grupos].
+
+**Base**
+:   O tamanho do grupo com que se conta, seja com as próprias coisas, na fala ou na escrita. Capítulo [-@sec-contar-em-grupos].
+
+**Casa**
+:   Cada lugar em que se escreve uma quantidade, num sistema posicional ou numa coluna maia; o valor da casa é quanto ali vale uma unidade, como 60 na segunda casa dos números babilônicos. Capítulos [-@sec-a-posicao-muda-o-valor] e [-@sec-o-vinte-dos-maias].
+
+**Casa vazia**
+:   A casa em que a quantidade é 0; nos números babilônicos fica, em geral, sem nenhum sinal, cria dúvida no fim ou no meio do número e, na transcrição, leva 0; nas colunas maias, leva a concha; nos números indianos em casas e nos nossos, leva um sinal próprio; acima da última casa usada, pode ficar sem sinal. Capítulos [-@sec-a-posicao-muda-o-valor], [-@sec-o-vinte-dos-maias] e [-@sec-os-algarismos-da-india].
+
+**Códice**
+:   Livro escrito à mão; neste livro, os quatro que sobraram dos maias, como o de Dresden [@chrisomalis-tese]. Capítulo [-@sec-o-vinte-dos-maias].
+
+**Coluna maia**
+:   Pilha de casas, lida de baixo para cima, em que os livros maias escreviam quantidades de dias com pontos, barras e a concha; as casas valem 1, 20, 360, 7200 e assim por diante. Capítulo [-@sec-o-vinte-dos-maias].
+
+**Concha**
+:   O sinal da casa vazia nas colunas maias. Capítulo [-@sec-o-vinte-dos-maias].
+
+**Conjunto**
+:   Qualquer reunião de coisas, como um rebanho ou um monte de pedras. Capítulo [-@sec-introducao].
+
+**Correspondência um a um**
+:   Ligação entre as coisas de dois conjuntos em que cada uma, de um lado e do outro, fica com uma, e só uma, do outro lado; as coisas ligadas assim combinam um a um. Capítulo [-@sec-introducao].
+
+**Cunha de canto**
+:   O sinal de 10 dos números babilônicos, parecido com uma ponta de seta virada para a esquerda. Capítulo [-@sec-a-posicao-muda-o-valor].
+
+**Cunha vertical**
+:   O sinal de 1 dos números babilônicos. Capítulo [-@sec-a-posicao-muda-o-valor].
+
+**Divisões sucessivas**
+:   O método que passa um número para uma base: divide-se por ela, divide-se cada quociente, até um deles ser 0, e leem-se os restos do último para o primeiro. Capítulo [-@sec-de-uma-base-para-outra].
+
+**Envelope**
+:   A bola oca de argila com fichas dentro, às vezes com marcas por fora. Capítulo [-@sec-da-argila-a-escrita].
+
+**Era**
+:   A conta dos anos a partir de um marco, como a de Harsha e a Saka, na Índia [@buhler-pehowa; @soutif-tese]; o mesmo ano escrito vale datas diferentes em eras diferentes. Capítulo [-@sec-os-algarismos-da-india].
+
+**Escrita chinesa clássica**
+:   A escrita chinesa dos números com um sinal para cada quantidade, de 1 a 9, e um para cada grupo, de 10 a $10\,000$; os sinais são quase os mesmos desde a dinastia Qin (221 a 206 a.C.) [@chrisomalis-tese]. Capítulo [-@sec-quantos-de-cada].
+
+**Escrita hieroglífica comum**
+:   O modo mais usual de escrever os números nos monumentos egípcios: só os sinais do 1 e das potências de dez, cada um até nove vezes, sem multiplicação nem sinais especiais [@chrisomalis-tese]. Capítulo [-@sec-os-sinais-que-se-somam].
+
+**Escrita numa base**
+:   A fila de casas que dá um número numa base, com quantidades de 0 até a base menos 1 e a primeira diferente de 0; o 0 se escreve com um 0 sozinho. Capítulo [-@sec-de-uma-base-para-outra].
+
+**Escrita por soma**
+:   Nos números romanos, a que só soma os valores dos sinais, como IIII e VIIII. Capítulo [-@sec-os-sinais-que-se-somam].
+
+**Escrita por subtração**
+:   Nos números romanos, a que põe um ou mais sinais menores antes de um maior, para tirá-los dele, como IV, IX e IIX. Capítulo [-@sec-os-sinais-que-se-somam].
+
+**Escrita regular**
+:   Nas colunas maias, a que leva a segunda casa só até 17, porque 18 vintes já passam para a casa de 360, e não tem concha no alto, salvo a do 0, que é uma concha sozinha. Capítulo [-@sec-o-vinte-dos-maias].
+
+**Escrita única**
+:   O resultado de que, em cada base, todo número de 1 em diante tem uma escrita, e só uma. Capítulo [-@sec-de-uma-base-para-outra].
+
+**Estilete**
+:   A haste de escrever na argila. Capítulo [-@sec-da-argila-a-escrita].
+
+**Ficha**
+:   Pecinha, quase sempre de argila, de 1 a 3 centímetros, achada em sítios arqueológicos do Oriente Médio [@schmandt-besserat-fichas]; na segunda metade do quarto milênio a.C., servia para contar [@damerow-escrita-e-aritmetica]. Capítulo [-@sec-da-argila-a-escrita].
+
+**Ficha complexa**
+:   Ficha com linhas, furos ou outros enfeites. Capítulo [-@sec-da-argila-a-escrita].
+
+**Ficha simples**
+:   Ficha lisa, como a esfera e o cone. Capítulo [-@sec-da-argila-a-escrita].
+
+**Hierática**
+:   A escrita egípcia à mão, usada no papiro, com um sinal próprio para cada quantidade, de 1 a 9, de unidades, de dezenas, de centenas e de milhares [@mactutor-numeros-egipcios]. Capítulo [-@sec-os-sinais-que-se-somam].
+
+**Hieroglífica**
+:   A escrita egípcia feita de desenhos, a das paredes e dos monumentos; nos números, um sinal para o 1 e um para cada potência de dez, até o milhão, repetidos até nove vezes [@chrisomalis-tese]. Capítulo [-@sec-os-sinais-que-se-somam].
+
+**Hipótese**
+:   Explicação proposta para um achado, quando o achado, sozinho, não basta para prová-la; o livro diz o nome de quem a propôs. Capítulo [-@sec-osso-de-ishango].
+
+**Marca**
+:   A impressão deixada na argila por uma ficha, um dedo ou um estilete, por fora de um envelope ou numa tabuleta numérica; na escrita protocuneiforme, a marca que vale um número é um sinal. Capítulo [-@sec-da-argila-a-escrita].
+
+**Mesma quantidade**
+:   O que dois conjuntos têm quando há uma correspondência um a um entre eles. Capítulo [-@sec-introducao].
+
+**Número**
+:   A quantidade, seja qual for a escrita. Capítulos [-@sec-os-sinais-que-se-somam] e [-@sec-de-uma-base-para-outra].
+
+**Número abstrato**
+:   O número separado da coisa contada, que serve para qualquer coisa; as fontes discordam sobre quando ele surgiu. Capítulo [-@sec-da-argila-a-escrita].
+
+**Números babilônicos**
+:   Os números de base 60 escritos em casas, com a cunha vertical e a cunha de canto; o nome vem do período da maioria das tabuletas, e não do lugar em que nasceram [@chrisomalis-tese]. Capítulo [-@sec-a-posicao-muda-o-valor].
+
+**Números brami**
+:   Os números da escrita brami, a dos editos de Ashoka: um sinal para cada unidade, um para cada dezena, o de 100 e o de 1000, sem casas [@chrisomalis-tese; @buhler-paleografia]. Capítulo [-@sec-os-algarismos-da-india].
+
+**Passar uma casa**
+:   Levar a quantidade de cada casa para a casa vizinha, à esquerda, o que multiplica o número pela base. Capítulo [-@sec-a-posicao-muda-o-valor].
+
+**Potência**
+:   O resultado da multiplicação de fatores iguais; na contagem, o tamanho do grupo de um andar, quando todos os andares usam a mesma base. Capítulo [-@sec-contar-em-grupos].
+
+**Protocuneiforme**
+:   A primeira fase da escrita cuneiforme, a das tabuletas de Uruk de cerca de 3350 a 3000 a.C. [@kelley-selos]. Capítulo [-@sec-da-argila-a-escrita].
+
+**Quociente**
+:   Na divisão com resto, a quantidade de grupos que se completam. Capítulo [-@sec-de-uma-base-para-outra].
+
+**Resto**
+:   O que não completa um grupo. Capítulo [-@sec-contar-em-grupos].
+
+**Risco**
+:   Cada marca cortada no osso de Ishango ou em achado parecido, sem relato de quem a fez; sozinho, não prova que alguém contou. A marca cortada que um relato explica, como a da faca do Estreito de Torres, o livro chama de entalhe. Capítulo [-@sec-osso-de-ishango].
+
+**Selo cilíndrico**
+:   Rolinho gravado que se rolava sobre a argila para deixar nela o seu desenho. Capítulo [-@sec-da-argila-a-escrita].
+
+**Sinal**
+:   Cada marca usada para escrever um número, em qualquer sistema de numeração. Capítulo [-@sec-os-sinais-que-se-somam].
+
+**Sistema aditivo**
+:   Sistema de numeração em que o valor do número escrito é a soma dos valores dos seus sinais, e cada sinal vale sempre o mesmo, esteja onde estiver. Capítulo [-@sec-os-sinais-que-se-somam].
+
+**Sistema de numeração**
+:   As regras para escrever os números. Capítulo [-@sec-os-sinais-que-se-somam].
+
+**Sistema multiplicativo**
+:   Sistema de numeração que diz quantos há de cada tamanho de grupo e soma tudo, como o chinês. Capítulo [-@sec-quantos-de-cada].
+
+**Sistema posicional**
+:   Sistema de numeração em que o número se escreve em casas, cada casa tem um valor, e o valor de um sinal depende da casa em que ele está. Capítulo [-@sec-a-posicao-muda-o-valor].
+
+**Tabuleta numérica**
+:   Pedaço achatado de argila só com impressões de selo e números, sem sinal que diga o que foi contado. Capítulo [-@sec-da-argila-a-escrita].
+
+**Transcrição**
+:   O número antigo passado para os nossos algarismos, sem mudar de base; num sistema posicional de uma base só, salvo a base 10, leva dois-pontos entre as casas, como 1:15 na base 60. Capítulo [-@sec-a-posicao-muda-o-valor].
+
+**Valor da posição**
+:   Quanto vale um sinal na casa em que está: o que ele vale sozinho multiplicado pelo valor da casa. Capítulo [-@sec-a-posicao-muda-o-valor].
+
+## Resumo
+
+- São 51 termos, em ordem alfabética.
+- No fim de cada verbete está o número do capítulo que explica o termo.

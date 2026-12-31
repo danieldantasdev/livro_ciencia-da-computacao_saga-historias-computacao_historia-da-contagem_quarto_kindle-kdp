@@ -33,6 +33,14 @@ book:
         - capitulos/09-de-uma-base-para-outra.qmd
         - capitulos/10-os-algarismos-da-india.qmd
     - referencias.qmd
+  appendices:
+    - apendices/a-linha-do-tempo.qmd
+    - apendices/c-glossario.qmd
+    - apendices/d-fontes.qmd
+
+crossref:
+  appendix-title: "Apêndice"
+  appendix-delim: "."
 
 bibliography: referencias.bib
 
