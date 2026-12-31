@@ -67,16 +67,16 @@ A tabela mostra um limite deste livro. A tese de Stephen Chrisomalis, de 2003, �
 
 Estas são as principais perguntas que ficaram abertas. Em cada uma, o capítulo diz o que se sabe e até onde as fontes chegam.
 
-- Se os pirahãs combinam um a um quantidades exatas (capítulo [-@sec-introducao]).
-- Para que servia o osso de Ishango e qual é a idade do próprio osso (capítulo [-@sec-osso-de-ishango]).
-- Por que a Mesopotâmia contava por sessenta e de onde veio a divisão da hora (capítulo [-@sec-contar-em-grupos]).
-- Quando o número passou a servir para qualquer coisa (capítulo [-@sec-da-argila-a-escrita]).
-- De onde vieram os sinais romanos (capítulo [-@sec-os-sinais-que-se-somam]).
-- Quando nasceram os números de base 60 escritos em casas (capítulo [-@sec-a-posicao-muda-o-valor]).
-- Desde quando se calcula com varetas na China (capítulo [-@sec-quantos-de-cada]).
-- Quais são os exemplos mais antigos dos pontos e das barras (capítulo [-@sec-o-vinte-dos-maias]).
-- Quem provou primeiro que em cada base a escrita é única (capítulo [-@sec-de-uma-base-para-outra]).
-- Quem inventou a escrita em casas de base 10, onde e quando (capítulo [-@sec-os-algarismos-da-india]).
+- Se os pirahãs combinam um a um quantidades exatas (capítulo\ [-@sec-introducao]).
+- Para que servia o osso de Ishango e qual é a idade do próprio osso (capítulo\ [-@sec-osso-de-ishango]).
+- Por que a Mesopotâmia contava por sessenta e de onde veio a divisão da hora (capítulo\ [-@sec-contar-em-grupos]).
+- Quando o número passou a servir para qualquer coisa (capítulo\ [-@sec-da-argila-a-escrita]).
+- De onde vieram os sinais romanos (capítulo\ [-@sec-os-sinais-que-se-somam]).
+- Quando nasceram os números de base 60 escritos em casas (capítulo\ [-@sec-a-posicao-muda-o-valor]).
+- Desde quando se calcula com varetas na China (capítulo\ [-@sec-quantos-de-cada]).
+- Quais são os exemplos mais antigos dos pontos e das barras (capítulo\ [-@sec-o-vinte-dos-maias]).
+- Quem provou primeiro que em cada base a escrita é única (capítulo\ [-@sec-de-uma-base-para-outra]).
+- Quem inventou a escrita em casas de base 10, onde e quando (capítulo\ [-@sec-os-algarismos-da-india]).
 
 ## Resumo
 

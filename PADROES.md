@@ -23,7 +23,7 @@ O CI gera o EPUB e o PDF e roda as conferências de texto em cada PR. As regras 
 
 | Regra | Como conferir |
 | --- | --- |
-| O que um achado prova fica separado do que é hipótese, e a hipótese leva o nome de quem a propôs | Ler cada afirmação sobre um achado e perguntar se a fonte a prova ou a propõe |
+| O que um achado prova fica separado do que é hipótese, e a hipótese leva o nome de quem a propôs, quando uma fonte o diz | Ler cada afirmação sobre um achado e perguntar se a fonte a prova ou a propõe |
 | Cena inventada e exemplo montado pelo livro são ditos assim ao leitor, e a cena inventada traz ao lado um caso real | Procurar cada exemplo sem fonte e achar a frase que avisa |
 | O número na base 60 se transcreve com dois-pontos (1:15) em todo o livro, porque a vírgula se confunde com a decimal | Ler cada número babilônico do texto, das figuras e do gabarito |
 | O sinal antigo que nem todo leitor digital sabe mostrar entra como figura; redesenho e reconstrução são ditos assim na legenda | Abrir o EPUB no Kindle Previewer e procurar sinal que virou quadrado vazio; ler as legendas |

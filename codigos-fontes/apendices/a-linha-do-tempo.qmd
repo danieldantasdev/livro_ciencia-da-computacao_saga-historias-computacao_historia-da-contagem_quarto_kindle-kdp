@@ -2,16 +2,16 @@
 
 ## Objetivos
 
-- Achar, na ordem do tempo, as datas da história que os capítulos contam.
+- Achar, na ordem do tempo, as principais datas da história que os capítulos contam.
 - Saber em que capítulo está cada uma, para ler ali o contexto e as ressalvas.
 
 ## Conteúdo
 
 ### Como ler
 
-As quatro primeiras tabelas seguem a ordem do tempo da história. A última reúne achados e estudos de 1829 em diante, que mostram como se chegou a parte do que os capítulos contam. A coluna "Cap." diz o número do capítulo.
+As tabelas trazem as principais datas do livro, e não todas. As quatro primeiras seguem a ordem do tempo da história. A última reúne achados e estudos de 1829 em diante, que mostram como se chegou a parte do que os capítulos contam. A coluna "Cap." diz o número do capítulo.
 
-Quase todas as datas antigas são aproximadas, e muitas são discutidas. Quando as fontes discordam, a primeira coluna traz uma das datas, e a segunda diz de quem ela é e o que os outros defendem. A ordem das linhas segue o começo da data ou do período da primeira coluna; as duas linhas da Idade Média, para as quais o capítulo não dá o século, ficam antes do século XIII por escolha do livro.
+Quase todas as datas antigas são aproximadas, e muitas são discutidas. Quando as fontes discordam, a primeira coluna traz uma das datas, e a segunda diz de quem ela é e traz as principais discordâncias. A ordem das linhas segue o começo da data ou do período da primeira coluna; as duas linhas da Idade Média, para as quais o capítulo não dá o século, ficam antes do século XIII por escolha do livro.
 
 Nas tabelas, os nomes que acompanham uma data ou uma opinião são de estudiosos. O capítulo apresenta cada um, e a coluna "Fonte" traz a obra consultada. Quando o livro só conhece uma obra por quem a cita, a coluna traz quem cita.
 
@@ -22,7 +22,7 @@ A @tbl-apx-a1 vai dos ossos com riscos às tabuletas com números, mas sem sinal
 | Data | Marco | Cap. | Fonte |
 | --- | --- | --- | --- |
 | de 44 a 42 mil anos atrás | Osso com riscos de Border Cave, na África do Sul | [-@sec-osso-de-ishango] | [@derrico-sinais-de-numero] |
-| entre 25 mil e 20 mil anos atrás | Osso de Ishango, às margens do lago Eduardo, na África. A idade é a das camadas do sítio: nenhuma fonte do capítulo diz que foi medida no próprio osso | [-@sec-osso-de-ishango] | [@museu-folheto-ishango; @museu-exposicao-ishango] |
+| entre 25 mil e 20 mil anos atrás | Osso de Ishango, às margens do lago Eduardo, na África. A idade é a das camadas do sítio: nenhuma fonte do capítulo diz que foi medida no próprio osso. Em 1957, Jean de Heinzelin o julgava bem mais novo, de 9000 a 5000 a.C. | [-@sec-osso-de-ishango] | [@museu-folheto-ishango; @museu-exposicao-ishango; @heinzelin-ishango] |
 | cerca de 8000 a 7500 a.C. | Fichas de argila mais antigas do Oriente Médio, para Schmandt-Besserat. Englund fala no sétimo milênio a.C. (de 7000 a 6001 a.C.), com um ponto de interrogação, e Bennison-Chapman recua até o décimo (de 10000 a 9001 a.C.) | [-@sec-da-argila-a-escrita] | [@schmandt-besserat-fichas; @englund-uruk-tardio; @bennison-chapman-fichas] |
 | de 3500 a 3001 a.C. | Fichas usadas para contar coisas ou medidas. Segundo Damerow, há consenso de que, ao menos nessa época, serviam para isso | [-@sec-da-argila-a-escrita] | [@damerow-escrita-e-aritmetica] |
 | cerca de 3500 a 3400 a.C. | Envelopes de argila com fichas dentro, nas datas de Englund, que as chama de provisórias. Schmandt-Besserat os punha entre 3400 e 3200 a.C. | [-@sec-da-argila-a-escrita] | [@englund-proto-elamita; @schmandt-besserat-fichas] |
@@ -85,14 +85,15 @@ A @tbl-apx-a4 traz, entre outras, as datas da escrita em casas na Índia e no Su
 | cerca de 150 | No *Almagesto*, Cláudio Ptolomeu divide o grau em 60 partes, e cada parte em outras 60 | [-@sec-contar-em-grupos] | [@lombardi-divisao-da-hora] |
 | século IV | Téon de Alexandria explica a escolha do 60 pela facilidade de dividi-lo | [-@sec-contar-em-grupos] | [@powell-sessenta] |
 | 499 | Obra do astrônomo indiano Aryabhata, se a data que ela traz for a da composição. Para Keller, é o primeiro texto erudito que define a escrita em casas de base 10 | [-@sec-os-algarismos-da-india] | [@clark-aryabhatiya; @keller-nombres] |
+| fim do século VI ou começo do VII | Começo da escrita em casas de base 10, para Chrisomalis. Plofker e outros quatro autores a acham provavelmente mais antiga, de séculos antes; Datta e Singh acham muito provável o século I a.C. | [-@sec-os-algarismos-da-india] | [@chrisomalis-tese; @plofker-bakhshali; @datta-singh] |
 | entre 594 e 596 | Data escrita nas placas de Mankani, na Índia. Bühler, Datta e Singh as tinham por autênticas; quem as editou numa coleção de inscrições as julga forjadas na segunda metade do século VIII | [-@sec-os-algarismos-da-india] | [@corpus-mankani; @buhler-paleografia; @datta-singh] |
 | 661 ou 662 | Carta do sírio Severo Sebokht, que elogia as contas feitas pelos indianos com nove sinais | [-@sec-os-algarismos-da-india] | [@sebokht-carta] |
-| 682 ou 683 | Pedras de Trapeang Prei, no Camboja, e de Palembang, em Sumatra, com a data escrita em casas de base 10. São do fim do século VII os exemplos seguros mais antigos, segundo Chrisomalis | [-@sec-os-algarismos-da-india] | [@chhom-k127; @griffiths-palembang; @soutif-tese; @chrisomalis-tese] |
+| 682 ou 683 | Pedras de Trapeang Prei, no Camboja, e de Palembang, em Sumatra, com a data escrita em casas de base 10. O ano escrito é 604 nas edições das pedras; Chrisomalis dava 605. Para ele, são do fim do século VII os exemplos seguros mais antigos | [-@sec-os-algarismos-da-india] | [@chhom-k127; @griffiths-palembang; @soutif-tese; @chrisomalis-tese] |
 | 693 | Inscrição de Siddhantam, a primeira data em casas dentro da Índia para Chrisomalis | [-@sec-os-algarismos-da-india] | [@chrisomalis-tese] |
 | 791 ou 792 | Inscrição de Shergadh, a primeira data em casas no norte da Índia para o editor das placas de Mankani | [-@sec-os-algarismos-da-india] | [@corpus-mankani] |
 | 876 | Inscrição de Gwalior, na Índia, com um círculo pequeno na casa vazia do 270 e do 50 | [-@sec-os-algarismos-da-india] | [@smith-karpinski; @datta-singh] |
 | 882 ou 883 | Pedra de Pehowa, na Índia, com o ano 276 de uma era indiana, escrito em casas, segundo Datta e Singh. A conversão para 882 ou 883 é de Bühler | [-@sec-os-algarismos-da-india] | [@buhler-pehowa; @datta-singh] |
-| a partir do século X | Os números das varetas entram nas páginas dos textos chineses de matemática, segundo Chemla | [-@sec-quantos-de-cada] | [@chemla-numeros] |
+| a partir do século X | Os números das varetas entram nas páginas dos textos chineses de matemática, segundo Chemla. Para Chrisomalis, os matemáticos logo fizeram das varetas também uma escrita | [-@sec-quantos-de-cada] | [@chemla-numeros; @chrisomalis-tese] |
 | Idade Média | Na França, conta-se de vinte em vinte | [-@sec-contar-em-grupos] | [@academia-francesa-setenta] |
 | Idade Média | O M passa a valer 1000, para Chrisomalis. Cajori o punha entre os sinais que os romanos já tinham para mil | [-@sec-os-sinais-que-se-somam] | [@chrisomalis-tese; @cajori-notacoes] |
 | começo do século XIII | Códice de Dresden, livro maia. A data é provável, e ele pode ser cópia de um documento bem mais antigo | [-@sec-o-vinte-dos-maias] | [@chrisomalis-tese] |
@@ -138,4 +139,4 @@ A @tbl-apx-a5 conta a outra história, a de quem achou, leu e discutiu esses nú
 
 - As datas estão na ordem do tempo, em quatro tabelas da história e uma dos achados e estudos.
 - Cada linha leva ao capítulo que conta o marco e à fonte usada nele.
-- Quando as fontes discordam, a linha diz de quem é a data e o que os outros defendem.
+- Quando as fontes discordam, a linha diz de quem é a data e traz as principais discordâncias.
