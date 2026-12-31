@@ -32,7 +32,7 @@ A escrita desses editos se chama **brami**, e os sinais de número dela são os 
 
 Uma lista bem maior está na gruta de Nana Ghat, feita para abrigar viajantes no alto de um monte. A inscrição dali registra presentes dados em sacrifícios religiosos, e os números aparecem em cerca de trinta lugares. Quem a descreve são Bibhutibhusan Datta e Avadhesh Narayan Singh, num livro de 1935 [@datta-singh], consultado num texto reconhecido por máquina e nas imagens das tabelas, no Internet Archive.
 
-De quando ela é? David Eugene Smith e Louis Charles Karpinski, num livro de 1911, a põem no século II a.C. [@smith-karpinski]; Stephen Chrisomalis, no século I a.C. [@chrisomalis-tese].
+De quando é a inscrição? David Eugene Smith e Louis Charles Karpinski, num livro de 1911, a põem no século II a.C. [@smith-karpinski]; Stephen Chrisomalis, no século I a.C. [@chrisomalis-tese].
 
 Como se escrevia um número? O 1, o 2 e o 3 eram um, dois e três riscos. Do 4 ao 9, cada quantidade tinha o seu sinal, e cada dezena, de 10 a 90, também. Havia ainda um sinal de 100 e um de 1000. O 200 era o sinal de 100 com um risco a mais, e o 300, com dois. Quem descreve essas formas é Bühler, o mesmo da pedra de Pehowa, num manual publicado em inglês em 1904 [@buhler-paleografia]. O manual também foi consultado num texto reconhecido por máquina, no Internet Archive.
 
@@ -129,7 +129,7 @@ A pedra de Pehowa não é das primeiras. Desde quando se escreviam números em c
 
 : Sete datas escritas em casas de base dez. Onde há duas fontes, a primeira é a edição da pedra. A segunda dá o ano d.C. nas duas pedras de 604 e, na de Pehowa, diz que a data está em casas. {#tbl-datas-em-casas tbl-colwidths="[27,14,22,37]"}
 
-A primeira linha seria a mais antiga, e é a que divide os estudiosos. São placas de cobre [@chrisomalis-tese], que registram a doação de um campo de arroz. A data está por extenso e em algarismos [@corpus-mankani]. Este livro consultou a edição em dezembro de 2026, numa cópia de terceiros, sem autor nem data.
+A primeira linha seria a mais antiga, e é a que divide os estudiosos. São placas de cobre [@chrisomalis-tese], que registram a doação de um campo de arroz. A data está por extenso e em algarismos [@corpus-mankani]. Este livro consultou a edição das placas em dezembro de 2026, numa cópia de terceiros, sem autor nem data.
 
 **É autêntica.** Bühler a tomava como o exemplo mais antigo da escrita em casas numa inscrição [@buhler-paleografia]. Datta e Singh a defendem, contra as dúvidas de G. R. Kaye [@datta-singh]. Este livro não consultou Kaye. Para Datta e Singh, as formas do 3, do 4 e do 6 bastam para pôr a escrita no século VI, e não depois [@datta-singh].
 
@@ -141,11 +141,11 @@ Sem ela, os exemplos seguros mais antigos não estão na Índia. São do Sudeste
 
 Soutif, em 2009, também dá 604 para as duas [@soutif-tese]. Chrisomalis, em 2003, dava 605 [@chrisomalis-tese]. Este livro segue as edições das pedras.
 
-Então a escrita em casas nasceu no Camboja ou em Sumatra? Ninguém precisa concluir isso. Soutif avisa, a respeito do sinal da casa vazia, que seria imprudente deduzir dessas pedras uma invenção no Sudeste Asiático [@soutif-tese]. Chrisomalis também não vê razão para crer que a escrita em casas tenha nascido ali [@chrisomalis-tese]. A pedra mais antiga que chegou até nós não é, por força, a primeira que se gravou. O argumento da frase anterior é deste livro.
+Então a escrita em casas nasceu no Camboja ou em Sumatra? Ninguém precisa concluir isso. Soutif avisa, a respeito do sinal da casa vazia, que seria imprudente deduzir dessas pedras uma invenção no Sudeste Asiático [@soutif-tese]. A pedra mais antiga que chegou até nós não é, por força, a primeira que se gravou. O argumento da frase anterior é deste livro.
 
 Também não há acordo sobre a primeira data dentro da Índia. Chrisomalis dá a de Siddhantam, de 693 [@chrisomalis-tese]. O editor das placas de Mankani, que fala do norte, dá a de Shergadh, de 791 ou 792 [@corpus-mankani].
 
-Para G. F. Hill, do Museu Britânico, a de Gwalior, de 876, era a primeira ocorrência segura do sinal da casa vazia na Índia. Smith e Karpinski citam a carta em que ele o diz [@smith-karpinski]. Este livro não consultou a carta. Chrisomalis diz que é errado tomá-la como a primeira inscrição do sul da Ásia com esse sinal [@chrisomalis-tese]. Datta e Singh trazem uma lista bem mais longa, com outras datas do século VIII [@datta-singh]. Nenhuma fonte do capítulo põe todas de acordo.
+Para G. F. Hill, do Museu Britânico, a de Gwalior, de 876, era a primeira ocorrência segura do sinal da casa vazia na Índia. Smith e Karpinski citam a carta em que ele o diz [@smith-karpinski]. Este livro não consultou a carta. Chrisomalis diz que é errado tomar a inscrição de Gwalior como a primeira do sul da Ásia com esse sinal [@chrisomalis-tese]. Datta e Singh trazem uma lista bem mais longa, com outras datas do século VIII [@datta-singh]. Nenhuma fonte do capítulo põe todas de acordo.
 
 ### Quem, onde e quando
 
