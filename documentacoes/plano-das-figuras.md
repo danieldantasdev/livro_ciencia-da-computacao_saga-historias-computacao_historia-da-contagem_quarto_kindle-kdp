@@ -50,7 +50,7 @@ A figura passa dos 12 elementos do `PADROES.md`: são 16 grupos com a quantidade
 | `quarenta-e-sete-em-grupos` | figura geométrica | os mesmos 47 pontos, nos mesmos lugares, com contornos de dez e com contornos de vinte, e o resto em pontos vazios; entra na seção "O mesmo rebanho, dois agrupamentos" e volta na do resto | nenhuma fonte: o exemplo é do livro, e a legenda diz isso; não substitui tabela |
 | `caixa-de-macos` | árvore | uma caixa com dez maços, e cada maço com dez varetas; entra na seção "Grupos de grupos" | nenhuma fonte: o exemplo é do livro, e a legenda diz isso; não substitui tabela |
 
-Contadas por grupo, as duas cabem nos 12 elementos do `PADROES.md`. A primeira tem 12: dois títulos, seis contornos, dois restos e o rótulo de cada um. A segunda tem seis: a caixa, as dez linhas, os dez maços e três rótulos. A quantidade de pontos e de varetas não diminui, porque é o que elas mostram: com menos pontos, a primeira deixaria de ser o 47 do texto, e, com menos varetas, a segunda deixaria de ser cem.
+Contadas por grupo, as duas cabem nos 12 elementos do `PADROES.md`. A primeira tem 12: dois títulos, seis grupos, dois restos e o rótulo de cada um. A segunda tem seis: a caixa, os dez maços, as varetas deles e três rótulos. A quantidade de pontos e de varetas não diminui, porque é o que elas mostram: com menos pontos, a primeira deixaria de ser o 47 do texto, e, com menos varetas, a segunda deixaria de ser cem.
 
 **Não fazer:**
 
@@ -97,7 +97,7 @@ A dos sete sinais passa dos 12 elementos do `PADROES.md`: são sete desenhos e s
 | `passar-uma-casa` | algoritmo passo a passo | os mesmos sinais em três casas, antes e depois de passar uma casa, com o número ao lado; entra na seção "Uma casa para a esquerda" e volta na da casa vazia | nenhuma fonte para o exemplo, que é do livro; Chrisomalis, 2003, p. 372, para a forma; não substitui tabela |
 | `duas-cunhas-tres-numeros` | figura geométrica | duas cunhas verticais juntas, um pouco separadas e bem separadas, com as leituras 2, 61 e 3601; entra na seção "Quando a casa fica vazia" | Chrisomalis, 2003, p. 373, e Schlimm e Skosnik, 2010, p. 8, para o uso do espaço; os números e as distâncias são do livro, e a legenda diz isso; não substitui tabela |
 
-A `cunhas-de-um-a-cinquenta` passa dos 12 elementos do `PADROES.md`: são 14 grupos de sinais e o valor de cada um. Fica como exceção, porque dividi-la separaria sinais que o leitor consulta juntos. A `setenta-e-cinco-em-casas` tem nove: dois grupos de sinais, dois quadros, dois títulos e três contas. A `passar-uma-casa` é uma sequência de dois passos, um por linha, e segue a conta por passo do `PADROES.md`: cada passo tem três casas, um rótulo, dois grupos de sinais e um resultado, sete itens.
+A `cunhas-de-um-a-cinquenta` passa dos 12 elementos do `PADROES.md`: são 14 grupos de sinais e o valor de cada um. Fica como exceção, porque dividi-la separaria sinais que o leitor consulta juntos. A `setenta-e-cinco-em-casas` tem sete: dois grupos de sinais, dois títulos e três contas. A `passar-uma-casa` é uma sequência de dois passos, um por linha, e segue a conta por passo do `PADROES.md`: cada passo tem um rótulo, dois grupos de sinais e um resultado, quatro itens.
 
 **Não fazer:**
 
@@ -114,7 +114,7 @@ A `cunhas-de-um-a-cinquenta` passa dos 12 elementos do `PADROES.md`: são 14 gru
 | `cinco-sinais-do-276` | árvore | o 276 aberto em centenas, dezenas e unidades, e cada parte nos seus sinais; entra na mesma seção, antes da definição de sistema multiplicativo | Chrisomalis, 2003, pp. 398 e 399, para a regra e a forma; o número é do livro, e a legenda diz isso; não substitui tabela |
 | `tres-numeros-para-ler` | figura geométrica | 18, 309 e 7060 em colunas, para o leitor ler; entra no exercício 1, sem os valores | Chrisomalis, 2003, tabela 8.7, p. 398, para a forma; os números são do livro, e a legenda diz isso; não substitui tabela |
 
-Os sinais são desenhados traço a traço, sem fonte de letras de terceiros. A `treze-sinais-chineses` passa dos 12 elementos do `PADROES.md`: são 13 sinais e o valor de cada um. Fica como exceção, porque dividi-la separaria sinais que o leitor consulta juntos. A `cinco-sinais-do-276` tem 14: o número, três partes, cinco sinais e cinco valores. Também fica, porque os valores embaixo dos sinais são o que deixa a árvore legível para quem ainda não decorou nenhum.
+Os sinais são desenhados traço a traço, sem fonte de letras de terceiros. A `treze-sinais-chineses` passa dos 12 elementos do `PADROES.md`: são 13 sinais e o valor de cada um. Fica como exceção, porque dividi-la separaria sinais que o leitor consulta juntos. A `cinco-sinais-do-276` tem 14: o número, três partes, cinco sinais e cinco valores. Também fica, porque dividi-la separaria as partes que somam 276, e o leitor consulta o valor embaixo de cada sinal.
 
 **Não fazer:**
 
