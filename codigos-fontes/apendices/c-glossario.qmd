@@ -124,7 +124,7 @@ Cada verbete traz a definição do termo e, no fim, o capítulo que o explica. A
 :   Num sistema posicional de uma base só, levar a quantidade de cada casa para a casa vizinha, à esquerda, o que multiplica o número pela base. Capítulo\ [-@sec-a-posicao-muda-o-valor].
 
 **Potência**
-:   O resultado da multiplicação de fatores iguais, que são números inteiros de 2 em diante, como 100, que é $10 \times 10$. Com um fator só, é o próprio fator. Na contagem, o tamanho do grupo de um andar, quando todos os andares usam a mesma base. Capítulo\ [-@sec-contar-em-grupos].
+:   O resultado da multiplicação de fatores iguais, que são números inteiros de 2 em diante, como 100, que é $10 \times 10$. Com um fator só, é o próprio fator. Na contagem, é o tamanho do grupo de um andar, quando todos os andares usam a mesma base. Capítulo\ [-@sec-contar-em-grupos].
 
 **Protocuneiforme**
 :   A primeira fase da escrita cuneiforme, como se chama a escrita da Mesopotâmia feita de traços em forma de cunha; é a das tabuletas de Uruk de cerca de 3350 a 3000 a.C. [@kelley-selos]. Capítulo\ [-@sec-da-argila-a-escrita].

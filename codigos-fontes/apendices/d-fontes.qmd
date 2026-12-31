@@ -15,7 +15,7 @@ A lista completa está na seção "Referências", antes dos apêndices. Cada ent
 1. **Só entra na lista o que foi consultado.** Quando o livro conhece uma obra só por quem a cita, o capítulo avisa que não a consultou, e a obra fica fora da lista.
 2. **O que foi consultado em parte é dito.** De algumas obras, o livro só teve o resumo ou um trecho, e o capítulo avisa.
 3. **Toda fonte foi aberta em dezembro de 2026.** Páginas da internet mudam, e por isso a época importa. O dia do acesso aparece nas entradas sem data própria, marcadas com "s. d.".
-4. **Quem discorda aparece.** O livro conta as principais discordâncias entre as fontes, com o nome de quem defende cada lado. Algumas, que ele julgou laterais ao assunto do capítulo, ficaram fora do texto.
+4. **Quem discorda aparece.** O livro conta as principais discordâncias entre as fontes, com o nome de quem defende cada lado. Outras, que o autor julgou laterais ao assunto do capítulo ou mal apoiadas, ficaram fora do texto.
 5. **A leitura do livro é dita como tal.** O que é conclusão do autor deste livro, e não da fonte, vem com um aviso, como "a leitura deste livro é".
 
 ### Os tipos de fonte
@@ -54,7 +54,7 @@ A @tbl-apx-d2 traz, para cada capítulo, as fontes citadas mais vezes e o assunt
 
 : As fontes mais citadas de cada capítulo {#tbl-apx-d2 tbl-colwidths="[8,46,46]"}
 
-A tabela mostra um limite deste livro. A tese de Stephen Chrisomalis, de 2003, é a fonte mais citada em cinco dos dez capítulos. Ela compara as escritas dos números de muitos povos, e por isso serve de fio. Mas é a voz de um só estudioso, e em vários pontos outras fontes discordam dele. Nas principais discordâncias, o capítulo conta os dois lados; algumas ficaram de fora.
+A tabela mostra um limite deste livro. A tese de Stephen Chrisomalis, de 2003, é a fonte mais citada em cinco dos dez capítulos. Ela compara as escritas dos números de muitos povos, e por isso serve de fio. Mas é a voz de um só estudioso, e em vários pontos outras fontes discordam dele. O capítulo conta os dois lados das principais discordâncias; outras, menores, ficaram de fora.
 
 ### Como conferir uma data ou um número
 

@@ -56,7 +56,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Números brami | Os números da escrita brami, a dos editos de Ashoka: um sinal para cada unidade, um para cada dezena, o de 100 e o de 1000, sem casas | algarismos brami |
 | Números babilônicos | Os números de base 60 escritos em casas, com a cunha vertical e a cunha de canto; o nome é deste livro e lembra o período babilônico antigo, o da maioria dos textos com eles, mas as provas mais antigas de uso regular são de antes, da época Ur III | |
 | Passar uma casa | Num sistema posicional de uma base só, levar a quantidade de cada casa para a casa vizinha, à esquerda, o que multiplica o número pela base | andar uma casa ("andar" é o nível de um grupo) |
-| Potência | O resultado da multiplicação de fatores iguais, que são números inteiros de 2 em diante, como 100, que é 10 × 10. Com um fator só, é o próprio fator. Na contagem, o tamanho do grupo de um andar, quando todos os andares usam a mesma base | |
+| Potência | O resultado da multiplicação de fatores iguais, que são números inteiros de 2 em diante, como 100, que é 10 × 10. Com um fator só, é o próprio fator. Na contagem, é o tamanho do grupo de um andar, quando todos os andares usam a mesma base | |
 | Protocuneiforme | A primeira fase da escrita cuneiforme, como se chama a escrita da Mesopotâmia feita de traços em forma de cunha; é a das tabuletas de Uruk de cerca de 3350 a 3000 a.C. | |
 | Quociente | Na divisão com resto, a quantidade de grupos que se completam | |
 | Resto | O que não completa um grupo | resíduo, sobra (o substantivo; o verbo "sobrar" vale) |

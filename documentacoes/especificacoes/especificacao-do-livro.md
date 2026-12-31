@@ -331,7 +331,7 @@ O que vem depois do último capítulo, na entrega dos apêndices. Os arquivos fi
 
 | Apêndice | Arquivo | O que traz |
 | --- | --- | --- |
-| Linha do tempo | `a-linha-do-tempo.qmd` | as datas do livro, cada uma com o capítulo que a conta |
+| Linha do tempo | `a-linha-do-tempo.qmd` | as principais datas do livro, cada uma com o capítulo que a conta |
 | Glossário | `c-glossario.qmd` | os termos do livro, com a definição para o leitor |
 | Fontes | `d-fontes.qmd` | os tipos de fonte, as mais citadas em cada capítulo, como conferir uma data e as perguntas abertas; a lista completa está em "Referências" |
 
@@ -402,7 +402,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - ficam de fora as datas de páginas e reportagens que mudam as dos estudos do capítulo: a de cerca de 7500 a.C. para o começo das fichas e a de cerca de 3200 a.C. para as tabuletas, em páginas da própria Schmandt-Besserat, e os 150 envelopes intactos e a idade do ovo de Nuzi numa reportagem de 2013. O capítulo usa o artigo de 1986 e os estudos de Englund e de Woods.
 - **"A posição muda o valor", o que as fontes mudaram (29/12/2026):**
   - o exemplo vem de uma tabuleta real, a NBC 7344;
-  - a origem é dita da Mesopotâmia, com as provas mais antigas de cerca de 2112 a 2004 a.C.; o livro os chama de babilônicos, e a maioria dos textos com eles é babilônica antiga; "o primeiro sistema posicional conhecido" vai como afirmação de Chrisomalis;
+  - a origem é dita da Mesopotâmia, com as provas mais antigas de cerca de 2112 a 2004 a.C.; o livro chama esses números de babilônicos, e a maioria dos textos com eles é babilônica antiga; "o primeiro sistema posicional conhecido" vai como afirmação de Chrisomalis;
   - o capítulo diz que essa escrita servia às contas, e que animais e trabalhadores se contavam em sistema aditivo;
   - em todo o livro, o número na base 60 se transcreve com dois-pontos (1:15), porque a vírgula se confunde com a decimal;
   - o conceito se chama "passar uma casa", e não "andar uma casa", porque "andar" já é, em "Contar em grupos", o nível de um grupo (decisão do autor, 30/12/2026).
