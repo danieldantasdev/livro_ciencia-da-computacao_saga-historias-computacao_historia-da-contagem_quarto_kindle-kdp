@@ -16,19 +16,19 @@ book:
     - colecao.qmd
     - agradecimentos.qmd
     - sobre-o-autor.qmd
-    - part: "Contar sem escrever"
+    - part: "Parte I · Contar sem escrever"
       chapters:
         - capitulos/01-contar-sem-numeros.qmd
         - capitulos/02-o-osso-de-ishango.qmd
         - capitulos/03-contar-em-grupos.qmd
-    - part: "Escrever o número"
+    - part: "Parte II · Escrever o número"
       chapters:
         - capitulos/04-da-argila-a-escrita.qmd
         - capitulos/05-os-sinais-que-se-somam.qmd
         - capitulos/06-a-posicao-muda-o-valor.qmd
         - capitulos/07-quantos-de-cada.qmd
         - capitulos/08-o-vinte-dos-maias.qmd
-    - part: "Nove algarismos bastam"
+    - part: "Parte III · Dez sinais bastam"
       chapters:
         - capitulos/09-de-uma-base-para-outra.qmd
         - capitulos/10-os-algarismos-da-india.qmd
@@ -63,6 +63,14 @@ format:
               \ifstrequal{#1:#2}{toc:chapter}{%
                 \nobreak\kern-6\baselineskip\phantomsection\nobreak\kern6\baselineskip\nobreak}{}%
               \addcontentslineoriginal{#1}{#2}{#3}}}
+          \renewcommand*{\addparttocentry}[2]{\addtocentrydefault{part}{}{#2}}
+          \newcommand{\entreparteenome}{\par\nobreak\vspace{20pt}}
+          \ExplSyntaxOn
+          \renewcommand{\partlineswithprefixformat}[3]{
+            \tl_set:Nn \l_tmpa_tl {#3}
+            \regex_replace_all:nnN {\s*·\s*} {\c{entreparteenome}} \l_tmpa_tl
+            \tl_use:N \l_tmpa_tl}
+          \ExplSyntaxOff
           \newcommand{\arquivocapa}{capa/volume-N/capa.jpg}
           \definecolor{fundocapa}{HTML}{FFFFFF}
           \definecolor{faixacolecao}{HTML}{333333}

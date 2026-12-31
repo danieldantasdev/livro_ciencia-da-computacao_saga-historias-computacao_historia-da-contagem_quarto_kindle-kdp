@@ -12,7 +12,7 @@
 - **Coleção:** A origem
 - **Saga:** Histórias da Computação
 - **Volume:** Contagem e sistemas de numeração, número 1 na lista
-- **Número confirmado pelo autor em:** ainda não (sem a data, o número não aparece na capa, na página da coleção nem na KDP)
+- **Número confirmado pelo autor em:** 31/12/2026
 
 ## Público
 
@@ -66,7 +66,7 @@ O que vem antes do primeiro capítulo, nesta ordem. A folha de rosto e o índice
 | Página | Arquivo | O que traz |
 | --- | --- | --- |
 | Prefácio | `index.qmd` | a pergunta que o livro responde, por que o autor o escreveu (só com o que ele disser), a saga e o que o livro conta, a regra das fontes, como os capítulos se organizam e o que o leitor precisa saber antes |
-| A coleção deste livro | `colecao.qmd` | a coleção, a saga, o volume e as sagas da coleção |
+| A coleção deste livro | `colecao.qmd` | a coleção, a saga e o volume, cada um com o seu número, o volume com o título e o subtítulo do livro, e as sagas da coleção |
 | Agradecimentos | `agradecimentos.qmd` | a parte igual em todos os livros e a deste livro, com os nomes conferidos pelo autor |
 | Sobre o autor | `sobre-o-autor.qmd` | o texto dos outros livros do autor, com a saga deste e sem o número do volume |
 
@@ -275,7 +275,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 | --- | --- | --- |
 | Coluna maia | figura geométrica: as casas empilhadas, com o valor de cada uma | valor da posição |
 
-### Parte: Nove algarismos bastam
+### Parte: Dez sinais bastam
 
 #### Capítulo: De uma base para outra
 
@@ -342,7 +342,8 @@ O que vem depois do último capítulo, na entrega dos apêndices. Os arquivos fi
 O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartado.
 
 - **Título e subtítulo:** "A História da Contagem", com o subtítulo "Do osso de Ishango aos algarismos da Índia". Descartados: "A História da Contagem e dos Sistemas de Numeração", o nome com que o repositório nasceu, longo para a capa; e o subtítulo "Dos riscos no osso aos algarismos", que não diz onde a história termina.
-- **Recorte:** a história começa em contar sem números, com o osso de Ishango como primeiro caso, e termina na Índia, quando nove algarismos e a posição já bastam para escrever qualquer número, com o zero só citado. O fio é como escrever números cada vez maiores com poucos sinais. Descartado: um capítulo final sobre as bases em uso, que encostaria nos volumes do zero, da chegada à Europa e do binário; as que sobrevivem, como os 60 minutos da hora, aparecem como exemplo.
+- **Nome da terceira parte:** "Dez sinais bastam", escolhido pelo autor em 31/12/2026, porque conta também o sinal da casa vazia. Descartado: "Nove algarismos bastam", que deixava o zero de fora.
+- **Recorte:** a história começa em contar sem números, com o osso de Ishango como primeiro caso, e termina na Índia, quando nove algarismos e um sinal para a casa vazia, com a posição, já bastam para escrever qualquer número, com o zero só citado. O fio é como escrever números cada vez maiores com poucos sinais. Descartado: um capítulo final sobre as bases em uso, que encostaria nos volumes do zero, da chegada à Europa e do binário; as que sobrevivem, como os 60 minutos da hora, aparecem como exemplo.
 - **Páginas iniciais:** as mesmas quatro dos livros do C# e do .NET. O prefácio tem duas versões: a primeira na Estrutura inicial e a final com os Apêndices, porque ele só afirma o que está nos capítulos.
 - **Termos:** algarismo, base, casa, correspondência um a um, número, resto, sinal, sistema aditivo, sistema de numeração, sistema multiplicativo, sistema posicional e valor da posição. A definição de cada um fica no [glossário](../glossario.md). O termo técnico da coluna "Evitar" pode aparecer uma vez, em itálico.
 - **"Contar sem números", o que as fontes mudaram (29/12/2026):**
