@@ -83,7 +83,7 @@ O mês lunar, de uma lua nova à seguinte, tem cerca de 29 dias e meio, segundo 
 
 Além disso, Marshack acrescentou riscos à contagem: o 17 da esquerda virou 18, e o 19 da direita virou 20 [@huylebrouck-entalhes]. Com eles, cada lado já não soma 60.
 
-O ensaio de Rosenberg traz uma crítica dura ao método, que ele atribui a muitos antropólogos: parecia não haver conjunto de marcas em que Marshack não achasse um ciclo da Lua [@rosenberg-marcas]. Na leitura deste livro, uma explicação que serve para qualquer desenho não diz nada sobre este.
+O ensaio de Rosenberg traz uma crítica dura ao método, que ele atribui a muitos antropólogos: parecia não haver conjunto de marcas em que Marshack não achasse um ciclo da Lua [@rosenberg-marcas]. Na leitura deste livro, uma explicação que serve para qualquer desenho não diz nada sobre o do osso.
 
 A @tbl-leituras-do-osso põe as três lado a lado.
 
