@@ -65,7 +65,7 @@ Contadas por grupo, as duas cabem nos 12 elementos do `PADROES.md`. A primeira t
 
 A figura não leva setas entre as faixas: a ordem é aceita em linhas gerais, mas nenhuma fonte prova que um objeto tenha aposentado o outro.
 
-A figura passa dos 12 elementos do `PADROES.md`: são três títulos, três datas, nove formas e dois contornos. Fica como exceção, porque as nove formas são as mesmas três, repetidas, e dividi-la separaria os objetos que o capítulo compara.
+A figura passa dos 12 elementos do `PADROES.md`: são três títulos, três datas, nove formas, o envelope e a tabuleta. Fica como exceção, porque as nove formas são as mesmas três, repetidas, e dividi-la separaria os objetos que o capítulo compara.
 
 **Não fazer:**
 
@@ -97,7 +97,7 @@ A dos sete sinais passa dos 12 elementos do `PADROES.md`: são sete desenhos e s
 | `passar-uma-casa` | algoritmo passo a passo | os mesmos sinais em três casas, antes e depois de passar uma casa, com o número ao lado; entra na seção "Uma casa para a esquerda" e volta na da casa vazia | nenhuma fonte para o exemplo, que é do livro; Chrisomalis, 2003, p. 372, para a forma; não substitui tabela |
 | `duas-cunhas-tres-numeros` | figura geométrica | duas cunhas verticais juntas, um pouco separadas e bem separadas, com as leituras 2, 61 e 3601; entra na seção "Quando a casa fica vazia" | Chrisomalis, 2003, p. 373, e Schlimm e Skosnik, 2010, p. 8, para o uso do espaço; os números e as distâncias são do livro, e a legenda diz isso; não substitui tabela |
 
-A `cunhas-de-um-a-cinquenta` passa dos 12 elementos do `PADROES.md`: são 14 grupos de sinais e o valor de cada um. Fica como exceção, porque dividi-la separaria sinais que o leitor consulta juntos. A `setenta-e-cinco-em-casas` tem sete: dois grupos de sinais, dois títulos e três contas. A `passar-uma-casa` é uma sequência de dois passos, um por linha, e segue a conta por passo do `PADROES.md`: cada passo tem um rótulo, dois grupos de sinais e um resultado, quatro itens.
+A `cunhas-de-um-a-cinquenta` passa dos 12 elementos do `PADROES.md`: são 14 grupos de sinais e o valor de cada um. Fica como exceção, porque dividi-la separaria sinais que o leitor consulta juntos. A `setenta-e-cinco-em-casas` tem sete: dois grupos de sinais, dois títulos e três contas. A `passar-uma-casa` é uma sequência de dois passos, um por linha, e segue a conta por passo do `PADROES.md`: cada passo tem um rótulo, dois grupos de sinais e um resultado, quatro itens; os três valores das casas, no alto, valem para os dois.
 
 **Não fazer:**
 
