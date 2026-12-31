@@ -73,7 +73,7 @@ Por que esse sinal faz falta agora, se antes não fazia? A figura mostra um núm
 
 Compare as duas últimas linhas. Em brami, o 206 e o 26 não se confundem, porque o sinal de 200 e o de 20 são diferentes. Em casas, a única diferença é a casa vazia. Sem um sinal para ela, os dois seriam 2 e 6. É a mesma dúvida das cunhas babilônicas, do capítulo [-@sec-a-posicao-muda-o-valor].
 
-O sinal da casa vazia aparece numa inscrição de Gwalior, na Índia. A cidade deu a um templo um terreno para um jardim de flores, com 270 medidas de comprimento e 187 de largura. Os jardineiros dariam a dois templos 50 grinaldas por dia. O 270, o 187 e o 50 estão por extenso e em algarismos [@hultzsch-gwalior]. A edição, de Hultzsch, foi consultada em dezembro de 2026, numa cópia de terceiros, sem data.
+O sinal da casa vazia aparece numa inscrição de Gwalior, na Índia. A cidade deu a um templo um terreno para um jardim de flores, com 270 medidas de comprimento e 187 de largura. Os jardineiros dariam a dois templos 50 grinaldas por dia. O 270, o 187 e o 50 estão por extenso e em algarismos [@hultzsch-gwalior]. A edição, de Hultzsch, foi consultada em dezembro de 2026, numa cópia de terceiros, reconhecida por máquina e sem data.
 
 O 270 e o 50 terminam em casa vazia, e na tabela de Datta e Singh o sinal dela, ali, é um círculo pequeno [@datta-singh]. A inscrição traz o ano 933, que corresponde a 876 d.C. [@smith-karpinski].
 

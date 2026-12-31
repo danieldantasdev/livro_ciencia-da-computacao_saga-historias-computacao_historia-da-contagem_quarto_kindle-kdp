@@ -14,7 +14,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### A tabuada em que doze vezes cinco dá um
 
-A Coleção Babilônica de Yale, nos Estados Unidos, guarda uma tabuleta de argila que cabe na palma da mão: 6,4 por 4,1 centímetros. Ela é conhecida pelo número NBC 7344, é de cerca de 1900 a 1600 a.C., e não se sabe ao certo de onde saiu. É o que diz a ficha dela num catálogo digital de textos cuneiformes, consultada em dezembro de 2026 [@cdli-nbc-7344]. A ficha não tem autor, só os nomes de quem editou os dados.
+A Coleção Babilônica de Yale, nos Estados Unidos, guarda uma tabuleta de argila que cabe na palma da mão: 6,4 por 4,1 centímetros. Ela é conhecida pelo número NBC 7344, é de um período que vai de cerca de 1900 a 1600 a.C., e não se sabe ao certo de onde saiu. É o que diz a ficha dela num catálogo digital de textos cuneiformes, consultada em dezembro de 2026 [@cdli-nbc-7344]. A ficha não tem autor, só os nomes de quem editou os dados.
 
 Qualquer criança reconhece o que ela traz: a tabuada do 5. Uma página da Universidade de Stony Brook, sem autor nem data, consultada em dezembro de 2026, transcreve as primeiras linhas. Uma vez, 5. Duas vezes, 10. Três vezes, 15. E assim até onze vezes, 55 [@stony-brook-tabuadas]. Nenhuma surpresa.
 

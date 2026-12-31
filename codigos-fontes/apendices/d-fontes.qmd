@@ -8,19 +8,19 @@
 
 ## Conteúdo
 
-A lista completa, com autor, título, endereço e data de acesso, está na seção "Referências", antes dos apêndices. Este apêndice mostra como ela foi feita e como usá-la.
+A lista completa está na seção "Referências", antes dos apêndices. Cada entrada traz o título e o endereço e, quando a fonte os diz, o autor e a data. Este apêndice mostra como ela foi feita e como usá-la.
 
 ### As regras
 
 1. **Só entra na lista o que foi consultado.** Quando o livro conhece uma obra só por quem a cita, o capítulo avisa que não a consultou, e a obra fica fora da lista.
 2. **O que foi consultado em parte é dito.** De algumas obras, o livro só teve o resumo ou um trecho, e o capítulo avisa.
-3. **Cada fonte tem data de acesso.** Páginas da internet mudam. Todas as fontes da lista foram abertas em dezembro de 2026.
-4. **Quem discorda aparece.** Quando duas fontes dizem coisas diferentes, o capítulo traz as duas, com o nome de quem defende cada uma.
+3. **Toda fonte foi aberta em dezembro de 2026.** Páginas da internet mudam, e por isso a época importa. O dia do acesso aparece nas entradas sem data própria, marcadas com "s. d.".
+4. **Quem discorda aparece.** Quando duas fontes discordam num ponto que pesa na história, o capítulo traz as duas, com o nome de quem defende cada uma. Diferenças menores, como a de uma data que outra fonte corrige, podem ter ficado fora do texto.
 5. **A leitura do livro é dita como tal.** O que é conclusão do autor deste livro, e não da fonte, vem com um aviso, como "a leitura deste livro é".
 
 ### Os tipos de fonte
 
-São 127 entradas. A @tbl-apx-d1 as separa por tipo.
+São 127 entradas. A @tbl-apx-d1 as separa em seis famílias.
 
 | Família | Entradas | Exemplo |
 | --- | --- | --- |
@@ -54,18 +54,18 @@ A @tbl-apx-d2 traz, para cada capítulo, as fontes citadas mais vezes e o assunt
 
 : As fontes mais citadas de cada capítulo {#tbl-apx-d2 tbl-colwidths="[8,46,46]"}
 
-A tabela mostra um limite deste livro. A tese de Stephen Chrisomalis, de 2003, é a fonte mais citada em cinco dos dez capítulos. Ela compara as escritas dos números de muitos povos, e por isso serve de fio. Mas é a voz de um só estudioso, e em vários pontos outras fontes discordam dele. Nesses pontos, o capítulo conta os dois lados.
+A tabela mostra um limite deste livro. A tese de Stephen Chrisomalis, de 2003, é a fonte mais citada em cinco dos dez capítulos. Ela compara as escritas dos números de muitos povos, e por isso serve de fio. Mas é a voz de um só estudioso, e em vários pontos outras fontes discordam dele. Nos pontos que pesam na história, o capítulo conta os dois lados.
 
 ### Como conferir uma data ou um número
 
 1. Ache a frase no capítulo e veja a fonte citada nela.
 2. Procure essa fonte em "Referências" e abra o endereço.
 3. Compare o que ela diz com o que o livro diz, inclusive as ressalvas, como "cerca de" e "provavelmente".
-4. Se a página mudou depois de dezembro de 2026, vale o que ela diz agora. Se saiu do ar, procure uma cópia guardada num arquivo da internet.
+4. Se a página mudou ou saiu do ar depois de dezembro de 2026, procure num arquivo da internet a cópia daquela época: foi essa versão que o livro consultou.
 
 ### O que as fontes não responderam
 
-Estas são as principais perguntas que ficaram abertas. Em cada uma, o capítulo diz o que se sabe e onde o caminho para.
+Estas são as principais perguntas que ficaram abertas. Em cada uma, o capítulo diz o que se sabe e até onde as fontes chegam.
 
 - Se os pirahãs combinam um a um quantidades exatas (capítulo [-@sec-introducao]).
 - Para que servia o osso de Ishango e qual é a idade do próprio osso (capítulo [-@sec-osso-de-ishango]).
@@ -76,11 +76,11 @@ Estas são as principais perguntas que ficaram abertas. Em cada uma, o capítulo
 - Desde quando se calcula com varetas na China (capítulo [-@sec-quantos-de-cada]).
 - Quais são os exemplos mais antigos dos pontos e das barras (capítulo [-@sec-o-vinte-dos-maias]).
 - Quem provou primeiro que em cada base a escrita é única (capítulo [-@sec-de-uma-base-para-outra]).
-- Quem inventou a escrita em casas da Índia, onde e quando (capítulo [-@sec-os-algarismos-da-india]).
+- Quem inventou a escrita em casas de base 10, onde e quando (capítulo [-@sec-os-algarismos-da-india]).
 
 ## Resumo
 
-- A lista de referências tem seis tipos de fonte, e só entrou nela o que foi consultado. As páginas e os textos da internet são o maior grupo.
-- A tese de Chrisomalis é a fonte mais citada em cinco capítulos. Onde outras fontes discordam dele, o capítulo conta os dois lados.
+- A lista de referências tem seis famílias de fontes, e só entrou nela o que foi consultado. As páginas e os textos da internet são o maior grupo.
+- A tese de Chrisomalis é a fonte mais citada em cinco capítulos. Onde outras fontes discordam dele num ponto que pesa na história, o capítulo conta os dois lados.
 - Para conferir uma data ou um número, o caminho é a fonte citada na frase, a lista de referências e o endereço que está nela.
-- Dez perguntas principais ficaram sem resposta, ou com mais de uma, e o capítulo diz isso.
+- Dez perguntas principais ficaram sem resposta, ou com mais de uma, e cada capítulo diz isso.

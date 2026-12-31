@@ -9,14 +9,13 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 ### Adicionado
 
 - Apêndice "Linha do tempo": as datas da história, da época do osso de Ishango à compra do Códice de Dresden, e as dos achados e estudos, cada uma com o capítulo que a conta, a fonte e, quando as fontes discordam, quem defende cada data.
-- Apêndice "Glossário": os 51 termos do livro, em ordem alfabética, com o capítulo que explica cada um.
+- Apêndice "Glossário": os 52 termos do livro, em ordem alfabética, com o capítulo que explica cada um.
 - Apêndice "Fontes": os tipos de fonte, as mais citadas em cada capítulo, como conferir uma data e as perguntas que as fontes não responderam.
 - Conferências de texto `glossario` e `apendices` em cada PR: as dez agora estão ligadas.
 
 ### Alterado
 
-- Prefácio, na versão final: diz que os nossos algarismos descendem dos da Índia, sem afirmar que a escrita em casas nasceu ali; que a hipótese leva o nome de quem a propôs quando uma fonte o diz; e que o 276 reaparece em várias escritas.
-
+- Prefácio, na versão final: diz que os nossos algarismos descendem dos da Índia, sem afirmar que a escrita em casas nasceu ali; que a hipótese leva o nome de quem a propôs quando uma fonte o diz; que as fontes discordam sobre como o sessenta chegou à hora; e que o 276 reaparece em várias escritas.
 - Regras de escrita do `PADROES.md`, depois da retrospectiva da v0.4.0: reler a frase vizinha da que foi inserida, movida ou cortada, para nenhum pronome perder a referência; testar nos casos extremos também a frase do texto que vale para todo número, toda base ou todo sistema; e levar o fato corrigido também à especificação, ao glossário, ao plano das figuras, ao CHANGELOG e às notas da bibliografia.
 - O tamanho de toda base agora se escreve com algarismos, como em "base 10", também na especificação: "Quantos de cada" e "Os algarismos da Índia" traziam "base dez". A grafia por extenso entrou em "Evitar" no glossário.
 
