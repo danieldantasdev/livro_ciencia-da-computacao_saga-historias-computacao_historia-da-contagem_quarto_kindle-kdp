@@ -159,13 +159,13 @@ No fim do número, as fontes discordam. Schlimm e Skosnik dizem que o sinal não
 
 ### As ovelhas ficavam de fora
 
-Seria de esperar que uma ideia tão econômica tomasse conta de tudo. Não tomou. As ovelhas, as cabras e os trabalhadores nunca se contavam com esses números. Para eles, os escribas usavam o velho sistema aditivo de sessenta [@proust-calculo-flutuante], o do capítulo [-@sec-da-argila-a-escrita], com sinais para 1, 10, 60, 600 e 3600.
+Seria de esperar que uma ideia tão econômica tomasse conta de tudo. Não tomou. As ovelhas nunca se contavam com esses números, diz Christine Proust. Para elas, para as cabras e para os trabalhadores, os escribas usavam o velho sistema aditivo de sessenta [@proust-calculo-flutuante], o do capítulo [-@sec-da-argila-a-escrita], com sinais para 1, 10, 60, 600 e 3600.
 
-Por quê? Christine Proust separa duas funções. O sistema aditivo servia para dizer quanto havia: a forma dos sinais, ou outro meio, mostrava se eram unidades, sessentas ou mais. Os números em casas serviam para calcular, porque, numa multiplicação, os sinais do resultado saem iguais, valha a última casa 1 ou 60. Ela tira isso de textos escolares da cidade de Nippur e avisa que parte dos seus argumentos não tem consenso [@proust-calculo-flutuante].
+Por quê? Proust separa duas funções. O sistema aditivo servia para dizer quanto havia: a forma dos sinais, ou outro meio, mostrava se eram unidades, sessentas ou mais. Os números em casas serviam para calcular, porque, numa multiplicação, os sinais do resultado saem iguais, valha a última casa 1 ou 60. Ela tira isso de textos escolares da cidade de Nippur e avisa que parte dos seus argumentos não tem consenso [@proust-calculo-flutuante].
 
 Jens Høyrup diz algo próximo: o resultado que ia para um contrato não podia ser ambíguo e era passado para outra escrita [@hoyrup-algebra].
 
-O sistema aditivo também tinha a sua dúvida, mas menor. Os sinais de 600 e de 3600 eram próprios, mas os de 1 e de 60 acabaram com a mesma cunha, como se verá adiante. Quando era preciso, o escriba do período babilônico antigo escrevia a palavra "sessenta" [@ouyang-proust-ur].
+O sistema aditivo também tinha a sua dúvida, mas menor. Os sinais de 600 e de 3600 eram próprios, mas os de 1 e de 60 acabaram com a mesma cunha, como se verá adiante. Quando era preciso, o escriba do período babilônico antigo escrevia a palavra "sessenta", segundo um estudo de Xiaoli Ouyang e Christine Proust, de 2022 [@ouyang-proust-ur]. Este livro consultou só uma parte desse estudo.
 
 Havia ainda um terceiro sistema. Chrisomalis conta que o aditivo de sessenta começou a dar lugar, no período babilônico antigo, a um sistema comum, decimal, que somava os sinais até 100 e, daí em diante, dizia quantas centenas e quantos milhares havia. Foi este que acabou dominando a economia, os monumentos e a literatura [@chrisomalis-tese].
 
@@ -175,7 +175,7 @@ Os números em casas serviam para fazer a conta ou só para anotar o resultado? 
 
 **Para a conta.** Proust diz que, no período babilônico antigo, eles eram basicamente instrumentos de calcular, e não de representar quantidades [@proust-calculo-flutuante]. Para Høyrup, a escrita em casas parece ter sido criada para atender a administração, que precisava de um jeito prático de calcular. Fora da escola, ela só servia às contas intermediárias, como a régua de cálculo, o instrumento de contas dos engenheiros antes da calculadora, que também não dizia se o resultado era 2, 20 ou 200 [@hoyrup-algebra].
 
-**Falta prova.** Chrisomalis vê poucos indícios de que se calculasse com esses números, em vez de só registrar resultados. Ele mesmo conta, porém, que Marvin Powell achou vestígios de tabuletas molhadas e usadas de novo, como um rascunho que se apaga [@chrisomalis-tese]. Este livro só conhece esse trabalho de Powell por quem o cita.
+**Falta prova.** Chrisomalis vê poucos indícios de que se calculasse com esses números, em vez de só registrar resultados. Ele mesmo conta, porém, que Marvin Powell achou vestígios de tabuletas molhadas e usadas de novo, como um rascunho que se apaga [@chrisomalis-tese]. Este livro não consultou esse trabalho de Powell.
 
 Schlimm e Skosnik, que também o citam, dizem que esses rascunhos trazem só resultados intermediários, e não as contas passo a passo. Daí concluem que a conta em si era feita com algum instrumento [@schlimm-skosnik-nada].
 
@@ -185,7 +185,7 @@ A falta de prova pode ter, então, duas explicações. Ou a conta ficava fora da
 
 Até aqui, o livro falou em números babilônicos. O nome é cômodo, mas engana um pouco. A maioria dos textos com esses números é babilônica antiga [@chrisomalis-tese]. A ideia pode ser mais velha.
 
-As provas mais antigas de uso regular também são da Mesopotâmia. Estão em textos matemáticos da época chamada Ur III, de cerca de 2112 a 2004 a.C., segundo Xiaoli Ouyang e Christine Proust [@ouyang-proust-ur]. Do estudo delas, de 2022, este livro só consultou uma parte.
+As provas mais antigas de uso regular também são da Mesopotâmia. Estão em textos matemáticos da época chamada Ur III, de cerca de 2112 a 2004 a.C., segundo Ouyang e Proust [@ouyang-proust-ur].
 
 Ur III é também o nome de um reino, com centro na cidade de Ur. A língua oficial dele ainda era o sumério, e só uns dois séculos depois de 2000 a.C. faz sentido chamar a região de Babilônia [@hoyrup-algebra].
 

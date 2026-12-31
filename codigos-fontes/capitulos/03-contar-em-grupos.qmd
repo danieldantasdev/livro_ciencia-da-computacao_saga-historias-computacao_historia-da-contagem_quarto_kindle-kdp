@@ -40,7 +40,7 @@ O agrupamento é o trabalho de juntar coisas em grupos do mesmo tamanho, até n�
 
 O desenho de cima da figura é uma contagem na base 10; o de baixo, na base 20. Separar o rebanho em montes de 20, 15 e 12 ovelhas não é contar em uma base, porque os montes têm tamanhos diferentes: "três montes" não diz quantas ovelhas há. Parar em 3 grupos de dez, com 17 ovelhas soltas, também não é, porque ainda dá para completar outro grupo.
 
-Um grupo de uma coisa só não junta nada, e por isso a menor base é 2. A base 2 é a do sistema binário. A computação o usa [@chrisomalis-trecho], e a história dele fica para o volume sobre o sistema binário de Leibniz.
+Um grupo de uma coisa só não junta nada, e por isso a menor base é 2. A base 2 é a do sistema binário. A computação o usa, segundo Stephen Chrisomalis, que estuda a escrita dos números [@chrisomalis-trecho]. Este livro consultou só o trecho da obra dele que a editora oferece. O trecho não traz o ano de publicação e foi lido em dezembro de 2026. A história da base 2 fica para o volume sobre o sistema binário de Leibniz.
 
 Em outras palavras: a base diz de quanto em quanto se conta. Trocar a base pode mudar a descrição da quantidade, mas nunca a quantidade.
 
@@ -121,7 +121,7 @@ O motivo está na figura. A cada andar que se sobe, juntam-se num grupo só tant
 
 Com potências, as 347 varetas se escrevem $3 \times 10^2 + 4 \times 10 + 7$. Na fala, trezentos e quarenta e sete. O português tem uma palavra própria para $10^2$, cem, e outra para $10^3$, mil. Nem toda língua faz assim: o chukchi, do leste da Sibéria, conta de vinte em vinte, mas não tem palavra especial para 400, que se diz como vinte vezes vinte [@comrie-bases].
 
-Os estudiosos, aliás, não definem base do mesmo modo. Para Stephen Chrisomalis, que estuda a escrita dos números, a base é um número cujas potências recebem uma designação própria [@chrisomalis-trecho]; pense no cem e no mil. Para Comrie, que compara as línguas faladas, basta que os números se montem com tantas vezes a base e mais alguma coisa; as potências ajudam a reconhecê-la, mas não são exigidas. Pela definição dele, o chukchi tem base 20 [@comrie-bases]. A deste livro fica mais perto da de Comrie. De Chrisomalis, este capítulo consultou só o trecho que a editora oferece, que não traz o ano do livro.
+Os estudiosos, aliás, não definem base do mesmo modo. Para Chrisomalis, a base é um número cujas potências recebem uma designação própria [@chrisomalis-trecho]; pense no cem e no mil. Para Comrie, que compara as línguas faladas, basta que os números se montem com tantas vezes a base e mais alguma coisa; as potências ajudam a reconhecê-la, mas não são exigidas. Pela definição dele, o chukchi tem base 20 [@comrie-bases]. A deste livro fica mais perto da de Comrie.
 
 ### Por que dez?
 
@@ -150,7 +150,7 @@ Um caso que mostra isso está num artigo de 1907, de Roland B. Dixon e A. L. Kro
 
 O artigo conta também um teste. Pediu-se a um homem que contasse os dedos de outras pessoas, com as mãos postas no chão. Ele os separou de quatro em quatro. O costume dele era contar com varetas [@dixon-kroeber-california].
 
-Um artigo de 2011 lembra um modo de chegar ao quatro com a mão: contar os espaços entre os dedos, em vez dos dedos [@bender-beller-dedos]. Comrie, no documento sem data, liga esses espaços ao oito, em línguas da Califórnia que ele não nomeia [@comrie-tipologia]. Uma conta simples explica os dois números: uma mão tem quatro espaços, e as duas mãos têm oito.
+Um artigo de 2011 lembra um modo de chegar ao quatro com a mão: contar os espaços entre os dedos, em vez dos dedos [@bender-beller-dedos]. Comrie, no documento sem data, liga esses espaços ao oito, em algumas línguas da Califórnia, que ele não nomeia [@comrie-tipologia]. Uma conta simples explica os dois números: uma mão tem quatro espaços, e as duas mãos têm oito.
 
 A leitura do livro é que a mão oferece mais de um jeito de agrupar, e nem todo povo a usou do mesmo modo.
 
@@ -158,7 +158,7 @@ A leitura do livro é que a mão oferece mais de um jeito de agrupar, e nem todo
 
 O *quatre-vingts*, quatro vintes, é a palavra francesa para 80. Ela é vestígio de um costume maior. Na França da Idade Média, contava-se de vinte em vinte, e havia formas como dois vintes para 40 e três vintes para 60. É o que diz uma página da Academia Francesa, sem autor nem data, consultada em dezembro de 2026 [@academia-francesa-setenta].
 
-A origem do costume é discutida. Mathieu Avanzi e André Thibault, num estudo de 2019, citam a avaliação de Gl. Price, de 1991, que este livro não consultou: não parece possível chegar a uma conclusão firme sobre a origem dessas formas [@avanzi-thibault-vinte].
+A origem do costume é discutida. Mathieu Avanzi e André Thibault, num estudo de 2019, citam a avaliação de Gl. Price, de 1991: não parece possível chegar a uma conclusão firme sobre a origem dessas formas [@avanzi-thibault-vinte]. Este livro não consultou Price.
 
 ### Sessenta minutos
 
@@ -172,13 +172,13 @@ Por que chamar isso de base 60, se há grupos de dez pelo caminho? Segundo Comri
 
 Por que sessenta? Não se sabe [@lombardi-divisao-da-hora]. Há várias hipóteses, e três delas bastam para mostrar o que falta provar.
 
-**Os divisores.** No século IV, Téon de Alexandria explicava a escolha pela facilidade de dividir o 60. Quem conta é Marvin Powell, num artigo de 1972 [@powell-sessenta]. A conta está certa: tirando o zero, 60 é o menor número que se divide por 1, 2, 3, 4, 5 e 6 sem deixar resto [@lombardi-divisao-da-hora]. Mas saber que a base é cômoda não diz por que ela foi adotada. As pessoas podem ter descoberto a vantagem depois.
+**Os divisores.** No século IV, Téon de Alexandria explicava a escolha pela facilidade de dividir o 60, conta Marvin Powell num artigo de 1972 [@powell-sessenta]. Este livro não consultou Téon. A facilidade existe: tirando o zero, 60 é o menor número que se divide por 1, 2, 3, 4, 5 e 6 sem deixar resto [@lombardi-divisao-da-hora]. Mas saber que a base é cômoda não diz por que ela foi adotada. As pessoas podem ter descoberto a vantagem depois.
 
-**A mistura de dois sistemas.** O 60 teria nascido da união de um sistema de base 6 com um de base 10. Em 1919, Florian Cajori já registrava a ideia como palpite, numa obra que consultamos numa transcrição do Wikisource. Ele não diz no texto de quem era a ideia e, em nota, remete a outra, de 1907, que não consultamos [@cajori-babilonios]. A troca entre dez e seis, vista acima, combina com ela, mas não a prova: a leitura deste livro é que um povo só também pode alternar os grupos.
+**A mistura de dois sistemas.** O 60 teria nascido da união de um sistema de base 6 com um de base 10. Em 1919, Florian Cajori já registrava a ideia como palpite. Ele não diz no texto de quem ela era e, em nota, remete a uma obra de 1907 [@cajori-babilonios]. Este livro não consultou a obra de 1907. A de Cajori foi consultada numa transcrição do Wikisource. A troca entre dez e seis, vista acima, combina com a ideia da mistura, mas não a prova: a leitura deste livro é que um povo só também pode alternar os grupos.
 
 **Os pesos e as medidas.** Segundo Powell, Otto Neugebauer explicava o 60, desde 1927, por um sistema decimal em contato com a pesagem e a medição. Powell considera falsa essa explicação [@powell-sessenta]. Jens Høyrup, num texto de 2010, conta que François Thureau-Dangin mostrou, em 1932, que os sistemas de pesos e medidas não podem ser o ponto de partida da contagem por sessenta [@hoyrup-historiografia]. Este livro não consultou o texto de Neugebauer nem o de Thureau-Dangin.
 
-O caminho até o relógio foi longo, como conta Lombardi. No tratado *Almagesto*, de cerca do ano 150, Cláudio Ptolomeu dividiu cada grau de latitude e de longitude em 60 partes, e cada parte em outras 60. Os astrônomos gregos usavam técnicas criadas antes pelos babilônios, que faziam na base 60 as contas da astronomia. A primeira divisão, chamada *partes minutae primae*, ficou conhecida simplesmente como "minuto". Até aí, o minuto é uma parte do grau, e não da hora. Os minutos só entraram na medida diária do tempo muitos séculos depois, e os primeiros relógios mecânicos que os mostravam apareceram perto do fim do século XVI [@lombardi-divisao-da-hora].
+O caminho até o relógio foi longo, como conta Lombardi. No tratado *Almagesto*, de cerca do ano 150, Cláudio Ptolomeu dividiu cada grau de latitude e de longitude em 60 partes, e cada parte em outras 60 [@lombardi-divisao-da-hora]. Este livro não consultou o *Almagesto*. Os astrônomos gregos usavam técnicas criadas antes pelos babilônios, que faziam na base 60 as contas da astronomia. A primeira divisão, chamada *partes minutae primae*, ficou conhecida simplesmente como "minuto". Até aí, o minuto é uma parte do grau, e não da hora. Os minutos só entraram na medida diária do tempo muitos séculos depois, e os primeiros relógios mecânicos que os mostravam apareceram perto do fim do século XVI [@lombardi-divisao-da-hora].
 
 Em 1919, Cajori registrava outra versão. No relato de Lombardi, o nome "minuto" vem da divisão do grau [@lombardi-divisao-da-hora]. No de Cajori, a própria divisão da hora em minutos e segundos era atribuída aos babilônios, e ele não diz por quem [@cajori-babilonios]. Nenhuma fonte deste capítulo decide de onde veio a divisão da hora.
 
@@ -202,13 +202,13 @@ Os três exemplos foram montados pelo livro.
 
 ## Exercícios
 
-A situação do exercício 1 e as quantidades do 2 foram montadas pelo livro.
+A situação do exercício 1, as quantidades do 2 e a língua do 5 foram inventadas pelo livro.
 
 1. Alguém juntou 85 moedas em grupos de vinte e disse: "São 3 grupos, e o resto é 25". A conta $3 \times 20 + 25$ dá mesmo 85. O que está errado, e qual é o resultado certo?
 2. Conte 130 coisas na base 10, na base 20 e na base 60. Em cada uma, diga quantos grupos há e qual é o resto.
 3. Um hospital de Paris se chama Quinze-Vingts, quinze vintes. Segundo uma página da prefeitura, sem autor, atualizada em abril de 2020, o nome vem da casa de cegos fundada no século XIII e diz quantos membros a comunidade devia ter [@paris-quinze-vingts]. Quantos seriam? E como se diz essa quantidade em grupos de sessenta?
 4. Escreva $20 \times 20 \times 20 \times 20$ como potência e calcule o resultado. Na base 20, esse é o tamanho do grupo de que andar, se o grupo de vinte é o primeiro?
-5. Reescreva a frase "Contamos de dez em dez porque temos dez dedos" para separar o que as fontes do capítulo mostram do que é hipótese.
+5. Numa língua imaginária, 4 se diz *lun*, palavra que também quer dizer "mão". O 8 é *dois lun*, e o 11, *dois lun e três*; o 5, o 6, o 7, o 9 e o 10 seguem o mesmo molde. Um viajante conclui: "A base é 4, e esse povo tem quatro dedos em cada mão". Que parte da frase os nomes mostram? Que parte é hipótese? O que seria preciso saber para confirmar essa parte?
 
 ## Gabarito dos exercícios {.unnumbered}
 
@@ -216,4 +216,4 @@ A situação do exercício 1 e as quantidades do 2 foram montadas pelo livro.
 2. Na base 10, 13 grupos e resto 0, porque $13 \times 10 = 130$. Na base 20, 6 grupos e resto 10, porque $6 \times 20 = 120$ e $130 - 120 = 10$. Na base 60, 2 grupos e resto 10, porque $2 \times 60 = 120$ e $130 - 120 = 10$.
 3. Quinze grupos de vinte são $15 \times 20 = 300$ membros [@paris-quinze-vingts]. Em grupos de sessenta, são 5 grupos e resto 0, porque $5 \times 60 = 300$.
 4. São quatro fatores iguais a 20, e por isso a potência é $20^4$. Do capítulo, $20^3 = 8000$; falta multiplicar por 20 mais uma vez: $8000 \times 20 = 160\,000$. É o grupo do quarto andar: os tamanhos, um por andar, são 20, 400, 8000 e $160\,000$.
-5. Uma resposta possível: "A base 10 é a mais comum numa amostra de 196 línguas [@comrie-bases], e, em muitas línguas, nomes de alguns números vêm de mãos e pés [@hammarstrom-numerais]. Que os dez dedos expliquem a base 10 é hipótese; Michael Lombardi, por exemplo, a dá como provável [@lombardi-divisao-da-hora]". Um dialeto do yuki, com palavras tiradas dos dedos e contagem de quatro em quatro, mostra que os dedos não obrigam ao dez [@dixon-kroeber-california].
+5. Os nomes mostram a base 4, ao menos até o 11: o 8 são dois grupos de quatro, $2 \times 4 = 8$, e o 11 são dois grupos e resto 3, $2 \times 4 + 3 = 11$. Mostram também que a palavra para 4 é a da mão. Os quatro dedos são hipótese, porque a palavra não diz o que se contava na mão: com cinco dedos também se chega ao 4, contando os espaços entre eles [@bender-beller-dedos]. Para confirmar, seria preciso um relato ou uma observação das mãos desse povo e de como ele contava nelas.

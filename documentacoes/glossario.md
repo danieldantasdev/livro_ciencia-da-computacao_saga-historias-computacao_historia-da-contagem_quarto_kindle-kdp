@@ -36,7 +36,7 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Escrita hieroglífica comum | O modo mais usual de escrever os números nos monumentos egípcios: só os sinais do 1 e das potências de dez, cada um até nove vezes, sem multiplicação nem sinais especiais | |
 | Escrita por soma | Nos números romanos, a que só soma os valores dos sinais, como IIII e VIIII | notação aditiva |
 | Escrita por subtração | Nos números romanos, a que põe um ou mais sinais menores antes de um maior, para tirá-los dele, como IV, IX e IIX | notação subtrativa, princípio subtrativo |
-| Escrita regular | Nas colunas maias, a que leva a segunda casa só até 17, porque 18 vintes já passam para a casa de 360, e não tem concha no alto | |
+| Escrita regular | Nas colunas maias, a que leva a segunda casa só até 17, porque 18 vintes já passam para a casa de 360, e não tem concha no alto, salvo a do 0, que é uma concha sozinha | |
 | Estilete | A haste de escrever na argila | |
 | Ficha | Pecinha, quase sempre de argila, de 1 a 3 centímetros, achada em sítios arqueológicos do Oriente Médio; na segunda metade do quarto milênio a.C., servia para contar | token (salvo na definição, em itálico) |
 | Ficha complexa | Ficha com linhas, furos ou outros enfeites | |

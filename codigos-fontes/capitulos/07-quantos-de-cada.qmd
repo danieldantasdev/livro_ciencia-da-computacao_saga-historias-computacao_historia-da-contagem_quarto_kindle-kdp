@@ -162,9 +162,11 @@ A ideia também apareceu longe dali. A escrita tradicional dos números em tâmi
 
 Os sinais serviam para escrever. Para calcular, a China tinha varetas, em geral de bambu, arrumadas sobre uma superfície. Elas formavam números em casas de base dez, como os nossos, e a casa sem nada ficava vazia. Chrisomalis recua esse uso até cerca de 400 a.C., por causa de moedas com números na forma das varetas [@chrisomalis-tese].
 
-Alexei Volkov desconfia da prova. Com varetas, o 6 se faz com uma deitada e outra em pé. Ele cita uma tabela de Chen Liangzuo com números tirados de moedas; este livro não a consultou. Nela, 31 números têm algum sinal de 5 a 9. Só um, o 657, traz esses sinais na forma das varetas; os outros 30 usam os sinais comuns da escrita. Para Volkov, o uso só é seguro a partir do século III ou do começo do II a.C. [@volkov-varetas].
+Alexei Volkov desconfia da prova. Com varetas, o 6 se faz com uma deitada e outra em pé. Ele cita uma tabela de Chen Liangzuo com números tirados de moedas. Nela, 31 números têm algum sinal de 5 a 9. Só um, o 657, traz esses sinais na forma das varetas; os outros 30 usam os sinais comuns da escrita [@volkov-varetas]. Este livro não consultou Chen. Para Volkov, o uso só é seguro a partir do século III ou do começo do II a.C. [@volkov-varetas].
 
-As duas escritas não se misturavam, conta Karine Chemla numa palestra de 2021: os sinais iam nas frases, e as varetas ficavam na conta [@chemla-numeros]. Você já viu essa divisão na Mesopotâmia, onde as ovelhas ficavam fora dos números em casas. Como se calculava com as varetas fica fora deste livro. Se elas influenciaram os algarismos da Índia é uma pergunta para o fim dele.
+Os sinais e as varetas tinham lugares separados, conta Karine Chemla numa palestra de 2021. Nos textos de matemática, os sinais iam nas frases, e as varetas ficavam na conta, fora da página. Só a partir do século X, segundo ela, os números das varetas entraram nas páginas e, mesmo ali, não serviam para dizer quantidades nas frases [@chemla-numeros]. Já Chrisomalis diz que os matemáticos chineses logo fizeram das varetas também uma escrita [@chrisomalis-tese].
+
+A separação de que Chemla fala lembra a que o capítulo [-@sec-a-posicao-muda-o-valor] mostrou na Mesopotâmia, onde as ovelhas ficavam fora dos números em casas. A comparação é deste livro. O cálculo com as varetas não entra aqui. Se elas influenciaram os algarismos da Índia é uma pergunta para o fim do livro.
 
 O egípcio desenhava cada grupo, o babilônio dizia o grupo pelo lugar, e o chinês escrevia o nome dele. Do outro lado do oceano, outro povo escrevia os números com pontos e barras e contava em grupos de vinte. Se o lugar também dizia o valor, os estudiosos discutem [@chrisomalis-tese]. Esse povo, o maia, é o assunto do próximo capítulo.
 
@@ -188,7 +190,7 @@ Os três exemplos foram montados pelo livro.
 
 ## Exercícios
 
-Os números dos exercícios 1, 2 e 3 e a frase do 5 foram escolhidos pelo livro. O número do 4 está no casco [@academia-sinica-casco].
+Os números dos exercícios 1, 2 e 3 e a frase do 5 foram escolhidos pelo livro. No 4, o 159 está no casco [@academia-sinica-casco], e o 139 é do livro.
 
 1. A @fig-tres-numeros-para-ler traz três números, cada um numa coluna, lida de cima para baixo. Que números são? Consulte a @fig-treze-sinais-chineses.
 
@@ -196,7 +198,7 @@ Os números dos exercícios 1, 2 e 3 e a frase do 5 foram escolhidos pelo livro.
 
 2. Escreva 930, 7045 e $12\,000$ na escrita chinesa clássica, com os nomes dos sinais, e diga quantos sinais tem cada um.
 3. A escrita chinesa clássica gasta sempre mais sinais do que a nossa? Compare as duas no 5000 e no 7777.
-4. No casco, os filhotes de cervo são 159. Pelas regras do tempo do casco, em quantos sinais o número cabe, e o que diz cada um? Por que o 40 dos cervos não segue o mesmo modelo?
+4. No casco, os filhotes de cervo são 159. Pelas regras do tempo do casco, em quantos sinais o número cabe, e o que diz cada um? E se os filhotes fossem 139, que sinal mudaria, e como ele ficaria?
 5. Corrija a frase com o que o capítulo sustenta: "Como os chineses não escreviam a dezena que faltava, 206 e 26 se confundiam; por isso, desde 1200 a.C., eles calculavam com varetas".
 
 ## Gabarito dos exercícios {.unnumbered}
@@ -204,5 +206,5 @@ Os números dos exercícios 1, 2 e 3 e a frase do 5 foram escolhidos pelo livro.
 1. A coluna A traz *dez, oito*: $10 + 8 = 18$. A B traz *três, cem, nove*: $3 \times 100 + 9 = 309$, sem dezenas. A C traz *sete, mil, seis, dez*: $7 \times 1000 + 6 \times 10 = 7060$, sem centenas nem unidades.
 2. O 930 é *nove, cem, três, dez*, com 4 sinais. O 7045 é *sete, mil, quatro, dez, cinco*, com 5; as centenas, que faltam, não aparecem. O $12\,000$ é *dez mil, dois, mil*, com 3 sinais, ou *um, dez mil, dois, mil*, com 4, se o 1 for escrito. À moda do português, sairia *dez, dois, mil*, que foge à regra: antes de *mil* só vai um sinal de 1 a 9, e o grupo de dez mil tem sinal próprio.
 3. Não. O 5000 é *cinco, mil*, com 2 sinais, contra 4 dos nossos. O 7777 é *sete, mil, sete, cem, sete, dez, sete*, com 7, contra 4. A chinesa pode ganhar quando o número tem zeros na nossa escrita, porque não gasta nada com o que falta. Quando ele não tem nenhum zero, ela nunca ganha: no máximo empata, como no 15, que é *dez, cinco*, e quase sempre perde, porque ainda tem de dizer cada grupo.
-4. Em três sinais, como o 164. O primeiro é o 100 com um traço em cima: $1 \times 100$. O segundo junta o 10 e, embaixo dele, o 5: $5 \times 10 = 50$. O terceiro é o 9. A soma é $100 + 50 + 9 = 159$. O 40 não segue o modelo porque, naquela época, 20, 30 e 40 se escreviam repetindo o traço do 10, e só de 50 em diante se punha a quantidade embaixo dele [@chrisomalis-tese].
+4. Em três sinais, como o 164. O primeiro é o 100 com um traço em cima: $1 \times 100$. O segundo junta o 10 e, embaixo dele, o 5: $5 \times 10 = 50$. O terceiro é o 9. A soma é $100 + 50 + 9 = 159$. Em 139, o 100 e o 9 ficariam como estão, e só o sinal do meio mudaria. Não bastaria trocar o 5 de baixo por um 3: só de 50 em diante a quantidade ia embaixo do 10. O 30 se escrevia com o traço do 10 repetido, como o 40 dos cervos [@chrisomalis-tese]. Seriam três traços em pé, ligados embaixo: $100 + 10 + 10 + 10 + 9 = 139$.
 5. Uma resposta possível: "Na escrita chinesa clássica, 206, *dois, cem, seis*, e 26, *dois, dez, seis*, não se confundem, porque o sinal do grupo está escrito [@chrisomalis-tese]. As varetas serviam para calcular, mas o uso delas só está garantido a partir do século III ou do começo do II a.C. [@volkov-varetas]; pelas moedas, Chrisomalis o recua até cerca de 400 a.C. [@chrisomalis-tese]". A frase ainda errava ao ligar uma coisa à outra: nenhuma fonte do capítulo diz que as varetas nasceram para resolver uma dúvida da escrita.
