@@ -22,7 +22,7 @@
 
 ## O que o leitor aprende
 
-1. Explicar como se conta sem ter palavra própria nem sinal para os números, e como a contagem virou escrita.
+1. Explicar como se contam quantidades para as quais não há palavra própria nem sinal, e como a contagem virou escrita.
 2. Distinguir o que um achado antigo prova do que é hipótese, a começar pelo osso de Ishango.
 3. Ler e escrever números em sistemas antigos, como o egípcio, o babilônico e o maia.
 4. Comparar um sistema em que os sinais se somam, como o egípcio, com um em que a posição muda o valor, como o nosso.
@@ -36,7 +36,7 @@ O que fica de fora, e o que só é citado porque outro volume da saga o conta.
 - O ábaco como instrumento e o cálculo com ele: volume "O ábaco". Aqui, como se conta e se escreve o número.
 - A história do zero, do sinal de casa vazia ao número: volume "O zero". Aqui ele só é citado, como parte do sistema posicional.
 - A chegada dos algarismos indo-arábicos à Europa: volume "Os algarismos indo-arábicos na Europa: o 'Liber Abaci', de Fibonacci". Aqui, como nasceram na Índia.
-- A passagem dos algarismos pelo mundo islâmico: volume "Al-Khwarizmi e a álgebra". Aqui, só a frase final de que eles seguiram para o oeste.
+- A passagem dos algarismos pelo mundo islâmico: volume "Al-Khwarizmi e a álgebra". Aqui, só a frase final de que a notícia deles seguia para o oeste.
 - O sistema binário: volume "O sistema binário de Leibniz". Aqui, a ideia de base, com o binário só citado.
 - Os métodos de cálculo, os calendários e as medidas, salvo quando explicam a escrita de um número.
 
@@ -78,7 +78,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 
 #### Capítulo: Contar sem números
 
-- **Objetivo:** explicar como se compara e se registra uma quantidade com pedras, riscos e dedos, sem palavra própria nem sinal para o número.
+- **Objetivo:** explicar como se compara e se registra uma quantidade com pedras, riscos e dedos, quando não há palavra própria nem sinal para ela.
 - **Fontes:**
   - [A. C. Haddon (org.), relatório da expedição de Cambridge ao Estreito de Torres, v. IV, 1912](https://archive.org/details/reportsofcambrid04hadd): lida em parte (prefácio, carta geográfica do estreito e pp. 199 e 232–235). Duas palavras para números, a contagem pelo corpo e o feixe de varetas, um deles com 92.
   - [Barry Craig, "Tally Systems of the Upper Sepik and Central New Guinea", 2010](https://uscngp.com/s/17-02-TallySystems.pdf): lida. A contagem pelo corpo, com voltas de 18 a 68 posições na Austrália e na Nova Guiné, segundo a tese de Lean, e a de 27 dos oksapmins.
@@ -318,7 +318,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [Walter Eugene Clark, tradução do *Aryabhatiya*, 1930](https://en.wikisource.org/wiki/%C4%80ryabha%E1%B9%AD%C4%ABya_of_%C4%80ryabha%E1%B9%ADa): lida em parte (prefácio e a nota sobre a escrita de números com letras). A data de 499 e se Aryabhata escrevia em casas.
   - [Agathe Keller, comunicação sobre a escrita dos números na Índia, 2006](https://shs.hal.science/halshs-00150726): lida quase inteira. A regra das casas em Aryabhata e a hipótese de Filliozat.
   - Richard Salomon, *Indian Epigraphy*, 1998: não li (livro impresso). Decidiria sobre a placa de 346 e a primeira data com posição na Índia.
-- **Exemplo ou figura:** 276 em brami, a escrita indiana antiga, em três sinais (200, 70 e 6), dito como montagem do livro; e o 276 real, com algarismos e posição, no ano da inscrição de Pehowa (882 ou 883 d.C.). A placa de Mankani, do ano 346, entra como data contestada. Figura: os riscos deitados que viraram o 2 e o 3. O livro termina com a frase de que os algarismos seguiram para o oeste.
+- **Exemplo ou figura:** 276 em brami, a escrita indiana antiga, em três sinais (200, 70 e 6), dito como montagem do livro; e o 276 real, com algarismos e posição, no ano da inscrição de Pehowa (882 ou 883 d.C.). A placa de Mankani, do ano 346, entra como data contestada. Figura: os riscos deitados que viraram o 2 e o 3. O livro termina com a frase de que a notícia dos algarismos seguia para o oeste.
 - **Matemática:** só com exemplo: nove algarismos e um sinal para a casa vazia bastam para qualquer número, como o capítulo "De uma base para outra" já provou.
 
 | Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
@@ -332,8 +332,8 @@ O que vem depois do último capítulo, na entrega dos apêndices. Os arquivos fi
 | Apêndice | Arquivo | O que traz |
 | --- | --- | --- |
 | Linha do tempo | `a-linha-do-tempo.qmd` | as principais datas do livro, cada uma com o capítulo que a conta |
-| Glossário | `c-glossario.qmd` | os termos do livro, com a definição para o leitor |
-| Fontes | `d-fontes.qmd` | os tipos de fonte, as mais citadas em cada capítulo, como conferir uma data e as perguntas abertas; a lista completa está em "Referências" |
+| Glossário | `c-glossario.qmd` | os principais termos do livro, com a definição para o leitor |
+| Fontes | `d-fontes.qmd` | os tipos de fonte, as mais citadas em cada capítulo, como conferir uma data e as principais perguntas abertas; a lista completa está em "Referências" |
 
 ## Decisões
 

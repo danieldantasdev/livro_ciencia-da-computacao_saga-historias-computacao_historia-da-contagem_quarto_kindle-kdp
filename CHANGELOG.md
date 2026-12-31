@@ -6,6 +6,15 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Alterado
+
+- Regras de escrita do `PADROES.md`, depois da retrospectiva da v0.5.0: a frase em que o livro fala de si só fica se vale em todos os casos, ou diz o limite; cada linha de tabela de apêndice se entende sozinha, com a pessoa, o lugar, a era e o dono da data; e a releitura da frase vizinha inclui a linha seguinte da tabela.
+- Prefácio: a regra das fontes agora se limita aos capítulos e diz que o texto avisa quando a conclusão é do autor ou o exemplo é inventado; e a história começa com quem conta quantidades para as quais não tem palavra própria, e não com quem não tem palavra nenhuma.
+- Apêndice "Linha do tempo": as linhas que dependiam de outra, ou que não diziam a pessoa, o lugar ou o objeto, foram completadas; e o ano 346 das placas de Mankani aparece ao lado da data convertida, que a linha dava como a escrita nelas.
+- Apêndices "Glossário" e "Fontes": as frases sobre o que eles trazem agora dizem o limite: os principais termos, e não todos; o nome de quem defende cada lado, quando a fonte o traz; e que tabuletas e inscrições não contam como obra não consultada.
+- "Da argila à escrita" e "Os algarismos da Índia": duas frases que afirmavam um fato sem fonte agora dizem só o que as datas e a carta de Severo Sebokht mostram, e o elogio da carta volta a ser às contas, e não aos sinais.
+- "O osso de Ishango", "Quantos de cada" e "O vinte dos maias": uma conclusão do autor é dita como tal, e dois avisos de obra não consultada, que faltavam, entraram.
+
 ## [0.5.0] · Apêndices - 2026-12-31
 
 ### Adicionado

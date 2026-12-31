@@ -2,12 +2,12 @@
 
 ## Objetivos
 
-- Achar, em ordem alfabética, o que quer dizer cada termo do livro.
-- Saber em que capítulo o termo é explicado.
+- Achar, em ordem alfabética, o que querem dizer os principais termos do livro.
+- Saber em que capítulo procurar cada um deles.
 
 ## Conteúdo
 
-Cada verbete traz a definição do termo e, no fim, o capítulo que o explica. Alguns termos são nomes escolhidos por este livro, e outras obras podem chamar a mesma coisa de outro jeito.
+Cada verbete traz a definição do termo e, no fim, o capítulo, ou os capítulos, em que ele é explicado ou usado. Alguns termos são nomes escolhidos por este livro, e outras obras podem chamar a mesma coisa de outro jeito.
 
 **Agrupamento**
 :   O trabalho de juntar coisas em grupos do mesmo tamanho, até não dar para completar mais nenhum. Capítulo\ [-@sec-contar-em-grupos].
@@ -168,4 +168,4 @@ Cada verbete traz a definição do termo e, no fim, o capítulo que o explica. A
 ## Resumo
 
 - São 52 termos, em ordem alfabética.
-- No fim de cada verbete está o número do capítulo que explica o termo.
+- No fim de cada verbete está o número do capítulo, ou dos capítulos, em que procurar o termo.
