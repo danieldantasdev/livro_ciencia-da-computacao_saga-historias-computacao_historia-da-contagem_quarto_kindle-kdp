@@ -28,6 +28,9 @@ book:
         - capitulos/06-a-posicao-muda-o-valor.qmd
         - capitulos/07-quantos-de-cada.qmd
         - capitulos/08-o-vinte-dos-maias.qmd
+    - part: "Nove algarismos bastam"
+      chapters:
+        - capitulos/09-de-uma-base-para-outra.qmd
     - referencias.qmd
 
 bibliography: referencias.bib

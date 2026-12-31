@@ -56,7 +56,7 @@ As regras de como escrevê-la estão na seção "Matemática" do [PADROES.md](..
 | A posição muda o valor | passar uma casa para a esquerda multiplica o número por 60 | a dúvida criada pela casa vazia |
 | Quantos de cada | nada | o número como soma de quantidades multiplicadas por cem, dez e um |
 | O vinte dos maias | nada | a coluna maia, com casas de 1, 20 e 360 |
-| De uma base para outra | em cada base, todo número de 1 em diante tem uma escrita, e só uma | a conta de ida e a de volta entre as bases 10 e 60 |
+| De uma base para outra | as divisões sucessivas acabam, e os restos formam a escrita do número; em cada base, todo número de 1 em diante tem uma escrita, e só uma | a conta de ida e a de volta entre as bases 10 e 60 |
 | Os algarismos da Índia | nada | nove algarismos e um sinal para a casa vazia bastam para qualquer número |
 
 ## Páginas iniciais
@@ -283,14 +283,14 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
   - [Wissam Raji, *Elementary Number Theory*, seção 1.4](https://math.libretexts.org/Bookshelves/Combinatorics_and_Discrete_Mathematics/Elementary_Number_Theory_(Raji)/01%3A_Introduction/1.04%3A_Representations_of_Integers_in_Different_Bases): lida (a seção). A prova para comparar, com licença que permite uso comercial. Três descuidos dela não entram no livro: excluir os números de uma casa só; não dizer, na unicidade, que a casa comparada é a primeira diferente a contar da direita; e chamar de positivos quocientes que terminam em 0.
   - [Charles Staats III, "Positional Notation for Natural Numbers in an Arbitrary Base", 2023](https://www.isa-afp.org/entries/DigitsInBase.html): lida em parte (os enunciados). As hipóteses completas do enunciado.
   - [Donald E. Knuth, *The Art of Computer Programming*, v. 2, seção 4.1](https://www.informit.com/articles/article.aspx?p=2221791): lida (o trecho aberto). A história das bases em geral, com Pascal e Caramuel.
-  - [Blaise Pascal, "De numeris multiplicibus", na edição de 1923](https://archive.org/details/uvresdeblaisepas03pasc): lida em parte (pp. 314–322 e 329–338). A base dez como escolha, e não necessidade.
+  - [Blaise Pascal, "De numeris multiplicibus", na edição de 1923](https://archive.org/details/uvresdeblaisepas03pasc): lida em parte (pp. 311–322 e 329–338, com a introdução dos editores). A base dez como escolha, e não necessidade, e a data do escrito.
   - [Juan Caramuel, *Mathesis biceps*, 1670](https://archive.org/details/bub_gb_kXI6KqucqyoC): lida em parte (o índice da "Arithmetica", as pp. XLIV–XLV, 93 e 94 e trechos). As contas em outras bases.
   - [Georg Cantor, "Ueber die einfachen Zahlensysteme", 1869](https://archive.org/details/zeitschriftfurma1418unse): lida em parte (§§ 1 a 3 e a última página). Um resultado mais geral, que inclui o do capítulo.
   - [Grégory Chambon, "Notations de nombres et pratiques de calcul en Mésopotamie", 2012](https://www.numdam.org/item/10.24033/rhm.166.pdf): lida em parte (pp. 5–32). O engano de base na tabuleta M. 8613, de Mari.
   - [Christine Proust, "Numération centésimale de position à Mari", 2002](https://sepoa.fr/wp/wp-content/uploads/2021/06/fm-6-entier.pdf): lida (o artigo). A tabuleta M. 7857, que põe a base sessenta ao lado da escrita decimal.
   - Anton Glaser, *History of Binary and Other Nondecimal Numeration*, 1981: não li (livro impresso). Poderia dizer quem primeiro provou o resultado.
 - **Exemplo ou figura:** 4 000 na base 60 vira 1:6:40, porque 1 × 3 600 + 6 × 60 + 40 = 4 000; o texto faz também o caminho de volta. O caso real é o da tabuleta M. 8613, de Mari: o escriba leu 13:48, que são 828, como 1348. Figura: a conta passo a passo, dividindo por 60 até o quociente ser 0 (66 e resto 40; 1 e resto 6; 0 e resto 1), com os restos lidos do último para o primeiro.
-- **Matemática:** demonstra que, em cada base a partir de 2, todo número de 1 em diante tem uma escrita com o primeiro algarismo diferente de 0, e só uma; o zero se escreve 0 por convenção. Apoia-se na demonstração do capítulo "Contar em grupos".
+- **Matemática:** demonstra que as divisões sucessivas acabam e que os restos formam a escrita do número; e que, em cada base a partir de 2, todo número de 1 em diante tem uma escrita com o primeiro algarismo diferente de 0, e só uma; o zero se escreve 0 por convenção. Apoia-se na demonstração do capítulo "Contar em grupos".
 
 | Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
 | --- | --- | --- |
@@ -421,11 +421,14 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - fica de fora se os zapotecas vieram mesmo antes: o estudo de San Bartolo, de Stuart, Hurst e outros, diz que já não se pode apontar uma região só, e Milbrath traz outra data para a estela 12 de Monte Albán. O assunto do capítulo é a escrita maia, e não onde os sinais nasceram; por isso ele só atribui a ordem a Chrisomalis e conta a dúvida sobre a pedra mais antiga;
   - fica de fora como se dizia o 47 numa língua maia, de que há registro de duas formas: o capítulo só dá os exemplos dos Bolles, somados ao vinte já completo;
   - fica de fora quanto Rafinesque se adiantou a Brasseur de Bourbourg: George Stuart fala em mais de meio século, mas as datas de Thompson dão perto de 40 anos.
-- **"De uma base para outra", o que as fontes mudaram (29/12/2026):**
+- **"De uma base para outra", o que as fontes mudaram (29/12/2026, revisto em 31/12/2026):**
   - a conta para quando o quociente é 0, e não quando "não sobra nada": o último resto de 4 000 é 1;
   - o enunciado vale de 1 em diante, com o primeiro algarismo diferente de 0; o zero entra por convenção, numa frase;
   - o exemplo real é o engano de base da tabuleta M. 8613, de Mari, contado por Chambon. A passagem da contagem comum da Mesopotâmia para a escrita em casas não serve de exemplo, porque as duas são de base sessenta;
-  - o capítulo não diz quem provou primeiro, porque nenhuma fonte aberta o diz; cita Pascal, por volta de 1654, e Caramuel, em 1670, por tratarem de outras bases. Cauchy não entra, e Harriot, ligado só ao binário nas fontes abertas, fica para o volume do binário.
+  - os dois-pontos entre as casas, até aqui só da base 60, passam a valer neste capítulo para qualquer base, porque a mesma fila de casas é lida em várias; as colunas maias, que não têm uma base só, continuam como no capítulo "O vinte dos maias", com as quantidades separadas por vírgulas;
+  - o capítulo não diz quem provou primeiro, porque nenhuma fonte aberta o diz; cita Pascal, em 1654 segundo os editores dele, e Caramuel, em 1670, por tratarem de outras bases. Cauchy não entra, e Harriot, ligado só ao binário nas fontes abertas, fica para o volume do binário;
+  - quatro divergências são contadas no texto: a escrita do 0 (Staats o deixa sem casa nenhuma, e o livro escreve 0), a data do texto de Pascal (1654 para os editores, por volta de 1658 para Knuth), quem tratou primeiro das bases em geral (Pascal, para Knuth; Caramuel, na exposição sistemática, para os editores de Pascal) e para que servia a tabuleta M. 7857 (Proust e Chambon);
+  - ficam de fora três: Harriot como talvez o primeiro a ter a ideia de base (Strickland), que vai com ele para o volume do binário; a afirmação de Knuth de que Caramuel não traz contas em outras bases, que o original desmente na base 12, porque o capítulo não fala dessas contas; e a de que os babilônios agrupavam por dezenas e centenas no dia a dia (Knuth) ou por sessenta (Ouyang e Proust), porque elas falam de épocas diferentes e o capítulo não trata dessa contagem.
 - **"Quantos de cada", o que as fontes mudaram (29/12/2026, revisto em 31/12/2026):**
   - o exemplo dos ossos é o 164, e não o 276, porque nenhuma fonte aberta mostra o sinal de 70 deles;
   - o livro não diz que cada grupo maior pede um sinal novo: há sinais para 10, 100, 1 000 e 10 000, e dali para cima se contam os dez mil;
