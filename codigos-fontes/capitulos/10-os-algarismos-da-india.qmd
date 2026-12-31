@@ -30,7 +30,9 @@ O que se fez nessas noites? E. Hultzsch, que publicou os editos em 1925, traduzi
 
 A escrita desses editos se chama **brami**, e os sinais de número dela são os que este livro chama de **números brami**. Nos editos de Ashoka há poucos: os de 1, 2, 4, 6, 50 e 200 [@chrisomalis-tese].
 
-Uma lista bem maior está na gruta de Nana Ghat, feita para abrigar viajantes no alto de um monte. A inscrição dali registra presentes dados em sacrifícios religiosos, e os números aparecem em cerca de trinta lugares [@datta-singh]. David Eugene Smith e Louis Charles Karpinski, num livro de 1911, põem a inscrição no século II a.C. [@smith-karpinski]; Stephen Chrisomalis, no século I a.C. [@chrisomalis-tese].
+Uma lista bem maior está na gruta de Nana Ghat, feita para abrigar viajantes no alto de um monte. A inscrição dali registra presentes dados em sacrifícios religiosos, e os números aparecem em cerca de trinta lugares. Quem a descreve são Bibhutibhusan Datta e Avadhesh Narayan Singh, num livro de 1935 [@datta-singh], consultado num texto reconhecido por máquina e nas imagens das tabelas, no Internet Archive.
+
+De quando ela é? David Eugene Smith e Louis Charles Karpinski, num livro de 1911, a põem no século II a.C. [@smith-karpinski]; Stephen Chrisomalis, no século I a.C. [@chrisomalis-tese].
 
 Como se escrevia um número? O 1, o 2 e o 3 eram um, dois e três riscos. Do 4 ao 9, cada quantidade tinha o seu sinal, e cada dezena, de 10 a 90, também. Havia ainda um sinal de 100 e um de 1000. O 200 era o sinal de 100 com um risco a mais, e o 300, com dois. Quem descreve essas formas é Bühler, o mesmo da pedra de Pehowa, num manual publicado em inglês em 1904 [@buhler-paleografia]. O manual também foi consultado num texto reconhecido por máquina, no Internet Archive.
 
@@ -73,7 +75,7 @@ Compare as duas últimas linhas. Em brami, o 206 e o 26 não se confundem, porqu
 
 O sinal da casa vazia aparece numa inscrição de Gwalior, na Índia. A cidade deu a um templo um terreno para um jardim de flores, com 270 medidas de comprimento e 187 de largura. Os jardineiros dariam a dois templos 50 grinaldas por dia. O 270, o 187 e o 50 estão por extenso e em algarismos [@hultzsch-gwalior]. A edição, de Hultzsch, foi consultada em dezembro de 2026, numa cópia de terceiros, sem data.
 
-O 270 e o 50 terminam em casa vazia, e na tabela de Bibhutibhusan Datta e Avadhesh Narayan Singh o sinal dela, ali, é um círculo pequeno [@datta-singh]. A inscrição traz o ano 933, que corresponde a 876 d.C. [@smith-karpinski]. O livro de Datta e Singh, de 1935, foi consultado num texto reconhecido por máquina e nas imagens das tabelas, no Internet Archive.
+O 270 e o 50 terminam em casa vazia, e na tabela de Datta e Singh o sinal dela, ali, é um círculo pequeno [@datta-singh]. A inscrição traz o ano 933, que corresponde a 876 d.C. [@smith-karpinski].
 
 Em casas, então, a resposta é dez sinais. Com nove algarismos e o da casa vazia se escreve qualquer número inteiro, de 0 em diante. De 1 em diante, há um jeito só, desde que não se ponha casa vazia no começo, como em 026. O próprio 0 é, por convenção, o sinal da casa vazia sozinho. Nada disso depende de 276 nem de 270. O capítulo [-@sec-de-uma-base-para-outra] já demonstrou que essa escrita é única, no @thm-escrita-unica, e a demonstração não se repete aqui.
 
@@ -127,11 +129,11 @@ A pedra de Pehowa não é das primeiras. Desde quando se escreviam números em c
 
 : Sete datas escritas em casas de base dez. Onde há duas fontes, a primeira é a edição da pedra. A segunda dá o ano d.C. nas duas pedras de 604 e, na de Pehowa, diz que a data está em casas. {#tbl-datas-em-casas tbl-colwidths="[27,14,22,37]"}
 
-A primeira linha seria a mais antiga, e é a que divide os estudiosos. São placas de cobre [@chrisomalis-tese], que registram a doação de um campo de arroz. A data está por extenso e em algarismos [@corpus-mankani].
+A primeira linha seria a mais antiga, e é a que divide os estudiosos. São placas de cobre [@chrisomalis-tese], que registram a doação de um campo de arroz. A data está por extenso e em algarismos [@corpus-mankani]. Este livro consultou a edição em dezembro de 2026, numa cópia de terceiros, sem autor nem data.
 
-**É autêntica.** Bühler a tomava como o exemplo mais antigo da escrita em casas numa inscrição [@buhler-paleografia]. Datta e Singh a defendem, contra as dúvidas de G. R. Kaye. Para eles, as formas do 3, do 4 e do 6 bastam para pôr a escrita no século VI, e não depois [@datta-singh]. Este livro não consultou Kaye.
+**É autêntica.** Bühler a tomava como o exemplo mais antigo da escrita em casas numa inscrição [@buhler-paleografia]. Datta e Singh a defendem, contra as dúvidas de G. R. Kaye [@datta-singh]. Este livro não consultou Kaye. Para Datta e Singh, as formas do 3, do 4 e do 6 bastam para pôr a escrita no século VI, e não depois [@datta-singh].
 
-**É falsa.** Quem editou as placas numa grande coleção de inscrições indianas as julga forjadas na segunda metade do século VIII. Na mesma região, documentos de 756 e 757 ainda usavam os sinais antigos. Além disso, o texto parece copiar frases de doações do século VII, posteriores à data que ele traz. E as formas das letras e dos algarismos não impedem que as placas sejam do século VIII: para esse editor, as letras provavelmente ainda se usavam na região até o fim do século VIII [@corpus-mankani]. Este livro consultou a edição em dezembro de 2026, numa cópia de terceiros, sem autor nem data.
+**É falsa.** Quem editou as placas numa grande coleção de inscrições indianas as julga forjadas na segunda metade do século VIII. Na mesma região, documentos de 756 e 757 ainda usavam os sinais antigos. Além disso, o texto parece copiar frases de doações do século VII, posteriores à data que ele traz. E as formas das letras e dos algarismos não impedem que as placas sejam do século VIII: para esse editor, as letras provavelmente ainda se usavam na região até o fim do século VIII [@corpus-mankani].
 
 As mesmas três formas, assim, bastam para um lado e não convencem o outro. Chrisomalis, em 2003, dizia que os especialistas ainda pareciam ver a placa com muita cautela, e citava Richard Salomon [@chrisomalis-tese]. Este livro não consultou Salomon.
 
@@ -139,11 +141,11 @@ Sem ela, os exemplos seguros mais antigos não estão na Índia. São do Sudeste
 
 Soutif, em 2009, também dá 604 para as duas [@soutif-tese]. Chrisomalis, em 2003, dava 605 [@chrisomalis-tese]. Este livro segue as edições das pedras.
 
-Então a escrita em casas nasceu no Camboja ou em Sumatra? Ninguém precisa concluir isso. Soutif avisa, a respeito do sinal da casa vazia, que seria imprudente deduzir dessas pedras uma invenção no Sudeste Asiático [@soutif-tese]. A pedra mais antiga que chegou até nós não é, por força, a primeira que se gravou. O argumento da frase anterior é deste livro.
+Então a escrita em casas nasceu no Camboja ou em Sumatra? Ninguém precisa concluir isso. Soutif avisa, a respeito do sinal da casa vazia, que seria imprudente deduzir dessas pedras uma invenção no Sudeste Asiático [@soutif-tese]. Chrisomalis também não vê razão para crer que a escrita em casas tenha nascido ali [@chrisomalis-tese]. A pedra mais antiga que chegou até nós não é, por força, a primeira que se gravou. O argumento da frase anterior é deste livro.
 
 Também não há acordo sobre a primeira data dentro da Índia. Chrisomalis dá a de Siddhantam, de 693 [@chrisomalis-tese]. O editor das placas de Mankani, que fala do norte, dá a de Shergadh, de 791 ou 792 [@corpus-mankani].
 
-Para G. F. Hill, do Museu Britânico, a de Gwalior, de 876, era a primeira ocorrência segura do sinal da casa vazia na Índia. Smith e Karpinski citam a carta em que ele o diz [@smith-karpinski]. Chrisomalis diz que é errado tomá-la como a primeira inscrição do sul da Ásia com esse sinal [@chrisomalis-tese]. Datta e Singh trazem uma lista bem mais longa, com outras datas do século VIII [@datta-singh]. Nenhuma fonte do capítulo põe todas de acordo.
+Para G. F. Hill, do Museu Britânico, a de Gwalior, de 876, era a primeira ocorrência segura do sinal da casa vazia na Índia. Smith e Karpinski citam a carta em que ele o diz [@smith-karpinski]. Este livro não consultou a carta. Chrisomalis diz que é errado tomá-la como a primeira inscrição do sul da Ásia com esse sinal [@chrisomalis-tese]. Datta e Singh trazem uma lista bem mais longa, com outras datas do século VIII [@datta-singh]. Nenhuma fonte do capítulo põe todas de acordo.
 
 ### Quem, onde e quando
 
