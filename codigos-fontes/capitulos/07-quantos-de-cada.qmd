@@ -166,7 +166,7 @@ Alexei Volkov desconfia da prova. Com varetas, o 6 se faz com uma deitada e outr
 
 Os sinais e as varetas tinham lugares separados, conta Karine Chemla numa palestra de 2021. Nos textos de matemática, os sinais iam nas frases, e as varetas ficavam na conta, fora da página. Só a partir do século X, segundo ela, os números das varetas entraram nas páginas e, mesmo ali, não serviam para dizer quantidades nas frases [@chemla-numeros]. Já Chrisomalis diz que os matemáticos chineses logo fizeram das varetas também uma escrita [@chrisomalis-tese].
 
-A separação de que Chemla fala lembra a que o capítulo [-@sec-a-posicao-muda-o-valor] mostrou na Mesopotâmia, onde as ovelhas ficavam fora dos números em casas. A comparação é deste livro. Este livro não trata do cálculo com as varetas. Se elas influenciaram os algarismos da Índia é uma pergunta para o fim do livro.
+A separação de que Chemla fala lembra a que o capítulo [-@sec-a-posicao-muda-o-valor] mostrou na Mesopotâmia, onde as ovelhas ficavam fora dos números em casas. A comparação é deste livro. O cálculo com as varetas não entra aqui. Se elas influenciaram os algarismos da Índia é uma pergunta para o fim do livro.
 
 O egípcio desenhava cada grupo, o babilônio dizia o grupo pelo lugar, e o chinês escrevia o nome dele. Do outro lado do oceano, outro povo escrevia os números com pontos e barras e contava em grupos de vinte. Se o lugar também dizia o valor, os estudiosos discutem [@chrisomalis-tese]. Esse povo, o maia, é o assunto do próximo capítulo.
 

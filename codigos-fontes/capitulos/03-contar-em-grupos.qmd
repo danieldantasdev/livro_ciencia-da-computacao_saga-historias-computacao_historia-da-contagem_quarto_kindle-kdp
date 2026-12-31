@@ -40,7 +40,7 @@ O agrupamento é o trabalho de juntar coisas em grupos do mesmo tamanho, até n�
 
 O desenho de cima da figura é uma contagem na base 10; o de baixo, na base 20. Separar o rebanho em montes de 20, 15 e 12 ovelhas não é contar em uma base, porque os montes têm tamanhos diferentes: "três montes" não diz quantas ovelhas há. Parar em 3 grupos de dez, com 17 ovelhas soltas, também não é, porque ainda dá para completar outro grupo.
 
-Um grupo de uma coisa só não junta nada, e por isso a menor base é 2. A base 2 é a do sistema binário. A computação o usa, segundo Stephen Chrisomalis, que estuda a escrita dos números [@chrisomalis-trecho]. Este livro consultou só o trecho da obra dele que a editora oferece, que não traz o ano de publicação. A história da base 2 fica para o volume sobre o sistema binário de Leibniz.
+Um grupo de uma coisa só não junta nada, e por isso a menor base é 2. A base 2 é a do sistema binário. A computação o usa, segundo Stephen Chrisomalis, que estuda a escrita dos números [@chrisomalis-trecho]. Este livro consultou só o trecho da obra dele que a editora oferece. O trecho não traz o ano de publicação e foi lido em dezembro de 2026. A história da base 2 fica para o volume sobre o sistema binário de Leibniz.
 
 Em outras palavras: a base diz de quanto em quanto se conta. Trocar a base pode mudar a descrição da quantidade, mas nunca a quantidade.
 

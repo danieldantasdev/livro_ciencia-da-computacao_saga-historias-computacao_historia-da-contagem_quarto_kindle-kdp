@@ -120,7 +120,7 @@ A @tbl-marca-redonda mostra um caso. O sinal é um só, uma marca redonda pequen
 
 : Três valores do mesmo sinal em tabuletas de Uruk e em outras da mesma época [@englund-contas-de-uruk]. {#tbl-marca-redonda}
 
-Não mudava só a unidade, mas o tamanho do grupo. Para os potes, a marca redonda vale 10 vezes o sinal de 1. Para a cevada, vale 6 vezes. Antes se pensava que fosse 10 também nos cereais. Quando Jöran Friberg percebeu que era 6, conta Englund, muitos registros puderam ser lidos, ao menos em parte [@englund-contas-de-uruk]. Este livro não consultou o trabalho em que Friberg mostrou isso.
+Não mudava só a unidade, mas o tamanho do grupo. Para os potes, a marca redonda vale 10 vezes o sinal de 1. Para a cevada, vale 6 vezes. Antes se pensava que fosse 10 também nos cereais. Quando Jöran Friberg percebeu que era 6, conta Englund, muitos registros puderam ser lidos, ao menos em parte [@englund-contas-de-uruk]. Este livro não consultou o trabalho de Friberg sobre isso.
 
 Havia ao menos cinco sistemas de numeração. Um era o de sessenta, com os grupos do capítulo [-@sec-contar-em-grupos]: 1, 10, 60, 600 e 3600. Outro ia igual até 60 e depois mudava: 120, 1200 e 7200. No primeiro se contavam animais, pessoas, ferramentas e potes. No segundo, produtos de cereal, queijos e, ao que parece, peixe fresco [@woods-escrita-mesopotamica]. O grão medido, como a cevada da tabela, seguia outro, o do grupo de 6 [@englund-contas-de-uruk]. Uma única tabuleta, a de Kushim, usa cinco sistemas [@renn-kushim].
 
