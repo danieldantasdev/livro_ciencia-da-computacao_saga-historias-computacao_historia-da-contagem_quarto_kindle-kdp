@@ -256,23 +256,23 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 
 #### Capítulo: O vinte dos maias
 
-- **Objetivo:** ler e escrever números maias, com pontos, barras e posição.
+- **Objetivo:** ler e escrever quantidades de dias como os maias, com pontos, barras e casas, e dizer o que se discute sobre a posição.
 - **Fontes:**
-  - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (pp. 52, 298 e 419–453). Os sinais, quem os usava antes dos maias, as colunas que só contam tempo e a invenção independente na Mesoamérica.
-  - [David Stuart, "The Misunderstanding of Maya Math", 2012](https://mayadecipherment.com/2012/05/02/the-misunderstanding-of-maya-math/): lida. A base vinte pura por posição, que ele não conhece em nenhum documento.
-  - [Sylvanus Griswold Morley, *An Introduction to the Study of the Maya Hieroglyphs*, 1915](https://gutenberg.org/files/43491/43491-h/43491-h.htm): lida em parte (pp. 37–134, por trechos). Duas casas de 21 a 359, a leitura de baixo para cima e a terceira casa.
-  - [Ernst Förstemann, comentário do Códice de Dresden, 1906](https://gutenberg.org/files/43519/old/43519-h/43519-h.htm): lida em parte (pp. 24, 46–58 e 71–73 do códice). Os 236 dias de Vênus e a série de 65 em 65.
-  - [Códice de Dresden, reprodução de Förstemann](https://upload.wikimedia.org/wikipedia/commons/a/a3/F%C3%B6rstemann_Dresden_Codex.pdf): lida em parte (pp. 49, 72 e 73 do códice). Os números 236, 390 e 455, vistos na imagem; o 390, escrito 19 e 10, foge à regra de que duas casas vão até 359.
-  - [Gerardo Aldana, "Maya Calendar and Mesoamerican Astronomy"](https://ethos.lps.library.cmu.edu/article/id/520): lida em parte (introdução e a seção sobre o códice). Os 236 dias de Vênus, escritos por posição na p. 49. A licença proíbe uso comercial: só para conferir.
-  - [Diego de Landa, *Relación de las cosas de Yucatán*, cerca de 1566, edição de 1864](https://archive.org/stream/relationdeschoseland/relationdeschoseland_djvu.txt): lida em parte (§ XXIV e pp. 206 e 207). A contagem do cacau por vintes, até 8 000.
-  - [David e Alejandra Bolles, gramática do iucateque, seção dos números](https://www.famsi.org/research/bolles/grammar/section11.htm): lida (a seção). Os nomes de 20, 400 e 8 000.
-  - [Constantine S. Rafinesque, segunda carta a Champollion, 1832](https://archive.org/stream/atlanticjournal1rafi/atlanticjournal1rafi_djvu.txt): lida em parte (pp. 43 e 44). A primeira leitura dos pontos e das barras.
-- **Exemplo ou figura:** 47 dias são 2 vintes e 7, a mesma conta do capítulo "Contar em grupos", e 276 dias são 13 vintes e 16; o texto diz que os dois são exemplos do livro. O número real é o 236 do Códice de Dresden, 11 vintes e 16, os dias de Vênus como estrela da manhã. Figura: 47 e 276 em pontos e barras, com as casas empilhadas.
-- **Matemática:** só com exemplo: os sinais de uma casa vão até 19, com barras de cinco e pontos de um. O texto avisa que a terceira casa vale 360, e não 400; por isso a segunda vai, em regra, até 17, e duas casas chegam a 359.
+  - [Stephen Chrisomalis, *The Comparative History of Numerical Notation*, tese de 2003](https://mcgill.scholaris.ca/server/api/core/bitstreams/d8424170-5f55-4ec4-ad11-f4621b0c5c78/content): lida em parte (pp. 52, 298 e 419–453). Os sinais, quem os usava antes dos maias, as colunas que só contam tempo, a leitura que nega a posição, a invenção independente na Mesoamérica e o trecho de Diego de Landa sobre o cacau, na tradução de Alfred Tozzer.
+  - [Fotos do Códice de Dresden, no Wikimedia Commons](https://commons.wikimedia.org/wiki/File:The_Dresden_Codex_WDL11621.pdf): lidas em parte (pp. 46, 49, 50, 72 e 73 do códice). Os números das figuras, vistos no original: 236, 90, 250 e 8; 326, 576 e 584; 390, escrito 19 e 10; 130, 260 e 455.
+  - [Ernst Förstemann, comentário do Códice de Dresden, 1906](https://www.gutenberg.org/ebooks/43519): lida em parte (pp. 24, 46–58 e 71–73 do códice). Os dias de Vênus, os totais e a série de 65 em 65.
+  - [David Stuart, "The Misunderstanding of Maya Math", 2012](https://mayadecipherment.com/2012/05/02/the-misunderstanding-of-maya-math/): lida, com os comentários. A base vinte pura por posição, que ele não conhece em nenhum documento, e a ressalva de Nick Hopkins.
+  - [Sylvanus Griswold Morley, *An Introduction to the Study of the Maya Hieroglyphs*, 1915](https://www.gutenberg.org/ebooks/43491): lida em parte (pp. 37–134, por trechos). A comparação com a nossa escrita, a terceira casa e o autor maia do século XVIII.
+  - [George E. Stuart, "The Beginning of Maya Hieroglyphic Study", 1989](https://www.mesoweb.com/bearc/cmr/RRAMW29.pdf): lida em parte (pp. 16 e 21). As cartas de Rafinesque sobre os pontos e as barras.
+  - [Robert Cahn e Marcus Winter, "The San José Mogote Danzante", 1993](https://journals.iai.spk-berlin.de/index.php/indiana/article/download/1813/1451): lida em parte. A data contestada da pedra que seria a mais antiga.
+  - [David e Alejandra Bolles, gramática do iucateque, seção dos números](https://www.famsi.org/research/bolles/grammar/section11.htm): lida (a seção). Os nomes de 20, 400 e 8 000 e os exemplos do 28 e do 384.
+  - [Gerardo Aldana, "Maya Calendar and Mesoamerican Astronomy"](https://ethos.lps.library.cmu.edu/article/id/520): lida em parte (introdução e a seção sobre o códice). A licença proíbe uso comercial: só para conferir, e não entra no capítulo.
+- **Exemplo ou figura:** o caso real é a tabela de Vênus do Códice de Dresden: 236 dias, escritos 11 sobre 16, e a soma 326 + 250 = 576, escrita 1, 10 e 16, que mostra a terceira casa de 360. O 47 e o 276 viram dias, e o texto diz que são exemplos do livro. Figuras: as quatro colunas da página 50; 47 e 276 em casas empilhadas; a soma com a terceira casa; e três colunas para ler, no exercício.
+- **Matemática:** só com exemplo: os sinais de uma casa vão até 19, com barras de cinco e pontos de um; a segunda casa vai, em regra, até 17, e duas casas chegam a 359. A coluna maia tem uma definição em bloco, sem demonstração.
 
 | Conceito | Imagem (tipo) | O que o leitor precisa saber antes |
 | --- | --- | --- |
-| Posição na base vinte | figura geométrica: as casas empilhadas, com o valor de cada uma | valor da posição |
+| Coluna maia | figura geométrica: as casas empilhadas, com o valor de cada uma | valor da posição |
 
 ### Parte: Nove algarismos bastam
 
@@ -389,10 +389,12 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - ficam de fora o ano e o rei da tabuleta YBC 1793, em que as fontes divergem: o capítulo só dá o período de Ur III;
   - fica de fora a data que a CDLI dá à tabuada HS 217a, de cerca de 1400 a 1100 a.C., que destoa do intervalo de mais de mil anos sem o sistema: o capítulo dá o intervalo como afirmação de Chrisomalis, com o "ao que parece" dele;
   - sai a seção 2.5 de Michelle Manes: o capítulo não precisou dela, e a afirmação do primeiro sistema posicional vai só com o nome de Chrisomalis.
-- **"O vinte dos maias", o que as fontes mudaram (29/12/2026):**
+- **"O vinte dos maias", o que as fontes mudaram (29/12/2026, revisto em 30/12/2026):**
   - os números maias em casas que sobraram contam só tempo; por isso 47 e 276 são dias, e com duas casas a conta é a da base vinte;
   - a terceira casa vale 360; o livro não diz que havia escrita em casas na base vinte pura, porque nenhum documento conhecido a mostra. O 400 aparece na fala e no relato de Diego de Landa sobre o cacau;
-  - o número real é o 236 do Códice de Dresden;
+  - o número real é o 236 do Códice de Dresden, escrito 11 sobre 16. O 16, gasto na página 49, foi conferido nas fotos do original: está nítido nas páginas 46 e 50, e a figura redesenha a 50;
+  - a terceira casa de 360 é mostrada com uma soma do próprio códice, 326 + 250 = 576, e não só afirmada;
+  - Landa entra pela tradução citada por Chrisomalis, e as cartas de Rafinesque, pelo estudo de George Stuart: as edições no Internet Archive não foram abertas para o capítulo;
   - os pontos e as barras não são ditos invenção maia: os zapotecas já os usavam, com datas discutidas, e os olmecas ficam fora por falta de prova. Se a escrita maia é um sistema posicional completo é contado como divergência.
 - **"De uma base para outra", o que as fontes mudaram (29/12/2026):**
   - a conta para quando o quociente é 0, e não quando "não sobra nada": o último resto de 4 000 é 1;
@@ -415,7 +417,6 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
 
 A que for respondida sai daqui e vira decisão.
 
-- "O vinte dos maias": o 16 do número 236, na p. 49 do Códice de Dresden, está gasto na reprodução de Förstemann e foi confirmado só pelo valor que ele e Aldana dão. Pede segunda conferência, numa foto do códice, antes da figura.
 - "De uma base para outra": quem primeiro enunciou ou provou que a escrita em cada base existe e é única, e quem criou o método das divisões sucessivas. Já se procurou em Knuth, Pascal, Cantor, Stolz e Strickland; falta Anton Glaser, *History of Binary and Other Nondecimal Numeration*, 1981 (livro impresso, não li). Sem resposta, o capítulo fica como está.
 - "Quantos de cada": os sinais de 70 e 90 nos ossos oraculares. Estariam em Redouane Djamouri, ["L'emploi des signes numériques dans les inscriptions Shang"](https://www.persee.fr/doc/oroc_0754-5010_1994_num_16_16_989), 1994, que não li, porque o site recusou o acesso automático. Sem resposta, o capítulo fica como está.
 - "Os algarismos da Índia": qual é a primeira data com posição dentro da Índia (as fontes dão 693, 791 ou 792 e 876) e o que se aceita hoje sobre a placa de 346. Estaria em Richard Salomon, *Indian Epigraphy*, 1998, pp. 58–63 (livro impresso, não li). Sem resposta, o capítulo conta a divergência.

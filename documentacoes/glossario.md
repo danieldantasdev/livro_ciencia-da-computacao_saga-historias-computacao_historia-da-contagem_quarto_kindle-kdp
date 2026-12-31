@@ -22,9 +22,11 @@ Uma palavra para cada ideia. O agente usa estes termos em código, textos, taref
 | Algarismo | Cada sinal de 0 a 9 e as formas indianas de que eles vieram | dígito, cifra |
 | Andar | Cada nível, quando se fazem grupos de grupos; no primeiro andar juntam-se as próprias coisas, e em cada um dos seguintes, os grupos do andar de baixo | |
 | Base | O tamanho do grupo com que se conta, seja com as próprias coisas, na fala ou na escrita | |
-| Casa | Cada lugar em que se escreve uma quantidade, num sistema posicional; o valor da casa é quanto ali vale uma unidade, como 60 na segunda casa dos números babilônicos | |
-| Casa vazia | A casa sem nenhum sinal, em que a quantidade é 0; cria dúvida quando fica no fim ou no meio do número e, na transcrição, leva 0 | |
+| Casa | Cada lugar em que se escreve uma quantidade, num sistema posicional ou numa coluna maia; o valor da casa é quanto ali vale uma unidade, como 60 na segunda casa dos números babilônicos | |
+| Casa vazia | A casa em que a quantidade é 0; nos números babilônicos fica, em geral, sem nenhum sinal, cria dúvida no fim ou no meio do número e, na transcrição, leva 0; nas colunas maias, leva a concha | |
+| Coluna maia | Pilha de casas, lida de baixo para cima, em que os livros maias escreviam quantidades de dias com pontos, barras e a concha; as casas valem 1, 20, 360, 7200 e assim por diante | número maia de base 20 |
 | Conjunto | Qualquer reunião de coisas, como um rebanho ou um monte de pedras | |
+| Concha | O sinal da casa vazia nas colunas maias | zero maia |
 | Correspondência um a um | Ligação entre as coisas de dois conjuntos em que cada uma, de um lado e do outro, fica com uma, e só uma, do outro lado; o verbo é "combinar um a um" | bijeção, correspondência biunívoca |
 | Cunha de canto | O sinal de 10 dos números babilônicos, parecido com uma ponta de seta virada para a esquerda | |
 | Cunha vertical | O sinal de 1 dos números babilônicos | |

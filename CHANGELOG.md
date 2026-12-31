@@ -12,16 +12,19 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Capítulo "Os sinais que se somam": ler e escrever números egípcios e romanos, o que é um sistema aditivo, a demonstração de que um número hieroglífico gasta tantos sinais quanto a soma dos nossos algarismos, até onde isso vale, o que as inscrições mostram sobre IIII e IV e o que se discute sobre a origem dos sinais romanos, com duas figuras, exemplos e exercícios com gabarito.
 - Capítulo "A posição muda o valor": ler e escrever números babilônicos na base 60 a partir de uma tabuada do 5 de argila, o que é um sistema posicional, a demonstração de que passar uma casa para a esquerda multiplica o número por 60, a dúvida que a casa vazia cria, para que esses números serviam e o que se discute sobre a origem deles, com quatro figuras, exemplos e exercícios com gabarito.
 - Capítulo "Quantos de cada": ler e escrever números na escrita chinesa clássica a partir das 164 raposas de um casco de tartaruga, o que é um sistema multiplicativo, por que o grupo que falta não cria dúvida, como se passa de dez mil, a mesma ideia na fala e o que se discute sobre as varetas de calcular, com quatro figuras, exemplos e exercícios com gabarito.
+- Capítulo "O vinte dos maias": ler e escrever quantidades de dias com pontos, barras e a concha a partir da tabela de Vênus do Códice de Dresden, por que a terceira casa vale 360 e não 400, o que se contava com essas colunas, como se dizia o 400 na fala e o que se discute sobre a posição entre os maias, com quatro figuras, exemplos e exercícios com gabarito.
 - "Envelope", "Estilete", "Ficha", "Ficha complexa", "Ficha simples", "Marca", "Número abstrato", "Protocuneiforme", "Selo cilíndrico" e "Tabuleta numérica" no glossário, como o capítulo "Da argila à escrita" os usa.
 - "Escrita hieroglífica comum", "Escrita por soma", "Escrita por subtração", "Hierática" e "Hieroglífica" no glossário, como o capítulo "Os sinais que se somam" os usa.
 - "Casa vazia", "Cunha de canto", "Cunha vertical", "Números babilônicos", "Passar uma casa" e "Transcrição" no glossário, como o capítulo "A posição muda o valor" os usa.
 - "Escrita chinesa clássica" no glossário, como o capítulo "Quantos de cada" a usa.
+- "Coluna maia" e "Concha" no glossário, como o capítulo "O vinte dos maias" as usa.
 
 ### Alterado
 
 - Definição de "Sistema aditivo" no glossário: agora diz também que cada sinal vale sempre o mesmo, esteja onde estiver.
 - Definições de "Casa", "Sistema posicional" e "Valor da posição" no glossário: agora dizem que cada casa tem um valor e como ele entra na conta.
 - Definição de "Sistema multiplicativo" no glossário: agora diz também que as partes se somam.
+- Definições de "Casa" e "Casa vazia" no glossário: agora valem também para as colunas maias.
 
 ## [0.2.0] · Parte I - 2026-12-30
 

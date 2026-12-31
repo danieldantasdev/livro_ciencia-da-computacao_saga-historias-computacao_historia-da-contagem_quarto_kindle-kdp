@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 380" width="1000" height="380">
+<defs><style>
+@font-face{font-family:"Inter";src:url(data:font/ttf;base64,@@FONTE_SANS@@);font-weight:100 900}
+text{font-family:"Inter",sans-serif}
+</style></defs>
+<title>Quatro colunas da página 50 do Códice de Dresden</title><desc>11 sobre 16, 4 sobre 10, 12 sobre 10 e concha sobre 8, em pontos e barras.</desc>
+<rect width="1000" height="380" fill="#FFFFFF"/>
+<circle cx="140" cy="57" r="13" fill="#5B3BB0"/>
+<rect x="75" y="81" width="130" height="22" rx="5" fill="#5B3BB0"/>
+<rect x="75" y="114" width="130" height="22" rx="5" fill="#5B3BB0"/>
+<circle cx="140" cy="220.5" r="13" fill="#5B3BB0"/>
+<rect x="75" y="244.5" width="130" height="22" rx="5" fill="#5B3BB0"/>
+<rect x="75" y="277.5" width="130" height="22" rx="5" fill="#5B3BB0"/>
+<rect x="75" y="310.5" width="130" height="22" rx="5" fill="#5B3BB0"/>
+<circle cx="329" cy="90" r="13" fill="#5B3BB0"/>
+<circle cx="363" cy="90" r="13" fill="#5B3BB0"/>
+<circle cx="397" cy="90" r="13" fill="#5B3BB0"/>
+<circle cx="431" cy="90" r="13" fill="#5B3BB0"/>
+<rect x="315" y="242.5" width="130" height="22" rx="5" fill="#5B3BB0"/>
+<rect x="315" y="275.5" width="130" height="22" rx="5" fill="#5B3BB0"/>
+<circle cx="603" cy="57" r="13" fill="#5B3BB0"/>
+<circle cx="637" cy="57" r="13" fill="#5B3BB0"/>
+<rect x="555" y="81" width="130" height="22" rx="5" fill="#5B3BB0"/>
+<rect x="555" y="114" width="130" height="22" rx="5" fill="#5B3BB0"/>
+<rect x="555" y="242.5" width="130" height="22" rx="5" fill="#5B3BB0"/>
+<rect x="555" y="275.5" width="130" height="22" rx="5" fill="#5B3BB0"/>
+<path d="M795 90 Q860 34 925 90 Q860 146 795 90 Z" fill="none" stroke="#5B3BB0" stroke-width="6" stroke-linejoin="round"/>
+<path d="M836 79 L836 101" stroke="#5B3BB0" stroke-width="5" stroke-linecap="round"/>
+<path d="M860 75 L860 105" stroke="#5B3BB0" stroke-width="5" stroke-linecap="round"/>
+<path d="M884 79 L884 101" stroke="#5B3BB0" stroke-width="5" stroke-linecap="round"/>
+<circle cx="826" cy="253.5" r="13" fill="#5B3BB0"/>
+<circle cx="860" cy="253.5" r="13" fill="#5B3BB0"/>
+<circle cx="894" cy="253.5" r="13" fill="#5B3BB0"/>
+<rect x="795" y="277.5" width="130" height="22" rx="5" fill="#5B3BB0"/>
+</svg>
