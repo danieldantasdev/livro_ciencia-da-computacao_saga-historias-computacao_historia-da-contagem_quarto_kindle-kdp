@@ -442,7 +442,8 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - a figura das mudanças de forma mostra só o 2 e o 3; do 4 ao 9 há tabelas de formas, e o livro não descreve os passos;
   - sete divergências são contadas no texto: a placa de Mankani (autêntica para Bühler e Datta e Singh, falsa para o editor do *Corpus* IV), a primeira data dentro da Índia (693, 791 ou 792 e 876), quando a escrita em casas surgiu (Chrisomalis, Plofker e outros, Datta e Singh), se Aryabhata escrevia assim (Clark e Chrisomalis), a influência da Mesopotâmia ou da China (Filliozat e Lam, por meio de quem os cita, e Chrisomalis), a origem dos números brami (Bühler, Chrisomalis, Datta e Singh, Smith e Karpinski) e a data de Nana Ghat (século II ou I a.C.);
   - uma oitava, menor, também é contada: se os riscos de Nana Ghat eram em pé ou deitados (o texto de Smith e Karpinski, a tabela deles e Datta e Singh);
-  - ficam de fora três: a data de Nasik (séculos I ou II d.C. no texto de Smith e Karpinski, cerca de 100 a.C. numa nota deles), porque o capítulo a usa só para a forma dos sinais; a de Gwalior (876 ou 870, em Folkerts), porque o ano 933 da pedra é certo e só Folkerts dá 870; e a do comentário de Bhaskara I, que o capítulo não cita.
+  - uma nona, também menor: o ano das pedras do Camboja e de Sumatra, 604 para as edições e Soutif, 605 para Chrisomalis;
+  - ficam de fora quatro: a data de Shergadh, que a mesma edição dá como 791 ou 792 numa página e 790 ou 791 em outra, porque a diferença não muda a ordem das datas; a data de Nasik (séculos I ou II d.C. no texto de Smith e Karpinski, cerca de 100 a.C. numa nota deles), porque o capítulo a usa só para a forma dos sinais; a de Gwalior (876 ou 870, em Folkerts), porque o ano 933 da pedra é certo e só Folkerts dá 870; e a do comentário de Bhaskara I, que o capítulo não cita.
 
 ## Perguntas abertas
 
