@@ -82,6 +82,9 @@ format:
           \definecolor{fundocapa}{HTML}{17120B}
           \definecolor{corlivro}{HTML}{5C4010}
           \addtokomafont{disposition}{\color{corlivro}}
+          \usepackage{colortbl}
+          \definecolor{linhatabela}{HTML}{946A24}
+          \arrayrulecolor{linhatabela}
           \AtBeginDocument{\IfFileExists{\arquivocapa}{%
             \thispagestyle{empty}%
             \pagecolor{fundocapa}%

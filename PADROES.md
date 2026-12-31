@@ -158,7 +158,7 @@ As dez estão ligadas: a entrada `conferencias` do `.github/workflows/livro.yml`
 
 Mudar o estilo depois de publicar um volume obriga a refazer as figuras publicadas.
 
-Fora das figuras, a mesma família de tons vale para o texto do livro: títulos (partes, capítulos e seções), índice e links em `#5C4010`, e linhas de tabela do EPUB em `#CDB37C`, com a do cabeçalho em `#946A24`. O texto corrido fica preto. A cor do PDF fica no `codigos-fontes/_quarto.yml`, e a do EPUB, no `codigos-fontes/templates/epub.css`.
+Fora das figuras, a mesma família de tons vale para o texto do livro: títulos (partes, capítulos e seções), índice e links em `#5C4010`, linhas de tabela em `#946A24` no PDF e, no EPUB, em `#CDB37C`, com a do cabeçalho em `#946A24`. No modo escuro do EPUB, títulos e links passam a `#CDB37C`. O texto corrido e as citações ficam pretos. A cor do PDF fica no `codigos-fontes/_quarto.yml`, e a do EPUB, no `codigos-fontes/templates/epub.css`.
 
 ## Estrutura do capítulo
 
