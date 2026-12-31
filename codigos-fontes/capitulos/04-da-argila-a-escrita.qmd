@@ -33,7 +33,7 @@ Schmandt-Besserat dá muito valor à peça: chama-a de Pedra de Roseta, o nome d
 
 Em muitos sítios arqueológicos do Oriente Médio aparecem pecinhas de argila, e às vezes de pedra, quase sempre com 1 a 3 centímetros. São esferas, discos, cones, cilindros e outras formas. Numa contagem de 1986, os países com mais sítios desses eram o Iraque, com 45, e o Irã, com 42 [@schmandt-besserat-fichas]. Em inglês, essas peças se chamam *tokens*. Este livro as chama de **fichas**.
 
-Desde quando existem? As fontes não concordam. Schmandt-Besserat escreveu em 1986 que as mais antigas são de por volta de 8000 a 7500 a.C. [@schmandt-besserat-fichas]. Robert Englund, em 2006, fala no sétimo milênio a.C., de 7000 a 6001 a.C., com um ponto de interrogação [@englund-uruk-tardio]. Lucy Bennison-Chapman recua até o décimo, que vai de 10000 a 9001 a.C. [@bennison-chapman-fichas]. Este livro consultou só o resumo do artigo dela.
+Desde quando existem? As fontes não concordam. Schmandt-Besserat escreveu em 1986 que as mais antigas são de cerca de 8000 a 7500 a.C. [@schmandt-besserat-fichas]. Robert Englund, em 2006, fala no sétimo milênio a.C., de 7000 a 6001 a.C., com um ponto de interrogação [@englund-uruk-tardio]. Lucy Bennison-Chapman recua até o décimo, que vai de 10000 a 9001 a.C. [@bennison-chapman-fichas]. Este livro consultou só o resumo do artigo dela.
 
 Também se discute para que serviam. Bennison-Chapman estudou as fichas do Neolítico, o período em que ali se começou a viver da lavoura e da criação de animais. Concluiu que elas tinham vários usos, até num mesmo lugar: contar era provavelmente um deles, mas não o único [@bennison-chapman-fichas].
 
@@ -81,7 +81,7 @@ Quase todas as fontes deste capítulo aceitam a primeira parte, ao menos em linh
 
 A segunda parte é outra história. Um dos exemplos mais convincentes da autora é um disco com uma cruz, muito parecido com o sinal que mais tarde queria dizer "ovelha". Se a ficha também valia uma ovelha, deveria aparecer aos montes, numa região que criava tantos rebanhos. O arqueólogo Paul Zimansky foi contar no catálogo dela, de mais de 7 mil fichas, e achou 15. As que ela lia como "prego" eram 60. Ele não acha crível que se registrassem mais pregos que rebanhos. A resenha dele, de 1993, foi consultada numa cópia no site do projeto arqueológico de Urkesh [@zimansky-resenha].
 
-Há mais objeções. Schmandt-Besserat dizia que havia fichas complexas dentro de envelopes [@schmandt-besserat-fichas]. Englund responde que, no fim do período de Uruk, elas não aparecem dentro das bolas de argila, talvez sem nenhuma exceção, e que não fizeram parte do caminho até a escrita [@englund-uruk-tardio].
+Há mais objeções. Schmandt-Besserat dizia que havia fichas complexas dentro de envelopes [@schmandt-besserat-fichas]. Englund responde que, no fim do período de Uruk, elas não aparecem dentro dos envelopes, talvez sem nenhuma exceção, e que não fizeram parte do caminho até a escrita [@englund-uruk-tardio].
 
 Kelley e os colegas resumem: tirando os números, a ligação entre uma ficha e um sinal raramente se consegue demonstrar [@kelley-selos]. De onde vieram, então, os sinais das palavras? Para Woods, a maioria nasceu com a própria escrita [@woods-escrita-mesopotamica].
 
@@ -159,16 +159,16 @@ As situações dos dois primeiros exemplos e a frase do terceiro foram montadas 
 
 ## Exercícios
 
-As situações dos exercícios foram montadas pelo livro. A do 1 parte da lista do ovo de Nuzi [@oppenheim-nuzi].
+As situações dos exercícios foram montadas pelo livro.
 
-1. Suponha que, na lista do ovo de Nuzi, também o número das ovelhas que já tinham dado cria se tivesse quebrado, junto com o das cabritas. Restariam 6 cordeiras, 8 carneiros, 4 cordeiros, 6 cabras e 1 bode. Com o total de 48, dá para descobrir os dois números perdidos? E se outra tabuleta dissesse que as cabritas eram 2?
+1. Uma lista imaginária, parecida com a do ovo de Nuzi, dá o total de 63 animais. Leem-se nela 9 carneiros, 7 cordeiros, 12 cabras e 5 bodes. Os números das ovelhas e das cabritas se quebraram. Dá para descobrir os dois? E se outra tabuleta disser que as cabritas eram 8?
 2. Uma tabuleta de Uruk traz três marcas redondas pequenas. Quanto elas valem se a conta for de potes de óleo de manteiga? E se for de cevada?
 3. Um envelope e uma tabuleta numérica aparecem no mesmo monte de entulho. Um visitante do museu diz: "O envelope é mais antigo, porque a tabuleta veio depois dele". O que está errado no raciocínio?
-4. Na lousa de uma padaria, cada risco ao lado do desenho de um pão vale 1 pão, e cada risco ao lado do desenho de um biscoito vale 12 biscoitos. O que nessa lousa lembra o argumento de Jens Høyrup sobre o número abstrato? E o de Peter Damerow?
+4. Na lousa de uma padaria, cada traço de giz ao lado do desenho de um pão ou de um bolo vale 1. Ao lado do desenho de um biscoito, cada traço vale 12. O que nessa lousa lembra o argumento de Jens Høyrup sobre o número abstrato? E o de Peter Damerow?
 
 ## Gabarito dos exercícios {.unnumbered}
 
-1. Não dá. Os animais que restam somam $6 + 8 + 4 + 6 + 1 = 25$, e faltam $48 - 25 = 23$ para o total. Podem ser 21 ovelhas e 2 cabritas, 20 e 3, 19 e 4, e assim por diante: todas essas somas dão 23. Sabendo que as cabritas eram 2, só resta uma resposta: $23 - 2 = 21$ ovelhas. O total recupera um número perdido, e não dois.
+1. Não dá. Os animais que se leem somam $9 + 7 + 12 + 5 = 33$, e faltam $63 - 33 = 30$ para o total. Podem ser 20 ovelhas e 10 cabritas, 19 e 11, 18 e 12, e assim por diante: todas essas somas dão 30. Sabendo que as cabritas eram 8, só resta uma resposta: $30 - 8 = 22$ ovelhas. O total recupera um número perdido, e não dois.
 2. Em potes, cada marca vale 10: são 30 potes. Em cevada, cada uma vale cerca de 150 litros: são cerca de 450 litros [@englund-contas-de-uruk]. O sinal é o mesmo, e só o que está sendo contado diz qual das respostas vale.
 3. A ordem ficha, envelope e tabuleta não vale para cada peça, porque, na leitura deste livro, os objetos podem ter convivido [@englund-uruk-tardio; @damerow-escrita-e-aritmetica]. E o entulho não ajuda: peças de épocas diferentes podem ter sido jogadas no mesmo monte, e o lugar em que foram achadas não diz quando foram feitas [@woods-escrita-mesopotamica].
-4. O argumento de Høyrup se apoia na separação: a quantidade vem num sinal, e a coisa, em outro [@hoyrup-numero]. É o que a lousa faz, com o risco de um lado e o desenho do outro. O de Damerow se apoia no valor, que em Uruk dependia do que se contava [@damerow-escrita-e-aritmetica]. O risco da lousa também depende: vale 1 numa linha e 12 na outra. Três riscos são 3 pães, mas $3 \times 12 = 36$ biscoitos. A mesma lousa serve aos dois, porque cada um olha para uma coisa diferente.
+4. Høyrup olha para o sistema de sessenta, em que o sinal diz só a quantidade, e a coisa vem à parte [@hoyrup-numero]. É o caso do pão e do bolo: o traço vale 1 para os dois, e só o desenho muda. Damerow olha para o valor, que em Uruk dependia do que se contava [@damerow-escrita-e-aritmetica]. É o caso do biscoito: ali, o mesmo traço vale 12. Três traços são 3 pães ou 3 bolos, mas são 36 biscoitos, porque 3 vezes 12 são 36.

@@ -84,7 +84,7 @@ Uns dois séculos depois, já havia sinais até o milhão. A prova mais antiga d
 
 A peça atribui ao rei 400 mil touros, 1 milhão e 422 mil cabras e 120 mil presos [@imhausen-calculo]. Pela regra da repetição, a conta das cabras cabe em nove sinais: um deus, quatro girinos, dois dedos e dois lótus.
 
-Ninguém precisa acreditar nas cabras. Imhausen, no verbete de 2026, diz que números assim servem para mostrar o poder do rei [@imhausen-calculo]. A Chrisomalis eles parecem muito exagerados, mas ele não duvida de que sejam números. A data da peça também varia: por volta de 3100 a.C. para ele [@chrisomalis-tese], e por volta de 3000 a.C. no artigo de Imhausen de 2022 [@imhausen-usos-da-matematica].
+Ninguém precisa acreditar nas cabras. Imhausen, no verbete de 2026, diz que números assim servem para mostrar o poder do rei [@imhausen-calculo]. Para Chrisomalis, eles parecem muito exagerados, mas são números, sem dúvida. A data da peça também varia: por volta de 3100 a.C. para ele [@chrisomalis-tese], e por volta de 3000 a.C. no artigo de Imhausen de 2022 [@imhausen-usos-da-matematica].
 
 ### Quantos sinais pede um número?
 
@@ -210,7 +210,7 @@ E de onde os etruscos os tiraram? A tese discute mais de uma resposta e aceita, 
 
 Theodor Mommsen contava outra história. Os sinais de 1, 5 e 10, comuns a romanos, etruscos e outros povos da Itália, viriam das mãos. Os romanos de 50, 100 e 1000 viriam de letras gregas, e o 100 etrusco também, ao que lhe parecia. E, para ele, foram os etruscos que tomaram dos romanos ao menos o sinal de 50 [@mommsen-roma]. O livro dele foi consultado em dezembro de 2026, numa tradução inglesa do Wikisource, em página sem data.
 
-**De entalhes.** Os sinais etruscos de 1, 5 e 10 nasceriam de cortes numa vara de contagem, e os outros sinais, de novos riscos e círculos em volta deles. É o que Paul Keyser defende num artigo de 1988, segundo Chrisomalis [@chrisomalis-tese]. Este livro não consultou Keyser. A tese aponta a fraqueza da explicação: varas costumam ser de madeira, e não chegou até nós nenhuma prova de que os etruscos contassem assim [@chrisomalis-tese].
+**De entalhes.** Os sinais etruscos de 1, 5 e 10 nasceriam de cortes numa vara de contagem, e os outros sinais, de novos riscos e círculos em volta deles. É a explicação que Chrisomalis aceita por enquanto. Para a forma do sinal de 50, ele cita um artigo de Paul Keyser, de 1988 [@chrisomalis-tese]. Este livro não consultou Keyser. A própria tese aponta a fraqueza da explicação: varas costumam ser de madeira, e não chegou até nós nenhuma prova de que os etruscos contassem assim [@chrisomalis-tese].
 
 **De letras gregas.** Mommsen achava provável que os sinais romanos de 50, 100 e 1000 viessem de três letras gregas que o latim não usava [@mommsen-roma]. Egbert o seguia [@egbert-inscricoes]. Chrisomalis diz que a explicação, de meados do século XIX, ainda estava na maioria dos manuais em 2003, mas a considera ultrapassada: o sinal de 100, por exemplo, não se parece com a letra de que teria vindo [@chrisomalis-tese].
 

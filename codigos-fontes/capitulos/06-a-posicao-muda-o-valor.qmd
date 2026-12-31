@@ -185,7 +185,7 @@ A falta de prova pode ter, então, duas explicações. Ou a conta ficava fora da
 
 Até aqui, o livro falou em números babilônicos. O nome é cômodo, mas engana um pouco. A maioria dos textos com esses números é babilônica antiga [@chrisomalis-tese]. A ideia pode ser mais velha.
 
-As provas mais antigas de uso regular também são da Mesopotâmia. Estão em textos matemáticos da época chamada Ur III, de cerca de 2112 a 2004 a.C., segundo Xiaoli Ouyang e Christine Proust [@ouyang-proust-ur]. Este livro consultou só uma parte do estudo delas, de 2022.
+As provas mais antigas de uso regular também são da Mesopotâmia. Estão em textos matemáticos da época chamada Ur III, de cerca de 2112 a 2004 a.C., segundo um estudo de Xiaoli Ouyang e Christine Proust, de 2022 [@ouyang-proust-ur].
 
 Ur III é também o nome de um reino, com centro na cidade de Ur. A língua oficial dele ainda era o sumério, e só uns dois séculos depois de 2000 a.C. faz sentido chamar a região de Babilônia [@hoyrup-algebra].
 

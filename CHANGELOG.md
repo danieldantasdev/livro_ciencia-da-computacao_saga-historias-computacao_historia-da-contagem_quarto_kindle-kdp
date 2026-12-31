@@ -11,7 +11,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - Regras de escrita do `PADROES.md`, depois da retrospectiva da v0.2.0 e da v0.3.0: manter a ressalva da fonte na paráfrase, provar cada "sempre", "nunca", "nenhum" e "só", não pedir no exercício uma resposta que o capítulo já traz pronta, avisar do mesmo jeito que uma obra não foi consultada, dar destino a cada divergência entre as fontes, contar por grupo os sinais repetidos de uma figura e testar definição, teorema e gabarito nos casos extremos.
 - Contas dos elementos das figuras de "Contar em grupos", "Os sinais que se somam" e "A posição muda o valor" no plano das figuras, agora por grupo de sinais, e o motivo de uma exceção de "Quantos de cada".
 - Avisos de obra não consultada, ou consultada só em parte, nos capítulos 1 a 8: agora com a mesma frase, logo depois do fato, na primeira vez que o capítulo usa a obra.
-- Exercícios que pediam uma resposta já pronta no capítulo, trocados por casos novos, com o gabarito: 1 e 4 de "Contar sem números", 1 e 4 de "O osso de Ishango", 1 e 4 de "Da argila à escrita", a segunda pergunta do 3 de "Os sinais que se somam" e a última pergunta do 4 de "Quantos de cada" e do 3 de "O vinte dos maias".
+- Exercícios que pediam uma resposta já pronta no capítulo, trocados por casos novos, com o gabarito: 1 e 4 de "Contar sem números", 1 e 4 de "O osso de Ishango", o 5 de "Contar em grupos", 1 e 4 de "Da argila à escrita", a segunda pergunta do 3 de "Os sinais que se somam" e a última pergunta do 4 de "Quantos de cada" e do 3 de "O vinte dos maias".
 
 ### Corrigido
 
