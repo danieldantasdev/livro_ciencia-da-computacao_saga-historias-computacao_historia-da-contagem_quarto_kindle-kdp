@@ -19,6 +19,9 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 - "O osso de Ishango": o texto agora diz o que é o carbono 14 e como ele dá uma idade, com uma fonte nova.
 - Glossário: entra o termo "Entalhe"; "Risco" diz também o que a palavra quer dizer nos algarismos da Índia; e "Base", "Sinal" e "Sistema de numeração" remetem também ao capítulo em que aparecem primeiro.
 - Regra das obras não consultadas, no `PADROES.md`: tabuletas, inscrições, leis e outros textos antigos sem autor conhecido não contam como obra, como o apêndice "Fontes" já dizia.
+- Índice: as três partes agora aparecem com o número, como em "Parte I · Contar sem escrever", no EPUB e no PDF.
+- A terceira parte passa a se chamar "Dez sinais bastam", porque o sinal da casa vazia também conta; antes, era "Nove algarismos bastam".
+- "A coleção deste livro": a coleção, a saga e o volume aparecem com o número, e o volume, com o título e o subtítulo do livro, no lugar do assunto dele.
 
 ### Corrigido
 

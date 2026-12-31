@@ -11,6 +11,6 @@ Uma linha por milestone, na ordem em que saem. A primeira coluna é o título da
 | v0.1.0 · Estrutura inicial | Especificação do livro aprovada, repositório configurado e páginas iniciais: coleção, agradecimentos, "sobre o autor" e a primeira versão do prefácio | 12/01/2027 |
 | v0.2.0 · Parte I | Capítulos da parte "Contar sem escrever" | 26/01/2027 |
 | v0.3.0 · Parte II | Capítulos da parte "Escrever o número" | 16/02/2027 |
-| v0.4.0 · Parte III | Capítulos da parte "Nove algarismos bastam" | 02/03/2027 |
+| v0.4.0 · Parte III | Capítulos da parte "Dez sinais bastam" | 02/03/2027 |
 | v0.5.0 · Apêndices | Linha do tempo, glossário para o leitor, lista de fontes e a versão final do prefácio | 09/03/2027 |
 | v0.6.0 · Leitura final | O livro inteiro lido e corrigido, com o índice conferido e a aprovação do autor | 23/03/2027 |

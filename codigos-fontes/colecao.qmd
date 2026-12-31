@@ -1,8 +1,8 @@
 # A coleção deste livro {.unnumbered}
 
-- **Coleção:** A origem
-- **Saga:** Histórias da Computação
-- **Volume:** Contagem e sistemas de numeração (este livro)
+- **Coleção 1:** A origem
+- **Saga 1:** Histórias da Computação
+- **Volume 1:** *A História da Contagem: do osso de Ishango aos algarismos da Índia* (este livro)
 
 Cada livro conta a história de um assunto. Os livros de um mesmo tema formam uma saga, e as sagas próximas formam uma coleção. Cada livro pode ser lido sozinho.
 

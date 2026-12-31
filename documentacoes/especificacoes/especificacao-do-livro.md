@@ -12,7 +12,7 @@
 - **Coleção:** A origem
 - **Saga:** Histórias da Computação
 - **Volume:** Contagem e sistemas de numeração, número 1 na lista
-- **Número confirmado pelo autor em:** ainda não (sem a data, o número não aparece na capa, na página da coleção nem na KDP)
+- **Número confirmado pelo autor em:** 31/12/2026
 
 ## Público
 
@@ -66,7 +66,7 @@ O que vem antes do primeiro capítulo, nesta ordem. A folha de rosto e o índice
 | Página | Arquivo | O que traz |
 | --- | --- | --- |
 | Prefácio | `index.qmd` | a pergunta que o livro responde, por que o autor o escreveu (só com o que ele disser), a saga e o que o livro conta, a regra das fontes, como os capítulos se organizam e o que o leitor precisa saber antes |
-| A coleção deste livro | `colecao.qmd` | a coleção, a saga, o volume e as sagas da coleção |
+| A coleção deste livro | `colecao.qmd` | a coleção, a saga e o volume, cada um com o seu número, o volume com o título e o subtítulo do livro, e as sagas da coleção |
 | Agradecimentos | `agradecimentos.qmd` | a parte igual em todos os livros e a deste livro, com os nomes conferidos pelo autor |
 | Sobre o autor | `sobre-o-autor.qmd` | o texto dos outros livros do autor, com a saga deste e sem o número do volume |
 
@@ -275,7 +275,7 @@ Um bloco por capítulo, na ordem de leitura. Nas fontes, dar a chave do `referen
 | --- | --- | --- |
 | Coluna maia | figura geométrica: as casas empilhadas, com o valor de cada uma | valor da posição |
 
-### Parte: Nove algarismos bastam
+### Parte: Dez sinais bastam
 
 #### Capítulo: De uma base para outra
 
