@@ -56,7 +56,7 @@ As regras de como escrevê-la estão na seção "Matemática" do [PADROES.md](..
 | A posição muda o valor | passar uma casa para a esquerda multiplica o número por 60 | a dúvida criada pela casa vazia |
 | Quantos de cada | nada | o número como soma de quantidades multiplicadas por cem, dez e um |
 | O vinte dos maias | nada | a coluna maia, com casas de 1, 20 e 360 |
-| De uma base para outra | em cada base, todo número de 1 em diante tem uma escrita, e só uma | a conta de ida e a de volta entre as bases 10 e 60 |
+| De uma base para outra | as divisões sucessivas acabam, e os restos formam a escrita do número; em cada base, todo número de 1 em diante tem uma escrita, e só uma | a conta de ida e a de volta entre as bases 10 e 60 |
 | Os algarismos da Índia | nada | nove algarismos e um sinal para a casa vazia bastam para qualquer número |
 
 ## Páginas iniciais
@@ -425,7 +425,7 @@ O que foi decidido sobre título, ordem, recorte e termos, e o que foi descartad
   - a conta para quando o quociente é 0, e não quando "não sobra nada": o último resto de 4 000 é 1;
   - o enunciado vale de 1 em diante, com o primeiro algarismo diferente de 0; o zero entra por convenção, numa frase;
   - o exemplo real é o engano de base da tabuleta M. 8613, de Mari, contado por Chambon. A passagem da contagem comum da Mesopotâmia para a escrita em casas não serve de exemplo, porque as duas são de base sessenta;
-  - o capítulo não diz quem provou primeiro, porque nenhuma fonte aberta o diz; cita Pascal, por volta de 1654, e Caramuel, em 1670, por tratarem de outras bases. Cauchy não entra, e Harriot, ligado só ao binário nas fontes abertas, fica para o volume do binário;
+  - o capítulo não diz quem provou primeiro, porque nenhuma fonte aberta o diz; cita Pascal, em 1654 segundo os editores dele, e Caramuel, em 1670, por tratarem de outras bases. Cauchy não entra, e Harriot, ligado só ao binário nas fontes abertas, fica para o volume do binário;
   - quatro divergências são contadas no texto: a escrita do 0 (Staats o deixa sem casa nenhuma, e o livro escreve 0), a data do texto de Pascal (1654 para os editores, por volta de 1658 para Knuth), quem tratou primeiro das bases em geral (Pascal, para Knuth; Caramuel, na exposição sistemática, para os editores de Pascal) e para que servia a tabuleta M. 7857 (Proust e Chambon);
   - ficam de fora três: Harriot como talvez o primeiro a ter a ideia de base (Strickland), que vai com ele para o volume do binário; a afirmação de Knuth de que Caramuel não traz contas em outras bases, que o original desmente na base 12, porque o capítulo não fala dessas contas; e a de que os babilônios agrupavam por dezenas e centenas no dia a dia (Knuth) ou por sessenta (Ouyang e Proust), porque elas falam de épocas diferentes e o capítulo não trata dessa contagem.
 - **"Quantos de cada", o que as fontes mudaram (29/12/2026, revisto em 31/12/2026):**
