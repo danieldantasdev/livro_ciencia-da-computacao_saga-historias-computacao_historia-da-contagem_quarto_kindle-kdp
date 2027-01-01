@@ -6,6 +6,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Corrigido
+
+- EPUB: títulos, índice e links usam um tom só, que se lê em fundo branco e em fundo preto; antes, no leitor que mantém a página branca no modo escuro, eles ficavam quase apagados.
+
 ## [0.6.0] · Leitura final - 2027-01-01
 
 ### Adicionado
