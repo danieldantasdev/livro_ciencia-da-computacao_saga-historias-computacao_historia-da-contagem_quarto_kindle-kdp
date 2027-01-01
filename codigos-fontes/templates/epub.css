@@ -8,6 +8,5 @@ figure.quarto-float-tbl { margin-left: 0; margin-right: 0; }
 table { border-collapse: collapse; }
 th, td { border: 1px solid #CDB37C; padding: 0.2em 0.4em; }
 th { border-bottom: 2px solid #946A24; }
-a { color: #5C4010; overflow-wrap: break-word; word-wrap: break-word; }
-h1, h2, h3, h4 { color: #5C4010; }
-@media (prefers-color-scheme: dark) { h1, h2, h3, h4, a { color: #CDB37C; } }
+a { color: #946A24; overflow-wrap: break-word; word-wrap: break-word; }
+h1, h2, h3, h4 { color: #946A24; }
