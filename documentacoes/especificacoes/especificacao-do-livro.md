@@ -1,7 +1,7 @@
 # Especificação do livro
 
 - **Issue-mãe:** [#2](https://github.com/danieldantasdev/livro_ciencia-da-computacao_saga-historias-computacao_historia-da-contagem_quarto_kindle-kdp/issues/2)
-- **Situação:** em andamento
+- **Situação:** em vigor
 - **Aprovada pelo autor em:** 29/12/2026
 - **Descreve:** `codigos-fontes/index.qmd`, `codigos-fontes/colecao.qmd`, `codigos-fontes/agradecimentos.qmd`, `codigos-fontes/sobre-o-autor.qmd`, `codigos-fontes/capitulos/`, `codigos-fontes/apendices/`, `codigos-fontes/figuras/`, `codigos-fontes/_quarto.yml`
 

@@ -14,3 +14,5 @@ Uma linha por milestone, na ordem em que saem. A primeira coluna é o título da
 | v0.4.0 · Parte III | Capítulos da parte "Dez sinais bastam" | 02/03/2027 |
 | v0.5.0 · Apêndices | Linha do tempo, glossário para o leitor, lista de fontes e a versão final do prefácio | 09/03/2027 |
 | v0.6.0 · Leitura final | O livro inteiro lido e corrigido, com o índice conferido e a aprovação do autor | 23/03/2027 |
+| v0.7.0 · Rascunho na KDP | O livro salvo como rascunho no painel da KDP, com a ficha preenchida e a prévia conferida | 06/04/2027 |
+| v0.8.0 · Publicação em produção | O livro publicado pelo autor e a página dele conferida na loja | 20/04/2027 |

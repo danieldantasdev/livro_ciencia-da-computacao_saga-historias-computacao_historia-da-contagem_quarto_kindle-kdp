@@ -205,7 +205,7 @@ O 191 do primeiro exemplo está em Smith e Karpinski, e os anos do terceiro, na 
 - Na passagem para a escrita em casas, ficaram os sinais de 1 a 9, saíram os das dezenas, das centenas e os outros, e entrou um sinal para a casa vazia. Sem ele, 206 e 26 ficariam iguais.
 - O 2 e o 3 vieram de dois e de três riscos deitados, que, ao que parece, se curvaram e se ligaram do lado direito. Do 4 ao 9, nenhuma fonte do capítulo descreve os passos, e a origem é desconhecida ou discutida.
 - As datas seguras mais antigas em casas de base 10 são de 682 ou 683 d.C., no Camboja e em Sumatra, o que não prova que a escrita nasceu ali. A de Mankani seria do fim do século VI, mas há quem a julgue falsa. Dentro da Índia, as fontes dão primeiras datas diferentes.
-- Não se sabe quem inventou a escrita em casas de base 10, nem onde, nem quando. A origem dos números brami e a influência da Mesopotâmia ou da China na escrita em casas da Índia são hipóteses em discussão. Os nossos algarismos descendem dos indianos.
+- Não se sabe quem inventou a escrita em casas com os algarismos da Índia, nem onde, nem quando. A origem dos números brami e a influência da Mesopotâmia ou da China nessa escrita são hipóteses em discussão. Os nossos algarismos descendem dos indianos.
 
 ## Exercícios
 
