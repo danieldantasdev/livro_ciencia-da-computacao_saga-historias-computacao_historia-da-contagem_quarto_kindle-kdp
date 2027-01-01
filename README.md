@@ -37,8 +37,8 @@ sh <clone-do-central>/codigos-fontes/testes-de-livro/executar-conferencias.sh . 
 | v0.3.0 | Parte II | lançada |
 | v0.4.0 | Parte III | lançada |
 | v0.5.0 | Apêndices | lançada |
-| v0.6.0 | Leitura final | em andamento |
-| v0.7.0 | Rascunho na KDP | a fazer |
+| v0.6.0 | Leitura final | lançada |
+| v0.7.0 | Rascunho na KDP | em andamento |
 | v0.8.0 | Publicação em produção | a fazer |
 
 ## Fluxo de trabalho

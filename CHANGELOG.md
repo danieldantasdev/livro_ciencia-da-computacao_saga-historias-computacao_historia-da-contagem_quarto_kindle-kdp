@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.6.0] · Leitura final - 2027-01-01
+
 ### Adicionado
 
 - Capa, contracapa e lombada. A capa traz um trecho do osso de Ishango, com os riscos, sobre o 276 em algarismos da Índia. O PDF abre com a capa, e o PDF e o EPUB terminam na contracapa.

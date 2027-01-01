@@ -4,11 +4,11 @@ O planejamento vivo fica no GitHub Project do repositório (visualizações Tabe
 
 ## Agora
 
-- v0.6.0 · Leitura final: o livro inteiro lido e corrigido, com o índice conferido e a aprovação do autor
+- v0.7.0 · Rascunho na KDP: o livro salvo como rascunho no painel da KDP, com a ficha preenchida e a prévia conferida
 
 ## Próximo
 
-- Publicação na KDP, como diz o [plano de lançamento](documentacoes/plano-de-lancamento.md)
+- v0.8.0 · Publicação em produção: o livro publicado pelo autor, como diz o [plano de lançamento](documentacoes/plano-de-lancamento.md)
 
 ## Fora do escopo
 
