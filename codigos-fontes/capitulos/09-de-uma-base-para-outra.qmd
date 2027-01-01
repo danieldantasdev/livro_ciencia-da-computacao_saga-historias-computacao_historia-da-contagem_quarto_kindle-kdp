@@ -14,7 +14,7 @@ Ao terminar este capítulo, você será capaz de:
 
 ### Mil trezentos e quarenta e oito talentos
 
-Um grão no começo e o dobro a cada dia, durante trinta dias. Com quanto se termina? O exercício está numa tabuleta de argila de Mari, uma cidade antiga do médio Eufrates, na Mesopotâmia. Ela é conhecida pelo número M. 8613, e quem a apresenta é Grégory Chambon, num artigo de 2012. Chambon não diz de quando ela é. Os documentos de Mari e de outros lugares com um modo próprio de escrever os números, que aparece logo adiante, ele põe na primeira metade do segundo milênio a.C., ou seja, de 2000 a 1501 a.C. [@chambon-mari].
+Um grão no começo e o dobro a cada dia, durante trinta dias. Com quanto se termina? O exercício está numa tabuleta de argila de Mari, uma cidade antiga do médio Eufrates, na Mesopotâmia. Ela é conhecida pelo número M. 8613, e quem a apresenta é Grégory Chambon, num artigo de 2012. Chambon não diz de quando ela é. Mas ele põe na primeira metade do segundo milênio a.C., ou seja, de 2000 a 1501 a.C., os documentos de Mari e de outros lugares que usam um modo próprio de escrever os números, mostrado logo adiante [@chambon-mari].
 
 Na tabuleta, o grão é a menor unidade de peso. Com 180 grãos se faz um siclo; com 60 siclos, uma mina; com 60 minas, um talento [@chambon-mari].
 
