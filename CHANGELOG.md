@@ -6,6 +6,8 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+## [0.6.0] · Leitura final - 2027-01-01
+
 ### Adicionado
 
 - Capa, contracapa e lombada. A capa traz um trecho do osso de Ishango, com os riscos, sobre o 276 em algarismos da Índia. O PDF abre com a capa, e o PDF e o EPUB terminam na contracapa.
@@ -34,7 +36,9 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 - PDF: no sumário e nos marcadores, o Prefácio, "A coleção deste livro", os Agradecimentos, "Sobre o autor" e as Referências abriam a página errada.
 - "A posição muda o valor": a ideia de deixar o lugar dizer o valor volta nas varetas da China, com os maias, em Mari e na Índia, e não só duas vezes.
-- "Os algarismos da Índia" e a linha do tempo: a inscrição de Shergadh é de entre 790 e 792, porque a mesma edição a converte de dois modos; as respostas sobre a origem dos números brami são chamadas de hipóteses; e o resumo fala em casas de base 10, como o apêndice "Fontes".
+- "Os algarismos da Índia" e a linha do tempo: a inscrição de Shergadh é de entre 790 e 792, porque a mesma edição a converte de dois modos; as respostas sobre a origem dos números brami são chamadas de hipóteses; e o resumo, um gabarito e o apêndice "Fontes" limitam a dúvida sobre quem inventou a escrita em casas à que usa os algarismos da Índia; antes, ela valia para toda escrita em casas de base 10.
+- "De uma base para outra": o texto diz que Chambon não data a tabuleta M. 8613 e traz a época que ele dá aos documentos com a escrita própria de Mari e de outros lugares; e diz que a faixa de anos da M. 7857 é a do catálogo.
+- "O osso de Ishango": a página sobre o carbono 14 ganhou a data; a idade do osso de Border Cave é escrita na mesma ordem da linha do tempo; e o texto de 2026 é chamado de trabalho de congresso, como no apêndice "Fontes".
 - "Contar em grupos": a região do sumério é o Oriente Médio, o nome usado no resto do livro.
 
 ## [0.5.0] · Apêndices - 2026-12-31

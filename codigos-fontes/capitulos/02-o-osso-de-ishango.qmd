@@ -37,15 +37,15 @@ Com os números da figura, a coluna da esquerda soma 60, a do meio, 48, e a da d
 
 O próprio museu dá duas idades ao osso: 25 mil anos no folheto [@museu-folheto-ishango] e quase 20 mil na página da exposição [@museu-exposicao-ishango]. Nenhuma fonte deste capítulo, porém, diz que essa idade foi medida no próprio osso. As que contam em que se fez a medida falam de outras coisas achadas no sítio, e a história dessas datas mostra que uma medida também pede cuidado.
 
-Como se mede uma idade dessas? O folheto do museu diz que em Ishango se usou, em laboratório, o carbono 14 [@museu-folheto-ishango]. É uma forma do carbono que os seres vivos absorvem. Depois da morte, o que ficou no corpo vai se transformando em outros átomos, num ritmo conhecido. Pela parte que resta, estima-se há quanto tempo o ser vivo morreu. Assim explicam Steve Koppes e Louise Lerner, numa página da Universidade de Chicago [@chicago-carbono-14].
+Como se mede uma idade dessas? O folheto do museu diz que em Ishango se usou, em laboratório, o carbono 14 [@museu-folheto-ishango]. É uma forma do carbono que os seres vivos absorvem. Depois da morte, o que ficou no corpo vai se transformando em outros átomos, num ritmo conhecido. Pela parte que resta, estima-se há quanto tempo o ser vivo morreu. Assim explicam Steve Koppes e Louise Lerner, numa página da Universidade de Chicago publicada em abril de 2023 e revista em fevereiro de 2025 [@chicago-carbono-14].
 
 Na década de 1950, conchas da camada principal do sítio deram cerca de 21 mil anos. De Heinzelin não aceitou. Conchas modernas, colhidas numa praia da época, davam 3 mil anos. A explicação que ele adotou era que a água do lago recebia muito carbono de origem vulcânica, e isso fazia as conchas parecerem mais velhas. Com outros argumentos, chegou a uma data bem mais nova: entre 9000 e 5000 a.C., provavelmente perto de 6500 a 6000 a.C. [@heinzelin-ishango].
 
 Mais tarde, mediram-se também cascas de ovo de avestruz, que não sofrem o efeito da água do lago. As cinco datas, de cascas e de conchas, ficaram entre cerca de 25,6 mil e 19,9 mil anos atrás [@crevecoeur-ishango]. A desconfiança do geólogo tinha motivo, mas a data que ele preferiu ficou longe desse resultado.
 
-Em números redondos, o folheto do museu dá a várias camadas do sítio mais de 20 mil anos e, às mais antigas, 25 mil [@museu-folheto-ishango]. Este livro usa para o osso o intervalo entre as duas idades, com o aviso de que é o das camadas. As fontes nem sequer concordam sobre a camada dele. De Heinzelin o recolheu na areia acima da camada principal [@heinzelin-ishango]; um artigo de 2026 o põe na própria camada principal [@parkinson-coombs-replicas].
+Em números redondos, o folheto do museu dá a várias camadas do sítio mais de 20 mil anos e, às mais antigas, 25 mil [@museu-folheto-ishango]. Este livro usa para o osso o intervalo entre as duas idades, com o aviso de que é o das camadas. As fontes nem sequer concordam sobre a camada dele. De Heinzelin o recolheu na areia acima da camada principal [@heinzelin-ishango]; um trabalho de congresso de 2026 o põe na própria camada principal [@parkinson-coombs-replicas].
 
-Também não é o osso com riscos mais antigo que se conhece. O de Border Cave, na África do Sul, tem de 42 a 44 mil anos, segundo um artigo de 2018 [@derrico-sinais-de-numero]. Este livro consultou só o resumo do artigo. É o mesmo osso que aparece em outros textos como osso de Lebombo, segundo um verbete sem data da enciclopédia MathWorld, consultado em dezembro de 2026 [@mathworld-lebombo].
+Também não é o osso com riscos mais antigo que se conhece. O de Border Cave, na África do Sul, tem de 44 a 42 mil anos, segundo um artigo de 2018 [@derrico-sinais-de-numero]. Este livro consultou só o resumo do artigo. É o mesmo osso que aparece em outros textos como osso de Lebombo, segundo um verbete sem data da enciclopédia MathWorld, consultado em dezembro de 2026 [@mathworld-lebombo].
 
 ### O que se vê e o que se supõe
 
@@ -123,7 +123,7 @@ Foi o que se procurou no osso de Border Cave. O exame ao microscópio dos 29 ris
 
 Nem isso encerra o assunto. A mesma reportagem lembra os bastões de mensagem de povos da Austrália. As marcas deles podem parecer números, mas em muitos não registram número nenhum. O antropólogo Piers Kelly diz que elas lembram mais o ato de contar uma história que o de contar uma quantidade [@barras-aprender-a-contar]. Em português, aliás, o verbo é o mesmo.
 
-E no osso de Ishango? Marshack concluiu do exame ao microscópio que os grupos foram feitos com pontas diferentes e, ao que parece, em momentos diferentes. O trecho está no capítulo de Huylebrouck [@huylebrouck-entalhes]. O artigo de 2026 trata a questão como aberta e volta a perguntar se os grupos foram feitos no mesmo momento ou se acumularam aos poucos [@parkinson-coombs-replicas].
+E no osso de Ishango? Marshack concluiu do exame ao microscópio que os grupos foram feitos com pontas diferentes e, ao que parece, em momentos diferentes. O trecho está no capítulo de Huylebrouck [@huylebrouck-entalhes]. O trabalho de 2026 trata a questão como aberta e volta a perguntar se os grupos foram feitos no mesmo momento ou se acumularam aos poucos [@parkinson-coombs-replicas].
 
 ## Exemplos
 

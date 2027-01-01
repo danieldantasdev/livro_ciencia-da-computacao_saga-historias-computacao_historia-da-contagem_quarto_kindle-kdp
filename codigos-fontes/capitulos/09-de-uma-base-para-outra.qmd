@@ -14,7 +14,9 @@ Ao terminar este capítulo, você será capaz de:
 
 ### Mil trezentos e quarenta e oito talentos
 
-Um grão no começo e o dobro a cada dia, durante trinta dias. Com quanto se termina? O exercício está numa tabuleta de argila de Mari, uma cidade antiga do médio Eufrates, na Mesopotâmia. Ela é conhecida pelo número M. 8613, e quem a apresenta é Grégory Chambon, num artigo de 2012. O grão, ali, é a menor unidade de peso. Com 180 grãos se faz um siclo; com 60 siclos, uma mina; com 60 minas, um talento [@chambon-mari].
+Um grão no começo e o dobro a cada dia, durante trinta dias. Com quanto se termina? O exercício está numa tabuleta de argila de Mari, uma cidade antiga do médio Eufrates, na Mesopotâmia. Ela é conhecida pelo número M. 8613, e quem a apresenta é Grégory Chambon, num artigo de 2012. Chambon não diz de quando ela é. Mas ele põe na primeira metade do segundo milênio a.C., ou seja, de 2000 a 1501 a.C., os documentos de Mari e de outros lugares que usam um modo próprio de escrever os números, mostrado logo adiante [@chambon-mari].
+
+Na tabuleta, o grão é a menor unidade de peso. Com 180 grãos se faz um siclo; com 60 siclos, uma mina; com 60 minas, um talento [@chambon-mari].
 
 O primeiro dia termina com 2 grãos, e os seguintes, com 4, 8, 16. O penúltimo, o 29.º, já se conta em talentos. O certo seriam 828 talentos, 30 minas e mais um pouco. Na transcrição que Chambon traz, as minas, em parte reconstituídas por quem transcreveu a tabuleta, estão certas, mas os talentos, não: a tabuleta diz 1348 [@chambon-mari]. O 30.º dia fica para um exercício.
 
@@ -98,7 +100,7 @@ Lado a lado, as duas escritas do 4000 são estas. Nos números babilônicos, em 
 
 ### O caminho de volta, numa tabuleta
 
-Outra tabuleta de Mari, a M. 7857, traz os mesmos números escritos de mais de um modo. Um catálogo digital de textos cuneiformes a põe no período babilônico antigo, de cerca de 1900 a 1600 a.C. [@cdli-m-7857]. A ficha não tem autor e foi consultada em dezembro de 2026. Na frente da tabuleta, as cinco primeiras linhas têm à esquerda um número em casas de base 60. À direita, depois de um traço duplo, vem o número na contagem da língua local, quase sempre com as palavras para cem, mil e dez mil. No verso, há números em casas de base 100. Parte dos sinais foi reconstituída por quem os transcreveu [@chambon-mari].
+Outra tabuleta de Mari, a M. 7857, traz os mesmos números escritos de mais de um modo. Um catálogo digital de textos cuneiformes a põe no período babilônico antigo, que ele data de cerca de 1900 a 1600 a.C. [@cdli-m-7857]. A ficha não tem autor, só os nomes de quem editou os dados, e foi consultada em dezembro de 2026. Na frente da tabuleta, as cinco primeiras linhas têm à esquerda um número em casas de base 60. À direita, depois de um traço duplo, vem o número na contagem da língua local, quase sempre com as palavras para cem, mil e dez mil. No verso, há números em casas de base 100. Parte dos sinais foi reconstituída por quem os transcreveu [@chambon-mari].
 
 Na segunda linha, a transcrição da esquerda é 14:51. O nosso caminho de volta diz quanto é: $14 \times 60 + 51 = 840 + 51 = 891$. À direita há 8 centos e mais 91. Mas o 91 não está escrito com nove dezenas e 1: o escriba pôs um sinal de 60 e mais 31, como na base 60 [@proust-mari]. Os dois lados dão o mesmo número: $8 \times 100 + 60 + 31 = 891$.
 

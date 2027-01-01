@@ -10,7 +10,7 @@ Para o leitor curioso, que gosta de história e de ciência e não tem formaçã
 
 ## Como começar
 
-**Para ler:** o livro está em escrita. Cada versão lançada traz o EPUB e o PDF na página de [releases](../../releases), com o que já estava pronto naquela data; a primeira, a v0.1.0, traz só as páginas iniciais. A partir da v0.6.0 há dois EPUBs: o que termina em `-com-capa` é o de ler, e o outro é o que vai à Amazon.
+**Para ler:** o livro está escrito, mas ainda não foi publicado na Amazon. Cada versão lançada traz o EPUB e o PDF na página de [releases](../../releases), com o que já estava pronto naquela data; a primeira, a v0.1.0, traz só as páginas iniciais. A partir da v0.6.0 há dois EPUBs: o que termina em `-com-capa` é o de ler, e o outro é o que vai à Amazon.
 
 **Para gerar o livro:** com o [Quarto](https://quarto.org/docs/get-started/) instalado e, para o PDF, uma instalação de LaTeX, como a do comando `quarto install tinytex`, rodar dentro de `codigos-fontes/`:
 
@@ -37,7 +37,9 @@ sh <clone-do-central>/codigos-fontes/testes-de-livro/executar-conferencias.sh . 
 | v0.3.0 | Parte II | lançada |
 | v0.4.0 | Parte III | lançada |
 | v0.5.0 | Apêndices | lançada |
-| v0.6.0 | Leitura final | em andamento |
+| v0.6.0 | Leitura final | lançada |
+| v0.7.0 | Rascunho na KDP | em andamento |
+| v0.8.0 | Publicação em produção | a fazer |
 
 ## Fluxo de trabalho
 
