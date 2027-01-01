@@ -6,6 +6,10 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 ## [Não lançado]
 
+### Alterado
+
+- Regra do fato corrigido, no `PADROES.md`, depois da retrospectiva da v0.6.0: ela vale também para o nome dado a uma fonte e para a afirmação repetida com outras palavras; e, antes de igualar duas frases que divergem, manda conferir qual está certa.
+
 ### Corrigido
 
 - EPUB: títulos, índice e links usam um tom só, que se lê em fundo branco e em fundo preto; antes, no leitor que mantém a página branca no modo escuro, eles ficavam quase apagados.
