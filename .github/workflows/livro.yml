@@ -36,7 +36,7 @@ jobs:
       - uses: quarto-dev/quarto-actions/setup@v2
       - run: EXIGIR_PANDOC=1 sh testes/unitarios/referencia-inteira/testar.sh
 
-  # Sem testes no livro, o job avisa e passa; os testes ficam em testes/unitarios/, testes/integracoes/
+  # Pasta de testes vazia avisa e passa; os testes ficam em testes/unitarios/, testes/integracoes/
   # e testes/arquiteturas/ (a arquitetura vem do repositório central).
   # As dez conferências de texto rodam em todo PR; a seção "Conferências de texto" do PADROES.md as lista.
   testes:

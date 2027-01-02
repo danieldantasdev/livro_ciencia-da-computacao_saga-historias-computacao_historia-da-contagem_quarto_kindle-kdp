@@ -8,13 +8,14 @@ local NBSP = "\194\160"
 
 local PALAVRAS = {
   ["capítulo"] = true, ["capítulos"] = true, ["apêndice"] = true, ["apêndices"] = true, ["seção"] = true, ["seções"] = true,
-  ["figura"] = true, ["tabela"] = true, ["definição"] = true, ["teorema"] = true,
+  ["figura"] = true, ["figuras"] = true, ["tabela"] = true, ["tabelas"] = true,
+  ["definição"] = true, ["definições"] = true, ["teorema"] = true, ["teoremas"] = true,
 }
 
 -- Separa a palavra do sinal que vem colado antes dela, como em "(capítulo".
 local function separar(texto)
   local sinal, palavra = texto:match("^([%(%[]*)(.*)$")
-  if PALAVRAS[palavra:sub(1, 1):lower() .. palavra:sub(2)] then return sinal, palavra end
+  if PALAVRAS[palavra:lower()] then return sinal, palavra end
 end
 
 -- Lê o fim do que já foi escrito. Devolve o sinal, a palavra, o espaço e quantos elementos eles ocupam.

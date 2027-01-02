@@ -62,6 +62,9 @@ caso "PDF: quebra de linha no texto-fonte" latex "Para [Str \"capítulo\",SoftBr
 for par in Figura:fig-a Tabela:tbl-a Definição:def-a Teorema:thm-a; do
   caso "PDF: ${par%%:*}" latex "Para [Str \"${par%%:*}\",Str \"\\160\",$(ref "${par#*:}")]" "\\hyperref[${par#*:}]{${par%%:*}~\\ref*{${par#*:}}}"
 done
+for par in figuras:fig-a tabelas:tbl-a definições:def-a teoremas:thm-a; do
+  caso "PDF: ${par%%:*}" latex "Para [Str \"${par%%:*}\",Space,$(ref "${par#*:}")]" "\\hyperref[${par#*:}]{${par%%:*} \\ref*{${par#*:}}}"
+done
 caso "PDF: lista, a palavra vai com o primeiro número" latex "Para [Str \"Capítulos\",Space,$(ref sec-x),Space,Str \"e\",Space,$sec]" '\hyperref[sec-x]{Capítulos \ref*{sec-x}} e \ref{sec-a}'
 caso "PDF: número sozinho na célula não muda" latex "Para [$sec]" '\ref{sec-a}'
 caso "PDF: outra palavra não entra" latex "Para [Str \"item\",Space,$sec]" 'item \ref{sec-a}'
