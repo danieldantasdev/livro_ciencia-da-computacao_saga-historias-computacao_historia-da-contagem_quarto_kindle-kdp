@@ -25,7 +25,18 @@ jobs:
       # parte, no painel da KDP. Confira na KDP se ela ainda aceita o EPUB sem a capa dentro, com a capa enviada à parte.
       capa-do-epub: capa/volume-1/capa.jpg
 
-  # Sem testes no livro, o job avisa e passa; os testes ficam em testes/unitarios/, testes/integracoes/
+  # O job de testes unitários do modelo não instala o Quarto, de que o teste do filtro das referências precisa:
+  # lá ele avisa e passa, e aqui ele roda de verdade (EXIGIR_PANDOC=1 reprova a falta do Pandoc).
+  filtro:
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v7
+      - uses: quarto-dev/quarto-actions/setup@v2
+      - run: EXIGIR_PANDOC=1 sh testes/unitarios/referencia-inteira/testar.sh
+
+  # Pasta de testes vazia avisa e passa; os testes ficam em testes/unitarios/, testes/integracoes/
   # e testes/arquiteturas/ (a arquitetura vem do repositório central).
   # As dez conferências de texto rodam em todo PR; a seção "Conferências de texto" do PADROES.md as lista.
   testes:
