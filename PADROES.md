@@ -12,7 +12,7 @@ As regras que este repositório segue. O agente lê este arquivo antes de mudar 
 
 ## Regras
 
-O livro ainda não tem testes próprios. O conteúdo é conferido assim, nesta ordem, em todo PR que muda o texto, uma figura ou o `referencias.bib`, salvo mudança mínima (skill `github-criar-pr`, "Verificação do texto do livro"):
+O teste próprio do livro é o do filtro das referências (`testes/unitarios/referencia-inteira/`). O conteúdo é conferido assim, nesta ordem, em todo PR que muda o texto, uma figura ou o `referencias.bib`, salvo mudança mínima (skill `github-criar-pr`, "Verificação do texto do livro"):
 
 1. o agente `verificador-de-fatos` abre as fontes citadas e confere cada data, nome, número e causa;
 2. o agente `verificador-de-matematica` refaz as contas e as demonstrações, quando o PR muda matemática: fórmula, conta, enunciado, demonstração, figura de matemática, exercício, o "Em outras palavras" ou frase que diz o que vale para todo número, toda base ou todo sistema;

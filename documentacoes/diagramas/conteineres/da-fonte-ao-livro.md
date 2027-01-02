@@ -14,6 +14,7 @@ flowchart TD
         refs["Referências<br/>referencias.bib, citadas com [@chave]"]
         exemplos["Exemplos de código<br/>codigo/; o texto os cita"]
         quarto["Quarto<br/>_quarto.yml: ordem dos capítulos e dos apêndices e formatos EPUB e PDF"]
+        filtro["Filtro das referências<br/>templates/referencia-inteira.lua, ligado por filters"]
         css["Estilo do EPUB<br/>templates/epub.css"]
         ajuste["Ajuste do EPUB<br/>templates/ajustar-epub.sh, ligado por post-render"]
         capa["Capa e contracapa<br/>capa/; a contracapa no PDF e no EPUB, a capa no PDF e, com a entrada capa-do-epub, num EPUB à parte"]
@@ -24,12 +25,14 @@ flowchart TD
     texto --> quarto
     figuras --> texto
     refs --> quarto
+    quarto --> filtro
     quarto --> css
     quarto --> ajuste
     quarto --> livro
+    filtro --> livro
     ajuste --> livro
     exemplos -.->|só citados| texto
     capa -.->|no começo e no fim do livro| livro
 ```
 
-**Legenda:** cada caixa é uma pasta ou um arquivo de `codigos-fontes/`; a caixa solta é a saída. Seta cheia é o que entra no livro, e a tracejada é o que só se relaciona com ele: os exemplos de código são citados no texto, sem entrar no EPUB, e a capa entra no PDF, em página inteira, quando o arquivo existe, e no EPUB com a capa dentro, que serve para leitura (o EPUB que vai à KDP sai sem ela, e a capa é enviada à parte). A contracapa, quando o arquivo existe, é a última página do PDF e dos dois EPUBs. O ajuste do EPUB roda depois do `quarto render` e só mexe em EPUB (entre outras coisas, agrupa o índice pelas partes do `_quarto.yml` e põe a contracapa no fim); no PDF não faz nada. As listas de `scripts/` alimentam as conferências de texto e ficam de fora deste desenho.
+**Legenda:** cada caixa é uma pasta ou um arquivo de `codigos-fontes/`; a caixa solta é a saída. Seta cheia é o que entra no livro, e a tracejada é o que só se relaciona com ele: os exemplos de código são citados no texto, sem entrar no EPUB, e a capa entra no PDF, em página inteira, quando o arquivo existe, e no EPUB com a capa dentro, que serve para leitura (o EPUB que vai à KDP sai sem ela, e a capa é enviada à parte). A contracapa, quando o arquivo existe, é a última página do PDF e dos dois EPUBs. O filtro das referências roda durante o `quarto render`, nos dois formatos, e põe a palavra dentro do link ("capítulo 7"). O ajuste do EPUB roda depois do `quarto render` e só mexe em EPUB (entre outras coisas, agrupa o índice pelas partes do `_quarto.yml` e põe a contracapa no fim); no PDF não faz nada. As listas de `scripts/` alimentam as conferências de texto e ficam de fora deste desenho.

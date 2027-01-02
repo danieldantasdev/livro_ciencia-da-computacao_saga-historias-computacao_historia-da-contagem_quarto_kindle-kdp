@@ -46,6 +46,10 @@ bibliography: referencias.bib
 
 contracapa: capa/volume-1/contracapa.jpg
 
+filters:
+  - at: post-quarto
+    path: templates/referencia-inteira.lua
+
 format:
   epub:
     css: templates/epub.css
