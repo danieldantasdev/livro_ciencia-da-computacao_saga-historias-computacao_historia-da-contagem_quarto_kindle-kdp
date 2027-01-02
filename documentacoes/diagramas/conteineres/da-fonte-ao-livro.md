@@ -4,7 +4,7 @@
 - **Tipo:** contêineres
 - **Assunto:** geração do livro
 - **Descreve:** `codigos-fontes/_quarto.yml`, `codigos-fontes/index.qmd`, `codigos-fontes/colecao.qmd`, `codigos-fontes/agradecimentos.qmd`, `codigos-fontes/sobre-o-autor.qmd`, `codigos-fontes/capitulos/`, `codigos-fontes/apendices/`, `codigos-fontes/figuras/`, `codigos-fontes/codigo/`, `codigos-fontes/referencias.bib`, `codigos-fontes/templates/`, `codigos-fontes/capa/`
-- **Última conferência:** 2027-01-01
+- **Última conferência:** 2027-01-02
 
 ```mermaid
 flowchart TD
@@ -35,4 +35,4 @@ flowchart TD
     capa -.->|no começo e no fim do livro| livro
 ```
 
-**Legenda:** cada caixa é uma pasta ou um arquivo de `codigos-fontes/`; a caixa solta é a saída. Seta cheia é o que entra no livro, e a tracejada é o que só se relaciona com ele: os exemplos de código são citados no texto, sem entrar no EPUB, e a capa entra no PDF, em página inteira, quando o arquivo existe, e no EPUB com a capa dentro, que serve para leitura (o EPUB que vai à KDP sai sem ela, e a capa é enviada à parte). A contracapa, quando o arquivo existe, é a última página do PDF e dos dois EPUBs. O filtro das referências roda durante o `quarto render`, nos dois formatos, e põe a palavra dentro do link ("capítulo 7"). O ajuste do EPUB roda depois do `quarto render` e só mexe em EPUB (entre outras coisas, agrupa o índice pelas partes do `_quarto.yml` e põe a contracapa no fim); no PDF não faz nada. As listas de `scripts/` alimentam as conferências de texto e ficam de fora deste desenho.
+**Legenda:** cada caixa é uma pasta ou um arquivo de `codigos-fontes/`; a caixa solta é a saída. Seta cheia é o que entra no livro, e a tracejada é o que só se relaciona com ele: os exemplos de código são citados no texto, sem entrar no EPUB, e a capa entra no PDF, em página inteira, quando o arquivo existe, e no EPUB com a capa dentro, que serve para leitura (o EPUB que vai à KDP sai sem ela, e a capa é enviada à parte). A contracapa, quando o arquivo existe, é a última página do PDF e dos dois EPUBs. O filtro das referências roda durante o `quarto render`, nos dois formatos, e põe a palavra dentro do link ("capítulo 7"). Cada citação `[@chave]` vira um link para a entrada dela na lista de referências, pela opção `link-citations` do `_quarto.yml`. O ajuste do EPUB roda depois do `quarto render` e só mexe em EPUB (entre outras coisas, agrupa o índice pelas partes do `_quarto.yml` e põe a contracapa no fim); no PDF não faz nada. As listas de `scripts/` alimentam as conferências de texto e ficam de fora deste desenho.

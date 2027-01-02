@@ -43,6 +43,7 @@ crossref:
   appendix-delim: "."
 
 bibliography: referencias.bib
+link-citations: true
 
 contracapa: capa/volume-1/contracapa.jpg
 
