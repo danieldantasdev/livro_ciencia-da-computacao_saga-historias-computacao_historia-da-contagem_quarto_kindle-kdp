@@ -10,6 +10,7 @@ Cada versão corresponde a uma milestone `vX.Y.Z · Tema` e a uma release no Git
 
 - Regra do fato corrigido, no `PADROES.md`, depois da retrospectiva da v0.6.0: ela vale também para o nome dado a uma fonte e para a afirmação repetida com outras palavras; e, antes de igualar duas frases que divergem, manda conferir qual está certa.
 - Referência a capítulo, figura, tabela, definição ou teorema: a palavra e o número são um link só ("capítulo 7"), no EPUB e no PDF; antes, em parte delas, só o número era clicável. Numa lista ("capítulos 2 e 3"), a palavra vai com o primeiro número.
+- Citação: tocar nela, como em "(Chrisomalis 2003)", abre a entrada da fonte na lista de referências, no EPUB e no PDF; quando há várias fontes juntas, cada uma é um link.
 
 ### Corrigido
 
