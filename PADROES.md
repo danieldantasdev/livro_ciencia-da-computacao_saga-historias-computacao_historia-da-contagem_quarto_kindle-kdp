@@ -158,7 +158,7 @@ As dez estão ligadas: a entrada `conferencias` do `.github/workflows/livro.yml`
 
 Mudar o estilo depois de publicar um volume obriga a refazer as figuras publicadas.
 
-Fora das figuras, a mesma família de tons vale para o texto do livro: títulos (partes, capítulos e seções), índice e links em `#5C4010` no PDF e em `#946A24` no EPUB, e linhas de tabela em `#946A24` no PDF e, no EPUB, em `#CDB37C`, com a do cabeçalho em `#946A24`. No EPUB, títulos, índice e links usam o mesmo tom no modo claro e no escuro, sem regra para o escuro: o contraste do `#946A24` é de 4,8 para 1 no fundo branco e de 4,35 para 1 no preto, um pouco abaixo dos 4,5 recomendados para texto pequeno. O texto corrido e as citações ficam pretos; no modo escuro do EPUB, a cor deles é a do leitor digital. A cor do PDF fica no `codigos-fontes/_quarto.yml`, e a do EPUB, no `codigos-fontes/templates/epub.css`.
+Fora das figuras, a mesma família de tons vale para o texto do livro: títulos (partes, capítulos e seções), índice e links, inclusive as citações, em `#5C4010` no PDF e em `#946A24` no EPUB, e linhas de tabela em `#946A24` no PDF e, no EPUB, em `#CDB37C`, com a do cabeçalho em `#946A24`. No EPUB, títulos, índice e links usam o mesmo tom no modo claro e no escuro, sem regra para o escuro: o contraste do `#946A24` é de 4,8 para 1 no fundo branco e de 4,35 para 1 no preto, um pouco abaixo dos 4,5 recomendados para texto pequeno. O texto corrido fica preto; no modo escuro do EPUB, a cor dele é a do leitor digital. A cor do PDF fica no `codigos-fontes/_quarto.yml`, e a do EPUB, no `codigos-fontes/templates/epub.css`.
 
 ## Estrutura do capítulo
 
